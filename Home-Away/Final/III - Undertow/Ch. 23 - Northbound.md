@@ -732,11 +732,9 @@ Taiga shifted until he found a dip in the stone where he could lean back without
 
 Taiga laughed. He sank a little lower. Once his shoulders warmed up, he stopped wanting to move at all.
 
-For a while they sat there listening to the falls. Taiga closed his eyes, and the next thing he knew, Leo had yelped. He looked over. Leo was rubbing the back of his neck.
+For a while they sat there listening to the falls. Taiga closed his eyes, and the next thing he knew, Leo had yelped. 
 
-"What happened?"
-
-"Something just dripped down my neck."
+"Something just dripped down my neck!"
 
 Taiga watched a drop gather at the tip of the rock above Leo's head. Leo looked up just in time to catch it on his forehead.
 
@@ -760,7 +758,7 @@ Taiga rested his head against the rock again. He rubbed a grain of grit off his 
 
 "Good." Leo let his head fall back against the rock. "I don't feel like it yet."
 
-"Me neither."
+"Yeah, me neither."
 
 
 
