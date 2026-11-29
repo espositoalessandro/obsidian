@@ -14,7 +14,7 @@ Leo laughed. He put his hands in his jacket pockets and looked across the yard. 
 
 "Right." He thought about it for a second. "Come on. I'll show you where we used to play."
 
-The sports ground started just past the last of the old cabins. The grass was still thin along one side, where the snow had taken longer to go. Leo stepped off the path and pressed the toe of his boot into it.
+They crossed the campground and went past the storage shed to the obstacle course. Taiga stopped at the open patch beside the obstacles, where they used to set out the goals. The grass was still thin along the fence, where the snow had taken longer to go. Leo stepped off the path and pressed the toe of his boot into it.
 
 "Oh, that's bad."
 
@@ -42,7 +42,7 @@ Leo grinned. He scraped a bit of mud off his boot against the edge of the path. 
 
 Taiga laughed. He'd heard Mercer shout *Fix it!* at Leo three times in one match.
 
-They cut back across camp, past the craft lodge and the outdoor tables, where somebody had stacked the benches on their sides. Taiga could see the lake now. He took the path that came out beside the pier, then went down onto the stones. There was a line of twigs and dead leaves where the water had been higher.
+They went back past the shed and took the path from the campground to Buddy Lake. Taiga went around the bend at the shore and stepped down onto the stones beside the pier. There was a line of twigs and dead leaves where the water had been higher.
 
 "Oh," Leo said.
 
@@ -60,7 +60,7 @@ The water was dark near the trees. Farther out, where there was still some light
 
 He could pick out the newer boards from where he stood. They'd darkened since winter. Another summer and he'd probably have to go looking for them.
 
-"You can get the whole lake from here, though," he said.
+"You can get a good shot from here, though," he said.
 
 Leo came down and stood beside him. The stones shifted under his feet.
 
@@ -136,7 +136,7 @@ Leo glanced at him. "Are we taking lunch?"
 
 "Yeah. Might as well stay a while."
 
-They walked past the craft lodge. A branch was scraping at one of the windows. Taiga could still see the light from the mess hall on the path, but it dropped away where the cabins started. He was about to tell Leo where to turn when Leo cut left between the trees. By the time Taiga caught up, he was already on the steps of Cabin Two, holding the door.
+The light from the mess hall only reached as far as the turn toward the old cabins. Taiga was about to tell Leo which porch to look for, but Leo went straight past the first one. By the time Taiga caught up, he was on the steps of Cabin Two, holding the door.
 
 ***
 
@@ -168,7 +168,7 @@ Leo looked sideways at Taiga. "You've been planning this since yesterday?"
 
 "See you boys later," Aiden said. "If you want the burgers to make it out of camp, go before Yoichi comes in."
 
-Outside, Leo took the bag of buns while Taiga strapped the rolled mat to his backpack. They went around the sports ground and picked up the trail at the far end. The first climb started almost as soon as they got into the trees. Halfway up, Leo stopped to take off his jacket.
+Outside, Leo took the bag of buns while Taiga strapped the rolled mat to his backpack. They went out through the entrance arch and picked up a camp trail beyond the obstacle course. The path rose and dipped through the woods. On one of the uphill stretches, Leo stopped to take off his jacket.
 
 "Don't say anything," he said, stuffing it into his bag.
 
@@ -176,15 +176,15 @@ Outside, Leo took the bag of buns while Taiga strapped the rolled mat to his bac
 
 "You turned around way too fast."
 
-Taiga waited while he got the bag closed, then let him go ahead up the rest of the hill. From the top they could see part of the lake through the trunks. Leo paused long enough to get his breath back. Down below, something pale moved on the water and disappeared behind the trees.
+Taiga waited while he got the bag closed, then let him go ahead. There was enough room at the next bend to walk side by side, and Leo slowed a little until Taiga caught up.
 
 "Is it like this the whole way?"
 
-"No. We go down for a while, then follow the river."
+"It flattens out when we get to the river."
 
 "Okay, good. I really wanted to complain about the uphill before you said we were almost there."
 
-They went down the other side, stepping over roots that had pushed up through the path. At the bottom the trees thinned and the ground opened into a field. The river ran along the far edge. Taiga could see where it had spilled over into the grass and left a line of pale sticks behind.
+The ground got softer the closer they got to the river. When the trail came out along the bank, Taiga could see where the water had risen and left a line of pale sticks tangled in the roots.
 
 They kept beside it. For a while they could walk shoulder to shoulder. Leo asked how Taiga had found the falls the first time, and Taiga told him Yoshi had marched a whole group of them out there without saying where they were going.
 
@@ -204,7 +204,7 @@ Leo waited, smiling a little. Taiga knew what he was doing. He let him wait a fe
 
 "He's pretty consistent."
 
-The river bent back toward the trees. As they followed it, a low rush carried over the sound of the water beside them. Leo looked up. The path went single file again, and he was close enough behind Taiga that a twig caught the side of his bag when Taiga let it go.
+Farther on, the path narrowed between the riverbank and the trees. A low rush carried over the sound of the water beside them. Leo looked up. They were walking single file again, and he was close enough behind Taiga that a twig caught the side of his bag when Taiga let it go.
 
 "Sorry."
 
