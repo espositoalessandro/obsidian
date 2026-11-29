@@ -591,4 +591,137 @@ Taiga waited while he got the bag closed, then let him go ahead. There was enoug
 
 "Okay, good. I really wanted to complain about the uphill before you said we were almost there."
 
+The ground got softer the closer they got to the river. When the trail came out along the bank, Taiga could see where the water had risen and left a line of pale sticks tangled in the roots.
+
+They kept beside it. For a while they could walk shoulder to shoulder. Leo asked how Taiga had found the falls the first time, and Taiga told him Yoshi had marched a whole group of them out there without saying where they were going.
+
+"He does that?" Leo asked.
+
+"He thought we'd like the surprise. We had to take our tents down and put them back up in the same morning."
+
+"Did you like the surprise?"
+
+"Eventually."
+
+The river came into view at the bottom of the slope. They followed it until Leo stopped and cocked his head.
+
+"Is that the falls?"
+
+"Yeah. Around the bend."
+
+Leo went ahead. Taiga let him. He knew the exact spot where the trees would give way, and sure enough, Leo got about three steps past it before stopping.
+
+The trees opened onto a stretch of grass that ran all the way to the pond. Big, rounded rocks marked the edges of the clearing. On the far side, a boulder at the lip of the falls split the water into several streams. Mist hung low where they hit the pond. Up on the cliff, off to one side, Taiga could make out a stretch of wooden railing.
+
+"Woah," Leo said.
+
+Taiga waited a moment. "We can go up that side."
+
+Leo groaned beside him. "Great, another hill."
+
+He lightly shoved him. "Come on, lazy ass."
+
+They climbed the steep path that led to the lookout. The river appeared from the trees and dove into the pond beneath.
+
+Luckily, the bank was dry enough that they wouldn't get soaked. 
+
+Leo ran toward the railing. "Holy crap. I can see a big field from there! And... is that an ever bigger lake?"
+
+Taiga stood beside him. "Yeah. There's also a beach. That's where we go swimming in summer."
+
+They stood there for a little while, taking a couple of photos. Taiga sent one to the Camp Buddy group, which made everyone there cry with envy.
+
+Then he laid down the mat and opened the the insulated bag. Aiden had packed a little container of pickles, which Leo opened and set between them.
+
+"You know, when you said I should be afraid, I figured there was a chance you'd make me forage," Leo said, fitting a patty into a bun.
+
+Taiga took one of the pickles. "That's after lunch."
+
+Leo bumped his knee against Taiga's and took a bite.
+
+They stayed up there a while after they ate. When the wind picked up, Leo put his jacket back on and leaned over to hold the mat down with both hands while Taiga got the bags off it.
+
+"So what now?" Leo asked. "We go back?"
+
+"If you want. But there's still a thing I'd like to show you."
+
+"Oh, right. *That* thing?"
+
+"Yeah." Taiga tucked the rolled mat under his arm. "Come on."
+
+They went back down to the pond and followed the bank toward the falls.
+
+"Wait, where the heck are we going?"
+
+"Just shut up and follow me."
+
+Taiga took the narrow way around the edge of the falling water, bracing a hand against the rock where it got slick. Cold drops caught him on the back of the neck as he turned sideways to get through.
+
+Leo was still standing on the path. "What on Earth... you can go behind the fall?"
+
+"Yep. Careful, it's slippery."
+
+The short stone path opened into a cave. The light coming through the waterfall turned the mouth of the cave blue. Water dripped from points in the ceiling onto a jumble of boulders. Beyond them, set into the cave floor, was another pool. Leo came around the bend behind him.
+
+"Okay. I definitely didn't expect this. I thought it couldn't get better than the view, now there are caves behind the fall? Anything else?"
+
+Taiga chuckled. "Yeah. Here, feel this."
+
+He crouched by the edge of the pool. Leo put a hand on his shoulder for balance and reached down. His fingers broke the surface.
+
+"Wh- That's warm." He dipped his hand in farther. "Is this a hot spring?"
+
+"Yeah."
+
+"...Please, tell me we can get in."
+
+Taiga unzipped his bag and pulled the towels out. He'd folded them as flat as he could that morning. 
+
+He passed one to Leo. "Of course."
+
+"You sneaky little..."
+
+"You'll want to be quick or you'll freeze to death."
+
+Leo was already taking off his boots. While they undress, Taiga suddenly remembered he hadn't think about a rather important detail. 
+
+"Crap. I didn't think about bringing a change."
+
+"Uh?"
+
+Taiga took a breath and felt a bit of heat crawling on his neck. "Of... ehm... underwear."
+
+Leo realized. "Oh. Right."
+
+"I-If that's a problem we can come back another time and-"
+
+"Taiga. We shower together four days a week."
+
+Taiga gulped. "R-Right."  
+
+Now his heart was pounding. 
+He took off his clothes, taking way more time than he actually needed.
+
+Leo, on the other hand, got naked in a splitsecond without any hesitation. Taiga tried hard not to look, but ended up failing when Leo turned at him.
+
+"Anything I should be aware of in there?"
+
+Taiga glanced briefly while lowering his pants. "Uh... no."
+
+His face was now definitely red. He could feel the heat burning his cheeks. 
+
+"Great! Here I go."
+
+He dipped himself in the pond, exhaling loudly as his body submerged in the water.
+
+"Ahhhhh! This is fucking amazing. Oi, you coming?"
+
+"Y-Yeah, I'm just... putting my clothes where they won't get wet."
+
+He lowered his underwear and put them on the pile, then turned toward the pond. Leo was politely looking at the water behind him, although Taiga could spot a redder shade of pink over his ears.
+
+The warm water sharply contrasted with the cold the rest of the exposed body felt. It was shallow enough that he had to sit to get his shoulder submerged. The stones felt weird under his naked butt. 
+
+
+
 
