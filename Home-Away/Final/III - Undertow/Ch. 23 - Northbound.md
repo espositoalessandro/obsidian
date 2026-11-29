@@ -410,3 +410,12 @@ Taiga exhaled and picked up his bowl and Leo's, but Aiden met him halfway to the
 
 "UGH."
 
+***
+
+Out on the steps, Leo looked back through the mess hall window. Yoichi was standing at the sink with the towel over his head.
+
+"Is he gonna get away with that?"
+
+"Give him a minute. He'll say he can't see the plates."
+
+Leo laughed. He put his hands in his jacket pockets and looked across the yard. They'd come straight to the mess hall from the cabin. From here he could see the paths splitting off in three directions.
