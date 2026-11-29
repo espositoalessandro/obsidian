@@ -419,3 +419,176 @@ Out on the steps, Leo looked back through the mess hall window. Yoichi was stand
 "Give him a minute. He'll say he can't see the plates."
 
 Leo laughed. He put his hands in his jacket pockets and looked across the yard. They'd come straight to the mess hall from the cabin. From here he could see the paths splitting off in three directions.
+
+Once outside, Taiga took a deep breath. Leo fell into steps beside him.
+
+"Okay, your scoutmasters are great. Gotta say, though... Goro is a bit intimidating."
+
+"He'll loosen up in a few days."
+
+"I hope. His daughter is nothing like him, though! I was surprised when she called him *dad*."
+
+"No one is anything like Yuri."
+
+Leo chuckled. "Yeah, I can see that. She's... quite peculiar."
+
+Taiga sighed. "That was her restrained version."
+
+"Oh."
+
+"Yeah."
+
+They took the path towards the sports ground. The trees around it were still mostly bare, with just the first timid leaves starting to pop out. 
+
+"Woah, that's *huge*."
+
+"Yeah, this is the sports ground. Here we take the sports fest. Scouts also comes here to do sports activities from time to time."
+
+Leo observed it for a couple of seconds, then turned to Taiga. "Is this where...?"
+
+Taiga nodded. "Yeah."
+
+They stayed there for a little while longer, then turned back. Taiga showed him the camp grounds, quickly pointing at the facilities as they passed them. 
+
+"And those are-"
+
+"Hey! Is that the lake?"
+
+Taiga stopped smiled. "Yeah, come."
+
+The lake was completely still and the air was clean enough to see every tree around the lake. They stood on the pier, taking in the view. The sun was about to set and it was casting a warm, golden light on the water.
+
+Taiga looked at Leo, who was simply staring at the view, saying nothing.
+
+Huh.
+
+Taiga talked first. "That's Buddy Lake."
+
+"Is this where you sent me the pic with all you guys?"
+
+"During winter break you mean? Yes."
+
+Leo nodded. "It really is beautiful."
+
+Taiga turned at the sunset. "...Yeah."
+
+Then Leo picked up his phone to take a couple of photos. After the second one, he turned to Taiga and held his phone out at arm's length.
+
+"What are you doing?"
+
+"My mom's gonna see this and ask if I fell in and drowned the second I got here. I should send her one with me in it."
+
+"You could just tell her you're alive."
+
+"Sure." Leo tilted the phone to get both of them in the frame. "Scoot over a little?"
+
+Taiga leaned in. He heard the first click, and then Leo shifted on the loose stones and grabbed his shoulder to steady himself. The phone clicked twice more. When Leo showed him the pictures, Taiga was laughing in the last one.
+
+"That one," Taiga said.
+
+Leo looked over. There was a second before he looked back down at the phone. "Yeah?"
+
+"Yeah. Send it."
+
+They went back on the pier and stood there until the far bank had gone dark.
+
+***
+
+After dinner Taiga went to fill his bottle and caught Aiden in the kitchen cleaning up.
+
+"Hey. Do you have anything we could take to the falls tomorrow?"
+
+Aiden stopped with the bag half twisted. "You guys are going to the falls?"
+
+"Probably. I can make sandwiches in the morning if you've got stuff."
+
+"How about burgers? I've got the patties ready for tomorrow anyway. I can cook a few when I do breakfast."
+
+"You sure?"
+
+"Yeah, buddy. Just come in before you leave." He put away one cleaned plate. "Take the blue mat from the equipment shelf, too. Ground'll still be damp out there."
+
+Leo was waiting just outside the mess hall with his scarf undone. He'd got one end tucked into his jacket and the other was hanging down to his knee.
+
+"You cold?"
+
+"A little. Mostly full."
+
+Taiga pulled his own sleeves down over his knuckles. "You actually want to go tomorrow?"
+
+"To the falls? Yeah. I wanted to ask what they're like, but I figured that'd give Yuri a second wind."
+
+"That was smart."
+
+"What *are* they like?"
+
+"You can hear them before you see them. There's an overlook that's pretty neat, you can see as far as the beach. We could eat there."
+
+Leo glanced at him. "Are we taking lunch?"
+
+"Yeah. Might as well stay a while. In summer you can also swim in the small lake. Also, there's a-"
+
+Taiga stopped while a stupid idea formed in his mind.
+
+"What?" Leo asked.
+
+"I'd rather just show you," Taiga said with a smirk.
+
+Leo narrowed his eyes. "Something I should be afraid of?"
+
+"Probably, yeah."
+
+"Good. I was promised wilderness."
+
+Taiga laughed. "You'll have plenty."
+
+***
+
+On Sunday morning a strip of sun had made it as far as the foot of Leo's bunk. He was sitting in it trying to get a knot out of one of his bootlaces.
+
+Taiga brushed his eyes. "'Morning."
+
+"Good morning!"
+
+He looked at the time on his phone and groaned: 9:27. He definitely overslept.
+
+"Gnn- How long have you been up?"
+
+"Uh- about half an hour?"
+
+Taiga sat on the edge of the bed. "Why didn't you wake me up?"
+
+Leo shrugged. "Well, we didn't settle on a time. Besides, you were sleeping so peacefully."
+
+"Right," he said while stretching.
+
+"So, what should I bring?"
+
+"Mmm... bring something warm. You'll take it off on the way, but you'll want it when we stop."
+
+"Fair enough."
+
+Taiga got ready as well and sneaked a couple of towels in his bag, without Leo noticing.
+In the mess hall they had toast and eggs at the end of the long table. Aiden brought over the food just as Leo was finishing his coffee, in a small insulated bag, with the buns in a paper bag tucked under his arm.
+
+"Oh, wow. Did you make these for us?" Leo asked.
+
+"Sure did. Taiga asked for lunch last night."
+
+Leo looked sideways at Taiga. "Just how long have you been planning this?"
+
+"I asked him after dinner."
+
+"See you boys later," Aiden said. "If you want the burgers to make it out of camp, go before Yoichi comes in."
+
+Outside, Leo took the bag of buns while Taiga strapped the rolled mat to his backpack. They went out through the entrance arch and picked up a camp trail beyond the obstacle course. The path rose and dipped through the woods. On one of the uphill stretches, Leo stopped to take off his jacket.
+
+Taiga waited while he got the bag closed, then let him go ahead. There was enough room at the next bend to walk side by side, and Leo slowed a little until Taiga caught up.
+
+"Is it like this the whole way?"
+
+"It flattens out when we get to the river."
+
+"Okay, good. I really wanted to complain about the uphill before you said we were almost there."
+
+
