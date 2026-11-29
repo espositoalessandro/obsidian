@@ -140,84 +140,68 @@ The light from the mess hall only reached as far as the turn toward the old cabi
 
 ***
 
-On Sunday morning a strip of sun had made it as far as the foot of Leo's bunk. He was sitting in it trying to get a knot out of one of his bootlaces.
+On Sunday morning, Aiden caught them on their way out of breakfast and handed Leo a paper bag of buns.
 
-"How long have you been up?" Taiga asked.
+"Taiga asked me to pack you lunch last night. He's got the rest in his bag."
 
-"About ten minutes."
+Leo looked over at him. "You said we were bringing lunch. You didn't say it was burgers."
 
-"How long have you been doing that?"
+"Figured you'd come either way."
 
-Leo lifted the boot. "About ten minutes."
+"I would've tied my boots faster."
 
-Taiga sat up and held out a hand. Leo gave him the boot and took their bottles to the bathroom sink. When he came back, Taiga had it open on the floor beside the other one.
+Aiden laughed. "Off you go, boys. Before Yoichi finds out what you're taking."
 
-"Thanks." Leo sat down to put it on. "Is there anything else you want me to bring?"
+Taiga got the mat from the equipment shelf. They left through the arch and took the trail into the woods beyond the obstacle course. Leo took his jacket off on the first climb and put it back on when they reached the river. By then they could hear the falls. The sound got louder until they rounded a bend and the whole pond opened below them. Across it, water came over the dark rock in a broad white sheet. The spray broke up before it reached their side.
 
-"Something warm. You'll take it off on the way, but you'll want it when we stop."
-
-Leo added a sweatshirt to his bag. In the mess hall they had toast and eggs at the end of the long table. Aiden brought over the food just as Leo was finishing his coffee, in a small insulated bag, with the buns in a paper bag tucked under his arm.
-
-"Oh, wow. Did you make these for us?" Leo asked.
-
-"Sure did. Taiga asked for lunch last night."
-
-Leo looked sideways at Taiga. "You've been planning this since yesterday?"
-
-"I asked him after dinner."
-
-"See you boys later," Aiden said. "If you want the burgers to make it out of camp, go before Yoichi comes in."
-
-Outside, Leo took the bag of buns while Taiga strapped the rolled mat to his backpack. They went out through the entrance arch and picked up a camp trail beyond the obstacle course. The path rose and dipped through the woods. On one of the uphill stretches, Leo stopped to take off his jacket.
-
-"Don't say anything," he said, stuffing it into his bag.
-
-"I wasn't going to."
-
-"You turned around way too fast."
-
-Taiga waited while he got the bag closed, then let him go ahead. There was enough room at the next bend to walk side by side, and Leo slowed a little until Taiga caught up.
-
-"Is it like this the whole way?"
-
-"It flattens out when we get to the river."
-
-"Okay, good. I really wanted to complain about the uphill before you said we were almost there."
-
-The ground got softer the closer they got to the river. When the trail came out along the bank, Taiga could see where the water had risen and left a line of pale sticks tangled in the roots.
-
-They kept beside it. For a while they could walk shoulder to shoulder. Leo asked how Taiga had found the falls the first time, and Taiga told him Yoshi had marched a whole group of them out there without saying where they were going.
-
-"He does that?" Leo asked.
-
-"He thought we'd like the surprise. We had to take our tents down and put them back up in the same morning."
-
-"Did you like the surprise?"
-
-"Eventually."
-
-Leo waited, smiling a little. Taiga knew what he was doing. He let him wait a few more steps.
-
-"Yoichi wanted to jump off the top as soon as we got there," he said. "Goro told us to stay behind the fences. Yoichi asked again as soon as he was done."
-
-"I can hear him saying it, and I've known him for one day."
-
-"He's pretty consistent."
-
-Farther on, the path narrowed between the riverbank and the trees. A low rush carried over the sound of the water beside them. Leo looked up. They were walking single file again, and he was close enough behind Taiga that a twig caught the side of his bag when Taiga let it go.
-
-"Sorry."
-
-"It's fine. Is that it?"
-
-"Yeah. Just past here."
-
-The rush got louder. They came out above a bank of stones, and the whole pond opened below them. Across it, water came over the dark rock in a broad white sheet. The spray drifted sideways over the pool and broke up before it reached their side.
-
-Leo stopped next to him. Taiga had almost told him to watch his footing, but Leo was standing still, his head tipped back so he could see where the water came over.
+Leo stopped next to him. Taiga had almost told him to watch his footing, but he was standing still, his head tipped back to see where the water came over.
 
 "Can we get down there?" Leo asked at last.
 
-Taiga pointed out the way around the bank. Below them there was a flat patch of ground back from the stones, with a clear view across the pond.
+Taiga pointed out the way around the bank. There was a flat patch of ground back from the stones, with a clear view across the pond.
 
 "Yeah," he said. "That's where we're eating."
+
+They spread the mat with their bags on the corners. Leo stayed standing long enough to look all the way up to the railing.
+
+"People go up there?"
+
+"Yeah. There's a path around the side. Yoichi wanted to jump from up there the first time we came here."
+
+Leo squinted at the top again. "Did he?"
+
+"No. Goro heard him ask."
+
+"He *asked*?"
+
+"He asked who was coming with him. Goro happened to be standing behind him."
+
+Leo laughed and sat down. Taiga unpacked the burgers while Leo pulled the buns apart. Aiden had wrapped the pickles separately. Leo ate one while they were putting everything together, then slid the packet across to Taiga.
+
+"You want the rest?"
+
+"You just ate half of them."
+
+"Yeah, and now I'm offering you the rest."
+
+Taiga took one. Aiden still cut them so thick you could hear them crunch over everything else.
+
+They'd nearly finished eating before Leo asked what the place was like in summer.
+
+"Louder," Taiga said.
+
+Leo looked up at the waterfall.
+
+"More people, idiot. Everybody comes down here to swim. Last time we pitched our tents that way." He pointed farther back from the water. From where they sat he could just make out the gap between the trees where they'd carried their bags through. "We'd been at the beach, and Yoshi made us pack everything up for a surprise. I spent half the hike pissed off about having to put a tent up twice."
+
+"Did you like the surprise?"
+
+"Eventually." Taiga folded his burger wrapper up. "We can go up to the lookout if you want. You can see all the way to the mountains from there."
+
+Leo looked up again. "Can we stay down here a little longer first?"
+
+Taiga set the wrapper on his bag. "Sure."
+
+Leo stretched both legs out and leaned back on his hands. His boot knocked against Taiga's. After a minute, Taiga leaned back too, close enough that their shoulders touched. Leo shifted a little toward him. From here he could see a patch of foam going round and round at the edge of the pond. Every so often it almost got out into the current.
+
+By the time they packed up, the shade had reached the mat and Leo had pulled on the sweatshirt Taiga had told him to bring. He took the mat from Taiga and wedged it under his arm. On the way up the bank he stopped and looked back once. Taiga waited for him at the top.
