@@ -205,3 +205,22 @@ These are reference points from earlier brainstorming, **not an approved Hogwart
 - **Book II:** Founder disagreements and war deepen. Merlin and Arthur grow close then begin to separate. Salazar's secret teaching and eventual rupture can feature prominently. **Morgana's defeat and Merlin/Arthur's separation at Book II's close are possible, not fixed.** **Do not schedule Helena's murder, the caretaker's suicide, or Rowena's death here.**
 - **Book III:** Merlin and Arthur become opponents; Arthur and Mordred's fatal confrontation and Merlin's conflicted intervention are powerful proposed ending beats, not settled choreography. The pattern behind prophecy becomes clearer. Morgana's defeat may already belong to Book II. The caretaker's former baronial title can be disclosed casually. The great war's climactic battle need not be a second Battle of Hogwarts. The worldwide Statute of Secrecy belongs centuries later.
 - **Time structure:** A 20–30-year gap between Books II and III could permit a mature Camelot, Round Table, and generational stories, but is **strictly optional**. No Arthurian parentage or artifact cameo should force the trilogy to adopt it.
+
+
+
+
+
+- **Merlin -** **Slytherin**: rational, calculator, can sound cold and distant. Spend the majority of the first book pursuing personal interests. Salazar finds him in a remote viking village, where he has grown up being the physcically weakest among his peers (that if we want to keep the stereotypical vision of the vikings where brute strenght was everything. Something like hiccup in HTTYD). His weapon is his mind, sharp and eager to know more about the world. Besides physical differences, he also couldn't find his peers interesting in any way. He grew detached from them, always playing alone. Finally, Salazar gives him a chance to become more. At Hogwarts, he will do his best to push people away.
+
+- **Arthur** - **Gryffindor**: Impulsive, hot headed, friendly and very charismatic. For now, the circumstances of how he came to Hogwarts remain a mystery. He's Morgana's brother, but wants to keep that a secret. Only Godric knows that and, eventually, Merlin too. He's brilliant and cunning as well. Although Merlin's mind is clearly sharper, he still finds Arthur interesting enough to wanting to talk with.
+
+- **Guinivere - Ravenclaw?** TBD
+- **Lancelot - Hufflepuff?** TBD
+  
+- **Cadogan - Gryffindor**: Chaotic, incredibly brave, impulsive and hot headed, he looks up to Merlin and Arthur. He should be the comic shoulder of the story. Eventually knighted by Arthur in Camelot. Actually, it might be him who ends up telling the tales of Merlin, once the story ends, making him the most famous famous wizard in the world. 
+
+- **Mordred - ?**: Son of Morgana, Arthur's nephew. He escapes the South because he refuses his mother's doctrine. His grandparents might have helped him escape, after talking him out of Morgana's schemes. A couple of years younger than Arthur, they will become close friends. Perhaps a sort of golden trio as well (Arthur, Mordred and Merlin). We need to decide if he appears in B1 or in B2.
+
+- **Galahad**: One of the original knights of the Round Table, he was left on Avalon to watch over the Holy Grail. The island kept him alive for over 500 years.
+
+- **Morgana's emissary**: Sent in pursue of the Holy Grail or even of Arthur himself. Or, even better, of Mordred if we choose to include him from the B1. He/She is going to be the main villain of B1. They are a really powerful wizard, properly trained under Morgana's watch. Arthur and Merlin should stand no chances against them. It's only because of Galahad that the boys will be able to defeat them.
