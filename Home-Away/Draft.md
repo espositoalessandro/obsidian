@@ -232,7 +232,7 @@ The river came into view at the bottom of the slope. They followed it until Leo 
 
 Leo went ahead. Taiga let him. He knew the exact spot where the trees would give way, and sure enough, Leo got about three steps past it before stopping.
 
-The waterfall spilled over a shelf of dark rock into a pond wide enough that the spray never reached the bank where they stood. High above it, Taiga could just make out the railing at the lookout.
+The trees opened onto a stretch of grass that ran all the way to the pond. Big, rounded rocks marked the edges of the clearing. On the far side, a boulder at the lip of the falls split the water into several streams. Mist hung low where they hit the pond. Up on the cliff, off to one side, Taiga could make out a stretch of wooden railing.
 
 "Woah," Leo said.
 
@@ -246,7 +246,7 @@ Leo followed his finger to a path curving away from the water. "Of course we can
 
 Leo started up the path before Taiga could say anything.
 
-They spread the mat a little back from the railing, on a patch of rock in the sun. From there they could see the river winding through the fields, and beyond the trees, a thin strip of beach. Leo had to squint until Taiga pointed it out.
+They spread the mat on the grass a little back from the wooden rail. The river made wide bends through the fields below, with mountains in the distance. Taiga pointed past the trees off to one side, where Leo had to squint to pick out a thin strip of beach.
 
 "That's where we camped the night before we came here the first time," Taiga said. "Yoshi made us take the tents down in the morning. Wouldn't tell us where we were going."
 
@@ -254,7 +254,7 @@ They spread the mat a little back from the railing, on a patch of rock in the su
 
 "Same tents. That was the shitty part."
 
-Leo grinned and opened the insulated bag. Aiden had packed a little container of pickles, which Leo opened and set between them. The lid immediately started to slide downhill. Taiga caught it against his boot.
+Leo grinned and opened the insulated bag. Aiden had packed a little container of pickles, which Leo opened and set between them. The wind flipped the lid over. Taiga caught it against his boot.
 
 "You know, when you said I should be afraid, I figured there was a chance you'd make me forage," Leo said, fitting a patty into a bun.
 
@@ -272,9 +272,9 @@ Leo straightened up. "Oh. *That* thing?"
 
 "Yeah." Taiga tucked the rolled mat under his arm. "Come on."
 
-They went back down to the pond and followed the bank toward the falls. From across the water the rock looked solid all the way to the edge of the cascade. Up close, there was a gap where the rock curved inward. Taiga went first, turning sideways to get past the wet bit. Cold drops caught him on the back of the neck anyway.
+They went back down to the pond and followed the bank toward the falls. Taiga took the narrow way around the edge of the falling water, bracing a hand against the rock where it got slick. Cold drops caught him on the back of the neck as he turned sideways to get through.
 
-On the other side there was room to stand and a pool set into the rock. What little daylight got through the falling water moved across the walls. Leo came around the bend behind him with one arm over his head. He lowered it slowly.
+The light coming through the waterfall turned the mouth of the cave blue. Water dripped from points in the ceiling onto a jumble of boulders. Beyond them, set into the cave floor, was another pool. Leo came around the bend behind him with one arm over his head. He lowered it slowly.
 
 "There's a whole cave back here?"
 
