@@ -722,6 +722,46 @@ He lowered his underwear and put them on the pile, then turned toward the pond. 
 
 The warm water sharply contrasted with the cold the rest of the exposed body felt. It was shallow enough that he had to sit to get his shoulder submerged. The stones felt weird under his naked butt. 
 
+Taiga shifted until he found a dip in the stone where he could lean back without sliding. Across from him, Leo had his eyes shut and both arms stretched out along the edge.
+
+"Think Mercer would count this as recovery?" Leo asked.
+
+"If you tell him we ran here."
+
+"You tell him. I want to see if you can get through it with a straight face."
+
+Taiga laughed. He sank a little lower. Once his shoulders warmed up, he stopped wanting to move at all.
+
+For a while they sat there listening to the falls. Taiga closed his eyes, and the next thing he knew, Leo had yelped. He looked over. Leo was rubbing the back of his neck.
+
+"What happened?"
+
+"Something just dripped down my neck."
+
+Taiga watched a drop gather at the tip of the rock above Leo's head. Leo looked up just in time to catch it on his forehead.
+
+"Jesus." He wiped his face with the heel of his hand.
+
+"You can come around this side. Nothing's dripping over here."
+
+Leo came around the edge of the pool, one hand flat on the rock. He settled beside Taiga and tipped his head back, watching the ceiling for a moment.
+
+"Okay. This is better."
+
+Taiga rested his head against the rock again. He rubbed a grain of grit off his thumb. The pads of his fingers had gone wrinkly.
+
+"What time do we have to go back?" Leo asked.
+
+"You hungry again?"
+
+"No. I was gonna ask if we could stay a bit longer."
+
+"We can go whenever we feel like it."
+
+"Good." Leo let his head fall back against the rock. "I don't feel like it yet."
+
+"Me neither."
+
 
 
 
