@@ -1,10 +1,12 @@
 # Characters
 
-> Character bible for the Merlin / early-Hogwarts trilogy. See [[Merlin-Brainstorm]], [[World]], and [[Power system]] for the wider plot, politics, and magic. See [[Book-1-Skeleton]] for the first book's outline.
+> [[Characters-Reference|Characters reference]] · [[Worldbuilding-Reference|Worldbuilding reference]]
+
+> Character bible for the Merlin / early-Hogwarts trilogy. See [[Trilogy]], [[Reigns]], and [[Power-System]] for the wider plot, politics, and magic. See [[Book-1-Skeleton]] for the first book's outline.
 >
 > **Status key:** **Established** = a decision for this story; **Working direction** = a preferred but changeable idea; **Open** = not decided. Canonical future events are identified separately from what the trilogy will actually depict.
 >
-> **Continuity note (21 November 2026):** Our latest discussions supersede an older possibility in [[Merlin-Brainstorm]] in which Helena's death, the Bloody Baron's death, and Rowena's final illness occurred in Book II. They **do not need to happen during the trilogy**. The caretaker is a minor living character; his former title may be revealed casually in Book III. Likewise, a theft involving Helga is still only an old possibility, not a required character arc.
+> **Continuity note (21 November 2026):** Our latest discussions supersede an older possibility in [[Trilogy]] in which Helena's death, the Bloody Baron's death, and Rowena's final illness occurred in Book II. They **do not need to happen during the trilogy**. The caretaker is a minor living character; his former title may be revealed casually in Book III. Likewise, a theft involving Helga is still only an old possibility, not a required character arc.
 >
 > **New working direction (29 November 2026):** Arthur and Morgana are siblings in this Hogwarts-era life (replacing the older idea that they meet as strangers). Mordred is a required present-era character and is provisionally Morgana's son and Arthur's nephew. The timing of Morgana's defeat, the possible long time skip, and the exact final confrontation are **not locked**. Arthurian references are subordinate to Harry Potter canon and the trilogy's own needs.
 
@@ -36,7 +38,7 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Book I direction.** Arthur is friendly, charismatic, hot-headed, and clever under pressure. His arrival at Hogwarts remains a mystery at first. Godric alone knows his family identity at school. Morgana believes he is dead. Arthur and Merlin set aside their quarrel to help wounded Mordred. On Avalon, the emissary recognizes Arthur and exposes his connection to Morgana and Mordred in front of both boys.
 
-**Books II and III.** Arthur seeks Excalibur and a claim the northern regions will recognize. He begins winning allegiance in Book II as the threat from Morgana brings out a harder side of him. He builds Camelot in Book III. A possible later turning point is demanding Mordred's surrender as the price of peace.
+**Books II and III.** Arthur seeks [[Magical-Items#Excalibur|Excalibur]] and a claim the northern regions will recognize. He begins winning allegiance in Book II as the threat from Morgana brings out a harder side of him. He builds Camelot in Book III. A possible later turning point is demanding Mordred's surrender as the price of peace.
 
 **Open.** Childhood, how Godric finds him, what Arthur knows about Mordred before the reveal, when he learns the relevant prophecy, and the precise steps toward his break with Merlin. 'Pendragon' is available as a name or epithet.
 
@@ -70,7 +72,7 @@ The alliance has a genuine appeal. Morgana can offer witches and wizards protect
 ### Godric Gryffindor
 **Established:** **Godric starts the original independent school** after leaving the South, where he saw young witches and wizards being prepared for compulsory royal service. Rowena, Helga, and Salazar subsequently join him; **all four together found Hogwarts**. Godric is an exceptional fighter and duellist, not a pacifist. He opposes the conscription and instrumentalization of children, not the teaching of defensive magic. His original school becomes **a concealed sanctuary from both royal control and local persecution of magical people**. Hogwarts is not a northern military alliance or resistance headquarters; its existence and location remain secret to most northern and southern rulers. **Preservation of magical lives and knowledge** is the institution's first purpose.
 
-Godric values courage, directness, and the defence of others. His House is Arthur's natural place. The famous goblin-made sword belongs to his traditional lore. He was once especially close to Salazar; their friendship and shared project make the eventual split more painful.
+Godric values courage, directness, and the defence of others. His House is Arthur's natural place. See the [[Magical-Items#Sword of Gryffindor|Sword of Gryffindor]] for his goblin-made sword. He was once especially close to Salazar; their friendship and shared project make the eventual split more painful.
 
 **Working direction:** In Book II he and Salazar may quarrel so severely that the conflict becomes physical. They may disagree over which magic ought to be taught, what protection requires, and whose children deserve an education; the war increases pressure on these disputes. Godric may feel torn between maintaining the school's secrecy and intervening against suffering outside, without making Hogwarts formally join the war.
 
@@ -86,9 +88,9 @@ Godric values courage, directness, and the defence of others. His House is Arthu
 **Open:** His ancestry and place of origin, precisely what lessons he teaches, when and how he built the Chamber, whether Merlin attends those lessons, when the Basilisk is installed, how the other founders discover the secret, and the final trigger for his departure.
 
 ### Rowena Ravenclaw
-**Established:** Co-founder celebrated for intelligence, learning, and wisdom; close to Helga. Her enchanted **diadem** is associated with heightened wisdom. Her daughter is **Helena Ravenclaw**, later known as the Grey Lady.
+**Established:** Co-founder celebrated for intelligence, learning, and wisdom; close to Helga. Her daughter is **Helena Ravenclaw**, later known as the Grey Lady.
 
-**Current preferred continuity:** By Merlin's arrival, **Helena has already stolen the diadem and fled**, leaving Rowena with a private loss that she does not openly explain. We might merely notice that Rowena never wears the famous diadem, hear a fragment of a conversation, or learn of the theft much later. The characters do **not** need to witness Helena's theft and her death; indeed, we prefer not to tell that complete tragedy.
+**Current preferred continuity:** By Merlin's arrival, **Helena has already stolen the [[Magical-Items#Ravenclaw's Diadem|diadem]] and fled**, leaving Rowena with a private loss that she does not openly explain. We might merely notice that Rowena never wears the famous diadem, hear a fragment of a conversation, or learn of the theft much later. The characters do **not** need to witness Helena's theft and her death; indeed, we prefer not to tell that complete tragedy.
 
 **Important:** **Rowena is not dying during the trilogy.** In canonical later events she sends the future Bloody Baron to retrieve Helena when she is near death, but that encounter can occur **after the books**. It is not part of the planned Book II founder crisis.
 
@@ -134,7 +136,7 @@ The main antagonist of Book I. Morgana sends them north to retrieve Mordred. The
 
 ### Galahad
 
-The original knight of the Round Table has guarded the Holy Grail on Avalon for over five hundred years. The Grail's effect on the island has sustained him. He recognizes Merlin from their earlier life when Merlin arrives in Book I. The reason for that recognition comes to light in Book III. His precise role in the first confrontation and what happens if the Grail leaves Avalon remain open.
+The original knight of the Round Table has guarded the [[Magical-Items#Holy Grail|Holy Grail]] on Avalon for over five hundred years. Its effect on the island has sustained him. He recognizes Merlin from their earlier life when Merlin arrives in Book I. The reason for that recognition comes to light in Book III. His precise role in the first confrontation and what happens if the Grail leaves Avalon remain open.
 
 ### Cadogan — Gryffindor
 
@@ -190,12 +192,12 @@ Chaotic, brave, impulsive, and hot-headed. He looks up to Merlin and Arthur and 
 ### Other Arthurian names held in reserve
 These are reference points from earlier brainstorming, **not an approved Hogwarts ensemble**:
 
-- **Gawain:** Arthur's nephew in legend, associated with the Green Knight.
-- **Tristan / Tristram:** Knight associated with Isolde and King Mark; a possible recurring companion.
-- **Kay:** Arthur's foster brother in some Arthurian traditions.
-- **Bedivere:** Returns Excalibur to the lake in the traditional account.
+- **Gawain:** Arthur's nephew in legend, associated with the Green Knight. ^gawain
+- **Tristan / Tristram:** Knight associated with Isolde and King Mark; a possible recurring companion. ^tristan
+- **Kay:** Arthur's foster brother in some Arthurian traditions. ^kay
+- **Bedivere:** Returns Excalibur to the lake in the traditional account. ^bedivere
 - **Galahad:** The Grail knight of the earlier era is still alive in Book I. His current role is described above. His literary parentage remains a reference.
-- **Percival and Bors:** Grail knights in medieval accounts.
+- **Percival and Bors:** Grail knights in medieval accounts. ^percival-and-bors
 - **Sir Cadogan:** Canonical wizarding tradition links him to Merlin and the Round Table. See his Hogwarts-era profile above.
 
 ## Distant future / thematic echoes — not current cast
@@ -206,7 +208,7 @@ These are reference points from earlier brainstorming, **not an approved Hogwart
 ### Ron Weasley and Hermione Granger
 **Optional parallel only:** An earlier proposal maps **Ron to Merlin** and **Hermione to Guinevere**, completing the possible trio echo. This is **not established** and does not require literal reincarnations, characters at Hogwarts in the founders' era, or additional epilogue scenes.
 
-## Relationships and timeline guardrails
+## Relationships
 
 - **Merlin ↔ Arthur:** The main romance and the trilogy's emotional spine; friendship/romance and eventual ideological conflict must be earned through choices in this life.
 - **Merlin ↔ Salazar:** The student's respect for a brilliant but increasingly troubling teacher; his private Chamber lessons are a substantial Book I thread.
@@ -218,10 +220,13 @@ These are reference points from earlier brainstorming, **not an approved Hogwart
 - **Morgana ↔ Arthur:** Older sister and younger brother in this Hogwarts-era life. A prophecy motivates her pursuit; he is secretly taken North and later recruited by Godric. Their conflict is a first iteration of the pattern Arthur may repeat against her son.
 - **Arthur ↔ Mordred:** Uncle and nephew under the current working direction. Friendship before enmity is a desirable trajectory; Arthur's changing interpretation of prophecy helps destroy that trust.
 - **Merlin ↔ Mordred:** Potentially allies against Arthur in the final conflict. Merlin's instinctive protection of Arthur may nevertheless cost Mordred his life; the emotional and moral consequences must not be erased.
-- **Book I.** See [[Book-1-Skeleton]] for the rescue of Mordred, the Grail quest, the two recognitions on Avalon, and Morgana learning that Arthur survived.
-- **Book II.** The threat of war, Excalibur, and the founders' growing disagreements put pressure on Merlin and Arthur. They may have their closest period before they begin to separate. Morgana may take the southern crown late in the book. Her death can fall in either Book II or Book III.
-- **Book III.** Arthur leads Camelot and Mordred claims the South. The proposed final confrontation puts Merlin between them. His earlier memories and the significance of Avalon come into focus. The caretaker's former title can be disclosed casually.
-- **Time structure:** A 20–30-year gap between Books II and III could permit a mature Camelot, Round Table, and generational stories, but is **strictly optional**. No Arthurian parentage or artifact cameo should force the trilogy to adopt it.
+> For the book-by-book timeline, see [[Events#Book-by-book guardrails]].
+
+## Open cast decisions
+
+- [ ] Decide Guinevere's role at Hogwarts and whether she belongs in Ravenclaw. #merlin/decision
+- [ ] Decide Lancelot's role at Hogwarts and whether he belongs in Hufflepuff. #merlin/decision
+- [ ] Decide Mordred's House if he attends Hogwarts. #merlin/decision
 
 ## Earlier cast sketch
 

@@ -1,0 +1,29 @@
+# Events and continuity
+
+> [[Novel-Reference|Novel reference]] · [[Trilogy#The trilogy|Book-by-book story direction]]
+
+## Before Book I
+
+**Current family/prophecy direction (29 November 2026):** Morgana is Arthur's much older sister in this life. After she grows powerful and hears a prophecy about her younger brother, their parents or other protectors flee the South with Arthur and conceal him in the North; Godric eventually seeks him out for Hogwarts. Morgana's prophecy also alludes to a repeating cycle and to her son as the instrument of Arthur's downfall. She may deliberately conceive and/or groom **Mordred**, her son and Arthur's nephew, as a weapon against Arthur. Precise chronology, ages, text of the prophecy, source and her exact interpretation are open. Merlin and Arthur need not be knowingly bound to the prophecy when they first meet.
+
+## Book-by-book guardrails
+
+- **Book I.** See [[Book-1-Skeleton]] for the rescue of Mordred, the Grail quest, the two recognitions on Avalon, and Morgana learning that Arthur survived.
+- **Book II.** The threat of war, Excalibur, and the founders' growing disagreements put pressure on Merlin and Arthur. They may have their closest period before they begin to separate. Morgana may take the southern crown late in the book. Her death can fall in either Book II or Book III.
+- **Book III.** Arthur founds Camelot and Mordred claims the South. The proposed final confrontation puts Merlin between them. His earlier memories and the significance of Avalon come into focus. The caretaker's former title can be disclosed casually.
+- **Time structure:** A 20–30-year gap between Books II and III could permit a mature Camelot, Round Table, and generational stories, but is **strictly optional**. No Arthurian parentage or artifact cameo should force the trilogy to adopt it.
+
+## A possible ending
+
+**Working tragic climax (not fixed scene choreography):** Merlin may come to support Mordred's opposition to Arthur on principle, while still loving Arthur as an old friend and former lover. In their final duel, Mordred gains the upper hand. Merlin instinctively intervenes—perhaps just a warning or a brief uncontrolled spell—when he sees Arthur about to lose. That gives Arthur an opening to defeat Mordred, but Mordred has already inflicted a fatal wound on Arthur. Merlin may hold Arthur as he dies. He has effectively chosen Arthur out of love, lost both men, and must mourn Mordred too; Mordred must not become a disposable plot device. The scene embodies Merlin's participation in the recurring cycle despite understanding its dangers. Whether Arthur truly dies there, Avalon enters afterward, and how the prophecy's meaning is revealed remain open.
+
+
+A possible historical epilogue could look beyond the immediate conflict to northern powers' later evolution and the persistence of Scotland as a distinct identity. *Scotland* may appear as a familiar later name; **Alba and other organized northern powers already exist during the books**, and Hogwarts is not the origin of Scotland.
+
+Another possible historical echo is Hogwarts' legacy of **magical self-separation**: a hidden school and a nearby refuge such as Hogsmeade help establish a way of living that centuries later becomes formalized under the International Statute of Wizarding Secrecy. The trilogy should not leap ahead and erase magic from every Muggle's memory or establish the Statute centuries early.
+
+> And they all lived happily ever after.
+>
+> Until, nearly a thousand years later, the Boy Who Had Lived was born.
+
+The extra *had* points to the lives Harry already lived as Arthur. The choice to end the spell can coexist with another prophecy taking hold centuries later. The reader already knows what Harry does when his turn comes. The exact shape of Merlin's immediate ending, including whether the fairy-tale line fits it, can emerge from the story.

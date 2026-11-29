@@ -1,0 +1,62 @@
+# Characters reference
+
+- [[Merlin-FF|Project index]] · [[Worldbuilding-Reference|Worldbuilding reference]] · [[Bibles/Worldbuilding/Characters|Full character bible]]
+
+## Central cast
+
+- [[Bibles/Worldbuilding/Characters#Merlin|Merlin]] — A curious, calculating Slytherin from a remote Norse village. He arrives at Hogwarts at thirteen or fourteen with no memory of his earlier life.
+  - **Book I.** Salazar recruits him and teaches him privately in the Chamber of Secrets. The Grail gives him a reason to get close to Arthur, and the attachment becomes genuine.
+  - **Across the trilogy.** He grows more careful about how he uses power. Recovering his memories forces him to decide whether to begin the cycle again.
+- [[Bibles/Worldbuilding/Characters#Arthur|Arthur]] — A charismatic, hot-headed Gryffindor who is clever under pressure. Godric knows he is Morgana's younger brother before the truth comes out on Avalon.
+  - **Book I.** He sets aside his quarrel with Merlin to help Mordred, whose connection to him is revealed on Avalon.
+  - **Across the trilogy.** He seeks Excalibur and builds Camelot. His growing readiness to justify harsh choices drives him and Merlin apart.
+- [[Bibles/Worldbuilding/Characters#Morgana (Morgan le Fay)|Morgana]] — A coven leader and counsellor to the southern king. She offers protection to magical people in exchange for service.
+  - **Arthur and Mordred.** She acts on a prophecy about Arthur and sends an emissary after her runaway son. She learns Arthur survived at the end of Book I.
+  - **Open.** She may become queen late in Book II. How she takes the crown and when she dies remain undecided.
+- [[Bibles/Worldbuilding/Characters#Mordred|Mordred]] — Morgana's son and Arthur's nephew in the current plan. He is around ten or eleven when Merlin and Arthur find him wounded outside Hogwarts.
+  - **Book I.** He flees what Morgana wants him to become and learns that Arthur is his uncle on Avalon.
+  - **Across the trilogy.** His friendship with Merlin and Arthur can become a trio. He later claims the South and comes into conflict with Arthur. His Hogwarts House is open.
+- [[Bibles/Worldbuilding/Characters#The southern monarch — name undecided|Southern monarch]] — An expansionist king who supplies the army and royal authority for his alliance with Morgana. His name, dynasty, and fate are open.
+
+## Hogwarts founders
+
+- [[Bibles/Worldbuilding/Characters#Godric Gryffindor|Godric Gryffindor]] — A skilled duellist who leaves the South over the conscription of magical children and starts the refuge that becomes Hogwarts. Recruits Arthur and keeps his identity secret.
+- [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar Slytherin]] — A compelling mentor who recruits Merlin and teaches selected students in the Chamber. His views on magical ancestry strain his friendship with Godric.
+- [[Bibles/Worldbuilding/Characters#Rowena Ravenclaw|Rowena Ravenclaw]] — A scholar and close friend of Helga. In the current plan, Helena has already taken her diadem, leaving Rowena with a loss she rarely speaks about.
+- [[Bibles/Worldbuilding/Characters#Helga Hufflepuff|Helga Hufflepuff]] — A generous teacher who welcomes students irrespective of ancestry. She practises food magic and provides refuge and work for house-elves.
+
+## Supporting cast
+
+- [[Bibles/Worldbuilding/Characters#Hogwarts caretaker — the future Bloody Baron (personal name undecided)|Hogwarts caretaker]] — The quiet, living caretaker during Merlin's school years. His former title may surface in Book III.
+- [[Bibles/Worldbuilding/Characters#Helena Ravenclaw — future Grey Lady|Helena Ravenclaw]] — Rowena's daughter and the future Grey Lady. She is largely absent after fleeing with the diadem.
+- [[Bibles/Worldbuilding/Characters#Morgana's coven — individual members unnamed|Morgana's coven]] — A southern network of witches who advise courts and gather information. Individual members remain open.
+- [[Bibles/Worldbuilding/Characters#Morgana's emissary — unnamed|Morgana's emissary]] — Book I's antagonist, sent after Mordred. They recognize Arthur on Avalon and get word back to Morgana before their defeat.
+- [[Bibles/Worldbuilding/Characters#Galahad|Galahad]] — The original Round Table knight, sustained by Avalon for over five hundred years. He guards the Grail and recognizes Merlin from his earlier life.
+- [[Bibles/Worldbuilding/Characters#Cadogan — Gryffindor|Cadogan]] — A chaotic, brave Gryffindor who looks up to Merlin and Arthur. Arthur may knight him at Camelot, and Cadogan may carry Merlin's story beyond Hogwarts.
+- [[Bibles/Worldbuilding/Characters#Hengist of Woodcroft — Hogsmeade's founder (appearance undecided)|Hengist of Woodcroft]] — The founder of Hogsmeade. He may organize a refuge near Hogwarts for adult witches, wizards, and their families.
+- [[Bibles/Worldbuilding/Characters#Peeves — potential background presence|Peeves]] — The Hogwarts poltergeist. His presence in the founding era remains optional.
+
+## Earlier Arthurian cast and literary references
+
+- [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Merlin Ambrosius]] — The earlier Merlin may have helped arrange the cycle and left his future self without memories.
+- [[Bibles/Worldbuilding/Characters#Arthur Pendragon (earlier King Arthur)|Arthur Pendragon]] — The earlier king. A possible version has him turn against a child named in prophecy.
+- [[Bibles/Worldbuilding/Characters#Morgan le Fay (earlier Morgana)|Morgan le Fay]] — Arthur's Arthurian-era adversary, with ties to healing and Avalon. Her exact role is open.
+- [[Bibles/Worldbuilding/Characters#Mordred (earlier Arthurian reference)|Mordred in legend]] — The child Arthur fears will bring him down. The literary versions inform the prophecy arc and use different family ties.
+- [[Bibles/Worldbuilding/Characters#Morgause|Morgause]] — Arthur's half-sister and Mordred's mother in Malory. Her place in this adaptation is open.
+- [[Bibles/Worldbuilding/Characters#Guinevere|Guinevere]] — Arthur's queen in legend. Her Hogwarts role and possible Ravenclaw placement are open.
+- [[Bibles/Worldbuilding/Characters#Lancelot|Lancelot]] — A knight involved in Camelot's rupture in legend. A Hogwarts appearance and Hufflepuff placement are possibilities.
+
+### Names held in reserve
+
+- [[Bibles/Worldbuilding/Characters#^gawain|Gawain]] — Arthur's nephew in legend, associated with the Green Knight.
+- [[Bibles/Worldbuilding/Characters#^tristan|Tristan / Tristram]] — A knight linked to Isolde and King Mark and a possible recurring companion.
+- [[Bibles/Worldbuilding/Characters#^kay|Kay]] — Arthur's foster brother in some versions.
+- [[Bibles/Worldbuilding/Characters#^bedivere|Bedivere]] — The knight who returns Excalibur to the lake.
+- [[Bibles/Worldbuilding/Characters#^percival-and-bors|Percival]] and [[Bibles/Worldbuilding/Characters#^percival-and-bors|Bors]] — Grail knights in medieval accounts.
+
+## Distant echoes
+
+- [[Bibles/Worldbuilding/Characters#Harry Potter|Harry Potter]] — A later figure singled out by prophecy. An echo of Arthur whose precise connection to the cycle is open.
+- [[Bibles/Worldbuilding/Characters#Ron Weasley and Hermione Granger|Ron Weasley]] and [[Bibles/Worldbuilding/Characters#Ron Weasley and Hermione Granger|Hermione Granger]] — Optional parallels for Merlin and Guinevere, respectively.
+
+- [[Bibles/Worldbuilding/Characters#Open cast decisions|Open cast decisions]] — Guinevere and Lancelot's Hogwarts roles and Houses, plus Mordred's House.

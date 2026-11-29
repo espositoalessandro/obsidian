@@ -1,0 +1,105 @@
+# Magical and legendary items
+
+> [[Items-Reference|Items reference]] · [[Worldbuilding-Reference|Worldbuilding reference]]
+
+## Legendary relics
+
+### Holy Grail
+
+**Book I.** Galahad guards the Grail on Avalon and has survived there for over five hundred years. Mordred hears about a hidden island at court and believes it might shelter him. Merlin sees a chance to reach the Grail. The quest and the confrontation are in [[Book-1-Skeleton#4. The island and the recognition|the Book I outline]].
+
+**Working direction.** Avalon and Galahad's longevity are linked to the Grail. Its apparent healing may come from an effect on time, and the original Merlin may have used it to manipulate time. Work out the rules after the cast discussion, with Book I's climax and a possible return to Avalon in Book III in mind. What happens if the Grail leaves Avalon is open.
+
+See [[#Highland Portkey]] for the route to the island and [[#Hufflepuff's Cup]] for a possible connection between the relics.
+
+### Highland Portkey
+
+The trail points to a legendary Portkey somewhere in the Highlands. Whoever touches it is supposed to be taken to Avalon, where Galahad keeps the Grail. Its form, exact location, rules, and who reaches the island through it are open. See [[Book-1-Skeleton#3. The search and the Chamber|the search in Book I]].
+
+### Excalibur
+
+Arthur searches for Excalibur in Book II to gain power to face Morgana and a claim the northern regions will recognize. He still has to earn their allegiance. See [[Trilogy#Book II|the Book II direction]].
+
+In Malory, Morgana gives Excalibur and its scabbard to Accolon as part of an attempt against Arthur. Bedivere returns the sword to the lake in the traditional account. The Lady of the Lake and Avalon are possible links to older magic. Any connection to [[#Sword of Gryffindor|Godric's sword]] is open. [Morgan le Fay](https://d.lib.rochester.edu/camelot/theme/morgan.html)
+
+### Excalibur's scabbard
+
+In Malory, the scabbard protects Arthur from bleeding. Morgana takes it and throws it into a lake. The scabbard is a possible element of the adaptation. Its powers and role in the novels are open. [Morgan le Fay](https://d.lib.rochester.edu/camelot/theme/morgan.html) · [Arthur's departure for Avalon](https://www.telelib.com/words/authors/M/MaloryThomas/prose/lemortedarthur/lemortedarthur_2105.html)
+
+### Round Table
+
+The Round Table may represent Arthur's court and ideals. [[Characters#Galahad|Galahad]] was a knight of the original Round Table. The timing and form of a later Round Table at Camelot are open. See [[Trilogy#Time structure|the time structure notes]].
+
+### Siege Perilous
+
+An Arthurian element under consideration. It could help explore the role of destiny alongside the [[#Holy Grail]]. Its role in the story is open.
+
+### Bleeding Lance
+
+An optional Arthurian relic kept in reserve. Its powers and role in this adaptation are open.
+
+## Hogwarts artifacts
+
+### Sword of Gryffindor
+
+The goblin smith and king Ragnuk made the sword to Godric's specifications. It gives Hogwarts a link to goblin craft. Rowling cites Excalibur as an inspiration for the sword. A connection between the swords within the story remains open. [The Sword of Gryffindor](https://www.harrypotter.com/writing-by-jk-rowling/the-sword-of-gryffindor)
+
+### Hufflepuff's Cup
+
+Helga's cup could have a connection to the [[#Holy Grail]]. Their relationship and any powers the cup might have in this story remain open. An earlier Book II idea involved a theft connected to Helga. The stolen object and the event itself are both undecided. See [[Trilogy#Book II|the Book II notes]].
+
+### Ravenclaw's Diadem
+
+Rowena's enchanted diadem is associated with heightened wisdom. In the current plan, Helena has already stolen it and fled by Merlin's arrival. The theft matters to [[Characters#Rowena Ravenclaw|Rowena]] and [[Characters#Helena Ravenclaw — future Grey Lady|Helena]]. [Ravenclaw's diadem](https://www.harrypotter.com/fact-file/objects/ravenclaws-diadem)
+
+### Sorting Hat
+
+The founders initially chose students themselves and enchanted Godric's hat to continue sorting after they were gone. In this story the Hat is already around while the founders still recruit students personally. [Sorting Hat](https://www.harrypotter.com/writing-by-jk-rowling/the-sorting-hat) · [The Hat's song in Book Five](https://www.cjvlang.com/Hpotter/unicode/hatsong5.html)
+
+### Book of Admittance
+
+The Book is in place by the time the castle is complete, alongside the [[#Quill of Acceptance]]. The founders still seek out students themselves. See [[Hogwarts#Education and early school life|recruitment at Hogwarts]]. [The Book and Quill](https://www.harrypotter.com/writing-by-jk-rowling/the-quill-of-acceptance-and-the-book-of-admittance)
+
+### Quill of Acceptance
+
+The Quill accompanies the [[#Book of Admittance]] and is in place by the time the castle is complete. [The Book and Quill](https://www.harrypotter.com/writing-by-jk-rowling/the-quill-of-acceptance-and-the-book-of-admittance)
+
+### Hogwarts Pensieve
+
+The Pensieve predates the school. The account that the founders found it at the site is an in-world legend. It provides a precedent for the magic of memory in the trilogy. See [[Trilogy#Merlin's memories and the choice to try again|Merlin's memories]]. [Pensieve](https://www.harrypotter.com/writing-by-jk-rowling/pensieve)
+
+## Magical tools and canon references
+
+### Wands
+
+A wand can focus magic and help direct its flow. Skilled casters can sometimes work without one, especially with familiar magic. See [[Power-System#Innate magic and spellcasting|the rules of spellcasting]].
+
+Wand use in Britain reaches back beyond Roman influence in Rowling's account. The Ollivanders' tradition credits ancestors arriving with the Romans and selling wands to British wizards who already made their own. [Ollivander](https://www.harrypotter.com/writing-by-jk-rowling/mr-ollivander)
+
+### Flying brooms
+
+Flying brooms and racing already fit the founding era. *Quidditch Through the Ages* cites an illustration of broom riders from 962 and places the first annual Swedish broom race in the tenth century. See [[Hogwarts#Flying brooms and games|games at Hogwarts]]. [Early flying brooms](https://www.hp-lexicon.org/source/other-potter-books/qa/qa1/) · [Ancient broom games](https://www.hp-lexicon.org/source/other-potter-books/qa/qa2/)
+
+### Enchanted rocks
+
+The first surviving account of the game at Queerditch Marsh, from the eleventh century, mentions enchanted rocks along with a ball and trees used as goals. The game's exact starting date is open. [Queerditch Marsh](https://www.harrypotter.com/features/witches-who-shaped-quidditch)
+
+### Golden Snitch
+
+The live Golden Snidget first enters a match in 1269. The enchanted Golden Snitch comes later. [The Snitch](https://www.hp-lexicon.org/source/other-potter-books/qa/qa4/)
+
+### Floo powder
+
+Floo powder is a later invention, dated to the thirteenth century. [Floo powder](https://www.harrypotter.com/writing-by-jk-rowling/floo-powder)
+
+### Horcruxes
+
+Herpo the Foul's Horcrux is a precedent for dark practices long before Hogwarts. Soul magic is one of several precedents for the cycle. The mechanism behind Merlin and Arthur's return remains open. See [[Power-System#Other limits and precedents from canon|the magic-system notes]]. [Herpo the Foul](https://www.hp-lexicon.org/character/herpo-the-foul/) · [Horcruxes](https://www.harrypotter.com/fact-file/objects/horcrux)
+
+### Deathly Hallows
+
+The Hallows serve as a canon analogy for linked legendary objects. The number of relics in this story is open.
+
+### Morgana Chocolate Frog card
+
+In *Philosopher's Stone*, Ron offers Harry a duplicate Morgana card. The licensed Hasbro card calls her Queen of Avalon, a skilled healer, and a bird Animagus. See [[Lore#Names and Wizarding World references|Morgana's names and lore]]. [Morgana in the novels](https://www.hp-lexicon.org/character/morgan-le-fay/) · [The different card biographies](https://www.hp-lexicon.org/2016/12/29/famous-wizard-cards/#morgan-le-fay)
