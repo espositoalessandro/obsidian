@@ -2,41 +2,43 @@
 
 > Working outline for the Merlin trilogy. See [[Merlin-Brainstorm]] for the wider arc, [[Characters]] for the cast, and [[World]] and [[Power system]] for Hogwarts and its magic.
 
-Book I introduces Merlin to the founders' Hogwarts. Ordinary school life and private training with Salazar run alongside the search for the Holy Grail. Merlin starts a friendship with Arthur for his own benefit and comes to care about him. Morgana sends the emissaries after the Grail. Her name surfaces sparingly, and she stays offstage.
+Book I introduces Merlin to the founders' Hogwarts. Ordinary school life and private training with Salazar run alongside the search for the Holy Grail. Helping Mordred first brings Merlin and Arthur together. The Grail gives Merlin a reason to keep Arthur close, and what begins as convenience becomes a friendship he cares about.
 
 ## 1. Recruitment and first weeks
 
-- Merlin is around thirteen or fourteen and has no memory of his earlier life. He convinces Salazar to take him on and enters Slytherin as a beginner.
-- Hogwarts has been running for roughly forty to fifty years. Give Merlin time to discover the school through classes, friendships, House life, and the occasional founder or cameo. Regular professors teach the curriculum, and the founders govern the school as a council.
-- Merlin and Arthur, a Gryffindor, clash more than once. Let them meet in ordinary school situations and form opinions of each other before the hunt gives them a shared goal.
-- Salazar takes an interest in how Merlin approaches magic and invites him into the Chamber of Secrets for private instruction. The first visit begins a sustained mentorship. Merlin discovers how much work it takes to turn his ambition into skill, and starts to seek Salazar's approval.
+- Salazar finds Merlin in a remote Norse village. Merlin is around thirteen or fourteen and has no memory of his earlier life. He convinces Salazar to take him on and enters Slytherin as a beginner.
+- Hogwarts has been running for roughly forty to fifty years. Give Merlin time to discover the school through classes, friendships, House life, and encounters with the founders. Regular professors teach the curriculum, and the founders govern the school as a council.
+- Merlin and Arthur, a Gryffindor, clash in ordinary school situations. Merlin tends to push people away, but Arthur keeps doing or saying things Merlin did not see coming.
+- Salazar takes an interest in how Merlin approaches magic and invites him into the Chamber of Secrets for private instruction. The first visit begins a sustained mentorship. Merlin discovers how much work it takes to turn his ambition into skill and starts to seek Salazar's approval.
 
-## 2. The ambush and the bargain
+## 2. The boy in the woods
 
-- Arthur gets wind of a covert mission from the South and comes too close to Morgana's emissaries. In the working version, Merlin saves him during the ambush. The boys learn that the emissaries are looking for the Holy Grail. Merlin's rescue comes before that discovery, giving Arthur a real reason to trust him.
-- Arthur wants to keep the Grail from Morgana and would destroy it to protect others. Merlin wants its power for himself. He strikes up a friendship under false pretences and persuades Arthur they need to follow the trail themselves. The exact argument he uses and which information he withholds can develop once the clues are in place.
-- The ambush gives Merlin something to work on with Salazar. A useful early progression is from magic that comes under stress to casting deliberately and reliably when it matters.
+- While Merlin and Arthur are bickering outside Hogwarts' boundaries, a boy of around ten or eleven stumbles out of the woods, wounded, starving, and near death. They set the argument aside and get him to safety. This is their first genuine act of cooperation.
+- The boy is Mordred. He has fled the South because he rejects Morgana's plans for him. His grandparents may have helped him escape. Give him room to recover and decide what to share. Neither Mordred nor Merlin knows that Arthur is Mordred's uncle.
+- Morgana has sent a trained emissary north to retrieve Mordred. She believes her younger brother Arthur is dead and has no idea what he now looks like or where he is. At Hogwarts, Godric alone knows Arthur's family identity at this point.
+- Working link to the Grail quest. Mordred heard at court about a hidden island and thinks it might shelter him. Arthur wants to help him reach it. Merlin sees a route to the Holy Grail and encourages Arthur to follow the trail with him. Arthur wants to keep the relic away from the South and may initially want to destroy it once he understands what is at stake.
 
 ## 3. The search and the Chamber
 
-- The investigation unfolds alongside ordinary school life and smaller adventures. Merlin initially engineers reasons to spend time with Arthur. As trust grows, the two start seeking each other out for their own sake. Merlin's desire for the Grail remains real even as he grows genuinely attached to Arthur.
-- Give the **Chamber several substantial scenes across this stretch**, with enough time between them for Merlin to practise, fail, and earn a breakthrough. Salazar can teach a method the other founders would object to. Let Merlin find it valuable and spend time with Salazar for reasons of his own. As the search advances, Merlin's questions in the Chamber grow more pointed, and Salazar can notice.
-- Their leads eventually point to a legendary Portkey somewhere in the Highlands. Whoever touches it is supposed to be taken to the Grail. The discovery gives the final stretch a clear destination.
+- The investigation unfolds alongside ordinary school life and smaller adventures. Merlin initially engineers reasons to spend time with Arthur. As trust grows, they start seeking each other out for their own sake. Mordred begins to form friendships with both boys.
+- Give the **Chamber several substantial scenes**. Merlin has time to practise, fail, and learn to cast deliberately under pressure. Salazar can teach a method the other founders would object to, and Merlin can find it genuinely valuable. Give their mentorship a scene with stakes of its own beyond the hunt.
+- The trail points to a legendary Portkey in the Highlands. Whoever touches it is supposed to be taken to the Grail. Merlin and Arthur fly out to find it in the final stretch. Mordred's part in the flight and how the pursuing emissary reaches the island are open.
 
-## 4. The flight and the island
+## 4. The island and the recognition
 
-- In the last chapters, Merlin and Arthur fly into the Highlands in search of the Portkey. The lead emissary catches up, and all three reach the island. One option is for Merlin to have a head start and wait for Arthur, giving the emissary time to reach them. The exact way the Portkey takes all three is open.
-- The island is **Avalon**, unnamed in Book I. Its healing properties come from the Grail. The boys can notice an early sign, such as a small wound beginning to close, before they understand the source.
-- Galahad guards the Grail. During the confrontation, the emissary wounds him badly. A skill Merlin earned in the Chamber can help the boys reach the Grail. Once Merlin gets hold of it, he has a chance to leave. He stays and uses it to save Galahad, with Arthur's help. Arthur sees what would be lost if he destroyed it. The boys leave it in Galahad's care.
+- The island is **Avalon**, unnamed in Book I. The Grail has sustained its original guardian, Galahad of the Round Table, for more than five hundred years. Galahad recognizes Merlin from his earlier Arthurian life. Why he knows him becomes clear in Book III.
+- During the confrontation, the emissary realizes who Arthur is and says it aloud. This is when Merlin and Mordred learn that Arthur is Morgana's brother and Mordred's uncle. How the emissary puts it together is open.
+- The emissary is a formidable wizard trained under Morgana. Galahad makes their defeat possible. A skill Merlin earned in the Chamber can pay off here through something within a student's reach. The emissary manages to send a message to Morgana before being defeated.
+- The exact climax is open. One possibility is that Galahad is injured while protecting the boys, and Merlin has to decide how to use the Grail and whether to leave it with its guardian. Revisit that sequence after working out the Grail's relationship to time.
 
-## 5. The truth and the return
+## 5. The truth, the return, and the message
 
-- After the confrontation, Merlin tells Arthur why he first befriended him and what he kept back. Give Arthur room to be hurt. The final emotional beat belongs to Arthur, who comes looking for Merlin once he knows the truth.
-- They finish the book genuinely close. Friendship is a complete ending for Book I, with room for a more openly romantic beat if the scene earns it. Book II can begin with the closeness they built here before their choices pull them apart.
-- **Book III setup.** Merlin has a reason to think of Avalon again when Arthur is mortally wounded. He has seen the Grail save Galahad. A return to that island lets the reader share Merlin's hope.
+- Merlin tells Arthur what he originally wanted and how it shaped his reasons for getting close to him. Arthur gets time to be hurt. The emotional ending belongs to Arthur, who comes looking for Merlin once he knows the truth. Their closeness can be friendship or the beginning of something more.
+- In a short coda, Morgana receives the emissary's message and learns Arthur is alive and in the North. The message sets up her pursuit in Book II while leaving Hogwarts' location secret.
+- Avalon and Galahad's recognition set up the larger story. Merlin may return to the island with Arthur near the end of Book III.
 
 ## Open while drafting
 
-- The exact ambush, the chain of clues, Merlin's argument for going without the founders, and the Portkey's form and rules.
-- The details of Salazar's lessons and the specific skill that pays off on Avalon.
-- The emissary's identity and fate, the Grail's precise limits, and how far Merlin and Arthur go romantically in the final scene.
+- How Mordred escapes, the chain of clues to the Portkey, and what makes Merlin and Arthur pursue it themselves.
+- The exact chapter-level beats of Salazar's lessons, the emissary's identification of Arthur, and the confrontation on Avalon.
+- **After the cast discussion, return to the Grail and time.** Its apparent healing may come from what it does to time. The original Merlin may have used the Grail to manipulate time. Leave the rules and their bearing on both endings open.

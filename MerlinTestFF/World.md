@@ -8,7 +8,7 @@ The trilogy takes place roughly **40–50 years after Hogwarts was founded**, in
 
 The South is a relatively centralized, recently consolidated, expansionist monarchy with a conventional army, administration, and territorial ambitions of its own. The king seeks to extend his political control northward; **his war is a conflict between rulers and territories, not a crusade against Hogwarts**.
 
-**Morgana leads a coven and advises the southern king.** Her network supplies magical knowledge, trained people, intelligence, and connections at court; the king supplies soldiers, resources, royal authority, and protection. London remains a possible base, and *Queen of London* a possible name used for Morgana by magical people.
+**Morgana leads a coven and advises the southern king.** Her network supplies magical knowledge, trained people, intelligence, and connections at court; the king supplies soldiers, resources, royal authority, and protection. London remains a possible base, and *Queen of London* a possible name used for Morgana by magical people. In the working trilogy direction, she becomes the ruling queen of the South late in Book II. Her son Mordred can claim the southern crown in Book III. The transitions of power remain open. See [[Merlin-Brainstorm#The trilogy]].
 
 The southern crown offers witches and wizards **official tolerance and protection against persecution**, but in exchange expects obedience, supervision, and service. The kingdom may identify magically gifted children and train them for military use. This creates a real alternative for families persecuted elsewhere, rather than a merely fraudulent promise. Morgana can sincerely regard the system as progress even while its coercion is severe. Her interests and those of the king overlap but need not be identical.
 
@@ -24,6 +24,8 @@ The southern crown offers witches and wizards **official tolerance and protectio
 These are broad historical inspirations, **not** a strict map or a requirement to give each realm a royal-court storyline. Alba and Strathclyde can cooperate, compete, or negotiate separately. Resistance to the southern advance is motivated by **preserving political independence, land, and authority**, not by defending Hogwarts. A coalition may form as the South advances, but unified resistance is neither automatic nor predetermined. Terrain, logistics, regional loyalties, and occupying territory complicate southern conquest despite its organized magical units.
 
 **Magical people in the North face variable, often localized persecution.** A village might blame a witch for misfortune while another community shelters a wizard or values a healer. A northern lord might employ practitioners and still fail to protect magical children in his territory. This is not an organized modern-era witch-hunt everywhere, nor is every Muggle hostile. Northern political independence does **not** entail safety for witches and wizards.
+
+**Working trajectory:** Arthur seeks Excalibur and gains his first northern allegiances in Book II. In Book III, he unites the regions that rally to him under **Camelot**. The exact territories and how they come to recognize his rule are open.
 
 The four founders have individual origins and loyalties, still to be developed. They do not represent the four kingdoms or command the northern resistance. The historical development of Alba into what later becomes known as Scotland should not be portrayed as the founding of Scotland out of nothing during this trilogy.
 

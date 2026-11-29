@@ -1,6 +1,6 @@
 # Characters
 
-> Character bible for the Merlin / early-Hogwarts trilogy. See [[Merlin-Brainstorm]], [[World]], and [[Power system]] for the wider plot, politics, and magic.
+> Character bible for the Merlin / early-Hogwarts trilogy. See [[Merlin-Brainstorm]], [[World]], and [[Power system]] for the wider plot, politics, and magic. See [[Book-1-Skeleton]] for the first book's outline.
 >
 > **Status key:** **Established** = a decision for this story; **Working direction** = a preferred but changeable idea; **Open** = not decided. Canonical future events are identified separately from what the trilogy will actually depict.
 >
@@ -13,13 +13,15 @@
 ### Merlin
 **Established:** Protagonist. A boy of roughly thirteen or fourteen entering Hogwarts **40–50 years after its foundation**, with no conscious memory of his earlier Arthurian life. He genuinely begins as a student: no instant mastery of magic, no awareness of a grand plan, and no reliance on having already lived. He becomes a **Slytherin** through Salazar's interest in him; our preferred recruitment scene has Merlin **convince Salazar to accept him** rather than passively receiving an invitation. His initiative and ambition should be visible from the beginning.
 
-Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-conscious, and initially more comfortable than Arthur with morally harsh choices. He may be willing to kill when he believes it necessary, though the precise circumstances and personal boundaries remain **open**. He can admire Salazar's knowledge and teaching without ultimately agreeing with his exclusionary ideology. The Chamber of Secrets, where Salazar teaches selected students privately, is a natural place for their relationship to develop; whether Merlin is invited and what he learns there remain scene-level decisions.
+Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-conscious, and initially more comfortable than Arthur with morally harsh choices. He may be willing to kill when he believes it necessary, though the precise circumstances and personal boundaries remain **open**. He can admire Salazar's knowledge and teaching without ultimately agreeing with his exclusionary ideology. The Chamber of Secrets, where Salazar teaches selected students privately, is a natural place for their relationship to develop; Merlin trains there throughout Book I. The specific lessons and how they pay off are open.
 
 **Established arc:** Merlin and Arthur form the emotional core of the trilogy. Their bond develops from independent lives and possible friction into trust and romance. Merlin moves toward greater care, restraint, and self-examination, even as he remains ambitious. He eventually recovers memories of earlier lives and recognizes a recurrent pattern of prophecy, chosen heroes, threatened rulers, and self-fulfilling violence. Remembering the past is **not** itself enough to solve the cycle. His final choice must arise from something this life changes in him.
 
 **Working direction:** Merlin has repeatedly chosen to begin again because of a promise or bond with Arthur. Ultimately he may release that cycle, accepting that he cannot keep manufacturing another chance to save Arthur. The mechanism, precise sacrifice, and ending are **open**.
 
-**Open:** Family and ancestry (magical or non-magical), birthplace (a remote coastal village is one option), first manifestation of magic, who initially discovers him, the exact recovery of memories, and the limits of his past-life knowledge. 'Ambrosius' is a historical/literary name for earlier Merlin, not yet his fixed surname in this life.
+**Book I direction.** Salazar finds Merlin in a remote Norse village. Merlin grew up physically weaker than his peers in a group where strength brings status. He had little interest in what the other children valued and grew used to playing alone. He is sharp, curious, calculating, and can come across as cold. Hogwarts offers him a chance to learn what he could become, and he still tends to push people away and look after his own interests. Helping Mordred is his first act of cooperation with Arthur. During the Grail search he draws closer to Arthur for his own reasons, then develops a genuine attachment.
+
+**Open.** Family, ancestry, the exact village, first manifestation of magic, and how his earlier memories return. 'Ambrosius' remains available as a name for the earlier Merlin.
 
 ### Arthur
 **Established:** Merlin's principal counterpart, love interest, and eventual ideological antagonist. **Gryffindor** is our chosen House direction. He begins with recognizable courage, conviction, openness, and a stronger instinct than Merlin to reject ruthless measures. He should not be flatly innocent or morally infallible; the virtues that make him admirable can also make his later convictions frightening.
@@ -32,7 +34,11 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Working family/background direction:** Arthur is Morgana's much younger brother. After Morgana gains power and hears a prophecy concerning him, their parents (or other protectors) take Arthur away from the South and conceal him in the North. Godric later comes to recruit him to Hogwarts. Whether the parents survive, who raises Arthur, exactly what Morgana knows, and the childhood chronology are open. This replaces the earlier 'strangers in this life' idea.
 
-**Open:** Precise ages and sibling age gap, childhood experience, how Godric locates him, his first relationship with Merlin, when he learns the part of the prophecy concerning Mordred, the moment their values divide decisively, and the precise act that makes them enemies. 'Pendragon' is an Arthurian name/epithet, not necessarily a hereditary surname for the Hogwarts-era boy.
+**Book I direction.** Arthur is friendly, charismatic, hot-headed, and clever under pressure. His arrival at Hogwarts remains a mystery at first. Godric alone knows his family identity at school. Morgana believes he is dead. Arthur and Merlin set aside their quarrel to help wounded Mordred. On Avalon, the emissary recognizes Arthur and exposes his connection to Morgana and Mordred in front of both boys.
+
+**Books II and III.** Arthur seeks Excalibur and a claim the northern regions will recognize. He begins winning allegiance in Book II as the threat from Morgana brings out a harder side of him. He builds Camelot in Book III. A possible later turning point is demanding Mordred's surrender as the price of peace.
+
+**Open.** Childhood, how Godric finds him, what Arthur knows about Mordred before the reveal, when he learns the relevant prophecy, and the precise steps toward his break with Merlin. 'Pendragon' is available as a name or epithet.
 
 ### Morgana (Morgan le Fay)
 **Established:** Major antagonist of the present trilogy. Leads a **coven** of witches and serves as counsellor and magical ally to the monarch of the expansionist South. She is not simply the ruler's obedient servant: the king has armies, administration, and political ambitions of his own, while Morgana brings magical power, knowledge, agents, and her own objectives.
@@ -41,14 +47,16 @@ The alliance has a genuine appeal. Morgana can offer witches and wizards protect
 
 **Established function:** Morgana is the first in this cycle to hear or act on the prophecy concerning Arthur. Her attempts to avert it help create her enemy. Her defeat does **not** automatically end Arthur's danger or the larger cycle.
 
-**Working direction:** She is Arthur's considerably older sister in this life. Her growing hunger for power precedes her discovery of a prophecy suggesting Arthur's role in her fall and implying a further repetition through her own son. She may deliberately conceive or raise Mordred as a weapon against her brother; whether motherhood is purely instrumental or complicated by affection is open. Arthur is hidden in the North to protect him from her. Morgana's demise at the **end of Book II** is an attractive structure, **not a firm decision**. London may be her political base and 'Queen of London' an informal title. How much she remembers of any earlier life is open.
+**Working direction:** She is Arthur's considerably older sister in this life. Her growing hunger for power precedes her discovery of a prophecy suggesting Arthur's role in her fall and implying a further repetition through her own son. She may deliberately conceive or raise Mordred as a weapon against her brother; whether motherhood is purely instrumental or complicated by affection is open. Arthur is hidden in the North to protect him from her, and she believes him dead until the Book I coda. Her emissary goes north for Mordred and sends back word that Arthur is alive there. The working direction is for Morgana to go from counsellor to ruling queen of the South in the latter part of Book II. How she gains the crown and whether she dies in Book II or Book III are open. London may be her political base.
 
 **Open:** Precise age gap, exact origin, powers, coven membership, place in the court, prophecy wording and interpretation, how she finds or targets Arthur, whether she remembers previous lives, how she treats Mordred, and the timing/circumstances of her defeat. 'Morgan le Fay' may function as an alternate or historical name.
 
 ### Mordred
-**Established inclusion / working family:** Mordred must appear and ultimately matters to Arthur's downfall. The preferred family arrangement makes him **Morgana's son and Arthur's nephew**, rather than Arthur's biological son. This draws on the nephew tradition and permits Mordred to be near Arthur's age; no generation-long time skip is required. The precise age gap, parentage details, and introduction are open.
+**Established inclusion / working family:** Mordred must appear and ultimately matters to Arthur's downfall. The preferred family arrangement makes him **Morgana's son and Arthur's nephew**, rather than Arthur's biological son. This draws on the nephew tradition and permits Mordred to be near Arthur's age; no generation-long time skip is required. He is around ten or eleven when Merlin and Arthur find him wounded and starving outside Hogwarts in Book I. He fled because he refuses what Morgana wants him to become. His grandparents may have helped him escape, and what he heard about Avalon at court may give him a place to head for.
 
 **Working character direction:** Morgana may conceive and/or raise him specifically to be Arthur's undoing, perhaps treating him as a weapon. Murtagh from *Eragon* is an emotional reference for a young man shaped by a powerful antagonist without being reducible to her will. Mordred should have independent desires, convictions and agency. He and Arthur could genuinely become friends despite their origins; after events and interpretations of the prophecy change Arthur's attitude, they gradually become enemies. Mordred's opposition should be comprehensible on its own terms, not merely revenge for Morgana.
+
+**Later direction.** He learns Arthur is his uncle on Avalon, after Arthur has already helped him. His friendships with Arthur and Merlin can grow into a trio in Book II. In Book III he takes up his claim on the South as Morgana's heir. He can choose to govern the realm he once fled because he cares what happens to it. His House remains open.
 
 **Working culmination, not final choreography:** Mordred ultimately inflicts the fatal wound on Arthur. Merlin may initially stand with Mordred on principle, then impulsively intervene when Arthur seems about to lose because he still loves his old friend/lover. Merlin's interference gives Arthur the opening to defeat Mordred, but cannot prevent Arthur's death from an already-inflicted wound. Merlin may hold Arthur as he dies and grieve both men. What happens to Mordred, how the fight unfolds, and whether Avalon affects Arthur's final fate remain open until earned by the plot.
 
@@ -118,10 +126,19 @@ Her values differ from Salazar's more exclusive approach to admissions. Her will
 
 **Open:** Individual characters, hierarchy, internal disagreements, powers, and personal loyalties. No member's name or arc has been approved yet.
 
-### A southern emissary / local antagonist — unnamed
-**Working direction, not yet cast:** Book I may feature an emissary or agent connected to Morgana, whose presence gives the story a contained conflict **outside or on the fringes of the secret school**. The agent should not casually know Hogwarts exists or where to find it. This person might genuinely offer northern magical families protection under the southern king, allowing Merlin and Arthur to understand why some people accept the bargain.
+### Morgana's emissary — unnamed
 
-**Open:** Identity, allegiance, objectives, whether this is a member of the coven, and whether the character survives or recurs.
+The main antagonist of Book I. Morgana sends them north to retrieve Mordred. They are personally trained under her and much more powerful than either Merlin or Arthur. Galahad makes their defeat possible. On Avalon, the emissary recognizes Arthur, reveals his identity aloud, and gets word of his survival and whereabouts in the North to Morgana before being defeated.
+
+**Open.** Name, membership in Morgana's coven, reasons for serving her, how they identify Arthur and send the message, and their fate.
+
+### Galahad
+
+The original knight of the Round Table has guarded the Holy Grail on Avalon for over five hundred years. The Grail's effect on the island has sustained him. He recognizes Merlin from their earlier life when Merlin arrives in Book I. The reason for that recognition comes to light in Book III. His precise role in the first confrontation and what happens if the Grail leaves Avalon remain open.
+
+### Cadogan — Gryffindor
+
+Chaotic, brave, impulsive, and hot-headed. He looks up to Merlin and Arthur and brings humour to their Hogwarts years. Arthur may eventually knight him at Camelot. He may become the storyteller who carries Merlin's reputation beyond the people who knew him.
 
 ### Hengist of Woodcroft — Hogsmeade's founder (appearance undecided)
 **Canonical figure / working worldbuilding direction:** Founder of Hogsmeade, a magical settlement traditionally linked to his flight from Muggle persecution. Our preferred explanation connects Hogsmeade's growth near Hogwarts to the same need for refuge, but **does not** make the four founders replace Hengist as its founder.
@@ -165,10 +182,10 @@ Her values differ from Salazar's more exclusive approach to admissions. Her will
 **Arthurian reference, not confirmed Hogwarts-era cast.** Arthur's half-sister in Malory and Mordred's mother; **distinct from Morgana**. Include her in the backstory only as needed for the chosen Mordred/Arthur adaptation.
 
 ### Guinevere
-**Arthurian reference / possible recurring character.** Traditionally Arthur's queen and central to the Camelot/Lancelot rupture. An earlier idea put **Merlin, Arthur, and Guinevere** together as a Hogwarts friendship trio, with a distant echo of Harry, Ron, and Hermione. **Her appearance at Hogwarts is not decided**; do not impose a love triangle on the central Merlin–Arthur romance without a later story decision.
+**Arthurian reference / possible recurring character.** Traditionally Arthur's queen and central to the Camelot/Lancelot rupture. An earlier idea put **Merlin, Arthur, and Guinevere** together as a Hogwarts friendship trio, with a distant echo of Harry, Ron, and Hermione. Ravenclaw is a possible House. Her role at Hogwarts and her relationships are open.
 
 ### Lancelot
-**Arthurian reference / possible recurring character.** His relationship with Guinevere traditionally contributes to Camelot's rupture. He could reappear in the Hogwarts-era circle as a friend or wizard connected to previous lives, but that remains **optional**, with no assigned House, age, or character arc.
+**Arthurian reference / possible recurring character.** His relationship with Guinevere traditionally contributes to Camelot's rupture. He could reappear in the Hogwarts-era circle as a friend or wizard connected to previous lives, but that remains **optional**, with Hufflepuff as a possible House. His age and character arc are open.
 
 ### Other Arthurian names held in reserve
 These are reference points from earlier brainstorming, **not an approved Hogwarts ensemble**:
@@ -177,9 +194,9 @@ These are reference points from earlier brainstorming, **not an approved Hogwart
 - **Tristan / Tristram:** Knight associated with Isolde and King Mark; a possible recurring companion.
 - **Kay:** Arthur's foster brother in some Arthurian traditions.
 - **Bedivere:** Returns Excalibur to the lake in the traditional account.
-- **Galahad:** Lancelot's son in Grail literature, prominent in the Siege Perilous/Grail quest; optional here, and parentage can be changed if a time skip would otherwise be forced.
+- **Galahad:** The Grail knight of the earlier era is still alive in Book I. His current role is described above. His literary parentage remains a reference.
 - **Percival and Bors:** Grail knights in medieval accounts.
-- **Sir Cadogan:** Canonical wizarding tradition makes him a Knight of the Round Table and a friend of Merlin. Include him at least in a fitting capacity; his precise role and era-specific presentation are open.
+- **Sir Cadogan:** Canonical wizarding tradition links him to Merlin and the Round Table. See his Hogwarts-era profile above.
 
 ## Distant future / thematic echoes — not current cast
 
@@ -192,7 +209,7 @@ These are reference points from earlier brainstorming, **not an approved Hogwart
 ## Relationships and timeline guardrails
 
 - **Merlin ↔ Arthur:** The main romance and the trilogy's emotional spine; friendship/romance and eventual ideological conflict must be earned through choices in this life.
-- **Merlin ↔ Salazar:** The student's respect for a brilliant but increasingly troubling teacher; secret Chamber lessons are a useful possibility.
+- **Merlin ↔ Salazar:** The student's respect for a brilliant but increasingly troubling teacher; his private Chamber lessons are a substantial Book I thread.
 - **Godric ↔ Salazar:** Former friends and co-founders; their eventual split can reflect wider arguments over power, blood ancestry, safety, and education.
 - **Rowena ↔ Helga:** Close friendship; a humanizing anchor among the founders.
 - **Rowena ↔ Helena:** Daughter has already disappeared with the diadem in our preferred version; Rowena's grief/secrecy can remain subtle.
@@ -201,14 +218,14 @@ These are reference points from earlier brainstorming, **not an approved Hogwart
 - **Morgana ↔ Arthur:** Older sister and younger brother in this Hogwarts-era life. A prophecy motivates her pursuit; he is secretly taken North and later recruited by Godric. Their conflict is a first iteration of the pattern Arthur may repeat against her son.
 - **Arthur ↔ Mordred:** Uncle and nephew under the current working direction. Friendship before enmity is a desirable trajectory; Arthur's changing interpretation of prophecy helps destroy that trust.
 - **Merlin ↔ Mordred:** Potentially allies against Arthur in the final conflict. Merlin's instinctive protection of Arthur may nevertheless cost Mordred his life; the emotional and moral consequences must not be erased.
-- **Book I:** Merlin's arrival, friendships, teaching, an optional local emissary acting outside the hidden castle; Hogwarts and the founders remain the immediate world. Hogwarts exists to safeguard rare, often untrained magical children from local persecution and coerced service, **not to direct the northern resistance**.
-- **Book II:** Founder disagreements and war deepen. Merlin and Arthur grow close then begin to separate. Salazar's secret teaching and eventual rupture can feature prominently. **Morgana's defeat and Merlin/Arthur's separation at Book II's close are possible, not fixed.** **Do not schedule Helena's murder, the caretaker's suicide, or Rowena's death here.**
-- **Book III:** Merlin and Arthur become opponents; Arthur and Mordred's fatal confrontation and Merlin's conflicted intervention are powerful proposed ending beats, not settled choreography. The pattern behind prophecy becomes clearer. Morgana's defeat may already belong to Book II. The caretaker's former baronial title can be disclosed casually. The great war's climactic battle need not be a second Battle of Hogwarts. The worldwide Statute of Secrecy belongs centuries later.
+- **Book I.** See [[Book-1-Skeleton]] for the rescue of Mordred, the Grail quest, the two recognitions on Avalon, and Morgana learning that Arthur survived.
+- **Book II.** The threat of war, Excalibur, and the founders' growing disagreements put pressure on Merlin and Arthur. They may have their closest period before they begin to separate. Morgana may take the southern crown late in the book. Her death can fall in either Book II or Book III.
+- **Book III.** Arthur leads Camelot and Mordred claims the South. The proposed final confrontation puts Merlin between them. His earlier memories and the significance of Avalon come into focus. The caretaker's former title can be disclosed casually.
 - **Time structure:** A 20–30-year gap between Books II and III could permit a mature Camelot, Round Table, and generational stories, but is **strictly optional**. No Arthurian parentage or artifact cameo should force the trilogy to adopt it.
 
+## Earlier cast sketch
 
-
-
+The dated working outline and character profiles above reflect the later story discussion.
 
 - **Merlin -** **Slytherin**: rational, calculator, can sound cold and distant. Spend the majority of the first book pursuing personal interests. Salazar finds him in a remote viking village, where he has grown up being the physcically weakest among his peers (that if we want to keep the stereotypical vision of the vikings where brute strenght was everything. Something like hiccup in HTTYD). His weapon is his mind, sharp and eager to know more about the world. Besides physical differences, he also couldn't find his peers interesting in any way. He grew detached from them, always playing alone. Finally, Salazar gives him a chance to become more. At Hogwarts, he will do his best to push people away.
 
