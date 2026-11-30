@@ -420,8 +420,6 @@ Out on the steps, Leo looked back through the mess hall window. Yoichi was stand
 
 Leo laughed. He put his hands in his jacket pockets and looked across the yard. They'd come straight to the mess hall from the cabin. From here he could see the paths splitting off in three directions.
 
-Once outside, Taiga took a deep breath. Leo fell into step beside him.
-
 "Okay, your scoutmasters are great. Gotta say, though... Goro is a bit intimidating."
 
 "He'll loosen up in a few days."
@@ -708,7 +706,7 @@ Leo, on the other hand, got naked in a split second without any hesitation. Taig
 
 Taiga glanced briefly while lowering his pants. "Uh... no."
 
-His face was now definitely red. He could feel the heat burning his cheeks. 
+He could feel the heat burning his cheeks. 
 
 "Great! Here I go."
 
