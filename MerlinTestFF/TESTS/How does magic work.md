@@ -59,7 +59,7 @@ Harry thought about when he made the glass disappear back at the zoo, or when hi
 
 "Now, let's get to the fun part. How do we actually *do* magic? We got intentions and we got the muscle. How do we make it work?"
 
-"Again, this is easier said than done. If you look at the feathers on your desks, you can stare at it and really intensely want to grab it. You can picture your intention as strongly as you want, but if you don't actually move your hand and grab it, the feather will stay there."
+"Again, this is easier said than done. If you look at the feathers on your desks, you can stare at it and really intensely want to grab it. You can picture your intention as strongly as you want, but if you don't actually move your hand and grab it, the feather will stay there. Similarly, if you just move your hand without a clear intention, you're just punching the air."
 
 "But then... how do you grab it? You pinch it? You squeeze it hard enough to break it? There are infinite ways to hold a feather. I could say *grab it* and most of you would not do it in the way I wanted you to, because my instructions weren't precise enough."
 
