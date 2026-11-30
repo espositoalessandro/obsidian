@@ -6,7 +6,7 @@ He had already typed *you awake?* in Leo's chat when the elevator doors opened a
 
 Taiga deleted the text and put his phone away. "Morning."
 
-"Good morning!" he said with a smile.
+"Good morning!" Leo said with a smile.
 
 "You're weirdly early."
 
@@ -44,7 +44,7 @@ Taiga counted on his fingers. "Five, plus the camp president. Most of them don't
 
 "We're sharing a cabin?"
 
-Taiga opened his mouth, then closed it again when he realized. 
+Taiga opened his mouth, then closed it again when he realized.
 
 "Yeah," he said after a second.
 
@@ -70,7 +70,7 @@ Taiga shook his head. "Not yet."
 
 Leo shoved his shoulder. "You should be thanking me, moron."
 
-...Yeah, probably. 
+...Yeah, probably.
 Taiga didn't say it, though.
 
 ***
@@ -85,7 +85,7 @@ Leo looked back at Taiga. "This is it?"
 
 "Someone should be coming to pick us up."
 
-Five minutes later, a tan pickup with the Camp Buddy logo on the front doors came around the bend, rattling a little over the broken asphalt. 
+Five minutes later, a tan pickup with the Camp Buddy logo on the front doors came around the bend, rattling a little over the broken asphalt.
 
 Yoshinori pulled up beside the bench and welcomed him with his usual proud, insufferable smile.
 
@@ -111,7 +111,7 @@ Leo's head swung toward Taiga. "Why did you do that?"
 
 Leo ignored him. "Nice to meet you, Yoshinori."
 
-"And you, Leo. Thank you for coming to help. Here, give me."
+"And you, Leo. Thank you for coming to help. Here, give me those."
 
 Yoshinori took both their duffels and put them in the back of the pickup.
 
@@ -139,7 +139,7 @@ Yoichi was approaching with his hands in his jacket pockets. Taiga rubbed both s
 
 Leo came around the back of the car with Taiga's canvas bag in one hand. Yoichi gave him a slow look. "Who's this?"
 
-"Hi! I'm Leo." He put the bag down and offered his hand. 
+"Hi! I'm Leo." He put the bag down and offered his hand.
 
 Yoichi glanced at it, then back at him. "You were the white guy from Halloween. The one in toilet paper."
 
@@ -275,7 +275,7 @@ Yuri sat beside her father. "Dad has been in preseason mode since February."
 
 Leo took a bite, then reached for his water. "Oh, wow. This is really good."
 
-"That's what I like to hear, buddy!" Aiden got him another piece of bread. 
+"That's what I like to hear, buddy!" Aiden got him another piece of bread.
 
 "This is preseason food. Hot, filling, and there's enough of it that nobody gets to complain they're hungry later."
 
@@ -315,7 +315,7 @@ Lloyd slammed the table as if that explained everything. "Gemini! I knew it."
 
 Darius slid the drawings clear of the bowls and sat down beside Lloyd. Leo leaned toward Taiga to ask what he'd done that was Gemini. Taiga just shook his head as if to say *don't think about it*.
 
-Yuri lasted about three minutes before she began the interrogation she'd promised was innocent.
+Yuri lasted about three minutes before she began her interrogation.
 
 "So, Leo! How's life at Olympus? Taiga's explanations are usually about six words long."
 
@@ -386,7 +386,7 @@ Taiga nodded.
 
 Leo's face brightened up. "Oh, yeah! That'd be amazing!"
 
-"Taiga, dear, why don't you two go to Buddy Falls tomorrow? It's beautiful in spring." 
+"Taiga, dear, why don't you two go to Buddy Falls tomorrow? It's beautiful in spring."
 
 Taiga considered. "Yeah, that could be a good idea."
 
@@ -418,7 +418,7 @@ Out on the steps, Leo looked back through the mess hall window. Yoichi was stand
 
 "Give him a minute. He'll say he can't see the plates."
 
-Leo laughed. He put his hands in his jacket pockets and looked across the yard. They'd come straight to the mess hall from the cabin. From here he could see the paths splitting off in three directions.
+Leo laughed. He put his hands in his jacket pockets and looked across the yard. They'd come straight to the mess hall from the cabin. Three paths branched out from the yard.
 
 "Okay, your scoutmasters are great. Gotta say, though... Goro is a bit intimidating."
 
@@ -436,7 +436,7 @@ Taiga sighed. "That was her restrained version."
 
 "Yeah."
 
-They took the path towards the sports ground. The trees around it were still mostly bare, with just the first timid leaves starting to pop out. 
+They took the path towards the sports ground. The trees around it were still mostly bare, with just the first timid leaves starting to pop out.
 
 "Woah, that's *huge*."
 
@@ -446,7 +446,7 @@ Leo observed it for a couple of seconds, then turned to Taiga. "Is this where...
 
 Taiga nodded. "Yeah."
 
-They stayed there for a little while longer, then turned back. Taiga showed him the campgrounds, quickly pointing at the facilities as they passed them. 
+They stayed there for a little while longer, then turned back. Taiga showed him the campgrounds, quickly pointing at the facilities as they passed them.
 
 "And those are—"
 
@@ -621,7 +621,7 @@ Taiga lightly shoved him. "Come on, lazy ass."
 
 They climbed the steep path that led to the lookout. The river appeared from the trees and dove into the pond beneath.
 
-Luckily, the bank was dry enough that they wouldn't get soaked. 
+Luckily, the bank was dry enough that they wouldn't get soaked.
 
 Leo ran toward the railing. "Holy crap. I can see a big field from here! And... is that an even bigger lake?"
 
@@ -673,7 +673,7 @@ He crouched by the edge of the pool. Leo put a hand on his shoulder for balance 
 
 "...Please tell me we can get in."
 
-Taiga unzipped his bag and pulled the towels out. He'd folded them as flat as he could that morning. 
+Taiga unzipped his bag and pulled the towels out. He'd folded them as flat as he could that morning.
 
 He passed one to Leo. "Of course."
 
@@ -681,7 +681,7 @@ He passed one to Leo. "Of course."
 
 "You'll want to be quick or you'll freeze to death."
 
-Leo was already taking off his boots. While they undressed, Taiga suddenly remembered he hadn't thought about a rather important detail. 
+Leo was already taking off his boots. While they undressed, Taiga suddenly remembered he hadn't thought about a rather important detail.
 
 "Crap. I didn't think about bringing a change."
 
@@ -695,9 +695,9 @@ Leo realized. "Oh. Right."
 
 "Taiga. We shower together four days a week."
 
-Taiga gulped. "R-Right."  
+Taiga gulped. "R-Right."
 
-Now his heart was pounding. 
+Now his heart was pounding.
 He took off his clothes, taking way more time than he actually needed.
 
 Leo, on the other hand, got naked in a split second without any hesitation. Taiga tried hard not to look, but ended up failing when Leo turned toward him.
@@ -706,7 +706,7 @@ Leo, on the other hand, got naked in a split second without any hesitation. Taig
 
 Taiga glanced briefly while lowering his pants. "Uh... no."
 
-He could feel the heat burning his cheeks. 
+He could feel the heat burning his cheeks.
 
 "Great! Here I go."
 
@@ -718,7 +718,7 @@ He lowered himself into the pool, exhaling loudly as he sank into the water.
 
 He took off his underwear and put it on the pile, then turned toward the pool. Leo was politely looking at the water behind him, although Taiga could spot a redder shade of pink on his ears.
 
-The warm water contrasted sharply with the cold air against the rest of his body. It was shallow enough that he had to sit to get his shoulders submerged. The stones felt weird under his naked butt. 
+The warm water contrasted sharply with the cold air against the rest of his body. It was shallow enough that he had to sit to get his shoulders submerged. The stones felt weird under his naked butt.
 
 Taiga shifted until he found a dip in the stone where he could lean back without sliding. Across from him, Leo had his eyes shut and both arms stretched out along the edge.
 
@@ -730,7 +730,7 @@ Taiga shifted until he found a dip in the stone where he could lean back without
 
 Taiga laughed. He sank a little lower. Once his shoulders warmed up, he stopped wanting to move at all.
 
-For a while they sat there listening to the falls. Taiga closed his eyes, and the next thing he knew, Leo yelped. 
+For a while they sat there listening to the falls. Taiga closed his eyes, and the next thing he knew, Leo yelped.
 
 "Something just dripped down my neck!"
 
@@ -758,18 +758,18 @@ Taiga rested his head against the rock again. He rubbed a grain of grit off his 
 
 "Yeah, me neither."
 
-Silence fell again for a while. Taiga had grown accustomed enough to the warm water now that his mind started to wander. His brain continued to gently remind him that Leo was basically sitting completely naked merely centimeters away.
+Silence fell again for a while. Taiga had grown accustomed enough to the warm water that his mind started to wander. His brain continued to gently remind him that Leo was basically sitting completely naked merely centimeters away.
 
 So what? Should he try and initiate something...? Was Leo expecting him to act first? After all, he was the one who'd brought him to camp and now to a warm pool in the middle of nowhere. It would've been a reasonable expectation.
 Although, Leo had told him that he basically had never done anything serious with anyone. Should he really assume he actually wanted his first time to be with him, right now?
 
 "God, there's a stone that's digging straight into my—"
 
-Leo shifted a bit and his knee brushed Taiga's. Taiga didn't move, and Leo shifted again. This time, he settled with their thighs touching. 
+Leo shifted a bit and his knee brushed Taiga's. Taiga didn't move, and Leo shifted again. This time, he settled with their thighs touching.
 Taiga felt the warm, bare skin against his own, although he didn't dare to open his eyes, considering how close Leo must've been now.
 
 With his heart beating fast, he rested his hand on his own leg. Then, he started shifting it slowly until his little finger brushed Leo's skin.
-Taiga waited, but there was no reaction, so he moved his hand further. Two fingers. Then three. 
+Taiga waited, but there was no reaction, so he moved his hand further. Two fingers. Then three.
 Still nothing. God, what the hell. He moved his hand all at once over Leo's thigh.
 His heart rate increased to the point where even his breathing became irregular, but he didn't take his hand away. Instead, he kept caressing Leo's skin with his thumb until the initial panic settled.
 
@@ -784,11 +784,11 @@ Then his hand went a little too far up and his little finger bumped something el
 
 "Are... are you sure?" he asked.
 
-Leo nodded as he squeezed Taiga's hand around his dick. When Taiga started moving his hand, Leo let out a gasp and took his hand away, letting Taiga move freely. 
+Leo nodded as he squeezed Taiga's hand around his dick. When Taiga started moving his hand, Leo let out a gasp and took his hand away, letting Taiga move freely.
 
 "Oh, fuck..."
 
-As Leo's breaths got deeper and faster, Taiga increased his pace as much as the water allowed and started touching himself too. 
+As Leo's breaths got deeper and faster, Taiga increased his pace as much as the water allowed and started touching himself too.
 
 Then he felt Leo's hand over his own. "W-Wait."
 
