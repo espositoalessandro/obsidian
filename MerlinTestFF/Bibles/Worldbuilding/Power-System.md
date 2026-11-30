@@ -53,6 +53,50 @@ Some people may be born with a greater natural aptitude for raw output, others w
 - **Patronus Charm:** the happy memory provides an emotional foundation, but it does not cast the charm by itself. A protective intention and a highly practiced execution pattern transform that emotional state into a guardian. Dementors obstruct the emotional prerequisite, making successful casting difficult. This is our explanation of a canonical spell, not an additional canonical statement from Rowling.
 - **Different magical disciplines:** Charms, Transfiguration, and other branches involve different techniques; ability in one does not automatically confer mastery of another. Broad control can transfer, while specialized execution still needs study.
 
+## Enchantments and magical objects
+
+### Stable instructions versus an active operation
+
+**Working model:** Enchanting an object means fixing a repeatable magical **pattern or instruction** into it, expressing the enchanter's intentions about how it should behave. The object can subsequently carry out that learned behavior without its creator personally casting the spell every time. This is the same underlying magic as deliberate casting, not a separate set of arbitrary powers. The enchanter's mastery of the relevant techniques is central to the item's quality, precision, complexity, reliability, and efficiency. Whether materials and physical craftsmanship place additional limits remains open.
+
+**A stable enchantment is not equivalent to an endless energy supply.** The pattern may survive for centuries while its execution still costs energy. Distinguish storing instructions from spending power to make something happen. We have **not** decided whether enchantments inherently decay over time, whether damage can disrupt them, or exactly what makes some relics last exceptionally long. No universal expiry date is established.
+
+### Where enchanted objects obtain power
+
+**Settled constraint for this adaptation:** Magical energy used to perform a spell or operate an enchanted object **comes from magical beings, not an unlimited ambient reservoir**. Neither an enchanted object nor a spell creates limitless magical energy by existing. The idea of drawing arbitrarily large quantities of power from the environment is **not part of our system**.
+
+Possible operating models **still to choose between or combine**:
+
+- **Invested reserve:** a witch or wizard provides finite magical energy during creation or subsequent recharging. An autonomous object can act until that reserve becomes insufficient.
+- **User-supplied power:** an item could use its current magical wielder's energy to execute a technique the user doesn't personally know. A broom might be an example, but this mechanism is **not decided**.
+- **Maintenance or replenishment:** a major collection of enchantments, such as [[Hogwarts]], might be periodically renewed by generations of magical caretakers, teachers, or other wizards. The details and whether such maintenance is necessary are **open**.
+
+An object may conceivably combine storage, consumption, and replenishment, but this does not exempt it from finite capacity and output. **Do not assume** that a broom has unlimited endurance, that riding must noticeably exhaust its rider, or that ancient objects are naturally inexhaustible. The Goblet of Fire, Ravenclaw's diadem, moving staircases, the Room of Requirement, and long-lasting protective magic remain **unresolved energy-accounting cases** until we choose a mechanism consistent with the living-source constraint.
+
+**Important distinction:** A truly completed physical transformation can persist without continual magical work; an ongoing unnatural effect, such as active flight, requires energy while it operates. Magical artifacts must not become a back door around the finite power of their creators.
+
+## Transfiguration — established rules and remaining boundaries
+
+**Transfiguration is a distinct branch of magical technique**, not simply an ordinary Charm maintained for longer. It changes what matter *is*, whereas a Levitation Charm manipulates an object without changing its material composition.
+
+### Inanimate matter
+
+- **Genuine material Transfiguration is permanent once completed.** Wood genuinely made into stone remains stone; it requires no continuing enchantment or energy to keep being stone.
+- There is **no automatic undo** that restores its earlier identity. A capable wizard might perform a **new transformation** to obtain something resembling the former material, but that is a fresh magical action, not the original spell wearing off.
+- Fundamental restrictions on what can be created or transformed (including canon's food limitation) still apply; permanence does not make Transfiguration limitless.
+
+### Living creatures, souls, and self-restoration
+
+- **Animals and humans follow the same underlying rule.** All animals, including people, have souls in this adaptation. When a creature's body is transfigured, its **intact soul anchors its identity and original form**.
+- The body's transformation is **reversible while the soul remains intact**. It is not necessarily short-lived or automatically timed to expire: a creature might stay in the altered form until someone restores it. A transformation cannot *irretrievably overwrite* a soul-anchored living being's original identity.
+- **Consciousness, memories, and underlying intelligence persist** through the physical transformation. A wizard made into a ferret remains mentally that wizard; an ordinary ferret given a human body remains mentally a ferret.
+- A magical person also retains access in principle to their magical faculty. **A wizard can learn to break free of their own Transfiguration**, deliberately restoring the original form through magic despite lacking their usual wand, voice, or hands. This is a trainable defensive skill, not instant automatic immunity. Difficulty, confusion, exhaustion, and an opponent's control can matter in the moment; an accomplished practitioner is not trivially neutralized by a simple transformation.
+- **Ordinary animals cannot restore themselves**, not because they lose their soul or consciousness, but because they lack the cognitive and magical execution skills needed to carry out that deliberate reversal. They can be restored by a capable external caster.
+
+**Open:** Whether plants have souls and follow the living-creature rule; what soul damage, fragmentation, or extraction does to reversibility; and the detailed mechanisms of Animagus transformations and comparable special cases. Do not silently answer those questions.
+
+These are **deliberate adaptation rules**. They rationalize examples such as Draco Malfoy's ferret transformation without treating every detail of Rowling's Transfiguration as binding. They also prevent Transfiguration from being an effortless, guaranteed way to permanently defeat a competent witch or wizard.
+
 ## Limits and fatigue
 
 - **There is a limit to how much power one person can channel at once.** Intention directs the power they can bring to a spell. Lifting an entire mountain exceeds what a single caster can channel, even at full strength.
@@ -91,11 +135,13 @@ Magical ability is innate and can take many forms. Strong emotion can bring it t
 
 One person can channel only so much power at once. Even a rested, determined caster cannot lift an entire mountain. Casting also demands effort, and fatigue makes it harder to sustain a spell or keep it precise. Training improves how much power a caster can use reliably and how efficiently they use it. See [[#Limits and fatigue]] for the casting rules and examples.
 
-### Working model for the source of magic
+### Origin and expenditure of magical energy
 
-**Provisional energy hypothesis, not a finalized rule:** Magic may be a form of energy already present in the world, with casting transferring or transforming it. A witch or wizard is born able to draw on that energy, and individual magical power is how much they can channel and control. A wand helps direct the flow. The strain comes from channeling and controlling magic, so a caster can tire while plenty of energy remains available around them.
+**Established direction:** Magical energy for deliberate spellcasting originates in the magical individual, rather than being freely drawn from an inexhaustible environmental supply. Individual capacity and limits on output matter. An enchanted item likewise cannot obtain unlimited power from the air or simply generate it by virtue of having been enchanted. **The deeper origin of the magic within living beings, and the relationship between that power and ordinary physical energy, remain unexplained.**
 
-Lifting a stone transfers energy into raising it. Once the stone rests on a ledge, the caster can stop. Holding it suspended can continue to demand effort because the caster has to maintain the effect. For ordinary casting, ambient magic can be plentiful enough for a lesson to exhaust the students without exhausting the room. A possible way to make large enchantments is to gather and bind energy gradually. The founders might enchant a castle together over months, within the limits of what each can channel at one time. **The actual source of magical energy remains undecided.** Whether heavy use can deplete magic locally and how bound energy is stored or released are also open.
+Casting expends effort and uses the wizard's finite magical capability. Lifting a stone requires effort while magic raises it; once it rests on a ledge, the caster can stop. Holding it suspended can continue to require active magic. A completed genuine material Transfiguration, by contrast, does not need continuing power just to remain transformed.
+
+Large or enduring enchantments might rely on **finite energy invested over time**, power contributed by a current user, or later replenishment by magical people. These are **options, not established mechanisms**. Do not infer that the founders can indefinitely increase their personal output by saving up energy or that Hogwarts runs on free ambient magic. See [[#Enchantments and magical objects]] for the open accounting questions.
 
 ### Spell languages and traditions
 
