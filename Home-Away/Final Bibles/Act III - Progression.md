@@ -4,7 +4,7 @@
 
 **Chosen act title:** *Undertow*. The older draft title, *Moving On*, is retained only in legacy paths and references.
 
-**Status:** Final Chapters 21 and 22 establish the Olympus opening. The Camp Buddy rewrite follows the working chapter ladder for Chapters 23-29, from Saturday arrival to Sunday departure the following weekend. The detailed staging of individual scenes is still in development.
+**Status:** Chapters 21-23 are Final. Chapter 23 covers Saturday arrival and the first Sunday at Camp Buddy. Chapters 24-29 follow the working ladder from Monday's preseason work through the following Sunday's departure.
 
 **Companion reference:** [Taiga Psychology](<Taiga Psychology.md>).
 
@@ -16,7 +16,7 @@ This document records the narrative progression discussed while replanning Act I
 - The revised Act II ending takes precedence over the original draft's relationship timetable.
 - This bible governs the new Act III direction. It does not mean any proposed scene has already been written or approved for Final.
 - The psychology bible contains the fuller character formulation. This file records how that model affects progression, pacing, and the boundary between acts.
-- Chapters 21-22 cover the current Olympus opening. Chapters 23-29 are the working Camp Buddy sequence. References explicitly marked Original Draft use the old numbering.
+- Chapters 21-22 cover the Olympus opening. Final Chapter 23 begins the Camp Buddy sequence, followed by the working plan for Chapters 24-29. References to the original draft use the old numbering.
 - Existing manuscripts, other bibles, and calendar files are not silently revised by this document.
 
 ## 2. Why Act III needs a different purpose
@@ -109,7 +109,7 @@ Later difficulty must contain evidence of Act III's progress. Asking for space a
 
 Do not make Act III solve the need for perfection so completely that Act IV has no meaningful pressure left. Equally, do not erase Act III's gains to create the later problem.
 
-**Firm milestone boundary:** Taiga and Leo's first kiss on the lips belongs to Act IV. Leo's cheek kiss at the party is already in Final Chapter 22. Sections 15 and 23 record the planned camp intimacy. Exact labels, exclusivity, and the staging of those scenes remain open.
+**Firm milestone boundary:** Taiga and Leo's first kiss on the lips belongs to Act IV. Leo's cheek kiss at the party is already in Final Chapter 22. Sections 15 and 23 record the first intimacy in Final Chapter 23 and the plans for the rest of the trip. Exact labels and exclusivity remain open.
 
 ## 8. The interval before camp
 
@@ -150,7 +150,7 @@ Taiga calls Yoshinori on Sunday to arrange preseason volunteering and confirms h
 
 The campus-wide party follows that Friday night, the evening before departure. While the boys are dancing, Taiga draws back when they come close to kissing. Leo reassures him with a kiss on the cheek, and Taiga hugs him. They later see Nora and Zoe kissing by the dance floor. This is the social and romantic high point of the Olympus opening.
 
-The planned first sexual escalation now takes place at camp on Sunday. The party ends with mutual desire already clear and the trip already agreed.
+The party ends with mutual desire already clear and the trip already agreed. They first act on that desire on Sunday at Buddy Falls in Final Chapter 23.
 
 ## 13. Covering the month and allocating ensemble space
 
@@ -191,14 +191,14 @@ The nod to Leo/Zayne's *Jock Studio* interplay is optional source flavor, not a 
 | Original draft | Material available for the current plan |
 | --- | --- |
 | 23 - Static | The Thai dinner in Room 317 supplies the basis of the dinner in Final Chapter 21. |
-| 24 - Preseason | The camp call and invitation inform Final Chapter 22. Station and travel material feed Chapter 23. |
-| 25 - Home Ground | Arrival and introductions can inform Saturday in Chapter 23. The old Saturday workday is a likely basis for Monday in Chapter 24. |
+| 24 - Preseason | The camp call and invitation informed Final Chapter 22. The travel material informed Final Chapter 23. |
+| 25 - Home Ground | Arrival and introductions informed Saturday in Final Chapter 23. The old Saturday workday is a likely basis for Monday in Chapter 24. |
 | 26 - Easy | The old rainy Sunday workday feeds Tuesday. The supermarket encounter crosses the new Chapter 24-25 boundary. Kieran's return as a volunteer moves to Wednesday. |
 | 27 - Old Ground | The first day working apart, following Kieran's arrival, feeds Wednesday in Chapter 25. |
 | 28 - Old Language | Old familiarity surfacing through shared work, jokes, and play can feed Thursday in Chapter 26. |
 | 29 - No Reason | The ex disclosure and cabin confrontation are source material for Friday in Chapter 27. Give Leo a concrete reason to feel left out before the reveal. |
 | 30 - What It Meant | The Kieran conversations and the pier reconciliation can inform Chapter 28. They need to fit a day off and the relationship state established in Final. |
-| 31 - Closer | The farewell bonfire and subsequent intimacy can feed the end of Chapter 28. |
+| 31 - Closer | The farewell bonfire and subsequent intimacy can feed the end of Chapter 28. Revise any dialogue that treats this as their first sexual encounter, which takes place in Final Chapter 23. |
 | 32 - The Way Back | The goodbye, train conversation, and Olympus return are the basis of Chapter 29. Update chronology and the meaning of the trip in light of the revised relationship. |
 
 Preserve the source material's distinct voices, useful camp details, and group chemistry. Use familiar characters' game dialogue and established Final scenes as voice references. Yoichi's connection with Leo can grow out of banter and shared downtime as well as chores.
@@ -207,9 +207,9 @@ Preserve the source material's distinct voices, useful camp details, and group c
 
 The trip runs from Saturday arrival through Sunday departure the following weekend. The first Sunday and the final Saturday are days off. Monday through Friday cover the camp's preseason work and Kieran's return.
 
-| Revised chapter | Day | Working sequence |
+| Revised chapter | Day | Sequence |
 | --- | --- | --- |
-| 23 | First Saturday and Sunday | Saturday begins at the train station and covers travel, arrival, and getting settled. Sunday is free. Taiga shows Leo around camp and takes him to **Buddy Falls**, the picnic spot with the pond and waterfall. They have a good day together. The first sexual escalation happens on Sunday. Its setting and trigger remain open. |
+| 23 - Northbound (Final) | First Saturday and Sunday | On Saturday they meet at the Olympus residence, travel by train and bus, and are picked up by Yoshinori. They settle into Cabin Two, have lunch with the camp crew, and visit Buddy Lake. On Sunday, their day off, they hike to **Buddy Falls**, eat lunch at the overlook, and go to the hot spring behind the falls. Their first sexual encounter takes place there. |
 | 24 | Monday and Tuesday | Work begins Monday. The original draft's Saturday work is a likely source, and the old Sunday work can inform Tuesday. At the supermarket Tuesday evening, Kieran spots Taiga. End the chapter on the recognition. |
 | 25 | Tuesday evening and Wednesday | Open with the supermarket conversation. On Wednesday Kieran turns up to volunteer, and he and Taiga work separately. The interrupted shower beat fits here if Wednesday is chosen. |
 | 26 | Thursday | Taiga and Kieran start getting along. Shared activity brings back familiar habits and gives Taiga a reason to hope they can put some of their history right. Thursday is also available for the shower beat. |
@@ -221,7 +221,7 @@ The trip runs from Saturday arrival through Sunday departure the following weeke
 
 Buddy Falls is close enough for a Sunday outing. In Taiga's Camp Buddy route epilogue, he takes Keitaro back there for a picnic, brings food from Aiden, and explains why their earlier visit mattered to him. Other dialogue describes the pond at the foot of the waterfall. Use the location as a callback for readers who recognize it and as a part of camp Taiga chooses to share with Leo.
 
-Taiga quietly arranging a packed lunch is one possible detail. The first escalation can happen at the falls, back at the cabin, or elsewhere that day. The picnic itself is part of Sunday's plan.
+In Final Chapter 23, Taiga asks Aiden to pack lunch. They eat Aiden's burgers at the overlook before Taiga shows Leo the hot spring in the cave behind the falls. The towels Taiga packed that morning pay off there.
 
 ### Camp as a community
 
@@ -357,7 +357,7 @@ Taiga should also contribute pleasure, help, attention, and support to Leo's lif
 
 ## 23. Intimacy, the birth of "us," and departure
 
-By the time Taiga and Leo get to camp, mutual desire is established. Their first sexual escalation is planned for the first Sunday in Chapter 23. It can start with a small spark after an easy day together. The planned handjob gives them space to explore a desire they already share. Let the Sunday moment run its course. The exact location, setup, and initiator remain open.
+By the time Taiga and Leo get to camp, mutual desire is established. In Final Chapter 23, their first sexual encounter happens on the first Sunday in the hot spring behind Buddy Falls. After Leo shifts closer, Taiga initiates touch. Leo reciprocates and asks for what he wants. They give each other a handjob. The chapter ends with Leo resting his head on Taiga's shoulder and Taiga wanting the moment to last.
 
 A smaller escalation in the shower follows on Wednesday or Thursday. Wednesday at the end of Chapter 25 is the working preference discussed. It would give them a moment of ease together after Kieran's arrival, before Thursday gives Taiga and Kieran space to reconnect. Yoichi barges into the cabin and interrupts them. Exact timing, his reason for dropping by, and the response remain open.
 
@@ -398,7 +398,6 @@ Do not treat these as instructions to add ten beats. They are planning checks.
 ## 26. Open decisions for the next planning stage
 
 - The exact camp tasks and how much of the original work material to reuse on Monday and Tuesday.
-- The Sunday picnic details and the location and staging of the first escalation. The Buddy Falls visit and its Sunday placement are part of the plan.
 - Wednesday or Thursday for the shower beat, and what brings Yoichi into the cabin.
 - The specific shared activity that lets Taiga and Kieran reconnect on Thursday.
 - The concrete incident that leaves Leo feeling sidelined on Friday, the circumstances of Kieran's disclosure, and the wording and intensity of the fight.
@@ -411,14 +410,14 @@ Do not treat these as instructions to add ten beats. They are planning checks.
 - [Taiga Psychology](<Taiga Psychology.md>): the detailed character model, trigger map, existing progress, and interpretation boundaries.
 - Final Act I, especially Chapter 7: Nora's Acropolis invitation, alongside the earlier ruins visit and photo exchange. Final prose governs the details when writing the return.
 - `Final/III - Undertow/Ch. 21 - Uncharted paths.md` and `Ch. 22 - The invitation.md`: the completed Olympus opening.
-- `Draft.md`: the current Chapter 23 working material, starting at the train station. Use the revised ladder to place its arrival and work material.
+- [Final Chapter 23 - Northbound](<../Final/III - Undertow/Ch. 23 - Northbound.md>) establishes the arrival, the Sunday outing, and their first intimacy. It is the starting point for Monday in Chapter 24.
 - `Final/II - Disrupture/Ch. 18 - Thin air.md`: the rupture the new act must inherit.
 - `Final/II - Disrupture/Ch. 19 - Fallout.md`: the immediate aftermath and Taiga's self-condemnation.
 - `Final/II - Disrupture/Ch. 20 - Cold ashes.md`: the actual relationship state and requests at Act III's starting point.
 - `Final Bibles/Section II - Chapter Map.md`: supporting continuity; Final prose remains authoritative.
 - `Draft/Act 3 - Moving On/`: the original draft, especially Chapters 24-32 for the travel and Camp Buddy sequence.
-- `Bibles/CampBuddyScript.csv`: dialogue for Buddy Falls, including the pond close to camp (around lines 87149-87151) and Taiga's picnic in the route epilogue (around lines 118049-118111).
+- `Assets/Camp_Buddy_2.3_English_Script.csv`: the scout trip to Buddy Falls and the cave in `day17_taiga.rpy`, and Taiga's return picnic in `day63_taigape.rpy`.
 - `Draft/Act 4 - New Threshold/`: later dependencies and material that should not be consumed merely to fill the pre-camp month.
 - `Bibles/Romance progression.md`: legacy development reference whose postponed acknowledgment and original milestone placements do not govern the revised act.
 
-Use Section 15 as the working chapter ladder for the camp rewrite and Final Chapters 21 and 22 as the source for its opening conditions.
+Use Section 15 for the remaining camp chapters and Final Chapters 21-23 for the events they inherit.

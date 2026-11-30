@@ -24,7 +24,7 @@ For spring conference fixtures and points, use this file instead of the older ma
 - Three points for a win, one for a draw, none for a defeat.
 - Conference starts **Saturday 24 January** and ends **Saturday 2 May**: about fourteen weeks elapsed, rather than eighteen uninterrupted weekly Saturdays.
 - Most rounds are on Saturdays. Five midweek rounds fit the full season around the Spring Break gap: **4 February, 25 March, 1 April, 22-23 April and 28 April**.
-- **No conference games from 10 through 19 April**, while Taiga and Leo are at Camp Buddy. The last pre-break round is 4 April; Olympus resume on 22 April.
+- **No conference games from 10 through 19 April.** Taiga and Leo travel to Camp Buddy on 11 April and return on 19 April. The last pre-break round is 4 April. Olympus resume on 22 April.
 - Autumn Apollo matches are friendlies and do not contribute to this table. Do not restore a separate reserve conference schedule.
 - The **Sunday 1 March Pinetree match counts as the away conference fixture**. The joint sessions and mixed small-sided games do not count. The home return is 1 April.
 - First legs occupy rounds 1-9; return legs occupy rounds 10-18. The return order differs from the first-leg order. No club has more than three consecutive home or away games.
@@ -149,11 +149,11 @@ Westlake's working record before the run is **9 wins, 3 draws, 2 defeats = 30 po
 ### Old Act III material
 
 - **Old Ch22, Blind Spot:** retain the 14 March Westlake home draw, 1-1, and Taiga's second-half contribution. The early physical-awareness material has moved into the new Ch16; that does not delete this later football fixture.
-- **Old Ch23, Static:** retain the 21 March 2-0 win and Taiga's 28 minutes. Its opponent was unnamed; assign the Helios return here. The Thai-food scene has already been adapted into the new Ch16, so keeping the fixture does not require duplicating the meal.
+- **Old Ch23, Static:** retain the 21 March 2-0 win and Taiga's 28 minutes. Its opponent was unnamed; assign the Helios return here. The Thai-food scene was adapted into Final Chapter 21. The fixture can appear independently.
 - **25 March:** Hartwell at home is a new midweek allocation. It replaces the old Master Calendar's recovery-only assumption for that Wednesday.
 - **28 March:** Easton at home can finish early enough for the Apollo film gathering, if that scene survives the rewrite.
 - **1 and 4 April:** the Pinetree home return and Redmont away game sit in the approach to the Camp Buddy trip. They can remain brief background references.
-- **Old Ch24-32:** the Camp Buddy visit stays 10-19 April. The informal camp football game is not an Olympus conference fixture.
+- **Camp Buddy, revised Chapters 23-29:** the trip runs 11-19 April. Any informal football at camp is separate from the Olympus conference schedule.
 
 ### Later draft adaptations to remember
 

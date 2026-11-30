@@ -45,7 +45,8 @@ The novel takes place across the **2025–2026 academic year**.
 | By Sun Jan 4, 2026 | Caleb has already returned to Olympus | LOCKED |
 | Mon Jan 12 | Spring teaching term begins | WORKING |
 | Thu Feb 26–Sun Mar 1 | Pinetree exchange trip | FINAL MANUSCRIPT |
-| Fri Apr 10–Sun Apr 19 | Spring Break / Camp Buddy preseason trip | **LOCKED REVISED CANON** |
+| Fri Apr 10–Sun Apr 19 | Olympus spring break | **LOCKED REVISED CANON** |
+| Sat Apr 11–Sun Apr 19 | Camp Buddy preseason trip | **REVISED ACT III SCHEDULE** |
 | Tue Apr 21–Sat May 2 | Compressed final conference run | **LOCKED REVISED CANON** |
 | Wed May 6–Thu May 7 | Main finals shown on-page | **LOCKED REVISED CANON** |
 | Fri May 8 | Taiga leaves Olympus for home | **LOCKED REVISED CANON** |
@@ -311,64 +312,36 @@ Roommates and other logistics follow the frozen Final manuscript. There is no Fr
 
 ---
 
-# 5. Act III — Recognition / Camp Buddy
+# 5. Act III — Undertow
 
-## Post-Pinetree attraction becomes undeniable
-### Tue Mar 10 – Thu Mar 19
-**Chapter 22 — Blind Spot**
+## Olympus before spring break
 
-- By the following Tuesday, Taiga and Leo's post-Pinetree repair has normalized.
-- Taiga's attraction to Leo becomes consciously impossible to dismiss.
-- **Sat Mar 14** — first team vs **Westlake**, 1–1.
-  - Taiga enters in the second half.
-  - Taiga records his first senior direct assist.
-- The following week contains Taiga's increasingly absurd attempt to manage locker-room attraction.
-
-## Escalating physical ambiguity
-### Fri Mar 20 – Sat Mar 28
-**Chapter 23 — Static**
-
-- **Fri Mar 20** — coffee / ordinary intimacy.
-- **Sat Mar 21** — Olympus win 2–0; Taiga plays 28 minutes.
-- **Mon Mar 23** — Chemistry kinetics-project meeting.
-- **Tue Mar 24** — Data Structures.
-- **Wed Mar 25** — recovery training.
-- **Thu Mar 26** — Data Structures / Chemistry rhythm.
-- **Sat Mar 28** — House Apollo film night.
-  - Physical ambiguity escalates.
-  - The hand-on-thigh / increasingly date-like period belongs to **late March** in the revised calendar.
-
-## Time skip into Spring Break
-### Mon Apr 6 – Fri Apr 10
-**Chapter 24 — Preseason**
-
-- The manuscript resumes in the week before Spring Break.
-- Taiga has been considering Camp Buddy since January.
-- He asks Leo to come with him.
-- **Fri Apr 10** — Spring Break begins; morning training ends early and Taiga + Leo leave Olympus together.
+- **Chapter 21 — Uncharted paths.** Opens on the Tuesday after Taiga and Leo reconcile. The Acropolis outing with Nora and Zoe and the Thai dinner with Caleb and Maya take place on Sunday.
+- **Chapter 22 — The invitation.** Taiga calls Yoshinori on Sunday to arrange preseason volunteering. On Friday, April 10, Taiga invites Leo, and they attend the Symposion that evening. They take the Saturday morning train.
+- The March and early April soccer fixtures are in [[Conference Match Calendar]].
 
 ---
 
-# 6. Camp Buddy Spring Break — exact day-by-day canon
+# 6. Spring break and the Camp Buddy trip
 
-Spring Break is now **Friday April 10 through Sunday April 19, 2026**.
+Olympus spring break runs **Friday, April 10 through Sunday, April 19, 2026**. The Camp Buddy trip runs **Saturday, April 11 through Sunday, April 19**. Chapters 22–23 are Final. Chapters 24–29 follow the current plan in [[Act III - Progression]].
 
 | Date | Chapter | Main events |
 | --- | --- | --- |
-| **Fri Apr 10** | Ch24–25 | Taiga and Leo leave Olympus; arrive at Camp Buddy in late afternoon/evening; introductions and tour. |
-| **Sat Apr 11** | Ch25 | First full preseason work day; Leo begins integrating into Camp Buddy life. |
-| **Sun Apr 12** | Ch26 | Rain / dock work; supermarket trip; unexpected encounter with Kieran. |
-| **Mon Apr 13** | Ch26–27 | Kieran arrives at Camp Buddy and stays; first full day of old/new social overlap. |
-| **Tue Apr 14** | Ch28 | Old familiarity begins reappearing; group dynamics settle. |
-| **Wed Apr 15** | Ch28 | Taiga/Kieran old shorthand becomes more visible; Leo's discomfort begins to sharpen. |
-| **Thu Apr 16** | Ch29 | Free afternoon / 2v2 football; Leo learns Taiga and Kieran used to date; cabin argument. |
-| **Fri Apr 17** | Ch30 | Taiga and Kieran close their romantic past; Kieran leaves; Taiga recognizes Leo's jealousy; pier conversation; mutual romantic/physical attraction is explicitly acknowledged. |
-| **Sat Apr 18** | Ch31 | Relaxed final day; firepit; first deliberate sexual encounter that night. |
-| **Sun Apr 19** | Ch32 | No regret; packing / goodbyes; return to Olympus with the relationship changed but still unlabeled. |
+| **Fri Apr 10** | 22 | Last day on campus. Taiga invites Leo, and they attend the Symposion that evening. |
+| **Sat Apr 11** | 23 | Taiga and Leo leave Olympus in the morning. Yoshinori picks them up after the train and bus. They settle into Cabin Two, have lunch with the camp crew, and visit Buddy Lake. |
+| **Sun Apr 12** | 23 | Day off. They hike to Buddy Falls, eat lunch at the overlook, and have their first sexual encounter in the hot spring behind the falls. |
+| **Mon Apr 13** | 24 | Preseason work begins. |
+| **Tue Apr 14** | 24–25 | Second workday. Kieran spots Taiga at the supermarket that evening, ending Chapter 24. Their conversation opens Chapter 25. |
+| **Wed Apr 15** | 25 | Kieran returns to volunteer. He and Taiga work separately. |
+| **Thu Apr 16** | 26 | Taiga and Kieran begin getting along again. |
+| **Fri Apr 17** | 27 | Leo feels sidelined. Kieran tells Leo he used to date Taiga. Leo confronts Taiga. |
+| **Sat Apr 18** | 28 | Day off. Taiga initially declines to talk with Kieran, then goes back to speak with him. Kieran leaves. Taiga and Leo decide what they want to pursue together. The farewell bonfire and further intimacy follow. |
+| **Sun Apr 19** | 29 | Packing, goodbyes, and return to Olympus. |
 
-Important interval:
-- Camp Buddy departure from Olympus → return = **9 nights / 10 calendar days**.
-- The line in Chapter 32 recalling **"Friday nine days ago"** remains compatible with this structure.
+The interrupted shower scene can fall on Wednesday or Thursday. The current preference is the end of Chapter 25 on Wednesday.
+
+The trip lasts **8 nights across 9 calendar days**. Update the return-trip callback from Original Draft Chapter 32 to refer to Saturday's departure, eight days before the Sunday return.
 
 ---
 
@@ -379,14 +352,14 @@ Important interval:
 Act IV is intentionally compressed.
 
 Reasons:
-- Camp Buddy has already removed denial about attraction.
-- Taiga and Leo's relationship is now accelerating rather than returning to a slow pre-recognition rhythm.
+- Taiga and Leo acknowledge their attraction before the trip and act on it at Camp Buddy.
+- They return to Olympus having decided what they want to pursue together.
 - The first kiss should happen roughly **two weeks**, not roughly one month, after returning from Camp Buddy.
 - The compressed conference run also prevents four near-identical match-week cycles.
 
 ## New conference run
 
-| Date | Chapter | Opponent / event | Result / consequence |
+| Date | Original Draft chapter | Opponent / event | Result / consequence |
 | --- | --- | --- | --- |
 | **Tue Apr 21** | Ch33 — Back | First full Olympus day shown after Camp Buddy; classes / football re-entry | Four-match title run begins |
 | **Wed Apr 22** | Ch34 — Minutes | **Northbridge** | Olympus 2–1; Taiga enters 57'; direct assist to Leo |
@@ -399,7 +372,7 @@ Reasons:
 - First kiss: **Sat May 2**
 - Interval: **13 days**
 
-This short interval is intentional. Their growth after Camp Buddy is no longer linear; the central uncertainty has shifted from attraction to definition.
+This short interval is intentional. Act IV follows Taiga and Leo as they put their Camp Buddy choices into practice at Olympus.
 
 ## Act IV aftermath / finals
 ### Sun May 3 – Fri May 8
@@ -463,8 +436,8 @@ This also leaves substantial calendar space after the Santo Domingo section for 
 | Olympus arrival Aug 25 → developmental review Oct 2 | ~5.5 weeks |
 | Olympus arrival Aug 25 → first senior appearance Nov 8 | ~10.5 weeks |
 | Fall term end Dec 12 → spring term start Jan 12 | ~1 month |
-| Pinetree return Mar 1 → Spring Break departure Apr 10 | ~6 weeks |
-| Spring Break departure Apr 10 → return Apr 19 | 9 nights / 10 calendar days |
+| Pinetree return Mar 1 → Camp Buddy departure Apr 11 | 41 days (~6 weeks) |
+| Camp Buddy departure Apr 11 → return Apr 19 | 8 nights / 9 calendar days |
 | Camp Buddy return Apr 19 → first kiss May 2 | **13 days** |
 | First kiss May 2 → Olympus departure May 8 | **6 days** |
 | Olympus departure May 8 → planned reunion May 22 | **14 days** |
@@ -474,7 +447,7 @@ This also leaves substantial calendar space after the Santo Domingo section for 
 
 # 10. Continuity guardrails
 
-1. **Do not restore March Spring Break.** Spring Break is Apr 10–19.
+1. **Spring break is Apr 10–19.** The Camp Buddy trip starts Saturday, Apr 11.
 2. **Do not stretch the Act IV conference run back to four weekly Saturdays.** The compression is intentional.
 3. Preserve the four Act IV results in the Match Ledger unless deliberately revising the football season itself.
 4. Preserve the **13-day Camp Buddy-return → first-kiss** interval.
@@ -491,8 +464,8 @@ This also leaves substantial calendar space after the Santo Domingo section for 
 | --- | --- | --- |
 | **Act I** | 1–12 | Aug 25 – Dec 12, 2025 |
 | **Act II** | Final numbering TBD during rewrite | Dec 13, 2025 – Mar 5, 2026 |
-| **Act III** | 22–32 | Mar 10 – Apr 19, 2026 |
-| **Act IV** | 33–38 | Apr 21 – May 8, 2026 |
+| **Act III — Undertow** | 21–29 | Post-Pinetree through Apr 19, 2026 |
+| **Act IV** | Original Draft 33–38 | Apr 21 – May 8, 2026 |
 | **Summer bridge** | post-Act IV | May 8 – May 24 and onward |
 
 This file is the master chronological reference. Character, romance, class and match bibles should remain consistent with it.
