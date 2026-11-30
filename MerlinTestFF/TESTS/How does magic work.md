@@ -101,4 +101,22 @@ Ron blinked and shook his head.
 
 "Then, remember. Magic is a muscle. And like a muscle, it needs training."
 
+The class nodded.
 
+"There are still many forms of magic that we are yet to understand. Unique things have happened to the most common people and we don't know why they did."
+
+Harry gulped.
+
+They spent the rest of the lesson trying to make that feather levitate, with scarce results. At the end, Harry lingered over a bit more while the others went outside the class.
+
+"Professor Flitwick."
+
+The professor turned from his desk. "Yes Mr. Potter?"
+
+"Is... there an explanation also for what happened to me?"
+
+Flitwick rested leaned back on his chair and locked his fingers. "Like I said, there are many forms of magic we still have trouble understanding. I won't lie to you, there are theories about what happened that night. None of them is certain, because no one was there to witness it and it had never happened before. Also, no one even knows the exact implications of that scar of yours."
+
+"But... if you were to take a guess...?" Harry insisted.
+
+"It's probably not my place to tell it to you. But, for academical purposes, let's just say that if magic is about intentions... can you imagine a stronger one than a mother wanting to protect her child?"
