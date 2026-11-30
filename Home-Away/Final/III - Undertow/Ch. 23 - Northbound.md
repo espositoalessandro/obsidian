@@ -470,7 +470,7 @@ Leo nodded. "It really is beautiful."
 
 Taiga turned toward the sunset. "...Yeah."
 
-Then Leo picked up his phone to take a couple of photos. After the second one, he turned to Taiga and held his phone out at arm's length.
+Leo stepped off the pier and picked his way down to the stones to take a couple of photos. Taiga followed him down. After the second one, Leo turned to Taiga and held his phone out at arm's length.
 
 "What are you doing?"
 
@@ -601,7 +601,7 @@ They kept beside it. For a while they could walk shoulder to shoulder. Leo asked
 
 "Eventually."
 
-The river came into view at the bottom of the slope. They followed it until Leo stopped and cocked his head.
+A little farther along, Leo stopped and cocked his head.
 
 "Is that the falls?"
 
