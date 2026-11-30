@@ -763,7 +763,7 @@ Taiga rested his head against the rock again. He rubbed a grain of grit off his 
 Silence fell again for a while. Taiga had grown accustomed enough to the warm water now that his mind started to wander. His brain continued to gently remind him that Leo was basically sitting completely naked merely centimeters away.
 
 So what? Should he try and initiate something...? Was Leo expecting him to act first? After all, he was the one who'd brought him to camp and now to a warm pool in the middle of nowhere. It would've been a reasonable expectation.
-Although, Leo had told him that he basically had never done anything with anyone. Should he really assume he actually wanted his first time to be with him, right now?
+Although, Leo had told him that he basically had never done anything serious with anyone. Should he really assume he actually wanted his first time to be with him, right now?
 
 "God, there's a stone that's digging straight into my—"
 
