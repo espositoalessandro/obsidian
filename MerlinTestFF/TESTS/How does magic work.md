@@ -83,7 +83,7 @@ Another movement, and the feather darted up to the ceiling.
 
 "If we use our own language, we encounter biases. You, Mr. Finnegan, might find that *Feather, fly* channels a very different intention for you than it does for someone else. So most spells use Latin. Familiar enough for all of us, yet no one speaks it as a mother tongue anymore."
 
-"Theoretically, though, yes. Any word could potentially work. Spells are simply standardized and extensively tested techniques for activating particular mental patterns. That's why using established spells is incredibly easier than trying to achieve the same result by inventing new spells. Eventually, the greatest witches and wizards learn enough of the basic principles to be able to manipulate magic more freely. But that takes decades of practice and an immense talent."
+"Theoretically, though, yes. Any word could potentially work. Spells are simply standardized and extensively tested techniques for activating particular mental patterns. That's why using established spells is far easier than trying to achieve the same result by inventing new spells. Eventually, the greatest witches and wizards learn enough of the basic principles to be able to manipulate magic more freely. But that takes decades of practice and immense talent."
 
 "But, Professor... you just made the feather float without speaking."
 
@@ -105,7 +105,7 @@ Ron blinked and shook his head.
 
 The class nodded.
 
-"That also implies something else. Not every witch or wizard is born the same. Similarly to how people have different built and intellectual capability, the same differences apply to magical proficiency. Some of you might be stronger, others might be smarter. Strength, precision, endurance, cunning... all of these feats apply to magic as well."
+"That also implies something else. Not every witch or wizard is born the same. Similarly to how people have different builds and intellectual abilities, the same differences apply to magical proficiency. Some of you might be stronger, others might be smarter. Strength, precision, endurance, cunning... all of these traits apply to magic as well."
 
 "There are still many forms of magic that we are yet to understand. Unique things have happened to the most common people and we don't know why they did."
 
