@@ -14,7 +14,11 @@
 
 The school is one of the safest places in Britain for magical people because the founders' combined enchantments can be **exceptionally strong from the beginning**. Its secrecy and protections are not simply primitive versions of modern Hogwarts magic. The castle can change and accumulate enchantments over the centuries without needing to begin unprotected.
 
-**Energy accounting is not yet settled:** Hogwarts' enduring protections, moving staircases, and other active enchantments cannot be explained by an inexhaustible ambient magic supply. The castle may have inherited finite energy invested by its founders, may receive replenishment or magical maintenance from later generations, or may use some combination. We have **not** chosen how these enchantments stay powered for centuries. Their longevity is a story constraint to solve, not proof that magical items have infinite energy. See [[Power-System#Enchantments and magical objects|enchantment rules]].
+**Established energy model:** Hogwarts draws **small, ordinarily imperceptible quantities of magical energy from its students, professors, and other magical residents**. Its supply rises and falls with occupancy; it does **not** draw a fixed total regardless of how many people inhabit it. Think of the castle needing **X** energy for 100% function: when too few people are present to meet that need, some functions become weaker, irregular, or inactive rather than generating free energy. Core concealment and protective systems might receive priority over conveniences such as moving stairs, but the exact ordering and effects are open.
+
+**Scale, not hard numbers:** A proposed illustrative drain was **0.01% per magical inhabitant per day**, small enough that people ordinarily do not notice. Whether Hogwarts preferentially draws that energy during sleep remains undecided. The precise quantity, total X, and possible buffer or storage have **not** been fixed. The school may also have other legitimate finite supplies, but it does not draw from an inexhaustible environment.
+
+**General enchantment rule:** Elsewhere, enchanted objects usually draw energy from their users, and an enchanter can establish an enduring bond that feeds an enchantment from afar. The enchanter can sever their own bond from any distance, but **dispelling the enchantment** is a separate act of magic subject to normal casting range and effort. See [[Power-System#Where enchanted objects obtain power|the enchantment supply rules]].
 
 ### Education and early school life
 
