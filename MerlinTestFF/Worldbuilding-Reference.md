@@ -7,6 +7,7 @@
 - [[Bibles/Worldbuilding/Hogwarts#Purpose, independence, and secrecy|Founding and secrecy]] — Godric's refuge grows into a hidden school.
 - [[Bibles/Worldbuilding/Hogwarts#Hogwarts governance and academic organization|School life]] — Four founders govern. Professors teach and award House points. Students advance by subject.
 - [[Bibles/Worldbuilding/Hogwarts#The Chamber of Secrets and Room of Requirement|Hidden rooms]] — Salazar teaches privately in the Chamber. The Room of Requirement emerges from the castle's enchantments.
+- [[Bibles/Worldbuilding/Hogwarts#Purpose, independence, and secrecy|Hogwarts' energy supply]] — The castle draws tiny contributions from its magical residents; low occupancy may leave some functions inactive. The exact rate and priorities are open.
 - [[Bibles/Worldbuilding/Hogwarts#Hogsmeade — a possible sanctuary for adults|Hogsmeade]] — Hengist may establish a refuge for adults and families near the school.
 - [[Bibles/Worldbuilding/Hogwarts#Flying brooms and games|Flying and games]] — Broom racing and early games for the founding era.
 
@@ -14,8 +15,14 @@
 
 - [[Bibles/Worldbuilding/Reigns#The South — protection in exchange for control|The South]] — The crown offers magical people protection in exchange for service.
 - [[Bibles/Worldbuilding/Reigns#The North — organized kingdoms, decentralized magical life|The North]] — Alba, Strathclyde, the Highlands, and coastal powers have interests of their own.
-- [[Bibles/Worldbuilding/Power-System#Innate magic and spellcasting|Casting]] — Wands and words help direct an intention.
-- [[Bibles/Worldbuilding/Power-System#Limits and fatigue|Limits]] — A caster's capacity, precision, and stamina shape what a spell can do.
+- [[Bibles/Worldbuilding/Power-System#How deliberate magic works — established working rules|Casting and training]] — An innate magical faculty turns intention and learned mental patterns into action; wands and incantations are aids, not magic in themselves.
+- [[Bibles/Worldbuilding/Power-System#Limits and fatigue|Capacity and fatigue]] — Output, precision, complexity, endurance, and mastery differ between wizards.
+- [[Bibles/Worldbuilding/Power-System#Distance and spellcasting range — narrative guideline|Distance]] — Direct casting becomes harder at range and has a finite reach; no numerical ranges or special *Accio* exemption.
+- [[Bibles/Worldbuilding/Power-System#Enchantments and magical objects|Enchantments]] — Objects retain magical instructions, normally draw energy from their users, and may be linked to distant enchanters as an alternative source.
+- [[Bibles/Worldbuilding/Power-System#Where enchanted objects obtain power|Energy bonds]] — Enchanters can sever their own supply links from anywhere, but dispelling a pattern is ordinary spellcasting with the usual distance limit.
+- [[Bibles/Worldbuilding/Power-System#Transfiguration — established rules and remaining boundaries|Transfiguration]] — Inanimate changes are permanent; souls anchor the original form and consciousness of transformed humans and animals, and trained wizards can restore themselves.
+- [[Bibles/Worldbuilding/Power-System#Origin and expenditure of magical energy|Energy source]] — Magical power originates in magical beings, not an inexhaustible ambient reservoir. Regeneration and the deepest origin remain open.
+- [[Bibles/Worldbuilding/Power-System#Souls, sacrifice, and magic beyond ordinary spellcasting|Soul magic]] — Horcruxes and the Dementor's Kiss confirm souls; Lily's protection as a soul bond remains a hypothesis.
 - [[Bibles/Worldbuilding/Power-System#Taboos and old magic|Older magic]] — Spell traditions, local taboos, and precedents for magic that depends on choice.
 ## Lore
 
