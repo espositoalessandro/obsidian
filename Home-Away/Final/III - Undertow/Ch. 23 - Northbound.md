@@ -782,9 +782,9 @@ Before he realized it, he had started to apply a little bit more pressure, gentl
 
 Then his hand went a little too far up and his little finger bumped something else. He immediately tried going back down toward the knee, but Leo grabbed his hand. Taiga opened his eyes and saw Leo looking at him while slowly moving Taiga's hand over his leg until it found his hard dick.
 
-"Are... are you sure?" he asked.
+"Are... are you sure?" Taiga asked.
 
-Leo nodded as he squeezed Taiga's hand around his dick. When Taiga started moving his hand, Leo let out a gasp and took his hand away, letting Taiga move freely.
+Leo nodded as he squeezed Taiga's hand around it. When Taiga started moving his hand, Leo let out a gasp and took his hand away, letting Taiga move freely.
 
 "Oh, fuck..."
 
