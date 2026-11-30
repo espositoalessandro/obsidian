@@ -822,4 +822,46 @@ He couldn't see properly with the water splashing around, but he knew Leo had co
 Leo's hand stopped only for a second, though, pushing Taiga over the edge shortly after.
 He let out a grunt as he came as well.
 
-They stood still for a few second, catching their breaths. When the water settled, Taiga could see white streaks floating around their dicks.
+They stood still for a few second, catching their breaths. When the water settled, Taiga could see white streaks of cum floating around their dicks.
+
+Leo leaned with his back to the rock and closed his eyes. "Hoooooly fuck, that was great."
+
+Taiga let out a "Heh," in response and scooted back beside him. His mind was still processing what just happened.
+
+They stood in silence for a minute, until he said, "So... was that your first...?"
+
+Leo opened his eyes. "Uh? O-Oh, no. Well, I mean..." He scratched the back of his head. "Like I said, I've fooled around in my teen a bit. But... this was as far as I had gotten. Although-"
+
+He let out a laugh from his nose. "I've never... you know, made anyone cum."
+
+For some reason, Taiga found that absurdly hot. "I see..."
+
+"You?"
+
+"Me? Well, I had a boyfriend, so..." he said, making a face.
+
+"Ah, right. Heh, sorry that was a stupid question."
+
+"Never in a hot spring, though. That's new."
+
+Leo smiled warmly. "Yeah. I gotta be honest, I've been thinking about how it would've been. The f-first time with you, I mean."
+
+"N-Not that I assumed anything!" he immediately added, looking at the water. "I just... you know, never considered a hot spring in Camp Buddy."
+
+His face was now probably redder than Taiga's hair. Seeing him all flustered like that, he couldn't help but finding him extremely cute.
+
+"I... hope it didn't disappoint."
+
+Leo looked up immediately. "What? No! Not at all, it was great!"
+
+Taiga felt that familiar warm bubbly feeling inside and smiled again. He put an arm around Leo's neck and pulled him closer, making him rest his head on his shoulder.
+
+"It was."
+
+He heard Leo taking a deep breath as he wrapped an arm around Taiga's chest.
+
+"Yeah... thanks."
+
+Taiga rested his cheek on his hair, breathing him in and squeezing him tighter.
+
+He could have stayed like that for hours.
