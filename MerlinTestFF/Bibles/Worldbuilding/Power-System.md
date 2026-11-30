@@ -63,17 +63,25 @@ Some people may be born with a greater natural aptitude for raw output, others w
 
 ### Where enchanted objects obtain power
 
-**Settled constraint for this adaptation:** Magical energy used to perform a spell or operate an enchanted object **comes from magical beings, not an unlimited ambient reservoir**. Neither an enchanted object nor a spell creates limitless magical energy by existing. The idea of drawing arbitrarily large quantities of power from the environment is **not part of our system**.
+**Established constraint:** Magical energy used by ordinary spells and active enchantments comes from **magical beings**, never an unlimited ambient reservoir. Enchanted objects retain patterns but cannot create infinite energy.
 
-Possible operating models **still to choose between or combine**:
+**Default supply — the user:** A magical item **usually draws the energy needed to operate from whoever is using it**. The item's enchantment supplies an existing magical technique; its user supplies power, potentially without consciously casting or knowing that technique. A broomstick is the ordinary example. The exact drain depends on what the object is doing and how efficiently it was enchanted; a competent enchanter's design can reduce waste. Whether use causes noticeable fatigue depends on demand, and no numerical drain is fixed.
 
-- **Invested reserve:** a witch or wizard provides finite magical energy during creation or subsequent recharging. An autonomous object can act until that reserve becomes insufficient.
-- **User-supplied power:** an item could use its current magical wielder's energy to execute a technique the user doesn't personally know. A broom might be an example, but this mechanism is **not decided**.
-- **Maintenance or replenishment:** a major collection of enchantments, such as [[Hogwarts]], might be periodically renewed by generations of magical caretakers, teachers, or other wizards. The details and whether such maintenance is necessary are **open**.
+**Collective local supply — Hogwarts:** A large enchanted structure can draw *very small*, normally imperceptible contributions from magical people inhabiting it. Its energy supply therefore depends on the number of people present, rather than being constant regardless of occupancy. Hogwarts has some total requirement **X** for full functionality; if contributions are insufficient, **some enchantments work less well or become unavailable**, not necessarily all at once. Essential protections could be prioritized over conveniences, but exact priorities are not set. A daily contribution on the order of **0.01% per resident** was suggested as an illustration, **not an immutable number or precise calculation**. Drawing while people sleep is an option, not a requirement. See [[Hogwarts#Purpose, independence, and secrecy|Hogwarts' energy model]].
 
-An object may conceivably combine storage, consumption, and replenishment, but this does not exempt it from finite capacity and output. **Do not assume** that a broom has unlimited endurance, that riding must noticeably exhaust its rider, or that ancient objects are naturally inexhaustible. The Goblet of Fire, Ravenclaw's diadem, moving staircases, the Room of Requirement, and long-lasting protective magic remain **unresolved energy-accounting cases** until we choose a mechanism consistent with the living-source constraint.
+**Remote bound supply — the creator:** When enchanting something, a witch or wizard **may choose to link its energy supply to themselves**. Once established, the enchantment can automatically draw energy from that enchanter even while they are far away. This makes an unoccupied enchanted site possible—for instance, protections left by a distant wizard in a deserted cave. Several active enchantments drawing from one enchanter still share that person's finite resources; remote distance does not create extra capacity.
 
-**Important distinction:** A truly completed physical transformation can persist without continual magical work; an ongoing unnatural effect, such as active flight, requires energy while it operates. Magical artifacts must not become a back door around the finite power of their creators.
+**Severing the bond versus dispelling the enchantment:**
+
+- **Severing an energy bond** is the enchanter's act of disconnecting their own established supply. It can be done **from anywhere**, and is **not remote spellcasting**. It cuts energy transfer, **not the item's magical pattern**. If the item has another valid energy source, it can keep working; otherwise it becomes inactive while the pattern remains.
+- **Dispelling an enchantment** is an **active magical operation** that dismantles or alters the stored pattern itself. It requires a caster to perform a spell and therefore follows the usual rules of skill, energy cost, targeting, and **limited distance**. Having an energy bond **does not** let its creator remotely rewrite, repair, or dispel the enchantment.
+- **The link is an energy conduit, not a command channel.** It is established during the original enchanting process; the ability to manage or cut one's own link remotely does not let a wizard cast arbitrary spells kilometres away.
+
+**Other possibilities not ruled out:** Finite energy invested at creation, replenishment by later magical people, and mixtures of valid supplies may still exist, but **user power is the usual mechanism** and a creator-bound link is an established option. Ancient autonomous objects such as the Goblet of Fire and Ravenclaw's diadem need case-by-case energy accounting under these constraints. An object's longevity is not proof of unlimited power.
+
+**Still open:** The precise method of forming multiple or shared supply links; the existence and size of stored reserves; how quickly magical people regenerate energy; how a link behaves when its enchanter dies; whether a disconnected object can be supplied again, and by whom; and the detailed priorities of Hogwarts' systems. Do not silently solve these.
+
+**Important distinction:** A completed physical Transfiguration can persist without continual magic. An ongoing unnatural effect, such as flight or an active protective enchantment, requires energy to operate.
 
 ## Transfiguration — established rules and remaining boundaries
 
@@ -141,7 +149,7 @@ One person can channel only so much power at once. Even a rested, determined cas
 
 Casting expends effort and uses the wizard's finite magical capability. Lifting a stone requires effort while magic raises it; once it rests on a ledge, the caster can stop. Holding it suspended can continue to require active magic. A completed genuine material Transfiguration, by contrast, does not need continuing power just to remain transformed.
 
-Large or enduring enchantments might rely on **finite energy invested over time**, power contributed by a current user, or later replenishment by magical people. These are **options, not established mechanisms**. Do not infer that the founders can indefinitely increase their personal output by saving up energy or that Hogwarts runs on free ambient magic. See [[#Enchantments and magical objects]] for the open accounting questions.
+**User-supplied magical energy is the default for enchanted objects**, with a creator-bound remote supply or small contributions from local magical inhabitants available for other cases. A finite invested reserve or later replenishment remain options. The existence of a distant energy link does **not** expand the range of direct spellcasting. Do not infer that founders can indefinitely increase their personal output by saving up energy or that Hogwarts draws free ambient magic. See [[#Enchantments and magical objects]] for supply and severing rules.
 
 ### Spell languages and traditions
 
