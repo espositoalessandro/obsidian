@@ -6,7 +6,9 @@
 
 **Working principle:** An enchanter can bind a repeatable magical pattern to an item so that it carries out an intended behavior later, rather than requiring the same wizard to cast every operation anew. The creator's mastery is central to the resulting enchantment's refinement and reliability. Whether materials and construction place additional constraints is undecided. **Instructions may persist without consuming power continuously; performing an ongoing magical action still requires energy.**
 
-**Energy constraint:** Magical energy ultimately comes from magical beings, **not an unlimited magical atmosphere**. An item might operate from a finite reserve invested by a wizard, draw on a magical user's power, or be periodically replenished by other wizards. **None of those mechanisms has been chosen as a universal rule yet.** The lifespan of enchantments, their decay, whether they require maintenance, and the energy accounting for autonomous legendary artifacts remain open.
+**Energy constraint and default:** Magic originates in magical beings, **not an unlimited ambient reservoir**. **Magical items usually draw their operating energy from whoever uses them**. An enchanter may instead bind an enchantment to themselves, letting it draw power even from far away, or design a place to draw tiny contributions from its magical inhabitants (as Hogwarts does). Finite stored energy is another possibility, but not a universal rule. All sources remain finite; the lifespan and possible decay of enchantments remain unresolved.
+
+**Creator-bound link versus dispelling:** An enchanter can **sever their own energy bond from anywhere**, ending the transfer while leaving the enchantment's instructions intact; another source might keep it running. **Dispelling** destroys or changes the magical pattern and is **active spellcasting subject to ordinary range limits**. The remote connection supplies energy only, not the right to cast or modify spells across arbitrary distances. What happens when a bound enchanter dies is open. See [[Power-System#Where enchanted objects obtain power|energy and bond rules]].
 
 A completed change of material by true Transfiguration is not the same as an ongoing enchantment; the changed material can remain changed without continued power. See [[Power-System#Enchantments and magical objects]] and [[Power-System#Transfiguration — established rules and remaining boundaries]].
 
@@ -58,7 +60,7 @@ Helga's cup could have a connection to the [[#Holy Grail]]. Their relationship a
 
 ### Ravenclaw's Diadem
 
-Rowena's enchanted diadem is associated with heightened wisdom. Its centuries-long survival does **not** establish that the object contains infinite magical energy; whether it spends power only when worn, stores a finite reserve, or uses some other constrained mechanism is **open**. In the current plan, Helena has already stolen it and fled by Merlin's arrival. The theft matters to [[Characters#Rowena Ravenclaw|Rowena]] and [[Characters#Helena Ravenclaw — future Grey Lady|Helena]]. [Ravenclaw's diadem](https://www.harrypotter.com/fact-file/objects/ravenclaws-diadem)
+Rowena's enchanted diadem is associated with heightened wisdom. Its centuries-long survival does **not** establish that the object contains infinite magical energy; it could normally draw on its wearer under the default rule. Whether it also uses finite stored energy or some other constrained supply is **open**. In the current plan, Helena has already stolen it and fled by Merlin's arrival. The theft matters to [[Characters#Rowena Ravenclaw|Rowena]] and [[Characters#Helena Ravenclaw — future Grey Lady|Helena]]. [Ravenclaw's diadem](https://www.harrypotter.com/fact-file/objects/ravenclaws-diadem)
 
 ### Sorting Hat
 
@@ -86,7 +88,7 @@ Wand use in Britain reaches back beyond Roman influence in Rowling's account. Th
 
 ### Flying brooms
 
-Flying brooms and racing already fit the founding era. **The enchantment contains the flying technique, but how it is powered is not yet fixed**: finite energy invested by an enchanter, power from the rider, or some constrained combination are options. A broom is not an unlimited generator. Its endurance and performance must stay consistent with finite magical capacity.  *Quidditch Through the Ages* cites an illustration of broom riders from 962 and places the first annual Swedish broom race in the tenth century. See [[Hogwarts#Flying brooms and games|games at Hogwarts]]. [Early flying brooms](https://www.hp-lexicon.org/source/other-potter-books/qa/qa1/) · [Ancient broom games](https://www.hp-lexicon.org/source/other-potter-books/qa/qa2/)
+Flying brooms and racing already fit the founding era. **The enchantment contains the flying technique and normally draws operating energy from its rider**, who need not know the underlying technique. A better-crafted broom can use that energy more efficiently; it is not an unlimited generator. Its endurance and performance must stay consistent with finite magical capacity. *Quidditch Through the Ages* cites an illustration of broom riders from 962 and places the first annual Swedish broom race in the tenth century. See [[Hogwarts#Flying brooms and games|games at Hogwarts]]. [Early flying brooms](https://www.hp-lexicon.org/source/other-potter-books/qa/qa1/) · [Ancient broom games](https://www.hp-lexicon.org/source/other-potter-books/qa/qa2/)
 
 ### Enchanted rocks
 
