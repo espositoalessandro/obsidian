@@ -496,7 +496,7 @@ After dinner Taiga went to fill his bottle and caught Aiden in the kitchen clean
 
 "Hey. Do you have anything we could take to the falls tomorrow?"
 
-Aiden stopped with the bag half twisted. "You guys are going to the falls?"
+Aiden paused with a plate in his hand. "You guys are going to the falls?"
 
 "Probably. I can make sandwiches in the morning if you've got stuff."
 
@@ -710,13 +710,13 @@ He could feel the heat burning his cheeks.
 
 "Great! Here I go."
 
-He lowered himself into the pond, exhaling loudly as he sank into the water.
+He lowered himself into the pool, exhaling loudly as he sank into the water.
 
 "Ahhhhh! This is fucking amazing. Oi, you coming?"
 
 "Y-Yeah, I'm just... putting my clothes where they won't get wet."
 
-He took off his underwear and put it on the pile, then turned toward the pond. Leo was politely looking at the water behind him, although Taiga could spot a redder shade of pink on his ears.
+He took off his underwear and put it on the pile, then turned toward the pool. Leo was politely looking at the water behind him, although Taiga could spot a redder shade of pink on his ears.
 
 The warm water contrasted sharply with the cold air against the rest of his body. It was shallow enough that he had to sit to get his shoulders submerged. The stones felt weird under his naked butt. 
 
@@ -796,7 +796,7 @@ Taiga stopped immediately. "You good?"
 
 "Yeah, it's just... C-Can I touch yours as well...?"
 
-With a smile, Taiga moved and sat in front of him, putting his legs over Leo's and shifting closer until their crotches were a few centimeters away.
+With a smile, Taiga turned to face him, putting his legs over Leo's and shifting closer until their crotches were a few centimeters away.
 
 He then leaned back on his hands. "Go on."
 
