@@ -94,7 +94,7 @@ Floo powder is a later invention, dated to the thirteenth century. [Floo powder]
 
 ### Horcruxes
 
-Herpo the Foul's Horcrux is a precedent for dark practices long before Hogwarts. Soul magic is one of several precedents for the cycle. The mechanism behind Merlin and Arthur's return remains open. See [[Power-System#Other limits and precedents from canon|the magic-system notes]]. [Herpo the Foul](https://www.hp-lexicon.org/character/herpo-the-foul/) · [Horcruxes](https://www.harrypotter.com/fact-file/objects/horcrux)
+Herpo the Foul's Horcrux is a precedent for dark practices long before Hogwarts. **Canonically, murder damages the perpetrator's soul, and Horcrux-making exploits a torn fragment; the Dementor's Kiss demonstrates that souls can also be extracted.** Lily Potter's voluntary sacrifice creates extraordinary protection, but **calling it soul magic or a soul bond is our unconfirmed hypothesis**, not a canonical explanation. Soul phenomena may eventually help illuminate the cycle; the mechanism behind Merlin and Arthur's return remains open. See [[Power-System#Souls, sacrifice, and magic beyond ordinary spellcasting|soul magic]] and [[Power-System#Other limits and precedents from canon|other canon precedents]]. [Herpo the Foul](https://www.hp-lexicon.org/character/herpo-the-foul/) · [Horcruxes](https://www.harrypotter.com/fact-file/objects/horcrux)
 
 ### Deathly Hallows
 
