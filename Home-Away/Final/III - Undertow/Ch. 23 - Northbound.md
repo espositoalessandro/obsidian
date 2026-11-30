@@ -769,20 +769,25 @@ Leo shifted a bit and his knee brushed Taiga's. Taiga didn't move, and Leo shift
 Taiga felt the warm, bare skin against his own, although he didn't dare to open his eyes, considering how close Leo must've been now.
 
 With his heart beating fast, he rested his hand on his own leg. Then, he started shifting it slowly until his little finger brushed Leo's skin.
-Taiga waited, but there was no reaction, so he moved his hand further. Two fingers. Then three.
-Still nothing. God, what the hell. He moved his hand all at once over Leo's thigh.
+Taiga waited, but there was no reaction, so he moved his hand further. Two fingers. Then three. Still nothing.
+
+God, what the hell.
+
+He gathered his courage and moved his hand all at once over Leo's thigh.
 His heart rate increased to the point where even his breathing became irregular, but he didn't take his hand away. Instead, he kept caressing Leo's skin with his thumb until the initial panic settled.
 
-Taiga could hear Leo taking a deeper breath, but otherwise Leo stayed still. He peeked at him with one eye and saw him still resting his head against the rock with his eyes closed.
+Taiga could hear Leo taking a deeper breath, but otherwise he remained still. He peeked at him with one eye and saw him still resting his head against the rock with his eyes closed.
 
 Slowly, Taiga started moving his hand back and forth along the length of Leo's leg, reaching his inner thigh with his fingers.
 Something different now shifted in him. His stomach settled a bit, leaving space for him to focus on the contact. As expected from a soccer player, his leg was really well toned. He could feel his defined muscles even if Leo was relaxed.
 
 Before he realized it, he had started to apply a little bit more pressure, gently groping the inner part of the thigh. That sent a shiver down his spine that went all the way to his crotch. He could feel his dick twitching as arousal slowly took over his fear.
 
-Then his hand went a little too far up and his little finger bumped something else. He immediately tried going back down toward the knee, but Leo grabbed his hand. Taiga opened his eyes and saw Leo looking at him while slowly moving Taiga's hand over his leg until it found his hard dick.
+Then his hand went a little too far up and his little finger bumped something else. He immediately tried going back down toward the knee, but Leo grabbed his hand. Taiga opened his eyes and saw Leo looking at him while slowly moving Taiga's hand over his leg until it found his hard dick again.
 
-"Are... are you sure?" Taiga asked.
+His mind went blank for a second. That was really happening.
+
+"Are... are you sure?" he asked.
 
 Leo nodded as he squeezed Taiga's hand around it. When Taiga started moving his hand, Leo let out a gasp and took his hand away, letting Taiga move freely.
 
@@ -808,21 +813,35 @@ Leo opened his mouth in surprise. "Fuuuuck, it feels so big!"
 
 Taiga couldn't help but give him a suggestive smile. Then Leo started moving, and Taiga dropped his head back, overcome by the sudden jolt of pleasure.
 He let Leo play with it for a while before he straightened up and reached again for his dick.
+
+Leo clenched his jaw and Taiga felt his legs stiffening up. "Can you go faster?", he asked.
+
+"Like that?", Taiga answered after moving his hand faster.
+
+"Y-Yeah."
+
+"You can go faster as well."
+
 The water started splashing as they both increased the pace, their gazes locked on each other.
 
-Their breathing grew heavier and heavier until Leo let out a moan. "Nnng, I'm c-close..."
+Their breathing grew heavier and heavier until Leo let out a moan. "Fuck—Taiga, I'm c-close..."
 
-Taiga could feel the buildup as well and kept a steady rhythm until Leo's dick started twitching hard.
+Taiga smiled playfully, without breaking eye contact. "Yeah? Go on, then. Let it out."
+
+Leo bit his lips and groaned louder. "D-Don't stop..."
+
+He could feel the buildup as well and kept a steady rhythm until Leo's dick started twitching hard.
 
 "Oh, shi—"
 
 He couldn't see properly with the water splashing around, but he knew Leo had come by the way his dick throbbed in his hand.
 Leo's hand stopped only for a second, though. He started moving it again, pushing Taiga over the edge shortly after.
+
 He let out a grunt as he came as well.
 
 They stayed still for a few seconds, catching their breath. When the water settled, Taiga could see white streaks of cum floating around their dicks.
 
-Leo leaned with his back to the rock and closed his eyes. "Hoooooly fuck, that was great."
+Leo leaned with his back to the rock and closed his eyes, still breathing hard. "Hoooooly fuck, that was great."
 
 Taiga let out a "Heh" in response and scooted back beside him. His mind was still processing what had just happened.
 
@@ -848,7 +867,7 @@ Leo smiled warmly. "Yeah. I gotta be honest. I'd been thinking about what it wou
 
 His face was now probably redder than Taiga's hair. Seeing him all flustered like that, he couldn't help but find him extremely cute.
 
-"I... hope it didn't disappoint."
+"I hope it didn't disappoint."
 
 Leo looked up immediately. "What? No! Not at all. It was great!"
 
