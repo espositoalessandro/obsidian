@@ -10,11 +10,66 @@ Deliberate casting channels magic through an intention. [[Magical-Items#Wands|A 
 
 Casting without speaking and casting without a wand are separate skills. An exceptional witch or wizard can do both, especially with familiar magic. A wand and incantation can still help an experienced caster with unfamiliar or delicate work.
 
+## How deliberate magic works — established working rules
+
+### The innate faculty and the activation switch
+
+A witch or wizard possesses an **innate magical faculty**: a capacity to initiate and control magical action that a Muggle cannot reproduce simply by thinking the same thoughts. It is analogous to an additional motor faculty. A person can picture lifting an arm without actually doing so; likewise, **wishing for an effect and activating magic are separate acts**. The mental command must engage the magical faculty. A Muggle may understand the spell's intended result and technique but lacks that means of execution.
+
+The analogy is functional, **not an anatomical discovery**. Whether this faculty is a discrete brain structure, a distributed property of the nervous system, or something less physical remains unknown. Heredity is involved in magical ability, but the genetic mechanism is not defined.
+
+A working sequence for deliberate spellcasting:
+
+1. **General intention:** choose the kind of operation (for instance, levitation rather than burning or pulling).
+2. **Target and desired application:** identify *which* object and the particular result (levitate *this chair*, how high, in which direction, and with what restraint).
+3. **Learned mental pattern:** organize the magical technique required for that operation. Knowing or vividly imagining the outcome does not supply the technique.
+4. **Activation and regulation:** deliberately engage the magical faculty, controlling how strongly and how consistently it acts.
+5. **Feedback and adjustment:** notice the effect and correct or sustain it. Repetition improves reliability, speed, precision, and efficiency.
+
+These steps describe distinguishable **functions**, not necessarily five conscious thoughts during each spell. Advanced casters perform them almost simultaneously, as a musician executes a familiar passage. Activation and shaping can be trained independently: someone might initiate a strong magical effect but shape it badly, or understand the precise pattern yet struggle to initiate it reliably. **Intention alone never guarantees activation.**
+
+### Spells, incantations, and advanced understanding
+
+A **spell** is a teachable and repeatable technique: a practiced combination of mental pattern, intentional target, and magical execution. Learning each spell takes practice, though related techniques can share underlying principles. Incantations and wand movements help a learner retrieve and coordinate the correct pattern; the wand also helps focus and direct the effect. Words are **not a universal built-in command language**. In principle, other verbal cues could be learned, but conventional incantations are standardized, refined techniques, often with pronunciations and associations that help reproduce a reliable effect. Latin-influenced European spells are one tradition, not a universal rule or proof that magic began with Rome.
+
+Think of a **recipe or musical score**: a beginner follows established instructions; an expert who understands the components can adapt, combine, improvise, or invent techniques. The most accomplished wizards can perform familiar magic without a spoken incantation or a wand, and potentially construct new magical effects from principles rather than memorized spells. **Ability to dispense with tools does not oblige one to abandon them**. Nonverbal and wandless casting are distinct skills, and sophisticated work may still benefit from a wand.
+
+### Training, aptitude, and comparative strength
+
+Magical talent is **multidimensional**, like physical strength, coordination, and endurance. Distinguish:
+
+- **Output / capacity:** how much magical power a caster can channel at once.
+- **Precision:** how accurately they direct and shape the effect.
+- **Complexity:** how many interactions or conditions they can manage.
+- **Efficiency:** how much of the available power they waste.
+- **Endurance:** how long they can sustain effort.
+- **Technique / mastery:** how consistently they can perform particular operations and how deeply they understand their principles.
+
+Some people may be born with a greater natural aptitude for raw output, others with finer control; training develops these traits without necessarily equalizing them. **Power and skill can compensate for one another only within limits**: one wizard may smash a barrier by force while another dismantles its enchantment through understanding, but sometimes sheer capacity is indispensable. Neither specialization is automatically superior. Exceptional output is not identical to exceptional magical mastery.
+
+### Special applications of the same mechanism
+
+- **Accidental childhood magic:** the magical faculty can activate involuntarily, like a reflex. Fear, excitement, or other intense circumstances may trigger crude effects directed by an immediate desire, without conscious technique. Distress is a possible trigger, **not a universal prerequisite**.
+- **Patronus Charm:** the happy memory provides an emotional foundation, but it does not cast the charm by itself. A protective intention and a highly practiced execution pattern transform that emotional state into a guardian. Dementors obstruct the emotional prerequisite, making successful casting difficult. This is our explanation of a canonical spell, not an additional canonical statement from Rowling.
+- **Different magical disciplines:** Charms, Transfiguration, and other branches involve different techniques; ability in one does not automatically confer mastery of another. Broad control can transfer, while specialized execution still needs study.
+
 ## Limits and fatigue
 
 - **There is a limit to how much power one person can channel at once.** Intention directs the power they can bring to a spell. Lifting an entire mountain exceeds what a single caster can channel, even at full strength.
 - **Casting takes effort.** Demanding spells and prolonged casting can leave a person physically exhausted. Fatigue makes it harder to keep a spell precise or sustain it. A wizard might catch a falling beam for a few breaths and struggle to hold it until everyone gets clear.
-- **Training improves control and usable power.** A skilled wizard can channel more of their power reliably and achieve more with less effort. Instead of holding the whole beam in the air, they might shift one end onto a pillar and let it bear the weight.
+- **Training improves control and usable power.** A skilled wizard can channel more of their power reliably and achieve more with less effort; output is not the same as precision, complexity, or mastery. Instead of holding the whole beam in the air, they might shift one end onto a pillar and let it bear the weight.
+
+## Souls, sacrifice, and magic beyond ordinary spellcasting
+
+**Canon foundations:** A soul exists independently enough to be affected by magic. Murder damages the murderer's soul; a Horcrux exploits a torn fragment to anchor the maker to life. The Dementor's Kiss removes a soul while leaving the body alive. Lily Potter's choice to die rather than step aside for Voldemort gave Harry an extraordinary form of protection; Harry's later voluntary self-sacrifice provides a related example. **The books do not explicitly classify Lily's protection as soul magic.**
+
+**Working distinction:** Ordinary spellcasting is a learned, deliberate use of the magical faculty. Some exceptional magical consequences may instead arise from acts that affect the soul or from binding conditions involving identity, love, death, and choice, without someone consciously executing a conventional spell. This is a **possible category of magic**, not an agreed second power system.
+
+**Hypothesis — not established:** A voluntary life-for-life sacrifice might create a persistent magical **bond between souls**, rather than simply releasing greater magical output. Murder, which fractures a soul, and self-sacrifice, which might establish a bond, could be thematically opposite acts with different consequences. **Do not say Lily put a fragment of her soul inside Harry**; that would conflate the protection with a Horcrux and is unsupported. Strong maternal love alone is not the canonical trigger: the meaningful choice to give up one's life when survival was possible matters.
+
+**Do not resolve yet:** Whether the soul is inherently magical; whether soul-based effects bypass or use the ordinary magical faculty; whether a Muggle's self-sacrifice could cause comparable protection; the exact relationship among soul, consciousness, identity, memory, and energy; whether soul bonds really explain Lily's protection; and the precise conditions or limits of this ancient magic. Do not turn Lily's sacrifice into a recipe that can reliably be repeated on command.
+
+For potential implications for Merlin's lost memories, earlier lives, and the Grail, see [[Trilogy#Merlin's memories and the choice to try again]] and [[Magical-Items#Holy Grail]]. Neither reincarnation nor the Grail's mechanism has been explained by soul magic.
 
 ## Magic in the world
 
@@ -26,9 +81,9 @@ One person can channel only so much power at once. Even a rested, determined cas
 
 ### Working model for the source of magic
 
-**Magic is a form of energy already present in the world.** The working rule is that casting transfers or transforms energy. A witch or wizard is born able to draw on that energy, and individual magical power is how much they can channel and control. A wand helps direct the flow. The strain comes from channeling and controlling magic, so a caster can tire while plenty of energy remains available around them.
+**Provisional energy hypothesis, not a finalized rule:** Magic may be a form of energy already present in the world, with casting transferring or transforming it. A witch or wizard is born able to draw on that energy, and individual magical power is how much they can channel and control. A wand helps direct the flow. The strain comes from channeling and controlling magic, so a caster can tire while plenty of energy remains available around them.
 
-Lifting a stone transfers energy into raising it. Once the stone rests on a ledge, the caster can stop. Holding it suspended can continue to demand effort because the caster has to maintain the effect. For ordinary casting, ambient magic can be plentiful enough for a lesson to exhaust the students without exhausting the room. A possible way to make large enchantments is to gather and bind energy gradually. The founders might enchant a castle together over months, within the limits of what each can channel at one time. Whether heavy use can deplete magic locally and how bound energy is stored or released are open.
+Lifting a stone transfers energy into raising it. Once the stone rests on a ledge, the caster can stop. Holding it suspended can continue to demand effort because the caster has to maintain the effect. For ordinary casting, ambient magic can be plentiful enough for a lesson to exhaust the students without exhausting the room. A possible way to make large enchantments is to gather and bind energy gradually. The founders might enchant a castle together over months, within the limits of what each can channel at one time. **The actual source of magical energy remains undecided.** Whether heavy use can deplete magic locally and how bound energy is stored or released are also open.
 
 ### Spell languages and traditions
 
