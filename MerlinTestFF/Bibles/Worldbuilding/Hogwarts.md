@@ -14,6 +14,8 @@
 
 The school is one of the safest places in Britain for magical people because the founders' combined enchantments can be **exceptionally strong from the beginning**. Its secrecy and protections are not simply primitive versions of modern Hogwarts magic. The castle can change and accumulate enchantments over the centuries without needing to begin unprotected.
 
+**Energy accounting is not yet settled:** Hogwarts' enduring protections, moving staircases, and other active enchantments cannot be explained by an inexhaustible ambient magic supply. The castle may have inherited finite energy invested by its founders, may receive replenishment or magical maintenance from later generations, or may use some combination. We have **not** chosen how these enchantments stay powered for centuries. Their longevity is a story constraint to solve, not proof that magical items have infinite energy. See [[Power-System#Enchantments and magical objects|enchantment rules]].
+
 ### Education and early school life
 
 Witches and wizards are a **very small minority** of the population; an exact ratio is **not** fixed. A tentative idea is around one in a thousand, but this is not settled demographic canon for the fic. Crucially, **innate magic does not imply trained competence**. Many magical people, especially without access to tutors, may have only accidental, emotional, poorly controlled, or narrow practical magic. Their power does not automatically make them wealthy, socially respected, or capable of defeating armed groups.
