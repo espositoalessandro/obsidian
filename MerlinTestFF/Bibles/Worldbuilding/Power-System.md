@@ -59,6 +59,18 @@ Some people may be born with a greater natural aptitude for raw output, others w
 - **Casting takes effort.** Demanding spells and prolonged casting can leave a person physically exhausted. Fatigue makes it harder to keep a spell precise or sustain it. A wizard might catch a falling beam for a few breaths and struggle to hold it until everyone gets clear.
 - **Training improves control and usable power.** A skilled wizard can channel more of their power reliably and achieve more with less effort; output is not the same as precision, complexity, or mastery. Instead of holding the whole beam in the air, they might shift one end onto a pillar and let it bear the weight.
 
+## Distance and spellcasting range — narrative guideline
+
+**Settled principle:** Exerting **direct magical influence** on a target becomes progressively more demanding as the distance between caster and target increases. Greater distance strains output, precision, and the ability to maintain control; a technique that is straightforward nearby may become unreliable or impossible farther away. The relationship is broadly proportional in the ordinary-language sense—**not** a fixed mathematical formula to enforce in scenes.
+
+**Trainable, but not limitless:** Practising the magical faculty improves effective reach and long-range precision, and different wizards can be better or worse at it. Yet an individual has finite capacities and cannot extend direct influence indefinitely through concentration or talent. A wizard cannot simply cast ordinary direct spells on targets kilometres away. **Do not define universal distances, levels, multipliers, or a numerical maximum range.** Treat proximity as a consistent practical constraint, with judgment appropriate to the scene and the caster.
+
+**No exemptions just because a spell has a name:** Incantations are learned execution techniques, not self-contained magical powers with arbitrarily separate rules of physics. A summoning technique such as *Accio* is still subject to the same underlying cost of reaching a target. **Deliberate departure from Rowling's example:** Harry summoning his Firebolt from a very great distance in *Goblet of Fire* is not a precedent for the reach permitted in this adaptation. We accept the summoning technique without accepting that feat of range.
+
+**Keep distinct what happens afterward:** A nearby-enchanted object that later travels, or an enchantment that acts after its creator releases it, need not mean its maker is continuously casting directly at something far away. This distinction is only a way to avoid conflating remote targeting with pre-established or autonomous effects; **do not invent special distance-bypassing spells to explain inconvenient canonical scenes**. The mechanisms and limits of travel, communications, linked objects, and long-lasting enchantments remain to be designed separately.
+
+**Storytelling test:** If a wizard could solve a distant problem just as easily as a nearby one by saying the right words, we have probably undermined the intended limitation. Do not bend the rule casually, but also do not turn it into a numerical tabletop system.
+
 ## Souls, sacrifice, and magic beyond ordinary spellcasting
 
 **Canon foundations:** A soul exists independently enough to be affected by magic. Murder damages the murderer's soul; a Horcrux exploits a torn fragment to anchor the maker to life. The Dementor's Kiss removes a soul while leaving the body alive. Lily Potter's choice to die rather than step aside for Voldemort gave Harry an extraordinary form of protection; Harry's later voluntary self-sacrifice provides a related example. **The books do not explicitly classify Lily's protection as soul magic.**
