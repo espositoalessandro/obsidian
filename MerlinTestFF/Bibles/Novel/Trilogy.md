@@ -6,13 +6,13 @@
 
 The story follows Merlin as a real beginner at Hogwarts, around thirteen or fourteen, arriving **40–50 years after the school's foundation**, in an unspecified early medieval period. He has no memory of his life in the Arthurian era roughly five centuries earlier and has to learn magic for himself. We eventually follow him into becoming the wizard later generations remember.
 
-Merlin grows up in a remote Norse fishing village. Percival is his oldest friend and may be his only close friend. A Southern expedition searching for a mage leads to a fire that kills Percival. Salazar has been watching Merlin for about a month under the cover of a storyteller. An unusual reaction from the Book and Quill may have alerted him. Merlin's family background, what happens when he tries to avenge Percival, and the final terms of Salazar's invitation are open. See [[Book-1-Skeleton#The village opening]].
+Merlin grows up in a remote Norse fishing village. Percival is his oldest friend and may be his only close friend. A Southern expedition searching for a mage leads to a fire that kills Percival. Salazar has been watching Merlin for about a month under the cover of a storyteller. An unusual reaction from the Book and Quill may have alerted him. Merlin's family background, what happens when he tries to avenge Percival, and the final terms of Salazar's invitation are open. See [[Book I/Book-1-Skeleton#The village opening]].
 
 ## The trilogy
 
 ### Book I
 
-**Book I opens with the loss of Percival before introducing Hogwarts and the Grail.** Merlin learns magic under the regular teachers and trains privately with Salazar in the Chamber of Secrets. He and Arthur begin to work together when they find the wounded Mordred outside Hogwarts. Morgana's emissary pursues her runaway son. The search for the Grail leads them to Avalon, where its guardian Galahad recognizes Merlin and the emissary identifies Arthur as Morgana's brother. The emissary is defeated after getting a message out. The book closes with Morgana learning that Arthur is alive in the North. See [[Book-1-Skeleton]] for the working outline.
+**Book I opens with the loss of Percival before introducing Hogwarts and the Grail.** Merlin learns magic under the regular teachers and trains privately with Salazar in the Chamber of Secrets. He and Arthur begin to work together when they find the wounded Mordred outside Hogwarts. Morgana's emissary pursues her runaway son. The search for the Grail leads them to Avalon, where its guardian Galahad recognizes Merlin and the emissary identifies Arthur as Morgana's brother. The emissary is defeated after getting a message out. The book closes with Morgana learning that Arthur is alive in the North. See [[Book I/Book-1-Skeleton]] for the working outline.
 
 ### Book II
 

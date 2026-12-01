@@ -5,13 +5,13 @@
 ## Books
 
 - [[Book I/Book-1-Reference|Book I chapter reference]] - Short summaries and links to the outline.
-- [[Bibles/Novel/Book-1-Skeleton|Book I outline]] — Percival and the village, recruitment, Chamber lessons, the Grail hunt, and the Avalon confrontation.
+- [[Book I/Book-1-Skeleton|Book I outline]] — Percival and the village, recruitment, Chamber lessons, the Grail hunt, and the Avalon confrontation.
 - [[Bibles/Novel/Trilogy#Book II|Book II direction]] — Arthur seeks Excalibur as the North prepares for war.
 - [[Bibles/Novel/Trilogy#Book III|Book III direction]] — Arthur builds Camelot and Mordred claims the South.
 
 ## Events and story threads
 
-- [[Bibles/Novel/Book-1-Skeleton#The village opening|The village opening]] — Ordinary life, the Southern search, and the fire that takes Percival.
+- [[Book I/Book-1-Skeleton#The village opening|The village opening]] — Ordinary life, the Southern search, and the fire that takes Percival.
 - [[Bibles/Novel/Events#The Avalon reveal|The Avalon reveal]] — Merlin sees the twelve knights' earlier lives and learns how far back his friendship with Percival goes.
 - [[Bibles/Novel/Events#Before Book I|Before Book I]] — Morgana hears the prophecy, and Arthur is taken north.
 - [[Bibles/Novel/Events#Book-by-book guardrails|Continuity across the books]] — Major developments, reveals, and the open question of a time skip.

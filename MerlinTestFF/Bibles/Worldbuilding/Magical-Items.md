@@ -16,7 +16,7 @@ A completed change of material by true Transfiguration is not the same as an ong
 
 ### Holy Grail
 
-**Book I.** Galahad guards the Grail on Avalon and has survived there for over five hundred years. Mordred hears about a hidden island at court and believes it might shelter him. Merlin sees a chance to reach the Grail. The quest and the confrontation are in [[Book-1-Skeleton#4. The island and the recognition|the Book I outline]].
+**Book I.** Galahad guards the Grail on Avalon and has survived there for over five hundred years. Mordred hears about a hidden island at court and believes it might shelter him. Merlin sees a chance to reach the Grail. The quest and the confrontation are in [[Book I/Book-1-Skeleton#4. The island and the recognition|the Book I outline]].
 
 **Working direction.** Avalon and Galahad's longevity are linked to the Grail. Its apparent healing may come from an effect on time, and the original Merlin may have used it to manipulate time. Work out the rules after the cast discussion, with Book I's climax and [[Events#The Avalon reveal|the late reveal on Avalon]] in mind. What happens if the Grail leaves Avalon is open.
 
@@ -24,7 +24,7 @@ See [[#Highland Portkey]] for the route to the island and [[#Hufflepuff's Cup]] 
 
 ### Highland Portkey
 
-The trail points to a legendary Portkey somewhere in the Highlands. Whoever touches it is supposed to be taken to Avalon, where Galahad keeps the Grail. Its form, exact location, rules, and who reaches the island through it are open. See [[Book-1-Skeleton#3. The search and the Chamber|the search in Book I]].
+The trail points to a legendary Portkey somewhere in the Highlands. Whoever touches it is supposed to be taken to Avalon, where Galahad keeps the Grail. Its form, exact location, rules, and who reaches the island through it are open. See [[Book I/Book-1-Skeleton#3. The search and the Chamber|the search in Book I]].
 
 ### Excalibur
 
@@ -72,7 +72,7 @@ The Book is in place by the time the castle is complete, alongside the [[#Quill 
 
 ### Quill of Acceptance
 
-The Quill accompanies the [[#Book of Admittance]] and is in place by the time the castle is complete. An unusual reaction from the Book and Quill could be what draws Salazar's attention to Merlin before the [[Book-1-Skeleton#The village opening|Book I opening]]. The exact reaction and when readers learn about it are open.
+The Quill accompanies the [[#Book of Admittance]] and is in place by the time the castle is complete. An unusual reaction from the Book and Quill could be what draws Salazar's attention to Merlin before the [[Book I/Book-1-Skeleton#The village opening|Book I opening]]. The exact reaction and when readers learn about it are open.
 
 [The Book and Quill](https://www.harrypotter.com/writing-by-jk-rowling/the-quill-of-acceptance-and-the-book-of-admittance)
 

@@ -2,7 +2,7 @@
 
 > [[Characters-Reference|Characters reference]] · [[Worldbuilding-Reference|Worldbuilding reference]]
 
-> Character bible for the Merlin / early-Hogwarts trilogy. See [[Trilogy]], [[Reigns]], and [[Power-System]] for the wider plot, politics, and magic. See [[Book-1-Skeleton]] for the first book's outline.
+> Character bible for the Merlin / early-Hogwarts trilogy. See [[Trilogy]], [[Reigns]], and [[Power-System]] for the wider plot, politics, and magic. See [[Book I/Book-1-Skeleton]] for the first book's outline.
 >
 > **Status key:** **Established** = a decision for this story; **Working direction** = a preferred but changeable idea; **Open** = not decided. Canonical future events are identified separately from what the trilogy will actually depict.
 >
@@ -81,7 +81,7 @@ Godric values courage, directness, and the defence of others. His House is Arthu
 ### Salazar Slytherin
 **Established:** Hogwarts co-founder, occasional exceptional instructor and recruiter of Merlin, and the founder most associated with ambition, resourcefulness, and a strong belief in magical ancestry. He must be a **formidable, genuinely compelling mentor and occasional teacher**, not a caricature from the beginning. Merlin can learn a great deal from him and understand some of his fears before recognizing the damage of his ideology. In a world where many Muggles fear magic and Hogwarts must remain hidden, Salazar can point to real dangers of betrayal or exposure, but those fears do not justify denying Muggle-born children protection or education.
 
-**The village opening.** An unusual reaction from the [[Magical-Items#Book of Admittance|Book of Admittance]] and [[Magical-Items#Quill of Acceptance|Quill]] could be what alerts Salazar to Merlin. He spends about a month observing him under the cover of an old storyteller. Salazar already knows the boy has magic and is weighing whether it is safe to recruit him. When Percival dies, Salazar intervenes and gets Merlin away. The outline includes [[Book-1-Skeleton#Optional version of the fire|an optional outburst and seal]]. How Salazar becomes convinced to take Merlin on is open.
+**The village opening.** An unusual reaction from the [[Magical-Items#Book of Admittance|Book of Admittance]] and [[Magical-Items#Quill of Acceptance|Quill]] could be what alerts Salazar to Merlin. He spends about a month observing him under the cover of an old storyteller. Salazar already knows the boy has magic and is weighing whether it is safe to recruit him. When Percival dies, Salazar intervenes and gets Merlin away. The outline includes [[Book I/Book-1-Skeleton#Optional version of the fire|an optional outburst and seal]]. How Salazar becomes convinced to take Merlin on is open.
 
 **Established for our story:** **The Chamber of Secrets exists and will be used.** It begins, or at least functions, as a secret place where Salazar privately teaches selected pupils magic the other founders would not approve of. This teaching gives the Chamber a real purpose in the story. It can become one element in his eventual fallout with Godric, but **the Chamber alone is not the settled cause** of the rupture.
 
