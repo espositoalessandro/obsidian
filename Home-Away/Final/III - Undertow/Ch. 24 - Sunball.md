@@ -19,11 +19,11 @@ Leo was still buried under the blanket.
 
 Taiga smiled, shook his head and crossed to Leo's bunk to pull the blanket down.
 
-"Gnnnnnn," Leo moaned, while he curled in on himself, hugging his knees to his chest.
+"Ay, no... déjame dormir un chin más..." Leo moaned, while he curled in on himself, hugging his knees to his chest.
 
-"Come on, morning training."
+"I have no idea what the fuck you just said. Come on, morning training."
 
-"Mercer doesn't speak to me before seven."
+"Gnnnn, Mercer doesn't speak to me before seven."
 
 "He absolutely does."
 
