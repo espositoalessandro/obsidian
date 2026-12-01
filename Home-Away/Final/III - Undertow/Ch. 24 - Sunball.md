@@ -31,7 +31,7 @@ Taiga smiled, shook his head and crossed to Leo's bunk to pull the blanket down.
 
 By the time Taiga had his boots laced, Leo was sitting up with his hair flattened on one side and sticking straight out on the other. He caught Taiga trying to keep a straight face.
 
-"Yeah, w'lcome to my m'rning," he babbled with his eyes still half closed.
+"Yeah, w'lcome to my m'rnings," he babbled with his eyes still half closed.
 
 Leo ruffled his hair, but it barely changed.
 
