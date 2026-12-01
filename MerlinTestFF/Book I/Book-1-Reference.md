@@ -2,7 +2,7 @@
 
 - [[Merlin-FF|Project index]] · [[Novel-Reference|Novel reference]] · [[Bibles/Novel/Book-1-Skeleton|Full Book I outline]]
 
-## Opening chapters
+## Chapters index
 
 - [[Bibles/Novel/Book-1-Skeleton#^chapter-1|Chapter 1]] — Merlin and Percival spend an ordinary day in the fishing village. Unfamiliar ships appear on the horizon.
 - [[Bibles/Novel/Book-1-Skeleton#^chapter-2|Chapter 2]] — Southern soldiers camp outside the village and ask about a mage. The search ends in the first clear act of violence.
