@@ -17,7 +17,7 @@ Taiga checked his phone. "It's six forty-five."
 Taiga sat up. The boards were cold under his feet, and the light coming through the window barely reached the desk.
 Leo was still buried under the blanket.
 
-Taiga smiled, shaking his head. Then he approached his bed and forcefully pulled his blanket down.
+Taiga smiled, shook his head and crossed to Leo’s bunk to pull the blanket down.
 
 "Gnnnnnn," Leo moaned, while he curled in on himself, hugging his knees to his chest.
 
@@ -322,7 +322,7 @@ Leo's eyes were sparkling dangerously. "Oh! I really like it!"
 
 Yuri stuck out her tongue to him. "Ugh, killjoy. Fine, fine." She winked at Leo and put the threads back.
 
-Taiga saw that, but decided not to say anything and they went back to labeling things.
+Taiga saw that, but went back to labeling things.
 
 By five, Yoshinori called it. Taiga and Leo walked back to Cabin Two with their gloves tucked into their pockets. 
 
@@ -360,7 +360,7 @@ Rain was tapping against the cabin roof when Taiga woke on Tuesday. Across from 
 
 "Ugh. But I came here for lumber."
 
-"You complained about lumber yesterday."
+"You complained yesterday."
 
 "I complained about mud inside my sock. The lumber was innocent."
 
@@ -422,7 +422,7 @@ Taiga looked through the window again while Yoichi was brandishing a screwdriver
 ***
 
 The rain eased by noon, while Aiden was serving lunch in the mess hall. Water still dripped off the roof in front of the steps. 
-Taiga was sitting there with his soup when Leo came over with Yoichi, who had oil on one sleeve. Leo had a black smear across his cheek.
+Taiga was sitting at the table with his soup when Leo came over with Yoichi, who had oil on one sleeve. Leo had a black smear across his cheek.
 
 "What are you looking at?" Leo asked.
 
@@ -434,7 +434,7 @@ Leo wiped the wrong cheek.
 
 Leo's ears went a little pink. "Thanks."
 
-Yoichi had a smirk halfway to his face by the time he sat down. Taiga took a sip of soup while glaring at him.
+Yoichi was already smirking when he sat down. Taiga took a sip of soup while glaring at him.
 
 Aiden came by with a plate of bread. "There you are! How'd you two get on?"
 
@@ -500,7 +500,7 @@ Yuri came down the pier with a camera just as he got the first bolt to turn.
 
 Leo called over his shoulder, "Take it before he gets up, then."
 
-The shutter clicked. Taiga tightened the last bolt and got to his knees. Leo pushed on the post once more to make sure it held.
+The shutter clicked. Taiga tightened the last bolt and sat back on his heels. Leo pushed on the post once more to make sure it held.
 
 "YOU TWO DONE OR YOU BUILDING A HOUSE OUT THERE?" Yoichi called from shore.
 
