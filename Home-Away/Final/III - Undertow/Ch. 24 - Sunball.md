@@ -234,7 +234,7 @@ Taiga frowned. "I did not."
 
 Leo took a bite before asking Aiden, "Do you do all the cooking here?"
 
-"Usually, yeah. Hiro, one of the scouts, has been a staple help in the last two terms, though."
+"Usually, yeah. Hiro, one of the scouts, has been a huge help these last two terms, though."
 
 "Oh, I didn't know he cooks!"
 
@@ -312,7 +312,7 @@ Yuri pouted at him. "You know you are the only one who still doesn't have one!"
 
 "Uh... what are those?" Leo asked confusedly.
 
-"Those are the threads with which we make our friendship bracelets!"
+"We use those to make friendship bracelets!"
 
 She held out her wrist and showed him a pink and gray one. "See? This one's with my dad!"
 
@@ -344,7 +344,7 @@ Taiga threw him a folded sock. "You smell like a wet tree."
 
 Leo failed to catch it. "So do you."
 
-He tried his sleeve. Fair.
+Taiga sniffed his sleeve. Fair.
 
 ***
 
@@ -413,7 +413,7 @@ Yoshinori smiled. "He also seems to be getting along with Yoichi pretty well."
 
 "That's what's worrying me."
 
-He laughed. "It's a good thing. Yoichi must be feeling pretty lonely here when you guys are away."
+Yoshinori laughed. "It's a good thing. Yoichi must be feeling pretty lonely here when you guys are away."
 
 Taiga looked through the window again while Yoichi was brandishing a screwdriver at Leo, who was still smiling.
 
