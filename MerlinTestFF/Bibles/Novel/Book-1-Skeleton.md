@@ -2,11 +2,22 @@
 
 > [[Merlin-FF|Project index]] · [[Trilogy#The trilogy|Trilogy direction]]
 
-Book I introduces Merlin to the founders' Hogwarts. Ordinary school life and private training with Salazar run alongside the search for the [[Magical-Items#Holy Grail|Holy Grail]]. Helping Mordred first brings Merlin and Arthur together. The Grail gives Merlin a reason to keep Arthur close, and what begins as convenience becomes a friendship he cares about.
+Book I starts in Merlin's fishing village, where a Southern search for magic ends in fire and Percival's death. Merlin leaves with Salazar and enters the founders' Hogwarts. Ordinary school life and private training with Salazar run alongside the search for the [[Magical-Items#Holy Grail|Holy Grail]]. Helping Mordred first brings Merlin and Arthur together. The Grail gives Merlin a reason to keep Arthur close, and what begins as convenience becomes a friendship he cares about.
 
 ## 1. Recruitment and first weeks
 
-- [[Characters#Salazar Slytherin|Salazar]] finds [[Characters#Merlin|Merlin]] in a remote Norse village. Merlin is around thirteen or fourteen and has no memory of his earlier life. He convinces Salazar to take him on and enters Slytherin as a beginner.
+### The village opening
+
+- **Chapter 1.** Spend the chapter on ordinary life in the Norse fishing village. [[Characters#Merlin|Merlin]] is around thirteen or fourteen. [[Characters#Percival|Percival]] is his oldest friend and may be his only close friend. Their company gives the village scenes their momentum. End with ships on the horizon. The village has been expecting its own boats, and these are strangers.
+- **Chapter 2.** Morgana has sent the soldiers to find a mage. They know someone magical lives in the village and are still trying to identify them. The soldiers camp outside and start by asking questions peacefully. They grow impatient as answers fail to come. Let the occupation and the boys' response to it carry the chapter. End with the first clear act of violence.
+- **Chapter 3.** The violence escalates to a fire, and Percival dies. Merlin is furious and goes after the people responsible. [[Characters#Salazar Slytherin|Salazar]] pulls him away before he can expose his magic. The exact lead-up to the fire and Percival's actions during the search are open.
+- **Salazar's cover.** Salazar has spent about a month in the village posing as an old storyteller. He already knows Merlin has magic. Something strange happened with the [[Magical-Items#Book of Admittance|Book]] and [[Magical-Items#Quill of Acceptance|Quill]], and he has been watching because he fears what the boy might be capable of. Hold back the nature of the anomaly and the reason Salazar came until later.
+- **Open.** Merlin may be an orphan or foundling, or have been raised by people unrelated to him. His household, how he came to the village, and how he comes to choose Hogwarts are still open.
+
+### Arrival at Hogwarts
+
+- The fire gives Merlin a reason to leave. His first impulse after Percival's death is revenge. Salazar's eventual offer and Merlin's decision to go with him still need to feel like choices both make.
+- Merlin has no memory of his earlier life. He enters Slytherin as a beginner.
 - Hogwarts has been running for roughly forty to fifty years. Give Merlin time to discover the school through classes, friendships, House life, and encounters with the founders. Regular professors teach the curriculum, and the founders [[Hogwarts#Hogwarts governance and academic organization|govern the school as a council]].
 - Merlin and [[Characters#Arthur|Arthur]], a Gryffindor, clash in ordinary school situations. Merlin tends to push people away, but Arthur keeps doing or saying things Merlin did not see coming.
 - Salazar takes an interest in how Merlin approaches magic and invites him into the [[Hogwarts#The Chamber of Secrets and Room of Requirement|Chamber of Secrets]] for private instruction. The first visit begins a sustained mentorship. Merlin discovers how much work it takes to turn his ambition into skill and starts to seek Salazar's approval.
@@ -35,7 +46,7 @@ Book I introduces Merlin to the founders' Hogwarts. Ordinary school life and pri
 
 - Merlin tells Arthur what he originally wanted and how it shaped his reasons for getting close to him. Arthur gets time to be hurt. The emotional ending belongs to Arthur, who comes looking for Merlin once he knows the truth. Their closeness can be friendship or the beginning of something more.
 - In a short coda, Morgana receives the emissary's message and learns Arthur is alive and in the North. The message sets up her pursuit in Book II while leaving Hogwarts' location secret.
-- Avalon and Galahad's recognition set up the larger story. Merlin may return to the island with Arthur near the end of Book III.
+- Galahad's recognition plants the first clue to the [[Events#The Avalon reveal|Book III reveal on Avalon]], where Merlin sees the earlier lives of the twelve knights, including Percival.
 
 ## Open while drafting
 

@@ -8,10 +8,16 @@
 
 ## Book-by-book guardrails
 
-- **Book I.** See [[Book-1-Skeleton]] for the rescue of Mordred, the Grail quest, the two recognitions on Avalon, and Morgana learning that Arthur survived.
+- **Book I.** See [[Book-1-Skeleton#The village opening]] for the Southern search and Percival's death, then [[Book-1-Skeleton]] for the rescue of Mordred, the Grail quest, the two recognitions on Avalon, and Morgana learning that Arthur survived.
 - **Book II.** The threat of war, Excalibur, and the founders' growing disagreements put pressure on Merlin and Arthur. They may have their closest period before they begin to separate. Morgana may take the southern crown late in the book. Her death can fall in either Book II or Book III.
 - **Book III.** Arthur founds Camelot and Mordred claims the South. The proposed final confrontation puts Merlin between them. His earlier memories and the significance of Avalon come into focus. The caretaker's former title can be disclosed casually.
 - **Time structure:** A 20–30-year gap between Books II and III could permit a mature Camelot, Round Table, and generational stories, but is **strictly optional**. No Arthurian parentage or artifact cameo should force the trilogy to adopt it.
+
+## The Avalon reveal
+
+- **Set-up in Book I.** Percival dies in the village fire at the start of Book I. Later, Galahad recognizes Merlin on Avalon, though Merlin has no memory of him or their prior life.
+- **Payoff late in Book III.** Merlin discovers earlier versions of the [[Characters#The original Round Table|twelve knights]] on Avalon. By now, the reader knows each one as a character in the present-era story. Merlin sees Percival again and learns that the knight looked up to him and watched out for him in the earlier life, just as his friend looked out for him in the village.
+- **Open.** Galahad could reveal the truth. What Merlin sees, how his memories relate to what Avalon shows him, and where the reveal falls in relation to the final duel are still open.
 
 ## A possible ending
 

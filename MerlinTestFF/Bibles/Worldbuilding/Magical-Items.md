@@ -18,7 +18,7 @@ A completed change of material by true Transfiguration is not the same as an ong
 
 **Book I.** Galahad guards the Grail on Avalon and has survived there for over five hundred years. Mordred hears about a hidden island at court and believes it might shelter him. Merlin sees a chance to reach the Grail. The quest and the confrontation are in [[Book-1-Skeleton#4. The island and the recognition|the Book I outline]].
 
-**Working direction.** Avalon and Galahad's longevity are linked to the Grail. Its apparent healing may come from an effect on time, and the original Merlin may have used it to manipulate time. Work out the rules after the cast discussion, with Book I's climax and a possible return to Avalon in Book III in mind. What happens if the Grail leaves Avalon is open.
+**Working direction.** Avalon and Galahad's longevity are linked to the Grail. Its apparent healing may come from an effect on time, and the original Merlin may have used it to manipulate time. Work out the rules after the cast discussion, with Book I's climax and [[Events#The Avalon reveal|the late reveal on Avalon]] in mind. What happens if the Grail leaves Avalon is open.
 
 See [[#Highland Portkey]] for the route to the island and [[#Hufflepuff's Cup]] for a possible connection between the relics.
 
@@ -38,7 +38,7 @@ In Malory, the scabbard protects Arthur from bleeding. Morgana takes it and thro
 
 ### Round Table
 
-The Round Table may represent Arthur's court and ideals. [[Characters#Galahad|Galahad]] was a knight of the original Round Table. The timing and form of a later Round Table at Camelot are open. See [[Trilogy#Time structure|the time structure notes]].
+Arthur presided over [[Characters#The original Round Table|twelve knights at the original Round Table]], including Percival and Galahad. Merlin sees the earlier fellowship in the [[Events#The Avalon reveal|Book III reveal on Avalon]]. The timing and form of a later Round Table at Camelot are open. See [[Trilogy#Time structure|the time structure notes]].
 
 ### Siege Perilous
 
@@ -72,7 +72,9 @@ The Book is in place by the time the castle is complete, alongside the [[#Quill 
 
 ### Quill of Acceptance
 
-The Quill accompanies the [[#Book of Admittance]] and is in place by the time the castle is complete. [The Book and Quill](https://www.harrypotter.com/writing-by-jk-rowling/the-quill-of-acceptance-and-the-book-of-admittance)
+The Quill accompanies the [[#Book of Admittance]] and is in place by the time the castle is complete. In the [[Book-1-Skeleton#The village opening|Book I opening]], an unusual incident with both artifacts draws Salazar's attention to Merlin. Salazar spends a month observing him before approaching him as a prospective student. The exact incident and when readers learn about it are open.
+
+[The Book and Quill](https://www.harrypotter.com/writing-by-jk-rowling/the-quill-of-acceptance-and-the-book-of-admittance)
 
 ### Hogwarts Pensieve
 

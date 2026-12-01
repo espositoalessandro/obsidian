@@ -5,7 +5,7 @@
 ## Central cast
 
 - [[Bibles/Worldbuilding/Characters#Merlin|Merlin]] — A curious, calculating Slytherin from a remote Norse village. He arrives at Hogwarts at thirteen or fourteen with no memory of his earlier life.
-  - **Book I.** Salazar recruits him and teaches him privately in the Chamber of Secrets. The Grail gives him a reason to get close to Arthur, and the attachment becomes genuine.
+  - **Book I.** He loses Percival in the village fire. Salazar recruits him and later teaches him in the Chamber of Secrets. The Grail gives him a reason to get close to Arthur, and the attachment becomes genuine.
   - **Across the trilogy.** He grows more careful about how he uses power. Recovering his memories forces him to decide whether to begin the cycle again.
 - [[Bibles/Worldbuilding/Characters#Arthur|Arthur]] — A charismatic, hot-headed Gryffindor who is clever under pressure. Godric knows he is Morgana's younger brother before the truth comes out on Avalon.
   - **Book I.** He sets aside his quarrel with Merlin to help Mordred, whose connection to him is revealed on Avalon.
@@ -31,7 +31,6 @@
 - [[Bibles/Worldbuilding/Characters#Helena Ravenclaw — future Grey Lady|Helena Ravenclaw]] — Rowena's daughter and the future Grey Lady. She is largely absent after fleeing with the diadem.
 - [[Bibles/Worldbuilding/Characters#Morgana's coven — individual members unnamed|Morgana's coven]] — A southern network of witches who advise courts and gather information. Individual members remain open.
 - [[Bibles/Worldbuilding/Characters#Morgana's emissary — unnamed|Morgana's emissary]] — Book I's antagonist, sent after Mordred. They recognize Arthur on Avalon and get word back to Morgana before their defeat.
-- [[Bibles/Worldbuilding/Characters#Galahad|Galahad]] — The original Round Table knight, sustained by Avalon for over five hundred years. He guards the Grail and recognizes Merlin from his earlier life.
 - [[Bibles/Worldbuilding/Characters#Cadogan — Gryffindor|Cadogan]] — A chaotic, brave Gryffindor who looks up to Merlin and Arthur. Arthur may knight him at Camelot, and Cadogan may carry Merlin's story beyond Hogwarts.
 - [[Bibles/Worldbuilding/Characters#Hengist of Woodcroft — Hogsmeade's founder (appearance undecided)|Hengist of Woodcroft]] — The founder of Hogsmeade. He may organize a refuge near Hogwarts for adult witches, wizards, and their families.
 - [[Bibles/Worldbuilding/Characters#Peeves — potential background presence|Peeves]] — The Hogwarts poltergeist. His presence in the founding era remains optional.
@@ -44,15 +43,22 @@
 - [[Bibles/Worldbuilding/Characters#Mordred (earlier Arthurian reference)|Mordred in legend]] — The child Arthur fears will bring him down. The literary versions inform the prophecy arc and use different family ties.
 - [[Bibles/Worldbuilding/Characters#Morgause|Morgause]] — Arthur's half-sister and Mordred's mother in Malory. Her place in this adaptation is open.
 - [[Bibles/Worldbuilding/Characters#Guinevere|Guinevere]] — Arthur's queen in legend. Her Hogwarts role and possible Ravenclaw placement are open.
-- [[Bibles/Worldbuilding/Characters#Lancelot|Lancelot]] — A knight involved in Camelot's rupture in legend. A Hogwarts appearance and Hufflepuff placement are possibilities.
+### The twelve knights
 
-### Names held in reserve
+See [[Bibles/Worldbuilding/Characters#The original Round Table|the original roster]] and [[Bibles/Novel/Events#The Avalon reveal|the Book III reveal]].
 
-- [[Bibles/Worldbuilding/Characters#^gawain|Gawain]] — Arthur's nephew in legend, associated with the Green Knight.
-- [[Bibles/Worldbuilding/Characters#^tristan|Tristan / Tristram]] — A knight linked to Isolde and King Mark and a possible recurring companion.
-- [[Bibles/Worldbuilding/Characters#^kay|Kay]] — Arthur's foster brother in some versions.
-- [[Bibles/Worldbuilding/Characters#^bedivere|Bedivere]] — The knight who returns Excalibur to the lake.
-- [[Bibles/Worldbuilding/Characters#^percival-and-bors|Percival]] and [[Bibles/Worldbuilding/Characters#^percival-and-bors|Bors]] — Grail knights in medieval accounts.
+- [[Bibles/Worldbuilding/Characters#Lancelot|Lancelot]] — A knight of the old table and part of the returning cast. His present role and possible Hufflepuff placement are open.
+- [[Bibles/Worldbuilding/Characters#^tristan|Tristran]] — Linked to Isolde and King Mark in legend. His present role is open.
+- [[Bibles/Worldbuilding/Characters#Percival|Percival]] — Merlin's oldest friend. Dies in the village fire, then appears in his earlier life on Avalon late in Book III.
+- [[Bibles/Worldbuilding/Characters#Galahad|Galahad]] — Guards the Grail on Avalon and remembers Merlin from the earlier life.
+- [[Bibles/Worldbuilding/Characters#^bors|Bors]] — A Grail knight with Percival and Galahad. His present role is open.
+- [[Bibles/Worldbuilding/Characters#^gawain|Gawain]] — Arthur's nephew in the Green Knight story. His present role is open.
+- [[Bibles/Worldbuilding/Characters#^bedivere|Bedivere]] — Returns Excalibur to the lake in Malory. His present role is open.
+- [[Bibles/Worldbuilding/Characters#^kay|Kay]] — Arthur's foster brother in some traditions. His present role is open.
+- [[Bibles/Worldbuilding/Characters#^gareth|Gareth]] — Gawain's younger brother in Malory. His present role is open.
+- [[Bibles/Worldbuilding/Characters#^yvain|Yvain]] — The Knight of the Lion. His present role is open.
+- [[Bibles/Worldbuilding/Characters#^palamedes|Palamedes]] — Pursues the Questing Beast in the legends. His present role is open.
+- [[Bibles/Worldbuilding/Characters#Mordred|Mordred]] — A knight in the older life. In the present, he is Morgana's son and Arthur's nephew.
 
 ## Distant echoes
 

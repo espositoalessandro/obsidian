@@ -16,7 +16,7 @@
 - [[Bibles/Worldbuilding/Magical-Items#Highland Portkey|Highland Portkey]] — The object said to lead to Avalon. Its form and rules are open.
 - [[Bibles/Worldbuilding/Magical-Items#Excalibur|Excalibur]] — Arthur seeks the sword and a claim the North will recognize in Book II.
 - [[Bibles/Worldbuilding/Magical-Items#Excalibur's scabbard|Excalibur's scabbard]] — A protection against bleeding in Malory. Its role here is open.
-- [[Bibles/Worldbuilding/Magical-Items#Round Table|Round Table]] — Possible emblem of Arthur's court and its ideals.
+- [[Bibles/Worldbuilding/Magical-Items#Round Table|Round Table]] — Arthur presided over twelve knights in the earlier life.
 - [[Bibles/Worldbuilding/Magical-Items#Siege Perilous|Siege Perilous]] — A possible way to explore destiny alongside the Grail.
 - [[Bibles/Worldbuilding/Magical-Items#Bleeding Lance|Bleeding Lance]] — An optional Grail relic.
 
@@ -27,7 +27,7 @@
 - [[Bibles/Worldbuilding/Magical-Items#Ravenclaw's Diadem|Ravenclaw's Diadem]] — Rowena's enchanted diadem, likely taken by Helena before Book I; it may draw power from its wearer.
 - [[Bibles/Worldbuilding/Magical-Items#Sorting Hat|Sorting Hat]] — The founders' enchanted hat, present during their tenure.
 - [[Bibles/Worldbuilding/Magical-Items#Book of Admittance|Book of Admittance]] — An admissions artifact in place by the castle's completion.
-- [[Bibles/Worldbuilding/Magical-Items#Quill of Acceptance|Quill of Acceptance]] — The Book's companion in Hogwarts admissions.
+- [[Bibles/Worldbuilding/Magical-Items#Quill of Acceptance|Quill of Acceptance]] — The Book's companion in Hogwarts admissions. Their unusual reaction to Merlin draws Salazar to the village.
 - [[Bibles/Worldbuilding/Magical-Items#Hogwarts Pensieve|Hogwarts Pensieve]] — A memory vessel that predates the school.
 
 ## Magical tools and canon references

@@ -21,9 +21,9 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Working direction:** Merlin has repeatedly chosen to begin again because of a promise or bond with Arthur. Ultimately he may release that cycle, accepting that he cannot keep manufacturing another chance to save Arthur. The mechanism, precise sacrifice, and ending are **open**.
 
-**Book I direction.** Salazar finds Merlin in a remote Norse village. Merlin grew up physically weaker than his peers in a group where strength brings status. He had little interest in what the other children valued and grew used to playing alone. He is sharp, curious, calculating, and can come across as cold. Hogwarts offers him a chance to learn what he could become, and he still tends to push people away and look after his own interests. Helping Mordred is his first act of cooperation with Arthur. During the Grail search he draws closer to Arthur for his own reasons, then develops a genuine attachment.
+**Book I direction.** Merlin grew up physically weaker than his peers in a remote Norse fishing village where strength brings status. He is sharp, curious, calculating, and can come across as cold. [[#Percival]] is his oldest friend and may be his only close friend. When Percival dies in the fire, Merlin tries to avenge him and [[#Salazar Slytherin|Salazar]] pulls him away before he can reveal his magic. Hogwarts offers him a chance to learn what he could become, and he still tends to push people away and look after his own interests. Helping Mordred is his first act of cooperation with Arthur. During the Grail search he draws closer to Arthur for his own reasons, then develops a genuine attachment.
 
-**Open.** Family, ancestry, the exact village, first manifestation of magic, and how his earlier memories return. 'Ambrosius' remains available as a name for the earlier Merlin.
+**Open.** Merlin may have been orphaned, found as a child, or raised by people unrelated to him. Who raised him, how his arrival in the village relates to his earlier life, his exact birthplace, and how his earlier memories return are open. 'Ambrosius' remains available as a name for the earlier Merlin.
 
 ### Arthur
 **Established:** Merlin's principal counterpart, love interest, and eventual ideological antagonist. **Gryffindor** is our chosen House direction. He begins with recognizable courage, conviction, openness, and a stronger instinct than Merlin to reject ruthless measures. He should not be flatly innocent or morally infallible; the virtues that make him admirable can also make his later convictions frightening.
@@ -81,6 +81,8 @@ Godric values courage, directness, and the defence of others. His House is Arthu
 ### Salazar Slytherin
 **Established:** Hogwarts co-founder, occasional exceptional instructor and recruiter of Merlin, and the founder most associated with ambition, resourcefulness, and a strong belief in magical ancestry. He must be a **formidable, genuinely compelling mentor and occasional teacher**, not a caricature from the beginning. Merlin can learn a great deal from him and understand some of his fears before recognizing the damage of his ideology. In a world where many Muggles fear magic and Hogwarts must remain hidden, Salazar can point to real dangers of betrayal or exposure, but those fears do not justify denying Muggle-born children protection or education.
 
+**The village opening.** A strange incident involving the [[Magical-Items#Book of Admittance|Book of Admittance]] and [[Magical-Items#Quill of Acceptance|Quill]] alerts Salazar to Merlin. He spends about a month observing him under the cover of an old storyteller. Salazar already knows the boy has magic and is weighing whether it is safe to recruit him. When Percival dies, Salazar stops Merlin from retaliating and exposing himself. What the Book and Quill did, and how Salazar becomes convinced to take Merlin on, are open.
+
 **Established for our story:** **The Chamber of Secrets exists and will be used.** It begins, or at least functions, as a secret place where Salazar privately teaches selected pupils magic the other founders would not approve of. This teaching gives the Chamber a real purpose in the story. It can become one element in his eventual fallout with Godric, but **the Chamber alone is not the settled cause** of the rupture.
 
 **Canon/future trajectory:** Salazar increasingly distrusts Muggle-born students and wishes to limit access to magical education; he eventually leaves Hogwarts. The Basilisk becomes part of the Chamber's dangerous legacy. Our preferred approach allows the Chamber to develop from private classroom or headquarters into something more threatening as Salazar's position hardens.
@@ -134,9 +136,15 @@ The main antagonist of Book I. Morgana sends them north to retrieve Mordred. The
 
 **Open.** Name, membership in Morgana's coven, reasons for serving her, how they identify Arthur and send the message, and their fate.
 
+### Percival
+
+Merlin's oldest friend from the Norse fishing village and possibly his only close friend. Give them ordinary time together before the ships arrive. Percival looks out for Merlin when the South comes looking for a mage. What he does to protect him is open.
+
+Percival dies in the village fire early in Book I. He is the only one of the twelve to die in the opening, and the first of them to die in the present story. Merlin tries to avenge him until Salazar pulls him away. In the earlier life, Percival was a knight of the original Round Table who looked up to Merlin and watched out for him. Merlin sees Percival again during the [[Events#The Avalon reveal|Book III reveal on Avalon]] and learns how far back their friendship goes. What Percival knew about the earlier life and exactly how Merlin learns the truth are open.
+
 ### Galahad
 
-The original knight of the Round Table has guarded the [[Magical-Items#Holy Grail|Holy Grail]] on Avalon for over five hundred years. Its effect on the island has sustained him. He recognizes Merlin from their earlier life when Merlin arrives in Book I. The reason for that recognition comes to light in Book III. His precise role in the first confrontation and what happens if the Grail leaves Avalon remain open.
+The original knight of the Round Table has guarded the [[Magical-Items#Holy Grail|Holy Grail]] on Avalon for over five hundred years. Its effect on the island has sustained him. He recognizes Merlin from their earlier life when Merlin arrives in Book I. That recognition sets up the [[Events#The Avalon reveal|Book III reveal]]. Galahad may be the one who tells Merlin about the knights and what Percival did for him in their earlier life. His precise role in the first confrontation and what happens if the Grail leaves Avalon remain open.
 
 ### Cadogan — Gryffindor
 
@@ -154,7 +162,7 @@ Chaotic, brave, impulsive, and hot-headed. He looks up to Merlin and Arthur and 
 
 ## Past cast — previous Arthurian life
 
-> The earlier Arthurian era is roughly five centuries before the Hogwarts setting. These characters and relationships provide the history underlying the cycle, but **a traditional legendary role does not automatically mean the same person must appear as a Hogwarts student**. The mechanism of return—rebirth, memory erasure, magical continuity, or something else—is not fixed. What *is* fixed is that present Merlin starts without memories of these lives.
+> The earlier Arthurian era is roughly five centuries before the Hogwarts setting. See [[#The original Round Table]] for the twelve knights and [[Events#The Avalon reveal]] for Merlin's discovery. The exact means of return and how much anyone remembers are open. Present Merlin starts without memories of his past lives.
 
 ### Merlin Ambrosius (earlier Merlin)
 **Established conceptual role:** The previous Merlin is one of the central figures bound up with Arthur and the recurring attempt to escape prophecy's destructive cycle. He may have arranged, continued, or accepted a magical process that allows them to meet again, deliberately leaving the next Merlin without memories.
@@ -178,7 +186,9 @@ Chaotic, brave, impulsive, and hot-headed. He looks up to Merlin and Arthur and 
 **Open:** How she relates to the present Morgana, whether she returns consciously, and her exact relationship to the first failed cycle.
 
 ### Mordred (earlier Arthurian reference)
-**Literary precedent, distinct from the present-era character above.** In Malory, Arthur is warned about a child who will cause his destruction; he tries to prevent it, Mordred survives, and they eventually destroy one another. Geoffrey of Monmouth instead presents Mordred as Arthur's nephew. These variants illustrate how fear can manufacture an enemy. Our current adaptation makes the Hogwarts-era Mordred Morgana's son/Arthur's nephew as a working decision; it does not require recreating the earlier legend's parentage or circumstances.
+Mordred sat at the original Round Table and has a [[#Mordred|counterpart in the present cast]]. His parentage and relationship to Arthur in the earlier life are open.
+
+**Literary precedent.** In Malory, Arthur is warned about a child who will cause his destruction; he tries to prevent it, Mordred survives, and they eventually destroy one another. Geoffrey of Monmouth instead presents Mordred as Arthur's nephew. These variants illustrate how fear can manufacture an enemy. Our current adaptation makes the Hogwarts-era Mordred Morgana's son/Arthur's nephew as a working decision; it does not require recreating the earlier legend's parentage or circumstances.
 
 ### Morgause
 **Arthurian reference, not confirmed Hogwarts-era cast.** Arthur's half-sister in Malory and Mordred's mother; **distinct from Morgana**. Include her in the backstory only as needed for the chosen Mordred/Arthur adaptation.
@@ -187,18 +197,25 @@ Chaotic, brave, impulsive, and hot-headed. He looks up to Merlin and Arthur and 
 **Arthurian reference / possible recurring character.** Traditionally Arthur's queen and central to the Camelot/Lancelot rupture. An earlier idea put **Merlin, Arthur, and Guinevere** together as a Hogwarts friendship trio, with a distant echo of Harry, Ron, and Hermione. Ravenclaw is a possible House. Her role at Hogwarts and her relationships are open.
 
 ### Lancelot
-**Arthurian reference / possible recurring character.** His relationship with Guinevere traditionally contributes to Camelot's rupture. He could reappear in the Hogwarts-era circle as a friend or wizard connected to previous lives, but that remains **optional**, with Hufflepuff as a possible House. His age and character arc are open.
 
-### Other Arthurian names held in reserve
-These are reference points from earlier brainstorming, **not an approved Hogwarts ensemble**:
+A knight of the original Round Table and a member of the present cast. His role in the current lifetime is open. Hufflepuff is a possible House if he appears at Hogwarts. In Arthurian tradition, his relationship with Guinevere contributes to Camelot's rupture.
 
-- **Gawain:** Arthur's nephew in legend, associated with the Green Knight. ^gawain
-- **Tristan / Tristram:** Knight associated with Isolde and King Mark; a possible recurring companion. ^tristan
-- **Kay:** Arthur's foster brother in some Arthurian traditions. ^kay
-- **Bedivere:** Returns Excalibur to the lake in the traditional account. ^bedivere
-- **Galahad:** The Grail knight of the earlier era is still alive in Book I. His current role is described above. His literary parentage remains a reference.
-- **Percival and Bors:** Grail knights in medieval accounts. ^percival-and-bors
-- **Sir Cadogan:** Canonical wizarding tradition links him to Merlin and the Round Table. See his Hogwarts-era profile above.
+### The original Round Table
+
+Arthur presides over twelve knights in the earlier life. Their paths through the present era take different forms, and readers should know each as a character by the time Merlin sees their past lives on Avalon. Galahad is already present in Book I as the guardian who has lived on Avalon through the intervening centuries. The exact mechanism that brings the others forward remains open. See [[Events#The Avalon reveal]].
+
+- **[[#Lancelot]]** — Devoted to Guinevere in the legends. His present role and relationships are open.
+- **Tristran** — Also spelled Tristan or Tristram. His Arthurian story links him to Isolde and King Mark. His role in the present is open. ^tristan
+- **[[#Percival]]** — A Grail knight in the earlier life. Merlin's oldest friend in the fishing village.
+- **[[#Galahad]]** — A Grail knight in the earlier life. Guards the Grail on Avalon in the present.
+- **Bors** — The third knight to complete the Grail quest in Malory. His role in the present is open. ^bors
+- **Gawain** — Arthur's nephew in the legends. He takes Arthur's place in the Green Knight's challenge. His role in the present is open. ^gawain
+- **Bedivere** — Stands by Arthur at the end and returns Excalibur to the lake in Malory. His role in the present is open. ^bedivere
+- **Kay** — Arthur's foster brother in some traditions. His role in the present is open. ^kay
+- **Gareth** — Gawain's younger brother in Malory, knighted by Lancelot. His role in the present is open. ^gareth
+- **Yvain** — The Knight of the Lion in the romances. His role in the present is open. ^yvain
+- **Palamedes** — The knight who pursues the Questing Beast. His role in the present is open. ^palamedes
+- **[[#Mordred (earlier Arthurian reference)|Mordred]]** — A knight of the old table. In the present he is Morgana's son and Arthur's nephew.
 
 ## Distant future / thematic echoes — not current cast
 
