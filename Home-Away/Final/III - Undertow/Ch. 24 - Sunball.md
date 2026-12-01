@@ -346,12 +346,6 @@ Leo failed to catch it. "So do you."
 
 He tried his sleeve. Fair.
 
-[shower scene]
-
-***
-
-[dinner scene + eod]
-
 ***
 
 Rain was tapping against the cabin roof when Taiga woke on Tuesday. Across from him, Leo had one arm out of the blankets and his face half buried in the pillow.
