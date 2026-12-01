@@ -208,7 +208,7 @@ Yoichi tossed them over. "Fine. Don't lose a finger. Crazy Lady hates paperwork.
 
 A pine had come down across the lower trail, with its top lying in the drainage cut. Yoichi had already cleared the small branches from the path. The bigger ones were still in the way.
 
-"I need that lot out before Lloyd comes down to look at the runoff," Yoichi said. He nudged a branch with his boot.
+"I need that lot out before Pipsqueak comes down to look at the runoff," Yoichi said. He nudged a branch with his boot.
 
 Leo crouched beside it. "Where do you want the cut?"
 

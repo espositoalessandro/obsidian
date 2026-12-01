@@ -103,8 +103,7 @@ Taiga looked between the two. Seeing Yuri roasting Goro never got old.
 
 Goro switched from confused to slightly embarrassed.
 
-Taiga smiled again.
-Yeah, he was home.
+Taiga smiled again. Yeah, he was home.
 
 ***
 
@@ -216,7 +215,7 @@ Hiro disappeared into the kitchen with Aiden.
 
 Yoichi looked at Keitaro. "He's still broken."
 
-Keitaro smiled. "Pretty much."
+Keitaro smiled. "Eheh, pretty much."
 
 Hunter arrived two hours later, stepping through the mess hall door with one duffel bag and enough layers to survive an arctic expedition.
 
@@ -300,12 +299,6 @@ From the doorway, Goro cleared his throat. Everyone looked over as he surveyed t
 
 Hiro straightened slightly. "Goro, sir, I can explain—"
 
-"He was bored," Yoichi said from the table.
-
-Hiro turned. "Wolfboy!"
-
-Goro's expression did not change. "That is not what I would describe as a reasonable explanation."
-
 Yuri appeared behind him, looked into the kitchen and immediately gasped. "Kyaa! Hiro, sweetheart, is that bread? Oh, please tell me that's bread!"
 
 Goro turned his head. "Yuri."
@@ -320,7 +313,7 @@ Taiga, passing the doorway, stopped. "You brought receipts to Camp Buddy?"
 
 "I am a culinary student now. Ingredient accountability matters."
 
-Then Yoshinori asked the rest of them to take a look at the storage room, because it had been neglected for a while, even during the renovations.
+Then Yoshinori asked the rest of them to take a look at the storage shed, because it had been neglected for a while.
 
 They went through a big pile of boxes that had accumulated when every cabin had been emptied out for restructuring. Most of them were full of actual trash, stuff campers had left behind, and activity props. One of the containers looked like it had been opened recently. It didn't have the same amount of dust as the others.
 
@@ -407,7 +400,7 @@ Keitaro touched one faded corner of the sign. "Yeah."
 
 Yoichi clicked his tongue. "There we go. Frogboy's getting sentimental."
 
-Keitaro looked betrayed. Hiro tucked the cookie sign under one arm.
+Hiro tucked the cookie sign under one arm.
 
 Taiga stared at him. "You're taking that?"
 
@@ -469,7 +462,7 @@ His phone buzzed in his pocket.
 **Leo:** hey camp boy
 **Leo:** you survived the wilderness?
 
-Ah, right. He had asked.
+There he went.
 
 **Taiga:** pretty much
 **Taiga:** you survived enzo?
@@ -490,6 +483,8 @@ Taiga blinked.
 **Leo:** can't argue
 **Leo:** btw you promised me pics :3
 
+Ah, right. He had asked.
+
 **Taiga:** i didn't
 
 Then he opened the camera and snapped a picture of the lake, with all the guys standing with their backs to him as they watched the sunset.
@@ -500,7 +495,7 @@ Then he opened the camera and snapped a picture of the lake, with all the guys s
 
 **Taiga:** you asked
 
-**Leo:** i didn't expect THAT 😭😭😭
+**Leo:** i didn't expect art 😭😭😭
 
 "Who are you smiling at?" Hiro said, turning back to him.
 
@@ -568,7 +563,7 @@ Taiga exhaled and looked at the pier. "...Yeah, sometimes."
 
 Keitaro's expression fell. "Taiga..."
 
-"Your face, when I burned your journal. There are times when it just comes back to me and won't go away."
+"Your face, when I... did it. There are times when it just comes back to me and won't go away."
 
 "...Sometimes I think about it too."
 
@@ -594,7 +589,7 @@ Taiga still hated that pier.
 
 ***
 
-On New Year's Eve, Yuri decided the mess hall looked depressing. This became everyone else's problem.
+On New Year's Eve, Yuri decided the mess hall still looked depressing, despite being already decorated. This became everyone else's problem.
 
 By four in the afternoon, strings of warm lights hung between beams, paper decorations had appeared along the windows, and Yuri had recruited Hunter into painting a sign despite Hunter repeatedly explaining that being an art student did not mean he had become a sign-printing service.
 
@@ -681,13 +676,17 @@ People found places around the fire. Yoshinori passed out blankets while Hiro po
 
 "What's in this?"
 
-"Chocolate. Milk. Cinnamon."
+"Chocolate, duh."
+
+Yoichi sniffed again. "Smells weird."
+
+"It's cinnamon, dumbass."
 
 "Why cinnamon?"
 
 Hiro looked personally insulted. "Ever heard of *flavor*?"
 
-"You ruined it."
+"Tch. You ruined it."
 
 "Then don't drink it."
 
