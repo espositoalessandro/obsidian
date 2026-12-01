@@ -1137,3 +1137,7 @@ Taiga put a hand on his arm and gently moved his thumb.
 Leo's face went red almost instantly.
 
 “S-sure.”
+
+***
+
+interrupted shower scene?
