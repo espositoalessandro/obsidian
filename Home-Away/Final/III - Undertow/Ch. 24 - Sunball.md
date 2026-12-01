@@ -2,7 +2,7 @@
 
 Monday started at six forty-five with somebody banging on the cabin door.
 
-"Pero qué coño…?" Leo jolted under the blanket.
+"Pero qué coño...?" Leo jolted under the blanket.
 
 "WAKE UP, DORKS!"
 
@@ -10,14 +10,14 @@ Taiga checked his phone. "It's six forty-five."
 
 "Yeah! Breakfast in fifteen!"
 
-“Tell him I died,” Leo mumbled, pulling the blanket over his head.
+"Tell him I died," Leo mumbled, pulling the blanket over his head.
 
 "Good! More eggs for me!" Yoichi called back. His footsteps receded down the path.
 
 Taiga sat up. The boards were cold under his feet, and the light coming through the window barely reached the desk.
 Leo was still buried under the blanket.
 
-Taiga smiled, shook his head and crossed to Leo’s bunk to pull the blanket down.
+Taiga smiled, shook his head and crossed to Leo's bunk to pull the blanket down.
 
 "Gnnnnnn," Leo moaned, while he curled in on himself, hugging his knees to his chest.
 
@@ -33,7 +33,7 @@ By the time Taiga had his boots laced, Leo was sitting up with his hair flattene
 
 "Yeah, welcome to my morning," he said with his eyes still half closed.
 
-Leo ruffled his hair with his hands, but the it barely changed.
+Leo ruffled his hair, but it barely changed.
 
 At breakfast, Yuri took one look at him and clasped her hands. "Oh, my."
 
@@ -99,7 +99,7 @@ Darius went through the first cabin with them. He tested a hinge after Taiga tig
 
 Taiga smiled and turned to Leo. "That was praise."
 
-Leo laughed. By the third cabin they'd settled into a rhythm: Taiga checked the windows while Leo propped the mattresses up to air, then they swapped. Leo remembered which shutter had stuck when Taiga went back to put it in the notes. 
+Leo laughed. By the third cabin they'd settled into a rhythm: Taiga checked the windows while Leo propped the mattresses up to air, then they swapped. Leo remembered which shutter had stuck when Taiga went back to put it in the notes.
 In Cabin Eight, he called Taiga over and pressed a finger into the bottom corner of the window frame. The wood gave a little.
 
 "Bad?"
@@ -136,7 +136,7 @@ Taiga laughed. "Grab a bag."
 
 "I pictured lumber."
 
-"Lucky you then, a mouse is lighter."
+"Lucky you, then. A mouse is lighter."
 
 "That does not help."
 
@@ -156,7 +156,7 @@ Taiga scratched behind one of her ears. She already had most of her weight again
 
 "Yeah, and you look over your shoulder before you answer."
 
-Taiga ran his thumb along the seam on his water bottle. "Here I usually know who's yelli-"
+Taiga ran his thumb along the seam on his water bottle. "Here I usually know who's yelli—"
 
 "DYNAMITE!"
 
@@ -174,7 +174,7 @@ Taiga stood and brushed off his pants. "You could've just asked."
 
 "I did." Yoichi turned to Leo. "You know how to use a bow saw?"
 
-"Uh- I guess? I've used one from time to time."
+"Uh... I guess? I've used one from time to time."
 
 Taiga raised an eyebrow. "Really?"
 
@@ -192,7 +192,7 @@ A pine had come down across the lower trail, with its top lying in the drainage 
 
 Leo crouched beside it. "Where do you want the cut?"
 
-Yoichi showed him. Leo asked him to hold on a second while he moved a loose branch out from under his feet, then waited until Yoichi told him he was clear. 
+Yoichi showed him. Leo asked him to hold on a second while he moved a loose branch out from under his feet, then waited until Yoichi told him he was clear.
 
 While the two of them worked, Taiga dragged the offcuts up out of the ditch, where they could get at them later without having to climb down again.
 
@@ -318,13 +318,13 @@ She held out her wrist and showed him a pink and gray one. "See? This one's with
 
 Leo's eyes were sparkling dangerously. "Oh! I really like it!"
 
-"Don't we have an inventory do make?" Taiga said impatiently.
+"Don't we have an inventory to do?" Taiga said impatiently.
 
-Yuri stuck out her tongue to him. "Ugh, killjoy. Fine, fine." She winked at Leo and put the threads back.
+Yuri stuck her tongue out at him. "Ugh, killjoy. Fine, fine." She winked at Leo and put the threads back.
 
 Taiga saw that, but went back to labeling things.
 
-By five, Yoshinori called it. Taiga and Leo walked back to Cabin Two with their gloves tucked into their pockets. 
+By five, Yoshinori called it. Taiga and Leo walked back to Cabin Two with their gloves tucked into their pockets.
 
 Leo looked down at his jeans. "These have character now."
 
@@ -356,7 +356,7 @@ Rain was tapping against the cabin roof when Taiga woke on Tuesday. Across from 
 
 "That answer was significantly worse." Leo rolled onto his back. "Wake me up when it becomes a desk job."
 
-"You study computer science, you already have one."
+"You study computer science. You already have one."
 
 "Ugh. But I came here for lumber."
 
@@ -403,13 +403,13 @@ When they were working like this, Yoshinori could go ten minutes without saying 
 
 "Leo seems to be having a good time," Yoshinori said.
 
-There we went.
+Here we go.
 
 "Apparently."
 
 Through the window he could see Leo sitting at the workbench with a pair of pruning shears in front of him and a cloth. Yoichi said something too low for Taiga to catch, and Leo laughed hard enough to have to put the oil can down. Yoichi was laughing too.
 
-Yoshinori smiled. "He also seems to be getting along with Yoichi pretty well."
+"He also seems to be getting along with Yoichi pretty well," Yoshinori said.
 
 "That's what's worrying me."
 
@@ -421,7 +421,7 @@ Taiga looked through the window again while Yoichi was brandishing a screwdriver
 
 ***
 
-The rain eased by noon, while Aiden was serving lunch in the mess hall. Water still dripped off the roof in front of the steps. 
+The rain eased by noon, while Aiden was serving lunch in the mess hall. Water still dripped off the roof in front of the steps.
 Taiga was sitting at the table with his soup when Leo came over with Yoichi, who had oil on one sleeve. Leo had a black smear across his cheek.
 
 "What are you looking at?" Leo asked.
@@ -444,7 +444,7 @@ Leo looked up from his bowl. "Sun... ball?"
 
 "That's what I said."
 
-Taiga was wandering when that would've happened. "That's  you, now."
+Taiga had been wondering when that would happen. "That's you now."
 
 Leo looked delighted. "I like it!"
 
@@ -480,8 +480,8 @@ Lloyd stuck a pencil behind his ear and passed Taiga the tape measure. "If anybo
 
 "Ugh."
 
-There was a cold wind off the water, but after a morning with their heads in windows and toolboxes it was good to be out where they could see across to the other bank. 
-They spent most of the afternoon checking fasteners and taking measurements for Lloyd. 
+There was a cold wind off the water, but after a morning with their heads in windows and toolboxes it was good to be out where they could see across to the other bank.
+They spent most of the afternoon checking fasteners and taking measurements for Lloyd.
 
 Near the end Leo called Taiga over. "Is this supposed to move?"
 
@@ -489,7 +489,7 @@ He pushed on the railing, and the post gave at the base.
 
 "Mh. Bolts are loose. Can you hold it straight?"
 
-Leo braced it with both hands while Taiga knelt beside him and took out the wrench. 
+Leo braced it with both hands while Taiga knelt beside him and took out the wrench.
 Yuri came down the pier with a camera just as he got the first bolt to turn.
 
 "A little closer together, please!"
@@ -506,7 +506,7 @@ The shutter clicked. Taiga tightened the last bolt and sat back on his heels. Le
 
 "We're done!" Leo called back. He took the wrench from Taiga and carried it back with the rest of the tools.
 
-Still on his knees, Taiga watched the two of them going with a smile. 
+Still on his knees, Taiga watched the two of them going with a smile.
 
 ***
 
@@ -550,7 +550,7 @@ The road into town curved away from the lake. The pines thinned, and a few house
 
 Leo bumped him. "Fuck off."
 
-The supermarket was at the far end of the strip of shops. 
+The supermarket was at the far end of the strip of shops.
 Taiga went in with Leo dragging a crooked cart after him. They found most of the list without splitting up. Taiga picked out the milk and eggs while Leo took charge of anything that came in a box.
 
 At the produce display, Leo began inspecting tomatoes with a seriousness Taiga had seen him bring to maybe two lab assignments.
@@ -567,7 +567,7 @@ Taiga chuckled and went a couple of aisles further for the onions. He had only t
 
 "...Taiga?"
 
-His hand stopped halfway to a fourth onion. 
+His hand stopped halfway to a fourth onion.
 
 He knew that voice. But... that couldn't be.
 
