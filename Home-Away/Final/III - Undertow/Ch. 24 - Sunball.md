@@ -468,3 +468,117 @@ Leo waited until Yuri, still giggling, was back inside. "Is she like this with a
 
 ***
 
+By early afternoon they could work out on the dock. Darius had roped off three boards that needed replacing, and Goro stood at the shore with his arms crossed.
+
+"The damaged section is off-limits until the new boards are in."
+
+"We can see the rope," Yoichi said.
+
+"I am aware. Somebody will still decide it's a decorative suggestion."
+
+Taiga looked at Yoichi at the exact moment Yoichi looked at him.
+
+"That," Goro said, "is exactly why I am saying it."
+
+Lloyd stuck a pencil behind his ear and passed Taiga the tape measure. "If anybody discovers the lake has moved three inches since last autumn, tell me before I finish this drawing."
+
+"The lake doesn't move," Darius said.
+
+"Ugh."
+
+There was a cold wind off the water, but after a morning with their heads in windows and toolboxes it was good to be out where they could see across to the other bank. 
+They spent most of the afternoon checking fasteners and taking measurements for Lloyd. 
+
+Near the end Leo called Taiga over. "Is this supposed to move?"
+
+He pushed on the railing, and the post gave at the base.
+
+"Mh. Bolts are loose. Can you hold it straight?"
+
+Leo braced it with both hands while Taiga knelt beside him and took out the wrench. 
+Yuri came down the pier with a camera just as he got the first bolt to turn.
+
+"A little closer together, please!"
+
+"Now? We're holding a railing," Taiga said.
+
+"Yes, I'm documenting all the hard work!"
+
+Leo called over his shoulder, "Take it before he gets up, then."
+
+The shutter clicked. Taiga tightened the last bolt and got to his knees. Leo pushed on the post once more to make sure it held.
+
+"YOU TWO DONE OR YOU BUILDING A HOUSE OUT THERE?" Yoichi called from shore.
+
+"We're done!" Leo called back. He took the wrench from Taiga and carried it back with the rest of the tools.
+
+Still on his knees, Taiga watched the two of them going with a smile. 
+
+***
+
+They were still outside the maintenance shed when Yoshinori came looking for them with a folded piece of paper. Taiga already knew what that meant.
+
+"What does Aiden need?"
+
+"More than one thing, apparently."
+
+Leo took the list. Milk, eggs, onions, dish soap, coffee, rice. Then *good onions* and, underlined twice at the bottom, *good tomatoes*.
+
+"How are we supposed to tell if the tomatoes are good?" Leo asked.
+
+Yoshinori shrugged. "Aiden says you'll know."
+
+"That is not reassuring."
+
+"Why can't Yoichi go?" Taiga said.
+
+"Because I can fucking hear you," Yoichi said from inside the shed.
+
+Yoshinori didn't turn. "Yoichi is helping me finish the shelving."
+
+"We can handle a supermarket," Leo said.
+
+Yoshinori handed Taiga the camp card. "Try to be back by six, please."
+
+Leo checked his phone. "Plenty of time."
+
+Taiga pocketed the card. "Come on."
+
+The road into town curved away from the lake. The pines thinned, and a few houses came into view, then a church, a mechanic and a pharmacy with a blinking green sign. Leo walked beside Taiga with a picture of the grocery list open on his phone. Aiden had written a little two beside the rice.
+
+"Do we really need two bags?"
+
+"You saw how much you ate at lunch."
+
+"Hey! You eat a lot as well."
+
+"You'll be dragging yourself on the pitch when we go back."
+
+Leo bumped him. "Fuck off."
+
+The supermarket was at the far end of the strip of shops. 
+Taiga went in with Leo dragging a crooked cart after him. They found most of the list without splitting up. Taiga picked out the milk and eggs while Leo took charge of anything that came in a box.
+
+At the produce display, Leo began inspecting tomatoes with a seriousness Taiga had seen him bring to maybe two lab assignments.
+
+"You know Aiden doesn't need them for a culinary championship, right?"
+
+"He said *good*, so they have to be good!"
+
+"How can you even tell?"
+
+"We got tomatoes in the Caribbean, you know."
+
+Taiga chuckled and went a couple of aisles further for the onions. He had only three in his bag when someone called his name from behind him.
+
+"...Taiga?"
+
+His hand stopped halfway to a fourth onion. 
+
+He knew that voice. But... that couldn't be.
+
+Taiga turned and saw him. Same dark hair, but shorter and his face was thinner than the one Taiga remembered. Especially around the jaw, but he still held his chin the same way when he didn't know if he should come any closer.
+
+He lowered the bag.
+
+"Kieran?"
