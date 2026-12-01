@@ -1,6 +1,6 @@
 # Book I Skeleton
 
-> [[Merlin-FF|Project index]] · [[Trilogy#The trilogy|Trilogy direction]] · [[Book-1-Reference|Chapter reference]]
+> [[Merlin-FF|Project index]] · [[Trilogy#The trilogy|Trilogy direction]] · [[Book I/Book-1-Reference|Chapter reference]]
 
 Book I starts in Merlin's fishing village, where a Southern search for magic ends in fire and Percival's death. Merlin leaves with Salazar and enters the founders' Hogwarts. Ordinary school life and private training with Salazar run alongside the search for the [[Magical-Items#Holy Grail|Holy Grail]]. Helping Mordred first brings Merlin and Arthur together. The Grail gives Merlin a reason to keep Arthur close, and what begins as convenience becomes a friendship he cares about.
 

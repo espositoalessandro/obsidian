@@ -4,7 +4,7 @@
 - [[Characters-Reference|Characters reference]] — Individual cast summaries and links to their profiles.
 - [[Items-Reference|Items reference]] — Magical and legendary items, with a link to each entry.
 - [[Novel-Reference|Novel reference]] — Books, events, continuity, and the larger story.
-- [[Book-1-Reference|Book I chapter reference]] — Short summaries and links to the outline.
+- [[Book I/Book-1-Reference|Book I chapter reference]] - Short summaries and links to the outline.
 - [[Bibles/Novel/Book-1-Skeleton|Book I outline]] — The current drafting outline.
 
 ## Open decisions

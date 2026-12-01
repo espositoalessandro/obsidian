@@ -4,7 +4,7 @@
 
 ## Books
 
-- [[Book-1-Reference|Book I chapter reference]] — Short summaries and links to the outline.
+- [[Book I/Book-1-Reference|Book I chapter reference]] - Short summaries and links to the outline.
 - [[Bibles/Novel/Book-1-Skeleton|Book I outline]] — Percival and the village, recruitment, Chamber lessons, the Grail hunt, and the Avalon confrontation.
 - [[Bibles/Novel/Trilogy#Book II|Book II direction]] — Arthur seeks Excalibur as the North prepares for war.
 - [[Bibles/Novel/Trilogy#Book III|Book III direction]] — Arthur builds Camelot and Mordred claims the South.
