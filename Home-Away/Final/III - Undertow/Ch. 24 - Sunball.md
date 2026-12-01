@@ -275,3 +275,196 @@ Lloyd pushed the sandwich plate toward him. "Well, now I know where the water go
 Yuri arrived with a stack of labels tucked under one arm and set them down beside Taiga's plate. So much for the rest of his lunch break.
 
 ***
+
+The equipment inventory took most of the afternoon. There were life jackets, paddles, lanterns and boxes of craft supplies with labels Taiga remembered from his first summer. Yuri's new system used three colors.
+
+"Blue means inspected?" Leo asked.
+
+"Exactly!"
+
+"Yellow?"
+
+"Needs cleaning. Red means we fix it or get rid of it."
+
+Leo ran his finger down the edge of a freshly labeled bin. "This is beautiful."
+
+"Do not encourage her," Taiga said.
+
+"Thank you, Leo! If I have to stare at those shelves all day, they may as well look nice."
+
+"Yoshinori organizes stuff," Taiga said.
+
+"Yes. Boringly."
+
+"I heard that," Yoshinori called from the doorway.
+
+Yuri put a blue sticker at the top of his clipboard on her way past.
+
+Taiga counted life jackets while Leo tested the lanterns. Yuri made it through most of the craft supplies before Leo held up a tangle of bracelet thread and asked what bin it went in.
+
+"Oooh! These are very special items, dear!"
+
+Taiga rolled his eyes. "They're not."
+
+Yuri pouted at him. "You know you are the only one who still doesn't have one!"
+
+"And I plan to keep it that way."
+
+"Uh... what are those?" Leo asked confusedly.
+
+"Those are the threads with which we make our friendship bracelets!"
+
+She held out her wrist and showed him a pink and gray one. "See? This one's with my dad!"
+
+Leo's eyes were sparkling dangerously. "Oh! I really like it!"
+
+"Don't we have an inventory do make?" Taiga said impatiently.
+
+Yuri stuck out her tongue to him. "Ugh, killjoy. Fine, fine." She winked at Leo and put the threads back.
+
+Taiga saw that, but decided not to say anything and they went back to labeling things.
+
+By five, Yoshinori called it. Taiga and Leo walked back to Cabin Two with their gloves tucked into their pockets. 
+
+Leo looked down at his jeans. "These have character now."
+
+"It's mud."
+
+"Well, they are working pants now!"
+
+They left their boots outside. Leo dropped his gloves on the desk and fell back on his bunk without taking his jacket off.
+
+"My God, I'm dead."
+
+"You still need to shower."
+
+"Yeah, yeah. In a minute."
+
+Taiga threw him a folded sock. "You smell like a wet tree."
+
+Leo failed to catch it. "So do you."
+
+He tried his sleeve. Fair.
+
+[shower scene]
+
+***
+
+[dinner scene + eod]
+
+***
+
+Rain was tapping against the cabin roof when Taiga woke on Tuesday. Across from him, Leo had one arm out of the blankets and his face half buried in the pillow.
+
+"Please tell me rain cancels camp maintenance."
+
+"It changes camp maintenance."
+
+"That answer was significantly worse." Leo rolled onto his back. "Wake me up when it becomes a desk job."
+
+"You study computer science, you already have one."
+
+"Ugh. But I came here for lumber."
+
+"You complained about lumber yesterday."
+
+"I complained about mud inside my sock. The lumber was innocent."
+
+By breakfast, the rain had made puddles all the way from their cabin to the mess hall. Aiden had eggs, toast and a pan of something with peppers.
+
+"We can leave the lower trail until it dries out," Yoshinori said. "There are windows to check in the main lodge, tools to clean and the kitchen shelves Aiden has been avoiding since last Wednesday."
+
+"I haven't been avoiding them! I've been allowing the problem to mature."
+
+"It dumped six pans on your head," Yoichi said.
+
+"Five pans."
+
+Leo leaned toward Taiga. "I like it here."
+
+Taiga hid his smile behind his coffee.
+
+He got up after breakfast expecting Leo to follow him to the lodge. Yoshinori asked him to check two window frames, then turned to Leo.
+
+"Would you give Yoichi a hand in the maintenance shed? We've got some tools to clean and oil."
+
+"Can he tell a wrench from a screwdriver?" Yoichi asked.
+
+"Yep! I can also identify several advanced objects, including hammers."
+
+"Tch. Fine."
+
+Leo drank the last of his coffee and stood. "See you later."
+
+"Try not to lose a finger," Taiga said.
+
+Leo pulled on his jacket and followed Yoichi into the rain.
+
+The main lodge smelled like wet coats and old wood. Yoshinori had already moved the furniture out of their way. The first window was fine. On the second one, a little water had run down the frame and pooled behind the trim. Taiga pressed the wood with his thumb. The trim came away from the wall far enough for him to see the wet plaster behind it.
+
+"That'll need to come off," he said.
+
+Yoshinori laid a rag on the sill and handed him the pry bar. They worked quietly for a while, Taiga loosening the trim and Yoshinori holding it steady.
+When they were working like this, Yoshinori could go ten minutes without saying a word. It was one of the things Taiga liked about working with him, even if nobody would believe him if he said so.
+
+"Leo seems to be having a good time," Yoshinori said.
+
+There we went.
+
+"Apparently."
+
+Through the window he could see Leo sitting at the workbench with a pair of pruning shears in front of him and a cloth. Yoichi said something too low for Taiga to catch, and Leo laughed hard enough to have to put the oil can down. Yoichi was laughing too.
+
+Yoshinori smiled. "He also seems to be getting along with Yoichi pretty well."
+
+"That's what's worrying me."
+
+He laughed. "It's a good thing. Yoichi must be feeling pretty lonely here when you guys are away."
+
+Taiga looked through the window again while Yoichi was brandishing a screwdriver at Leo, who was still smiling.
+
+"...Yeah."
+
+***
+
+The rain eased by noon, while Aiden was serving lunch in the mess hall. Water still dripped off the roof in front of the steps. 
+Taiga was sitting there with his soup when Leo came over with Yoichi, who had oil on one sleeve. Leo had a black smear across his cheek.
+
+"What are you looking at?" Leo asked.
+
+"You've got grease on your face."
+
+Leo wiped the wrong cheek.
+
+"Come here." Taiga took a napkin and wiped the smear. "There."
+
+Leo's ears went a little pink. "Thanks."
+
+Yoichi had a smirk halfway to his face by the time he sat down. Taiga took a sip of soup while glaring at him.
+
+Aiden came by with a plate of bread. "There you are! How'd you two get on?"
+
+"Sunball's not completely useless," Yoichi said.
+
+Leo looked up from his bowl. "Sun... ball?"
+
+"That's what I said."
+
+Taiga was wandering when that would've happened. "That's  you, now."
+
+Leo looked delighted. "I like it!"
+
+Yuri came out of the kitchen with a stack of bowls. "Aw, look at that!"
+
+Taiga braced himself. Yuri beamed straight at Yoichi. "You made a friend! Could this mean that things are getting... more complicated?" she said, winking at Taiga.
+
+"Fuck off." Yoichi picked up his bowl. "I'm eating somewhere else."
+
+Leo waited until Yuri, still giggling, was back inside. "Is she like this with all the scouts?"
+
+"She spares no one."
+
+"God. She's even worse than my sister."
+
+***
+
