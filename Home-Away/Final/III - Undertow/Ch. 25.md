@@ -6,19 +6,19 @@ There were eggs in it and a bag of apples. Taiga looked at those for a second wh
 
 "...I could say the same."
 
-"W-Well, my aunt just moved out here, I'm helping her bit with little things here and there."
+"W-Well, my aunt just moved out here. I'm helping her out with a few things."
 
 "I see."
 
 Kieran ran his thumb along the basket handle. "So... how about you?"
 
-He lifted his bag. "Groceries for camp."
+Taiga lifted the bag of onions. "Groceries for camp."
 
 "Oh! You w-went back then? But I thought it was closed outside of summer."
 
 Taiga chose his answer carefully. "Yeah. And, it is, technically. I'm just helping out with maintenance before the season starts."
 
-Kieran looked surprised by Taiga's words. He scratched the back of his head. "I see. It's... good to see you're still there. I-I heard rumors, I though camp was about to close for good."
+Kieran looked surprised by Taiga's words. He scratched the back of his head. "I see. It's... good to see you're still there. I-I heard rumors. I thought camp was about to close for good."
 
 "It didn't."
 
@@ -26,7 +26,7 @@ It came out faster and sharper than Taiga would have liked, but something in Kie
 
 "Okay, these should be good enou- Oh, hi!"
 
-A cart rattled around the end of the produce display. Leo had the tomatoes bag in one hand.
+A cart rattled around the end of the produce display. Leo had a bag of tomatoes in one hand. He set it in the cart.
 
 Kieran glanced at him in surprise. 
 
@@ -46,11 +46,11 @@ Kieran looked at Taiga with his eyebrows raised. "Wha- You went to college?"
 
 "Well, I used to-"
 
-Taiga felt that conversation was doing into a dangerous territory. "Sorry to cut you short, Kieran, but we still have things to do and Yoshi asked us to be back as soon as possible."
+Taiga felt the conversation was heading into dangerous territory. "Sorry to cut you short, Kieran, but we still have things to do and Yoshi asked us to be back as soon as possible."
 
 He caught Leo glancing at him in confusion, but he said nothing. Bless him. 
 
-Kieran froze for half a second, before smiling awkwardly. "Oh! R-Right, well I don't want to hold you two. It was good seeing you."
+Kieran froze for half a second, before smiling awkwardly. "Oh! R-Right, well I don't want to hold you two up. It was good seeing you."
 
 Taiga nodded. "Yeah." Then he turned to Leo. "Let's go."
 
@@ -58,13 +58,13 @@ Taiga nodded. "Yeah." Then he turned to Leo. "Let's go."
 
 "Yeah, you too."
 
-They turned into another aisle to look for coffee.
+They turned into the next aisle.
 
 "Damn, for a moment I thought he was Skylar! He looked just like him."
 
 "Yeah, they're from the same country."
 
-"Oh! That explains a lot. Old friend?"
+"Old friend?"
 
 "...Kinda, he was a scout."
 
