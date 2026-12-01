@@ -23,7 +23,7 @@ Taiga smiled, shook his head and crossed to Leo's bunk to pull the blanket down.
 
 "I have no idea what the fuck you just said. Come on, morning training."
 
-"Gnnnn, Mercer doesn't speak to me before seven."
+"Gnnnn... Mercer doesn't speak to me before seven."
 
 "He absolutely does."
 
