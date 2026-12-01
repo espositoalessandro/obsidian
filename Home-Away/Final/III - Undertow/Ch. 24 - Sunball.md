@@ -454,7 +454,7 @@ Taiga braced himself. Yuri beamed straight at Yoichi. "You made a friend! Could 
 
 "Fuck off." Yoichi picked up his bowl. "I'm eating somewhere else."
 
-Leo waited until Yuri, still giggling, was back inside. "Is she like this with all the scouts?"
+Leo waited until Yuri, still giggling, was back in the kitchen. "Is she like this with all the scouts?"
 
 "She spares no one."
 
