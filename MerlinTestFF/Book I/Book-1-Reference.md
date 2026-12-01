@@ -9,6 +9,7 @@
 - [[Bibles/Novel/Book-1-Skeleton#^chapter-3|Chapter 3]] — Percival dies in the fire. Merlin wants revenge, and Salazar gets him away.
   - [[Bibles/Novel/Book-1-Skeleton#Optional version of the fire|Optional fire scene]] — Merlin's outburst and loss of consciousness, with a possible seal.
 - [[Bibles/Novel/Book-1-Skeleton#^chapter-4|Chapter 4]] — Merlin travels with Salazar toward Hogwarts. The chapter ends with his first sight of the castle.
+- [[Bibles/Novel/Book-1-Skeleton#^chapter-5|Chapter 5]] — Merlin takes in the castle up close and learns how the founders recruit students in summer. Salazar is the last to return after spending a month assessing him.
 
 ## Later in Book I
 

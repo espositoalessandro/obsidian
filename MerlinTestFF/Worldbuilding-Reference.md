@@ -6,6 +6,7 @@
 
 - [[Bibles/Worldbuilding/Hogwarts#Purpose, independence, and secrecy|Founding and secrecy]] — Godric's refuge grows into a hidden school.
 - [[Bibles/Worldbuilding/Hogwarts#Hogwarts governance and academic organization|School life]] — Four founders govern. Professors teach and award House points. Students advance by subject.
+- [[Bibles/Worldbuilding/Hogwarts#Summer recruitment and autumn term|School calendar]] — The founders recruit during summer and return to teach when autumn lessons begin.
 - [[Bibles/Worldbuilding/Hogwarts#The Chamber of Secrets and Room of Requirement|Hidden rooms]] — Salazar teaches privately in the Chamber. The Room of Requirement emerges from the castle's enchantments.
 - [[Bibles/Worldbuilding/Hogwarts#Purpose, independence, and secrecy|Hogwarts' energy supply]] — The castle draws tiny contributions from its magical residents; low occupancy may leave some functions inactive. The exact rate and priorities are open.
 - [[Bibles/Worldbuilding/Hogwarts#Hogsmeade — a possible sanctuary for adults|Hogsmeade]] — Hengist may establish a refuge for adults and families near the school.

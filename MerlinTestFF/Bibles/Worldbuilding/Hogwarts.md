@@ -30,6 +30,10 @@ The founders continue to seek out young people who show signs of magic and may r
 
 The precise staff roster, location, provisions, access routes, and recruitment practices remain **open**. There can be trusted local support without revealing Hogwarts to northern rulers.
 
+### Summer recruitment and autumn term
+
+All four founders spend the summer travelling in search of prospective students. When the first winds of autumn arrive, they return to Hogwarts and stay there to teach. Lessons begin with their return.
+
 ### Hogwarts governance and academic organization
 
 **Established (November 2026):** At Merlin's arrival Hogwarts is an established school approximately **40–50 years old**, with **roughly 300 students**. It has a professional teaching staff; regular courses are taught by teachers, **not routinely by the founders**. The four founders form a **council governing the school**, and there is **no headmaster** yet. Their ordinary responsibilities include administration, protecting the institution, and recruiting students. They may occasionally teach a special lesson, demonstrate rare magic, or give exceptional personal instruction. The council's voting rules, division of responsibilities, and exact staff structure remain **open**.

@@ -27,6 +27,7 @@ Book I starts in Merlin's fishing village, where a Southern search for magic end
 
 ### Arrival at Hogwarts
 
+- **Chapter 5.** Merlin approaches Hogwarts and looks around the castle in astonishment. He learns that [[Hogwarts#Summer recruitment and autumn term|all four founders spend the summer travelling to find students]] and return with the first winds of autumn to teach. Salazar is the last founder back this year because he spent a whole month assessing Merlin. ^chapter-5
 - Merlin has no memory of his earlier life. He enters Slytherin as a beginner.
 - Hogwarts has been running for roughly forty to fifty years. Give Merlin time to discover the school through classes, friendships, House life, and encounters with the founders. Regular professors teach the curriculum, and the founders [[Hogwarts#Hogwarts governance and academic organization|govern the school as a council]].
 - Merlin and [[Characters#Arthur|Arthur]], a Gryffindor, clash in ordinary school situations. Merlin tends to push people away, but Arthur keeps doing or saying things Merlin did not see coming.
