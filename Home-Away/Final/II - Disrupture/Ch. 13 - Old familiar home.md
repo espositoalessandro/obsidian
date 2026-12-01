@@ -569,7 +569,7 @@ Keitaro's expression fell. "Taiga..."
 
 Of course he did. He was the one who got hurt by it, idiot.
 
-"And that makes me see how you've come such a long way since then, Taiga."
+"And that makes me see how far you’ve come since then, Taiga."
 
 "Your journal is still sitting half burned somewhere."
 
@@ -704,7 +704,7 @@ He was about to put it in his pocket when the screen lit up again.
 
 **Leo:** HAPPY NEW YEAR AG
 
-A photo followed: a very blurred selfie of Leo smiling from a ridiculous low angle that made his face look triangular. Behind him, pure chaos was happening.
+A photo followed: a very blurred selfie of Leo smiling from a ridiculously low angle that made his face look triangular. Behind him, pure chaos was happening.
 
 **Leo:** resolution idea: increase eloquence by 10%
 
