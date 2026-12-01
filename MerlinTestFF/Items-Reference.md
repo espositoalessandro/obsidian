@@ -27,7 +27,7 @@
 - [[Bibles/Worldbuilding/Magical-Items#Ravenclaw's Diadem|Ravenclaw's Diadem]] — Rowena's enchanted diadem, likely taken by Helena before Book I; it may draw power from its wearer.
 - [[Bibles/Worldbuilding/Magical-Items#Sorting Hat|Sorting Hat]] — The founders' enchanted hat, present during their tenure.
 - [[Bibles/Worldbuilding/Magical-Items#Book of Admittance|Book of Admittance]] — An admissions artifact in place by the castle's completion.
-- [[Bibles/Worldbuilding/Magical-Items#Quill of Acceptance|Quill of Acceptance]] — The Book's companion in Hogwarts admissions. A possible reaction to Merlin draws Salazar to the village.
+- [[Bibles/Worldbuilding/Magical-Items#Quill of Acceptance|Quill of Acceptance]] — The Book's companion in Hogwarts admissions. An unusual reaction from the pair could draw Salazar to the village.
 - [[Bibles/Worldbuilding/Magical-Items#Hogwarts Pensieve|Hogwarts Pensieve]] — A memory vessel that predates the school.
 
 ## Magical tools and canon references
