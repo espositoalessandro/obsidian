@@ -72,7 +72,7 @@ The Book is in place by the time the castle is complete, alongside the [[#Quill 
 
 ### Quill of Acceptance
 
-The Quill accompanies the [[#Book of Admittance]] and is in place by the time the castle is complete. In the [[Book-1-Skeleton#The village opening|Book I opening]], an unusual incident with both artifacts draws Salazar's attention to Merlin. Salazar spends a month observing him before approaching him as a prospective student. The exact incident and when readers learn about it are open.
+The Quill accompanies the [[#Book of Admittance]] and is in place by the time the castle is complete. An unusual reaction from the Book and Quill could be what draws Salazar's attention to Merlin before the [[Book-1-Skeleton#The village opening|Book I opening]]. The exact reaction and when readers learn about it are open.
 
 [The Book and Quill](https://www.harrypotter.com/writing-by-jk-rowling/the-quill-of-acceptance-and-the-book-of-admittance)
 

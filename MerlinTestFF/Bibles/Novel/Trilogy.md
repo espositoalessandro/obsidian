@@ -6,7 +6,7 @@
 
 The story follows Merlin as a real beginner at Hogwarts, around thirteen or fourteen, arriving **40–50 years after the school's foundation**, in an unspecified early medieval period. He has no memory of his life in the Arthurian era roughly five centuries earlier and has to learn magic for himself. We eventually follow him into becoming the wizard later generations remember.
 
-Merlin grows up in a remote Norse fishing village. Percival is his oldest friend and may be his only close friend. A Southern expedition searching for a mage leads to a fire that kills Percival. Salazar has been watching Merlin for about a month under the cover of a storyteller, alerted by an incident with the Book and Quill. Merlin's family background, the Book and Quill's reaction, and the final terms of Salazar's invitation are open. See [[Book-1-Skeleton#The village opening]].
+Merlin grows up in a remote Norse fishing village. Percival is his oldest friend and may be his only close friend. A Southern expedition searching for a mage leads to a fire that kills Percival. Salazar has been watching Merlin for about a month under the cover of a storyteller. A strange incident with the Book and Quill may have alerted him. Merlin's family background, what happens when he tries to avenge Percival, and the final terms of Salazar's invitation are open. See [[Book-1-Skeleton#The village opening]].
 
 ## The trilogy
 

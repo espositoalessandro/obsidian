@@ -10,9 +10,15 @@ Book I starts in Merlin's fishing village, where a Southern search for magic end
 
 - **Chapter 1.** Spend the chapter on ordinary life in the Norse fishing village. [[Characters#Merlin|Merlin]] is around thirteen or fourteen. [[Characters#Percival|Percival]] is his oldest friend and may be his only close friend. Their company gives the village scenes their momentum. End with ships on the horizon. The village has been expecting its own boats, and these are strangers.
 - **Chapter 2.** Morgana has sent the soldiers to find a mage. They know someone magical lives in the village and are still trying to identify them. The soldiers camp outside and start by asking questions peacefully. They grow impatient as answers fail to come. Let the occupation and the boys' response to it carry the chapter. End with the first clear act of violence.
-- **Chapter 3.** The violence escalates to a fire, and Percival dies. Merlin is furious and goes after the people responsible. [[Characters#Salazar Slytherin|Salazar]] pulls him away before he can expose his magic. The exact lead-up to the fire and Percival's actions during the search are open.
-- **Salazar's cover.** Salazar has spent about a month in the village posing as an old storyteller. He already knows Merlin has magic. Something strange happened with the [[Magical-Items#Book of Admittance|Book]] and [[Magical-Items#Quill of Acceptance|Quill]], and he has been watching because he fears what the boy might be capable of. Hold back the nature of the anomaly and the reason Salazar came until later.
+- **Chapter 3.** The violence escalates to a fire, and Percival dies. Merlin is furious and goes after the people responsible. In the current outline, [[Characters#Salazar Slytherin|Salazar]] pulls him away before he can expose his magic. The exact lead-up to the fire and Percival's actions during the search are open.
+- **Salazar's cover.** Salazar has spent about a month in the village posing as an old storyteller. He already knows Merlin has magic. He has been watching because he fears what the boy might be capable of. A strange reaction from the [[Magical-Items#Book of Admittance|Book]] and [[Magical-Items#Quill of Acceptance|Quill]] could be what first drew him there. The exact reaction and when to reveal it are open.
 - **Open.** Merlin may be an orphan or foundling, or have been raised by people unrelated to him. His household, how he came to the village, and how he comes to choose Hogwarts are still open.
+
+#### Optional version of the fire
+
+- Merlin tries to avenge Percival. His magic surges out of control, kills the entire company of soldiers, and leaves him unconscious. From Merlin's point of view, we might see one soldier fall before he passes out. The full extent of the outburst could come out later.
+- Salazar could place a seal on Merlin before carrying him away. It would cap how much power Merlin can channel at once. He could still learn, improve, and tire from casting. Merlin might notice the same abrupt limit in very different Chamber exercises, while Salazar always knows when to stop him.
+- If the story uses the seal, its discovery could bring out what happened in the village and what Salazar did afterward. Lifting it later would let Merlin draw on more power after he has spent years learning control. The outburst, the seal, and the Book and Quill's reaction are all options to revisit when drafting.
 
 ### Arrival at Hogwarts
 
