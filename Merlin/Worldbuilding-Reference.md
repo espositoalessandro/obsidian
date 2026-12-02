@@ -29,6 +29,7 @@
 - [[Bibles/Worldbuilding/Power-System#Taboos and old magic|Older magic]] — Spell traditions, local taboos, and precedents for magic that depends on choice.
 ## Emerging magical disciplines and canonical departures
 
+- [[Bibles/Worldbuilding/Soul-Magic#Wand cores and creature souls — working hypothesis|Wand cores and souls]] — Working hypothesis that cores preserve either **small soul fragments or non-soul imprints** of donor creatures; mechanism, donor consent, fate after donor death, and any energy reserve remain unresolved. See [[Bibles/Worldbuilding/Magical-Items#Wands|wandlore]].
 - [[Bibles/Worldbuilding/Soul-Magic#Narrative consequences and unresolved questions|Soul Magic in the trilogy]] — Hinted at in Book I and introduced through Salazar's Chamber lessons in Book II; Merlin's cycle remains unexplained, and bloodline claims belong to Salazar, not established magical law.
 - [[Bibles/Worldbuilding/Power-System#Canonical exceptions and unresolved phenomena|Canon departures]] — Only HP4's extreme *Accio* range and HP6's incantation-only casting are confirmed exceptions to our ordinary spellcasting rules. Other unusual phenomena remain open.
 - [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar's teaching and prejudice]] — Recognition of Merlin's ability in Book I becomes an intellectual and ethical conflict over Soul Magic and ancestry in Book II.
