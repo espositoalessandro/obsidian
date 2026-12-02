@@ -4,7 +4,7 @@
 
 ## Innate magic and spellcasting
 
-Witches and wizards are born with magical power. The same power can take many forms. Strong emotions can bring it to the surface before a person has learned to cast deliberately. The effect may follow an immediate desire, but its form is unpredictable. A frightened child who wants to escape might tear the latch out of a door without meaning to.
+**All living organisms have souls, and souls are the source of magical power.** Witches and wizards are born with the **faculty to access and channel** that power; Muggles have souls but lack that faculty. The same underlying power can take many forms. Strong emotions can bring it to the surface before a person has learned to cast deliberately. The effect may follow an immediate desire, but its form is unpredictable. A frightened child who wants to escape might tear the latch out of a door without meaning to.
 
 Deliberate casting channels magic through an intention. [[Magical-Items#Wands|A wand]] focuses the magic, and an incantation gives the intention a precise, repeatable form. Some spells also require a particular feeling or motive.
 
@@ -14,9 +14,9 @@ Casting without speaking and casting without a wand are separate skills. An exce
 
 ### The innate faculty and the activation switch
 
-A witch or wizard possesses an **innate magical faculty**: a capacity to initiate and control magical action that a Muggle cannot reproduce simply by thinking the same thoughts. It is analogous to an additional motor faculty. A person can picture lifting an arm without actually doing so; likewise, **wishing for an effect and activating magic are separate acts**. The mental command must engage the magical faculty. A Muggle may understand the spell's intended result and technique but lacks that means of execution.
+A witch or wizard possesses an **innate magical faculty**: a capacity to **access power originating in the soul**, then initiate and control magical action in a way that a Muggle cannot reproduce simply by thinking the same thoughts. It is analogous to an additional motor faculty. A person can picture lifting an arm without actually doing so; likewise, **wishing for an effect and activating magic are separate acts**. The mental command must engage the magical faculty. A Muggle may understand the spell's intended result and technique but lacks that means of execution.
 
-The analogy is functional, **not an anatomical discovery**. Whether this faculty is a discrete brain structure, a distributed property of the nervous system, or something less physical remains unknown. Heredity is involved in magical ability, but the genetic mechanism is not defined.
+**Source, faculty, and skill are distinct:** the soul supplies magic; the faculty is the innate 'muscle' needed to channel it; training develops control. A Muggle has the source but not that ordinary capacity to use it. Magical creatures may possess different means of channeling the same soul-derived power. The analogy is functional, **not an anatomical discovery**. Whether this faculty is a discrete brain structure, a distributed property of the nervous system, or something less physical remains unknown. Heredity is involved in magical ability, but the genetic mechanism is not defined.
 
 A working sequence for deliberate spellcasting:
 
@@ -63,7 +63,7 @@ Some people may be born with a greater natural aptitude for raw output, others w
 
 ### Where enchanted objects obtain power
 
-**Established constraint:** Magical energy used by ordinary spells and active enchantments comes from **magical beings**, never an unlimited ambient reservoir. Enchanted objects retain patterns but cannot create infinite energy.
+**Established constraint:** Magical energy ultimately originates in **souls, which every living organism possesses**, never an unlimited ambient reservoir. Ordinary spellcasting and active enchantments require an **accessible, finite channel** of that power (usually from someone with a magical faculty). An object's enchantment cannot create infinite energy, and universal possession of souls does **not** imply that Muggles, plants, or nearby life can automatically be tapped as magical batteries.
 
 **Default supply — the user:** A magical item **usually draws the energy needed to operate from whoever is using it**. The item's enchantment supplies an existing magical technique; its user supplies power, potentially without consciously casting or knowing that technique. A broomstick is the ordinary example. The exact drain depends on what the object is doing and how efficiently it was enchanted; a competent enchanter's design can reduce waste. Whether use causes noticeable fatigue depends on demand, and no numerical drain is fixed.
 
@@ -95,13 +95,13 @@ Some people may be born with a greater natural aptitude for raw output, others w
 
 ### Living creatures, souls, and self-restoration
 
-- **Animals and humans follow the same underlying rule.** All animals, including people, have souls in this adaptation. When a creature's body is transfigured, its **intact soul anchors its identity and original form**.
+- **All living organisms follow the same underlying rule.** Humans, animals, plants, fungi, and even simple organisms possess souls. When an organism is transfigured, its **intact soul anchors its identity and original form**. This includes a tree turned into stone: the transformation need not erase its original identity.
 - The body's transformation is **reversible while the soul remains intact**. It is not necessarily short-lived or automatically timed to expire: a creature might stay in the altered form until someone restores it. A transformation cannot *irretrievably overwrite* a soul-anchored living being's original identity.
 - **Consciousness, memories, and underlying intelligence persist** through the physical transformation. A wizard made into a ferret remains mentally that wizard; an ordinary ferret given a human body remains mentally a ferret.
 - A magical person also retains access in principle to their magical faculty. **A wizard can learn to break free of their own Transfiguration**, deliberately restoring the original form through magic despite lacking their usual wand, voice, or hands. This is a trainable defensive skill, not instant automatic immunity. Difficulty, confusion, exhaustion, and an opponent's control can matter in the moment; an accomplished practitioner is not trivially neutralized by a simple transformation.
 - **Ordinary animals cannot restore themselves**, not because they lose their soul or consciousness, but because they lack the cognitive and magical execution skills needed to carry out that deliberate reversal. They can be restored by a capable external caster.
 
-**Open:** Whether plants have souls and follow the living-creature rule; what soul damage, fragmentation, or extraction does to reversibility; and the detailed mechanisms of Animagus transformations and comparable special cases. Do not silently answer those questions.
+**Open:** What soul damage, fragmentation, or extraction does to reversibility; how an organism's individual identity is defined at the cellular level; and the detailed mechanisms of Animagus transformations and comparable special cases. Do not silently answer those questions.
 
 These are **deliberate adaptation rules**. They rationalize examples such as Draco Malfoy's ferret transformation without treating every detail of Rowling's Transfiguration as binding. They also prevent Transfiguration from being an effortless, guaranteed way to permanently defeat a competent witch or wizard.
 
@@ -144,9 +144,9 @@ These are **deliberate adaptation rules**. They rationalize examples such as Dra
 
 **Narrative placement, now agreed:** Soul Magic is **foreshadowed in Book I** through unresolved phenomena and/or Salazar's hints, but Salazar begins to **teach it explicitly in the Chamber in Book II**. He relates its study to inherited traits and bloodline purity. This is his developing interpretation, **not proof** that pure-bloods have greater overall magical or moral worth. Soul Magic needs a coherent explanation of its own before it is used to account for apparently exceptional effects; **do not use it as an ad hoc exemption from ordinary spellcasting rules**.
 
-**Now established in the adaptation:** The soul is the seat of consciousness, memory, personality, and identity; it can exist separately from a body. Ordinary death makes it **depart** into an irreversible altered state, **not an afterlife location**. Ghosts and Priori Incantatem echoes are soulless magical imprints. Horcruxes anchor a divided soul against departure. The Resurrection Stone and Veil can offer limited *perception* of departed souls, not access or resurrection. **Avada Kedavra severs the natural soul–body bond and triggers departure**; artificial Horcrux bonds are not directly vulnerable to the curse. The Dementor's Kiss **extracts** rather than forces departure. See [[Soul-Magic]] for exact rules and exceptions.
+**Now established in the adaptation:** **Every living organism has a soul**, intrinsically linked with identity and the **source of magical power**. Not every organism possesses the **faculty to access and channel** that power; learned skill is distinct again. Consciousness, memory, and personality are tied to the soul where those faculties exist, but no universal level of cognition is implied. A soul can exist separately from a body. Ordinary death makes it **depart** into an irreversible altered state, **not an afterlife location**. Ghosts and Priori Incantatem echoes are soulless magical imprints. Horcruxes anchor a divided soul against departure. The Resurrection Stone and Veil can offer limited *perception* of departed souls, not access or resurrection. **Avada Kedavra severs the natural soul–body bond and triggers departure**; artificial Horcrux bonds are not directly vulnerable to the curse. The Dementor's Kiss **extracts** rather than forces departure. See [[Soul-Magic]] for exact rules and exceptions.
 
-**Do not resolve yet:** Whether the soul is inherently magical; whether soul-based effects bypass or use the ordinary magical faculty; whether a Muggle's self-sacrifice could cause comparable protection; how consciousness behaves after departure or in an imprint; whether soul bonds really explain Lily's protection; Harry's peculiar survival and removal of Voldemort's fragment in the Forbidden Forest; and the precise conditions or limits of this ancient magic. Do not turn Lily's sacrifice into a recipe that can reliably be repeated on command.
+**Do not resolve yet:** How souls originate and vary in their power; whether soul-based effects bypass or use the ordinary magical faculty; whether a Muggle's self-sacrifice could cause comparable protection; how consciousness behaves after departure or in an imprint; whether soul bonds really explain Lily's protection; Harry's peculiar survival and removal of Voldemort's fragment in the Forbidden Forest; and the precise conditions or limits of this ancient magic. Do not turn Lily's sacrifice into a recipe that can reliably be repeated on command.
 
 For potential implications for Merlin's lost memories, earlier lives, and the Grail, see [[Trilogy#Merlin's memories and the choice to try again]] and [[Magical-Items#Holy Grail]]. Neither reincarnation nor the Grail's mechanism has been explained by soul magic.
 
@@ -160,7 +160,7 @@ One person can channel only so much power at once. Even a rested, determined cas
 
 ### Origin and expenditure of magical energy
 
-**Established direction:** Magical energy for deliberate spellcasting originates in the magical individual, rather than being freely drawn from an inexhaustible environmental supply. Individual capacity and limits on output matter. An enchanted item likewise cannot obtain unlimited power from the air or simply generate it by virtue of having been enchanted. **The deeper origin of the magic within living beings, and the relationship between that power and ordinary physical energy, remain unexplained.**
+**Established direction:** **The soul is the universal source of magical power in living organisms.** The ability to **access/channel** that power is a separate innate faculty, possessed by wizards and some magical creatures but not Muggles; training refines its use. Magical energy for deliberate spellcasting therefore comes through a caster's own soul and faculty, not from an inexhaustible environmental supply. Individual capacity and finite output still matter. Enchanted items likewise cannot simply generate energy by existing. **How souls arise, the precise generation/regeneration of power, and its relation to ordinary physical energy remain unexplained.**
 
 Casting expends effort and uses the wizard's finite magical capability. Lifting a stone requires effort while magic raises it; once it rests on a ledge, the caster can stop. Holding it suspended can continue to require active magic. A completed genuine material Transfiguration, by contrast, does not need continuing power just to remain transformed.
 
