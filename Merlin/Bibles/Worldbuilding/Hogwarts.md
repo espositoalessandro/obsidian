@@ -54,6 +54,8 @@ All four founders spend the summer travelling in search of prospective students.
 
 **The Room of Requirement already exists** as an **unforeseen consequence of the many interlocking enchantments placed on Hogwarts**. The castle's accumulated magic can respond to need in ways even the founders did not explicitly design or fully understand. Whether this amounts to consciousness, and whether the room ever appears in the plot rather than as a subtle reference, are open. The Room should not become unlimited creation of matter or energy; see [[Power-System]]. Peeves' possible presence from the founding is an optional parallel, not an established explanation.
 
+**Chamber teaching chronology:** In **Book I**, Salazar's chosen pupils learn advanced or darker **ordinary magic**, and Merlin encounters his teacher's belief that some students deserve far more attention than others. **Soul Magic becomes an explicit Chamber subject in Book II**, where Salazar begins relating it to bloodlines and his emerging purity ideology. Book I may foreshadow the subject without explaining its mechanics. This new emphasis may contribute to the founders' eventual dispute, but the cause and precise timing of the final rift remain open. See [[Characters#Salazar Slytherin]] and [[Power-System#Souls, sacrifice, and magic beyond ordinary spellcasting]].
+
 ### Hogsmeade — a possible sanctuary for adults
 
 **Working direction:** Connect the development of nearby **Hogsmeade** to the same impulse that produced Hogwarts, while retaining its canonical founder, **Hengist of Woodcroft**, a wizard who fled Muggle persecution. Rather than the founders personally creating the village, Hengist and other refugees may settle near the hidden school and gradually form an all-magical community.
