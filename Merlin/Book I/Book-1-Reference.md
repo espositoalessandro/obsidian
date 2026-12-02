@@ -24,6 +24,12 @@
   - [[Book I/Book-1-Skeleton#^chapter-15|Chapter 15]] - Galahad recognizes Merlin, and the emissary reveals Arthur's family connection to Merlin.
   - [[Book I/Book-1-Skeleton#^chapter-16|Chapter 16]] - Merlin tells Arthur the truth. In the coda, Morgana learns Arthur survived.
  
+## Character and magic seeds
+
+- [[Book I/Book-1-Skeleton#Arrival at Hogwarts|Merlin's early judgments]] — Salazar's attention rewards his ambition. Merlin first misreads Arthur's kindness as naïve or self-serving; his assumptions loosen through their experiences.
+- [[Book I/Book-1-Skeleton#The Chamber of Secrets|Chamber ideology]] — Salazar singles out 'worthy' students and may hint at deeper magical research. Formal Soul Magic instruction belongs to Book II.
+- [[Book I/Book-1-Skeleton#Mordred, Arthur, and the Grail|Arthur's care]] — Helping Mordred and caring for Merlin seed Merlin's broader empathy without completing his evolution in this book.
+
 ## Later in Book I
 
 - [[Book I/Book-1-Skeleton#Arrival at Hogwarts|Arrival at Hogwarts]] - Merlin's first weeks at Hogwarts.
