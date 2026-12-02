@@ -1,0 +1,28 @@
+# Writing Bible
+
+> [[Merlin-FF|Project index]] · [[Novel-Reference|Novel reference]] · [[Trilogy|Trilogy]] · [[Events|Events and continuity]]
+
+A living collection of **craft preferences**, separate from the story's fixed events, lore, and character facts. These are guidelines for drafting and revision, **not absolute rules**. Add new sections only as we discuss them; do not turn individual examples into mandatory scenes.
+
+## Foreshadowing: natural first, meaningful in retrospect
+
+**General preference:** Major revelations—especially the Grail, Galahad, the earlier Round Table, and the prophecy—should be seeded in ways readers can overlook on a first reading. On rereading, the same details should acquire an additional meaning that is consistent with the eventual reveal.
+
+- **Avoid announcing a clue.** Overtly portentous lines such as “Ah, you came at last,” or narratorial spotlights such as a special, unexplained warm smile can make the reader immediately focus on a future twist. Do not rely on conspicuous pauses, meaningful glances, enigmatic warnings, or “there was something familiar about him” merely to advertise a secret.
+- **Favor organic dialogue and ordinary behavior.** A passing remark in a conversation with another purpose, a familiar habit, a casual correction, or a practical choice can carry a seed without interrupting the scene. The clue should make sense **even if the reader never identifies it as one**.
+- **Give clues a credible surface meaning.** On a first reading, a remark can reasonably sound like hospitality, impatience, humor, professional knowledge, or simple familiarity with a situation. The later reveal supplies a *second* interpretation rather than invalidating the first.
+- **Resist cumulative signaling.** A single small clue amid a scene serving its own immediate goals may be stronger than several suspicious comments that collectively tell readers to investigate.
+- **Preserve character and viewpoint.** Characters should act according to what they actually know and want. Merlin's close third-person narration shouldn't suddenly linger on details only because the author wants the reader to notice them; equally, it must not conceal things Merlin plainly perceives just to manufacture surprise.
+- **Subtle is not the same as absent.** The relevant information must genuinely be there, with an honest connection to the later explanation. A reveal should reward attention, not require readers to pretend an earlier line meant something it could not have meant.
+
+### Example to keep in mind: Galahad
+
+If Galahad remembers the earlier Merlin, his dialogue and treatment of the boy may naturally reflect that history. **Do not automatically make his first encounter a dramatic recognition scene.** A commonplace interaction that only later reveals its personal significance is preferable to a deliberately cryptic greeting. A practical decision or unremarkable conversational beat could be enough.
+
+**Nothing about the wording, gestures, or placement of that clue is fixed yet.** The eventual scene must still fit what Galahad knows, why he might withhold an explanation, and the immediate stakes on Avalon. See [[Book I/Book-1-Skeleton#4. The island and the recognition|Book I island outline]] and [[Events#The Avalon reveal|the later reveal]].
+
+### When reviewing a draft
+
+Ask: *Would this exchange belong in the scene even if the hidden meaning never paid off? Does the text invite suspicion too strongly? After the eventual reveal, is the second meaning fair?* If not, revise the **presentation** of the seed rather than adding a dramatic hint.
+
+**Exception:** Not every seed has to be subtle. Some plot developments warrant visible setup, especially when readers need information to follow a decision or understand immediate stakes. Use judgment; avoid making subtlety a gimmick of its own.
