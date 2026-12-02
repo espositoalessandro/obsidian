@@ -36,6 +36,8 @@ Book I starts in Merlin's fishing village, where a Southern search for magic end
 - **Chapter 7.** Several events at Hogwarts keep putting Merlin and Arthur together. They despise each other, and each encounter gives them another reason to clash. Arthur still manages to surprise Merlin. The specific events are open. ^chapter-7
 - **Chapter 8.** The rivalry continues. One possible ending is for Merlin and Arthur to be bickering outside Hogwarts' boundaries when [[Characters#Mordred|Mordred]] stumbles out of the woods, wounded and starving. Helping him becomes their first act of cooperation. ^chapter-8
 
+**Book I moral groundwork, without premature conversion:** Salazar's interest in Merlin should feel intoxicating: a respected founder distinguishes him from ordinary pupils and may argue that teaching the unworthy wastes precious time. Merlin is thirteen/fourteen and pleased to be one of the exceptions. His existing love for Percival must not be erased; he is **selectively loyal**, not incapable of affection. He initially assumes Arthur's charisma, idealism, and helpfulness are attention-seeking, self-importance, or simple naïveté. Show Arthur's genuine, consistent concern for friends and for Merlin in ordinary school situations, before making Mordred's rescue the major concrete challenge to Merlin's view. By the end of this book, Merlin can make surprising generous choices but should still be proud, ambitious, and conflicted about Salazar's worldview.
+
 ## 2. The boy in the woods
 
 - While Merlin and Arthur are bickering outside Hogwarts' boundaries, a boy of around ten or eleven stumbles out of the woods, wounded, starving, and near death. They set the argument aside and get him to safety. This is their first genuine act of cooperation.
@@ -55,11 +57,15 @@ Book I starts in Merlin's fishing village, where a Southern search for magic end
 2. Salazar starts with an exercise Merlin can attempt and fail at. As Merlin learns to [[Power-System#Innate magic and spellcasting|cast deliberately]] under pressure, Salazar introduces darker techniques the other founders would object to. Give Merlin room to see what the magic can do, weigh what it asks of him, and choose to keep learning. His ambition becomes skill through practice, and Salazar's approval starts to matter to him. A few bouts with Lancelot give Merlin a way to see how far he has come. Lynette could patch him up after a bout and tell him exactly why he lost. Let these friendships develop within the Chamber scenes while Merlin and Arthur remain the focus of Book I.
 3. Give the Chamber several substantial scenes with stakes of their own. Later, Arthur might catch Merlin using something he learned there. Seeing what Merlin was willing to do could shake Arthur's growing trust and make him wonder what else Merlin has kept from him. The technique, what Arthur sees, and when he sees it are open.
 
+**Chamber foreshadowing, not a Book II lesson brought forward:** Salazar's interest in potential and selective teaching is apparent in Book I. He may allude to bloodline studies or a deeper form of magic, but **formal Soul Magic instruction begins in Book II**. Book I can show unusual effects or mysteries without explaining them through Soul Magic or proving Salazar's ancestry theory. Do not settle the mechanics or the pure-blood question in this outline.
+
 ### Mordred, Arthur, and the Grail
 
 1. Merlin and Arthur visit Mordred where he is hiding outside Hogwarts. Finding Arthur gives Mordred a reason to stay. He comes to trust both boys as they keep his secret and respect his decisions about where to go. Arthur also spends time with him alone. While Merlin keeps his Chamber lessons private, Arthur keeps what he and Mordred learn about their family between them.
 2. Once Mordred trusts them enough to ask for help finding a safer place, he tells both boys what he heard at court about the hidden island and the Grail. They follow up in the Hogwarts library and bring what they find back to him. The amount Mordred already knows and the details the library confirms are open.
 3. Arthur wants to help Mordred reach safety. Merlin sees a chance to get to the Grail and starts finding reasons to keep Arthur involved. Mordred's confidence in him precedes the opportunity to pursue the relic. Once Arthur understands what is at stake, he wants to keep the Grail away from the South and may want to destroy it.
+
+**Arthur as an observed counterexample:** His concern for Mordred must stem from the boy's need and humanity, not talent or usefulness. He is also consistently protective of his own friends and, as they grow closer, Merlin. Merlin may continue to mock Arthur's idealism while beginning to care for someone outside his original circle and to notice the gap between Arthur's behavior and his assumptions. This is a gradual shift, **not an explicit Book I renunciation of Salazar**.
 
 ### Alternating chapters
 
