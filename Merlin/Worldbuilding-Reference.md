@@ -10,12 +10,14 @@
 - [[Bibles/Worldbuilding/Hogwarts#The Chamber of Secrets and Room of Requirement|Hidden rooms]] — Salazar teaches privately in the Chamber. The Room of Requirement emerges from the castle's enchantments.
 - [[Bibles/Worldbuilding/Hogwarts#Purpose, independence, and secrecy|Hogwarts' energy supply]] — The castle draws tiny contributions from its magical residents; low occupancy may leave some functions inactive. The exact rate and priorities are open.
 - [[Bibles/Worldbuilding/Hogwarts#Hogsmeade — a possible sanctuary for adults|Hogsmeade]] — Hengist may establish a refuge for adults and families near the school.
+- [[Bibles/Worldbuilding/Hogwarts#Merlin and Cadogan's later sanctuary network — preferred epilogue|Later magical refuges]] — Merlin, Cadogan, and cooperating Muggle rulers may expand a network of sanctuaries after the war. Hogwarts joins an already concealed institution; the worldwide Statute comes much later.
 - [[Bibles/Worldbuilding/Hogwarts#Flying brooms and games|Flying and games]] — Broom racing and early games for the founding era.
 
 ## Reigns and magic
 
 - [[Bibles/Worldbuilding/Reigns#The South — protection in exchange for control|The South]] — The crown offers magical people protection in exchange for service.
 - [[Bibles/Worldbuilding/Reigns#The North — organized kingdoms, decentralized magical life|The North]] — Alba, Strathclyde, the Highlands, and coastal powers have interests of their own.
+- [[Bibles/Worldbuilding/Reigns#Possible long-view epilogue — successor kingdoms|Later England and Scotland]] — A fictionalized historical account of southern successors, Camelot's fragmentation, and continuing northern identity; not a claim that England or Alba were first founded then.
 - [[Bibles/Worldbuilding/Power-System#How deliberate magic works — established working rules|Casting and training]] — An innate magical faculty turns intention and learned mental patterns into action; wands and incantations are aids, not magic in themselves.
 - [[Bibles/Worldbuilding/Power-System#Limits and fatigue|Capacity and fatigue]] — Output, precision, complexity, endurance, and mastery differ between wizards.
 - [[Bibles/Worldbuilding/Power-System#Distance and spellcasting range — narrative guideline|Distance]] — Direct casting becomes harder at range and has a finite reach; no numerical ranges or special *Accio* exemption.
