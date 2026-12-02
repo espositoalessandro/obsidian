@@ -25,6 +25,12 @@
 - [[Bibles/Worldbuilding/Power-System#Origin and expenditure of magical energy|Energy source]] — Magical power originates in magical beings, not an inexhaustible ambient reservoir. Regeneration and the deepest origin remain open.
 - [[Bibles/Worldbuilding/Power-System#Souls, sacrifice, and magic beyond ordinary spellcasting|Soul magic]] — Horcruxes and the Dementor's Kiss confirm souls; Lily's protection as a soul bond remains a hypothesis.
 - [[Bibles/Worldbuilding/Power-System#Taboos and old magic|Older magic]] — Spell traditions, local taboos, and precedents for magic that depends on choice.
+## Emerging magical disciplines and canonical departures
+
+- [[Bibles/Worldbuilding/Power-System#Souls, sacrifice, and magic beyond ordinary spellcasting|Soul Magic]] — Hinted at in Book I and introduced through Salazar's Chamber lessons in Book II; bloodline claims belong to Salazar, not established magical law.
+- [[Bibles/Worldbuilding/Power-System#Canonical exceptions and unresolved phenomena|Canon departures]] — Only HP4's extreme *Accio* range and HP6's incantation-only casting are confirmed exceptions to our ordinary spellcasting rules. Other unusual phenomena remain open.
+- [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar's teaching and prejudice]] — Recognition of Merlin's ability in Book I becomes an intellectual and ethical conflict over Soul Magic and ancestry in Book II.
+
 ## Lore
 
 - [[Bibles/Worldbuilding/Lore#Arthurian source material|Arthurian source material]] — The legends and family relationships behind this adaptation.
