@@ -7,7 +7,7 @@
 - [[Bibles/Worldbuilding/Magical-Items#How enchanted objects work — story guidelines|How items work]] — Enchantments retain repeatable magical patterns; their operation still requires finite energy from magical beings.
 - [[Bibles/Worldbuilding/Power-System#Where enchanted objects obtain power|Typical energy sources]] — Objects ordinarily draw power from users. A site may draw from its magical residents, and an enchanter can bind a remote supply to themselves.
 - [[Bibles/Worldbuilding/Power-System#Where enchanted objects obtain power|Severing versus dispelling]] — An enchanter can disconnect their own bond from any distance without destroying the enchantment. Dismantling the magical pattern takes active, range-limited casting.
-- [[Bibles/Worldbuilding/Hogwarts#Purpose, independence, and secrecy|Hogwarts as an enchanted system]] — Small resident contributions support its operation; insufficient occupancy may disable less essential functions. Rates and energy storage remain open.
+- [[Bibles/Worldbuilding/Hogwarts#Purpose, independence, and secrecy|Hogwarts as an enchanted system]] — Small resident contributions support its operation; insufficient occupancy may disable less essential functions. Rates remain open; **ordinary castle enchantments cannot store magical energy**.
 - [[Bibles/Worldbuilding/Power-System#Transfiguration — established rules and remaining boundaries|Transfiguration versus enchantment]] — A genuine material change can persist without continual power; an active enchanted effect requires energy.
 
 ## Legendary relics
@@ -41,6 +41,6 @@
 - [[Bibles/Worldbuilding/Magical-Items#Enchanted rocks|Enchanted rocks]] — Equipment recorded at Queerditch Marsh.
 - [[Bibles/Worldbuilding/Magical-Items#Golden Snitch|Golden Snitch]] — A later invention on the Quidditch timeline.
 - [[Bibles/Worldbuilding/Magical-Items#Floo powder|Floo powder]] — A later travel material, dated to the thirteenth century.
-- [[Bibles/Worldbuilding/Magical-Items#Horcruxes|Horcruxes]] — Artificial anchors preventing departure; AK does not undo an inanimate Horcrux's binding.
+- [[Bibles/Worldbuilding/Magical-Items#Horcruxes|Horcruxes]] — Artificial anchors preventing departure. Their **soul fragments** can hold finite magical reserves; AK does not undo an inanimate Horcrux's binding.
 - [[Bibles/Worldbuilding/Magical-Items#Deathly Hallows|Deathly Hallows]] — Wizard-made legendary magic: the Resurrection Stone perceives departed souls, not resurrects them. See [[Bibles/Worldbuilding/Soul-Magic|Soul Magic]].
 - [[Bibles/Worldbuilding/Magical-Items#Morgana Chocolate Frog card|Morgana Chocolate Frog card]] — A later canon reference for Morgana's name and legend.
