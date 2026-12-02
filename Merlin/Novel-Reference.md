@@ -9,6 +9,12 @@
 - [[Bibles/Novel/Trilogy#Book II|Book II direction]] — Arthur seeks Excalibur as the North prepares for war.
 - [[Bibles/Novel/Trilogy#Book III|Book III direction]] — Arthur builds Camelot and Mordred claims the South.
 
+## Central character trajectories
+
+- [[Bibles/Novel/Trilogy#Merlin and Arthur|Merlin and Arthur across the books]] — Merlin grows from selective ambition toward wider empathy; Arthur's sincere care becomes entangled with coercive leadership. They change one another and ultimately oppose one another in Book III.
+- [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar's ideology]] — Book I flatters Merlin with special attention; Book II links Soul Magic teaching to Salazar's prejudiced bloodline theories.
+- [[Bibles/Worldbuilding/Power-System#Souls, sacrifice, and magic beyond ordinary spellcasting|Soul Magic's introduction]] — Foreshadow in Book I, teach explicitly in the Book II Chamber, and leave the mechanics open.
+
 ## Events and story threads
 
 - [[Book I/Book-1-Skeleton#The village opening|The village opening]] — Ordinary life, the Southern search, and the fire that takes Percival.
