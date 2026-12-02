@@ -6,10 +6,18 @@
 
 ## Soul, personhood, and body — established
 
-- A **soul is a real, nonphysical but magically affectable entity**, not ordinary matter. It is the seat of **consciousness, memory, personality, and individual identity**.
+- A **soul is a real, nonphysical but magically affectable entity**, not ordinary matter. **Every living organism possesses one**, including Muggles, witches and wizards, animals, plants, fungi, and microscopic life. **Soul and individual identity are intrinsically linked.** In beings with cognition, consciousness, memory, and personality are closely associated with the soul; this does **not** imply that a bacterium or tree thinks like a person.
 - A **body** is the soul's ordinary physical vessel and means of interacting with the material world. Brain and bodily conditions may still affect the *expression and accessibility* of consciousness and memory; the body is not irrelevant.
 - **Biological life, the body, and the soul are distinct.** A body can remain biologically alive after its soul has been removed (Dementor's Kiss). A soul can persist without its original body (Voldemort after 1981).
 - A preserved **imprint** can exhibit someone's memories, personality, and apparent consciousness without containing that person's original soul. Whether a sufficiently faithful imprint truly *is* the same individual—or experiences anything subjectively—is **philosophically open**. Do not equate behavioral fidelity with proof of identical personhood.
+
+## Soul as the source of magic — established
+
+- **All souls are sources of magical power.** This is true of every living organism, whether or not it can cast spells. A soul's existence is **not** proof of an ability to use magic.
+- The **innate magical faculty** is the capacity to **access, channel, and direct** that power—the analogy is a *muscle*, not a second energy source. **Skill** is what practice adds: control, technique, precision, efficiency, endurance, and reliable activation.
+- **Muggles have souls and therefore a source, but lack the innate faculty for ordinary deliberate spellcasting.** Witches and wizards have the faculty; childhood accidental magic is its uncontrolled activation. Magical creatures may have their own modes of access and need not practice human incantations or wand use.
+- **Source / faculty / skill are separate concepts.** Soul Magic is the study and manipulation of the source and its properties, not necessarily a second independent power system. The faculty's exact physical or nonphysical nature is unknown. A soul cannot be assumed to provide unlimited usable power.
+- **Do not over-specify:** We have not decided how souls arise, how individuality works at the cellular level, how much power any particular soul can provide, or what relationship exists between biological energy and magic. Neither sapience nor magical ability determines whether an organism has a soul.
 
 ## Death and departure — established
 
@@ -54,10 +62,10 @@
 
 ## Narrative consequences and unresolved questions
 
-- **Transfiguration:** An intact soul anchors identity and original form while a living body is transformed; the effects of fragmentation or extraction on that protection remain open. See [[Power-System#Living creatures, souls, and self-restoration]].
+- **Transfiguration:** An intact soul anchors identity and original form through the transformation of **any living organism**, including a plant transfigured into inanimate material. Effects of fragmentation or extraction on that protection remain open. See [[Power-System#Living creatures, souls, and self-restoration]].
 - **Lily's sacrifice:** Its protection is canonical, but explaining it as a specific **bond between souls** remains a **hypothesis**, not a decided mechanism. Do not treat love or sacrifice as a reproducible spell recipe.
 - **Merlin, Arthur, and the Round Table:** If their return across lives involves the *same souls*, some mechanism must avoid or alter ordinary irreversible departure. Whether this is preservation before departure, a Grail effect, reincarnation, time magic, or a more radical account of identity is **unsettled**. Do not quietly make resurrection possible to solve the cycle. Merlin's missing memories might be inaccessible rather than destroyed; the cause remains open.
-- **Other open questions:** Why bodily life stops after AK while a soulless Kiss victim's body persists; what a departed soul actually *experiences*; whether souls are inherently magical; whether soul-based effects use the ordinary magical faculty; whether living things such as plants have souls; whether soul fragments share any less obvious properties; whether soul annihilation is possible; the degree to which an imprint can think.
+- **Other open questions:** Why bodily life stops after AK while a soulless Kiss victim's body persists; what a departed soul actually *experiences*; how souls originate or are individuated; whether soul-based effects use the ordinary magical faculty; whether soul fragments share any less obvious properties; whether soul annihilation is possible; the degree to which an imprint can think.
 - **Teaching:** Soul Magic is hinted at in Book I and explicitly studied with Salazar in the Chamber in Book II. His blood-purity explanation is **his prejudice/theory**, not an established law of magic.
 
 **Continuity discipline:** Do not mistake philosophical uncertainty for a puzzle that needs an immediate tidy answer. Preserve the difference between **confirmed rules of our adaptation**, **observable canon phenomena**, and **specific unresolved mechanisms**.
