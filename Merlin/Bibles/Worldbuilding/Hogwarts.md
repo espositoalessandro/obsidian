@@ -50,7 +50,7 @@ All four founders spend the summer travelling in search of prospective students.
 
 ### The Chamber of Secrets and Room of Requirement
 
-**The Chamber of Secrets exists and matters to the trilogy.** Salazar uses it for private instruction of chosen pupils in magic the other founders do not approve of. This secret teaching can contribute to the founders' eventual falling-out, though it is **not yet established as the decisive cause**. How the Chamber evolves into the Basilisk's hiding place is open; see [[Characters]].
+**The Chamber of Secrets exists and matters to the trilogy.** Salazar uses it for private instruction of chosen pupils in magic the other founders do not approve of. He can invite students from any House. [[Characters#Lynette|Lynette]] is a Ravenclaw he approaches personally. This secret teaching can contribute to the founders' eventual falling-out, though it is **not yet established as the decisive cause**. How the Chamber evolves into the Basilisk's hiding place is open; see [[Characters]].
 
 **The Room of Requirement already exists** as an **unforeseen consequence of the many interlocking enchantments placed on Hogwarts**. The castle's accumulated magic can respond to need in ways even the founders did not explicitly design or fully understand. Whether this amounts to consciousness, and whether the room ever appears in the plot rather than as a subtle reference, are open. The Room should not become unlimited creation of matter or energy; see [[Power-System]]. Peeves' possible presence from the founding is an optional parallel, not an established explanation.
 

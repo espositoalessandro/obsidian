@@ -12,6 +12,8 @@
 
 ## Present cast — central characters
 
+**Cast focus.** Merlin is the protagonist and main viewpoint, Arthur is his co-lead, and Mordred is the most important supporting character. The working order of prominence then runs through Morgana, Salazar, Lancelot, Godric, and Cadogan. It varies by book. Salazar has substantial page time as Merlin's teacher in Book I, while Morgana mostly acts through Mordred's flight and the emissary she sends after him.
+
 ### Merlin
 **Established:** Protagonist. A boy of roughly thirteen or fourteen entering Hogwarts **40–50 years after its foundation**, with no conscious memory of his earlier Arthurian life. He genuinely begins as a student: no instant mastery of magic, no awareness of a grand plan, and no reliance on having already lived. He becomes a **Slytherin** through Salazar's interest in him; our preferred recruitment scene has Merlin **convince Salazar to accept him** rather than passively receiving an invitation. His initiative and ambition should be visible from the beginning.
 
@@ -21,12 +23,12 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Working direction:** Merlin has repeatedly chosen to begin again because of a promise or bond with Arthur. Ultimately he may release that cycle, accepting that he cannot keep manufacturing another chance to save Arthur. The mechanism, precise sacrifice, and ending are **open**.
 
-**Book I direction.** Merlin grew up physically weaker than his peers in a remote Norse fishing village where strength brings status. He is sharp, curious, calculating, and can come across as cold. [[#Percival]] is his oldest friend and may be his only close friend. When Percival dies in the fire, Merlin tries to avenge him and [[#Salazar Slytherin|Salazar]] gets him out of the village. Hogwarts offers him a chance to learn what he could become, and he still tends to push people away and look after his own interests. Helping Mordred is his first act of cooperation with Arthur. During the Grail search he draws closer to Arthur for his own reasons, then develops a genuine attachment.
+**Book I direction.** Merlin grew up physically weaker than his peers in a remote Norse fishing village where strength brings status. He is sharp, curious, calculating, and can come across as cold. [[#Percival]] is his oldest friend and may be his only close friend. When Percival dies in the fire, Merlin tries to avenge him and [[#Salazar Slytherin|Salazar]] gets him out of the village. Hogwarts offers him a chance to learn what he could become, and he still tends to push people away and look after his own interests. Helping Mordred is his first act of cooperation with Arthur. During the Grail search he draws closer to Arthur for his own reasons, then develops a genuine attachment. [[#Lancelot]] and [[#Lynette]] are among the first friends he makes at Hogwarts through the Chamber lessons.
 
-**Open.** Merlin may have been orphaned, found as a child, or raised by people unrelated to him. Who raised him, how his arrival in the village relates to his earlier life, his exact birthplace, and how his earlier memories return are open. 'Ambrosius' remains available as a name for the earlier Merlin.
+**Open.** Merlin may have been orphaned, found as a child, or raised by people unrelated to him. Who raised him, how his arrival in the village relates to his earlier life, his exact birthplace, and how his earlier memories return are open. 'Ambrosius' remains available as a name for the earlier Merlin. Young Merlin's surname is open. Ketilsson is a possibility if a man named Ketil raised him. He could also use a byname from his childhood village, with Skarvik as a possible village name.
 
 ### Arthur
-**Established:** Merlin's principal counterpart, love interest, and eventual ideological antagonist. **Gryffindor** is our chosen House direction. He begins with recognizable courage, conviction, openness, and a stronger instinct than Merlin to reject ruthless measures. He should not be flatly innocent or morally infallible; the virtues that make him admirable can also make his later convictions frightening.
+**Established:** Co-lead, Merlin's love interest, and eventual ideological antagonist. **Gryffindor** is our chosen House direction. He begins with recognizable courage, conviction, openness, and a stronger instinct than Merlin to reject ruthless measures. He should not be flatly innocent or morally infallible; the virtues that make him admirable can also make his later convictions frightening.
 
 **Established arc:** Arthur and Merlin grow toward one another, potentially move through a real period of happiness as a couple, and then gradually drift apart as the war intensifies. By Book III they become enemies, without the relationship having ceased to matter. Their moral trajectories cross: Merlin grows more thoughtful about power, while Arthur becomes increasingly capable of justifying violent or unforgiving choices. Arthur's fall should come through decisions, loss, fear, and vengeance—not a sudden personality reversal or simple hunger for power. Harvey Dent is a tonal reference; Gon/Killua are references for the development of the boys' bond, **not** prescribed character copies.
 
@@ -42,7 +44,7 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Open.** Childhood, how Godric finds him, what Arthur knows about Mordred before the reveal, when he learns the relevant prophecy, and the precise steps toward his break with Merlin. 'Pendragon' is available as a name or epithet.
 
-In Book I, [[#^gawain|Gawain]], [[#^kay|Kay]], and [[#^bedivere|Bedivere]] are part of Arthur's wider circle at Hogwarts. Mention them in passing as part of his ordinary school life.
+**Friends at Hogwarts.** [[#Guinevere]] is one of Arthur's close friends. His charisma shows in how easily he forms distinct friendships. [[#^gawain|Gawain]], [[#^kay|Kay]], and [[#^bedivere|Bedivere]] belong to his wider circle and come up in passing in Book I. Ragnelle is an optional candidate for another close school friend. If she joins the cast, she could later stay with Arthur out of conviction that he can hold the North together.
 
 ### Morgana (Morgan le Fay)
 **Established:** Major antagonist of the present trilogy. Leads a **coven** of witches and serves as counsellor and magical ally to the monarch of the expansionist South. She is not simply the ruler's obedient servant: the king has armies, administration, and political ambitions of his own, while Morgana brings magical power, knowledge, agents, and her own objectives.
@@ -60,7 +62,7 @@ The alliance has a genuine appeal. Morgana can offer witches and wizards protect
 
 **Working character direction:** Morgana may conceive and/or raise him specifically to be Arthur's undoing, perhaps treating him as a weapon. Murtagh from *Eragon* is an emotional reference for a young man shaped by a powerful antagonist without being reducible to her will. Mordred should have independent desires, convictions and agency. He and Arthur could genuinely become friends despite their origins; after events and interpretations of the prophecy change Arthur's attitude, they gradually become enemies. Mordred's opposition should be comprehensible on its own terms, not merely revenge for Morgana.
 
-**Later direction.** He learns Arthur is his uncle on Avalon, after Arthur has already helped him. His friendships with Arthur and Merlin can grow into a trio in Book II. In Book III he takes up his claim on the South as Morgana's heir. He can choose to govern the realm he once fled because he cares what happens to it. His House remains open.
+**Later direction.** He learns Arthur is his uncle on Avalon, after Arthur has already helped him. He grows close to Arthur and Merlin in his own right, forming a different bond with each of them. In Book III he takes up his claim on the South as Morgana's heir. He can choose to govern the realm he once fled because he cares what happens to it. His House remains open.
 
 **Working culmination, not final choreography:** Mordred ultimately inflicts the fatal wound on Arthur. Merlin may initially stand with Mordred on principle, then impulsively intervene when Arthur seems about to lose because he still loves his old friend/lover. Merlin's interference gives Arthur the opening to defeat Mordred, but cannot prevent Arthur's death from an already-inflicted wound. Merlin may hold Arthur as he dies and grieve both men. What happens to Mordred, how the fight unfolds, and whether Avalon affects Arthur's final fate remain open until earned by the plot.
 
@@ -74,7 +76,7 @@ The alliance has a genuine appeal. Morgana can offer witches and wizards protect
 ### Godric Gryffindor
 **Established:** **Godric starts the original independent school** after leaving the South, where he saw young witches and wizards being prepared for compulsory royal service. Rowena, Helga, and Salazar subsequently join him; **all four together found Hogwarts**. Godric is an exceptional fighter and duellist, not a pacifist. He opposes the conscription and instrumentalization of children, not the teaching of defensive magic. His original school becomes **a concealed sanctuary from both royal control and local persecution of magical people**. Hogwarts is not a northern military alliance or resistance headquarters; its existence and location remain secret to most northern and southern rulers. **Preservation of magical lives and knowledge** is the institution's first purpose.
 
-Godric values courage, directness, and the defence of others. His House is Arthur's natural place. See the [[Magical-Items#Sword of Gryffindor|Sword of Gryffindor]] for his goblin-made sword. He was once especially close to Salazar; their friendship and shared project make the eventual split more painful.
+Godric values courage, directness, and the defence of others. His House is Arthur's natural place. Godric recruits Arthur and keeps his family identity secret. Arthur choosing to make a public claim in Book II could test Godric's instinct to protect him through secrecy. See the [[Magical-Items#Sword of Gryffindor|Sword of Gryffindor]] for his goblin-made sword. He was once especially close to Salazar; their friendship and shared project make the eventual split more painful.
 
 **Working direction:** In Book II he and Salazar may quarrel so severely that the conflict becomes physical. They may disagree over which magic ought to be taught, what protection requires, and whose children deserve an education; the war increases pressure on these disputes. Godric may feel torn between maintaining the school's secrecy and intervening against suffering outside, without making Hogwarts formally join the war.
 
@@ -89,7 +91,7 @@ Godric values courage, directness, and the defence of others. His House is Arthu
 
 **Canon/future trajectory:** Salazar increasingly distrusts Muggle-born students and wishes to limit access to magical education; he eventually leaves Hogwarts. The Basilisk becomes part of the Chamber's dangerous legacy. Our preferred approach allows the Chamber to develop from private classroom or headquarters into something more threatening as Salazar's position hardens.
 
-**Open:** His ancestry and place of origin, precisely what lessons he teaches, when and how he built the Chamber, whether Merlin attends those lessons, when the Basilisk is installed, how the other founders discover the secret, and the final trigger for his departure.
+**Open:** His ancestry and place of origin, precisely what lessons he teaches, when and how he built the Chamber, when the Basilisk is installed, how the other founders discover the secret, and the final trigger for his departure.
 
 ### Rowena Ravenclaw
 **Established:** Co-founder celebrated for intelligence, learning, and wisdom; close to Helga. Her daughter is **Helena Ravenclaw**, later known as the Grey Lady.
@@ -150,11 +152,25 @@ The original knight of the Round Table has guarded the [[Magical-Items#Holy Grai
 
 ### Lancelot
 
-**Book I.** Lancelot is a Slytherin of around sixteen and one of the strongest duellists among Salazar's private pupils. He comes from a magical family and feels at home among the Chamber's elite students. He takes Merlin seriously and gives him direct advice. He can assume that others grew up with the same training he did. Their bouts give Merlin an older peer to measure himself against. His later place in Arthur's circle is open.
+**Book I.** Lancelot is a Slytherin of around sixteen and one of the strongest duellists among Salazar's private pupils. He comes from a magical family and feels at home among the Chamber's elite students. He takes Merlin seriously and gives him direct advice. He can assume that others grew up with the same training he did. Their bouts give Merlin an older peer to measure himself against. He and [[#Lynette]] become two of Merlin's first friends at Hogwarts. Lancelot may stand with Merlin when he and Arthur eventually split. What he witnessed in the Chamber could matter to that choice. His later relationship with Arthur is open.
+
+### Lynette
+
+**Book I.** A Ravenclaw from a magical family and one of the pupils Salazar personally invites to the Chamber. She is sharp-tongued and skilled at healing magic. She gives Merlin frank advice and, alongside [[#Lancelot]], becomes one of his first friends at Hogwarts. Their friendship develops through the Chamber scenes.
+
+**Possible introduction.** Salazar might notice her working out why a healing charm fails when another enchantment is still active. Her curiosity about how spells work could be what earns the invitation. If she looks up to Rowena, the lessons give her a secret of her own to keep. She may stand with Merlin in the eventual split, and her reasons are open.
+
+### Guinevere
+
+**Established.** A Hufflepuff and one of [[#Arthur|Arthur's]] close friends at Hogwarts. She enters the story through him and has a relationship with him of her own. Her first scenes and what she wants for herself at school are open.
+
+**Working direction.** Arthur could come to trust her to remind him what he has promised and who is relying on his word. She might later take Merlin's side when Arthur decides he can break a promise she still means to honour. Her choice should grow out of the convictions Arthur valued in her when they were friends. In the legends, she is Arthur's queen and figures in Camelot's rupture with Lancelot.
 
 ### Cadogan — Gryffindor
 
-Chaotic, brave, impulsive, and hot-headed. He looks up to Merlin and Arthur and brings humour to their Hogwarts years. Arthur may eventually knight him at Camelot. He may become the storyteller who carries Merlin's reputation beyond the people who knew him.
+Chaotic, brave, impulsive, and hot-headed. He brings humour to the Hogwarts years and builds his own friendship with each boy. He looks up to Merlin and Arthur equally and feels welcome in both circles. Their eventual conflict leaves him the most torn of their school friends.
+
+Arthur may eventually knight him at Camelot. If Cadogan becomes the storyteller who carries Merlin's reputation beyond the people who knew him, he will remember what he loved about Arthur too. His House follows the [original Pottermore profile](https://www.rowlingindex.org/work/pmsirc/).
 
 ### Hengist of Woodcroft — Hogsmeade's founder (appearance undecided)
 **Canonical figure / working worldbuilding direction:** Founder of Hogsmeade, a magical settlement traditionally linked to his flight from Muggle persecution. Our preferred explanation connects Hogsmeade's growth near Hogwarts to the same need for refuge, but **does not** make the four founders replace Hengist as its founder.
@@ -199,9 +215,6 @@ Mordred sat at the original Round Table and has a [[#Mordred|counterpart in the 
 ### Morgause
 **Arthurian reference, not confirmed Hogwarts-era cast.** Arthur's half-sister in Malory and Mordred's mother; **distinct from Morgana**. Include her in the backstory only as needed for the chosen Mordred/Arthur adaptation.
 
-### Guinevere
-**Arthurian reference / possible recurring character.** Traditionally Arthur's queen and central to the Camelot/Lancelot rupture. An earlier idea put **Merlin, Arthur, and Guinevere** together as a Hogwarts friendship trio, with a distant echo of Harry, Ron, and Hermione. Ravenclaw is a possible House. Her role at Hogwarts and her relationships are open.
-
 ### The original Round Table
 
 Arthur presides over twelve knights in the earlier life. Their paths through the present era take different forms, and readers should know each as a character by the time Merlin sees their past lives on Avalon. Galahad is already present in Book I as the guardian who has lived on Avalon through the intervening centuries. The exact mechanism that brings the others forward remains open. See [[Events#The Avalon reveal]].
@@ -225,7 +238,7 @@ Arthur presides over twelve knights in the earlier life. Their paths through the
 **Working thematic direction:** Many centuries later, Harry is another figure caught in a similar cycle of prophecy and a ruler trying to prevent his downfall. The possible final line about **'the Boy Who Had Lived'** hints at Arthur's repeated lives, but the exact metaphysics remain open. Harry's canonical decision to face death rather than perpetuate domination may answer a question that this trilogy raises.
 
 ### Ron Weasley and Hermione Granger
-**Optional parallel only:** An earlier proposal maps **Ron to Merlin** and **Hermione to Guinevere**, completing the possible trio echo. This is **not established** and does not require literal reincarnations, characters at Hogwarts in the founders' era, or additional epilogue scenes.
+**Earlier brainstorm.** Ron and Hermione were considered as distant echoes of Merlin and Guinevere in an earlier trio sketch. The current cast follows Merlin and Arthur as the two leads.
 
 ## Relationships
 
@@ -243,7 +256,8 @@ Arthur presides over twelve knights in the earlier life. Their paths through the
 
 ## Open cast decisions
 
-- [ ] Decide Guinevere's role at Hogwarts and whether she belongs in Ravenclaw. #merlin/decision
+- [ ] Work out how Guinevere and Arthur first become friends and what she wants at Hogwarts. #merlin/decision
+- [ ] Decide what draws Lynette to Salazar's lessons and how the school friendships divide later. #merlin/decision
 - [ ] Decide Mordred's House if he attends Hogwarts. #merlin/decision
 
 ## Earlier cast sketch
