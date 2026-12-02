@@ -13,10 +13,10 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
   - **Book I.** He and Mordred recognize each other's heirlooms and speak privately about their family. The emissary reveals their connection to Merlin on Avalon.
   - **Across the trilogy.** He seeks Excalibur and builds Camelot. His sincere protective instincts gradually harden into a willingness to make coercive or cruel choices for others' supposed good. He and Merlin partly acquire the convictions that divide them from each other.
 - [[Bibles/Worldbuilding/Characters#Morgana (Morgan le Fay)|Morgana]] — A coven leader and counsellor to the southern king. She offers protection to magical people in exchange for service.
-  - **Arthur and Mordred.** She acts on a prophecy about Arthur and sends an emissary after her runaway son. She learns Arthur survived at the end of Book I.
+  - **Arthur and Mordred.** She first fears Arthur under her reading of the prophecy. While she believes he is dead, she has Mordred as her heir, then resolves to kill him when she comes to fear him too. The emissary she sends after Mordred reports that Arthur is alive at the end of Book I.
   - **Open.** She may become queen late in Book II. How she takes the crown and when she dies remain undecided.
 - [[Bibles/Worldbuilding/Characters#Mordred|Mordred]] — Morgana's son and Arthur's nephew in the current plan. He is around ten or eleven when Merlin and Arthur find him wounded outside Hogwarts.
-  - **Book I.** His grandparents send him north to find Arthur with a family heirloom. Once he trusts Arthur and Merlin, he shares what he heard about the Grail.
+  - **Book I.** His grandparents get him away from Morgana after she decides to kill him and send him north to Arthur with a family heirloom. Once he trusts Arthur and Merlin, he shares what he heard about the Grail.
   - **Across the trilogy.** He becomes close to both Merlin and Arthur, then claims the South and comes into conflict with Arthur. His Hogwarts House is open.
 - [[Bibles/Worldbuilding/Characters#The southern monarch — name undecided|Southern monarch]] — An expansionist king who supplies the army and royal authority for his alliance with Morgana. His name, dynasty, and fate are open.
 
