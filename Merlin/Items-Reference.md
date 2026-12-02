@@ -36,7 +36,7 @@
 
 ## Magical tools and canon references
 
-- [[Bibles/Worldbuilding/Magical-Items#Wands|Wands]] — Help focus magic. British wand use predates Roman influence.
+- [[Bibles/Worldbuilding/Magical-Items#Wands|Wands]] — Help focus magic; **working Soul Magic hypothesis:** cores may preserve a donor creature's soul **fragment or imprint** (unresolved), potentially explaining individuality and shared-core behavior. Normal wands still draw power from the wielder. British wand use predates Roman influence.
 - [[Bibles/Worldbuilding/Magical-Items#Flying brooms|Flying brooms]] — Available in the founding era; their enchantments typically draw power from the rider to execute flight.
 - [[Bibles/Worldbuilding/Magical-Items#Enchanted rocks|Enchanted rocks]] — Equipment recorded at Queerditch Marsh.
 - [[Bibles/Worldbuilding/Magical-Items#Golden Snitch|Golden Snitch]] — A later invention on the Quidditch timeline.
