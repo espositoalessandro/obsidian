@@ -37,7 +37,7 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 - [[Bibles/Worldbuilding/Characters#Lynette|Lynette]] — A Ravenclaw whom Salazar invites into the Chamber. A sharp-tongued healer and one of Merlin's first friends there.
 - [[Bibles/Worldbuilding/Characters#Guinevere|Guinevere]] — A Hufflepuff and one of Arthur's close friends. She may side with Merlin when the two boys split.
 - [[Bibles/Worldbuilding/Characters#^gawain|Gawain]], [[Bibles/Worldbuilding/Characters#^kay|Kay]], and [[Bibles/Worldbuilding/Characters#^bedivere|Bedivere]] — Friends in Arthur's wider Hogwarts circle. They stay in the background in Book I.
-- [[Bibles/Worldbuilding/Characters#Cadogan — Gryffindor|Cadogan]] — A chaotic, brave Gryffindor who loves both boys equally and is deeply torn when they split. Arthur may knight him at Camelot, and Cadogan may carry Merlin's story beyond Hogwarts.
+- [[Bibles/Worldbuilding/Characters#Cadogan — Gryffindor|Cadogan]] — A chaotic, brave Gryffindor who loves both boys equally and is deeply torn when they split. Arthur may knight him at Camelot. **Preferred epilogue:** he remains Merlin's loyal friend and helps him establish hidden refuges with selected Muggle rulers.
 - [[Bibles/Worldbuilding/Characters#Hengist of Woodcroft — Hogsmeade's founder (appearance undecided)|Hengist of Woodcroft]] — The founder of Hogsmeade. He may organize a refuge near Hogwarts for adult witches, wizards, and their families.
 - [[Bibles/Worldbuilding/Characters#Peeves — potential background presence|Peeves]] — The Hogwarts poltergeist. His presence in the founding era remains optional.
 
