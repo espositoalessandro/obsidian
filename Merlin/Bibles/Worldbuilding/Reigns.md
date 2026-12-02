@@ -31,6 +31,12 @@ These are broad historical inspirations, **not** a strict map or a requirement t
 
 The four founders have individual origins and loyalties, still to be developed. They do not represent the four kingdoms or command the northern resistance. The historical development of Alba into what later becomes known as Scotland should not be portrayed as the founding of Scotland out of nothing during this trilogy.
 
+### Possible long-view epilogue — successor kingdoms
+
+**Narrative direction, not a locked historical chronology:** After the conflict involving Arthur, Mordred, and Camelot, a future History of Magic account could describe southern political chaos and successor power struggles, and then point toward the England later readers know. Camelot's northern federation may break back into regional authorities, while their shared independence and resilience endure and become part of the later identity associated with Scotland. Even after an eventual political union, the narrator can emphasize that cultural identity survives.
+
+**History guardrails:** This is an **alternate political history** layered over an already-existing England/Alba/Strathclyde, **not** a claim that those kingdoms first appear after Mordred or that the North had lacked organized powers. England and Scotland's eventual political union is a much later period, beyond the trilogy. Mordred's death and the exact succession remain **open** and should not be established merely to make the epilogue work. See [[Events#Proposed closing sequence: Merlin's legacy to Binns's classroom]].
+
 ### Ireland and Scandinavia
 
 Ireland and the Scandinavian territories sit outside the main North–South conflict. Ireland has competing Gaelic kingdoms and Norse-influenced coastal settlements. Trade, travel, settlement, and warfare tie Scandinavian communities to northern Britain. These connections can shape individual characters, settlements, and alliances as the story needs them.
