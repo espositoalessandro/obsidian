@@ -24,6 +24,8 @@ A completed change of material by true Transfiguration is not the same as an ong
 
 Its exact operation, limits, and what happens if it leaves Avalon are open.
 
+**Preferred consequence if the restart theory is adopted:** Merlin ultimately **does not use the Grail to repeat the rescue**. The contrast between decades spent trying to undo a private tragedy and the later Merlin's lifetime spent improving Britain is thematic; it does not yet establish what happens to the Grail itself, whether he destroys or abandons it, or how its magic operates. See [[Trilogy#Preferred resolution and Merlin's later legacy (conditional on the Grail hypothesis)]].
+
 See [[#Highland Portkey]] for the route to the island and [[#Hufflepuff's Cup]] for a possible connection between the relics.
 
 ### Highland Portkey
