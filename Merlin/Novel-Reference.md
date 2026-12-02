@@ -22,12 +22,12 @@
 ## Events and story threads
 
 - [[Book I/Book-1-Skeleton#The village opening|The village opening]] — Ordinary life, the Southern search, and the fire that takes Percival.
-- [[Bibles/Novel/Events#The Avalon reveal|The Avalon reveal]] — Merlin sees the twelve knights' earlier lives and learns how far back his friendship with Percival goes.
+- [[Bibles/Novel/Events#The Avalon reveal|The Avalon reveal]] — Present Merlin may discover **external memories and accounts** of the earlier Round Table; these are **not his own previous-life memories**. The original Merlin's whole soul might remain within the Grail.
 - [[Bibles/Novel/Events#Before Book I|Before Book I]] — Morgana hears the prophecy, and Arthur is taken north.
 - [[Bibles/Novel/Events#Book-by-book guardrails|Continuity across the books]] — Major developments, reveals, and the open question of a time skip.
 - [[Bibles/Novel/Trilogy#The prophecy and the cycle|Prophecy]] — Attempts to prevent the prophecy help bring it about.
-- [[Bibles/Novel/Trilogy#Merlin's memories and the choice to try again|Merlin's memories]] — Earlier lives, the promise to try again, and the choice to let go. Whether soul-based connections preserve anything across lives remains deliberately unresolved.
-- [[Bibles/Novel/Trilogy#Possible origin: Merlin refuses the first tragedy (not established)|Possible origin of the cycle]] — An earlier tragedy, approximately forty years creating the Grail, and the Round Table's fresh start. **An option, not settled history.**
+- [[Bibles/Novel/Trilogy#The Grail and the choice to try again|The Grail and two Merlins]] — The original Merlin may preserve his **whole soul inside the Grail** and engineer similar lives over centuries; **present Merlin and Arthur have new souls** and their own choices. No memory recovery.
+- [[Bibles/Novel/Trilogy#Earlier Merlin's experiment — strong working direction (mechanics open)|The original Merlin's experiment]] — Memories gathered through a possibly Merlin-made Pensieve, **small centuries-spanning temporal interventions**, and **new lives rather than resurrected souls**. The precise mechanisms, timeline and promise remain open.
 - [[Bibles/Novel/Trilogy#Preferred resolution and Merlin's later legacy (conditional on the Grail hypothesis)|Merlin's preferred resolution and legacy]] — Knowing the tragedy was already repeated, Merlin chooses not to restart it. His lifetime of work improving Britain, alongside his role in Arthur's defeat, earns his reputation as a great wizard. Specific deeds remain open.
 - [[Bibles/Novel/Trilogy#Merlin and Arthur|Merlin and Arthur]] — Rivalry, closeness, and a growing difference over how to use power.
 - [[Bibles/Novel/Events#A possible ending|Possible ending]] — Merlin's choice at the duel and the epilogue ideas.
