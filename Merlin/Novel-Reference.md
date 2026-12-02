@@ -27,4 +27,5 @@
 - [[Bibles/Novel/Trilogy#Preferred resolution and Merlin's later legacy (conditional on the Grail hypothesis)|Merlin's preferred resolution and legacy]] — Knowing the tragedy was already repeated, Merlin chooses not to restart it. His lifetime of work improving Britain, alongside his role in Arthur's defeat, earns his reputation as a great wizard. Specific deeds remain open.
 - [[Bibles/Novel/Trilogy#Merlin and Arthur|Merlin and Arthur]] — Rivalry, closeness, and a growing difference over how to use power.
 - [[Bibles/Novel/Events#A possible ending|Possible ending]] — Merlin's choice at the duel and the epilogue ideas.
+- [[Bibles/Novel/Events#Proposed closing sequence: Merlin's legacy to Binns's classroom|Preferred epilogue and Binns reveal]] — Merlin and Cadogan help protect Muggles and establish magical refuges, the kingdoms' later identity is recounted, and Hermione asks Binns about the cycle before his final reference to an awaited Chosen One and glance toward Harry. Specific prose and politics are open.
 - [[Bibles/Novel/Archive/IDEAS|Original brainstorm]] — The project's earliest ideas.
