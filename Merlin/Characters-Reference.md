@@ -9,14 +9,14 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 - [[Bibles/Worldbuilding/Characters#Merlin|Merlin]] — A curious, calculating Slytherin from a remote Norse village. He arrives at Hogwarts at thirteen or fourteen with no memory of his earlier life.
   - **Book I.** He loses Percival in the village fire. Salazar recruits him and later teaches him in the Chamber of Secrets. The Grail gives him a reason to get close to Arthur, and the attachment becomes genuine.
   - **Across the trilogy.** He grows more careful about how he uses power. Recovering his memories forces him to decide whether to begin the cycle again.
-- [[Bibles/Worldbuilding/Characters#Arthur|Arthur]] — A charismatic, hot-headed Gryffindor who is clever under pressure. Godric knows he is Morgana's younger brother before the truth comes out on Avalon.
-  - **Book I.** He sets aside his quarrel with Merlin to help Mordred, whose connection to him is revealed on Avalon.
+- [[Bibles/Worldbuilding/Characters#Arthur|Arthur]] — A charismatic, hot-headed Gryffindor who is clever under pressure. Godric knows he is Morgana's younger brother and keeps it secret at Hogwarts.
+  - **Book I.** He and Mordred recognize each other's heirlooms and speak privately about their family. The emissary reveals their connection to Merlin on Avalon.
   - **Across the trilogy.** He seeks Excalibur and builds Camelot. His growing readiness to justify harsh choices drives him and Merlin apart.
 - [[Bibles/Worldbuilding/Characters#Morgana (Morgan le Fay)|Morgana]] — A coven leader and counsellor to the southern king. She offers protection to magical people in exchange for service.
   - **Arthur and Mordred.** She acts on a prophecy about Arthur and sends an emissary after her runaway son. She learns Arthur survived at the end of Book I.
   - **Open.** She may become queen late in Book II. How she takes the crown and when she dies remain undecided.
 - [[Bibles/Worldbuilding/Characters#Mordred|Mordred]] — Morgana's son and Arthur's nephew in the current plan. He is around ten or eleven when Merlin and Arthur find him wounded outside Hogwarts.
-  - **Book I.** He flees what Morgana wants him to become and learns that Arthur is his uncle on Avalon.
+  - **Book I.** His grandparents send him north to find Arthur with a family heirloom. Once he trusts Arthur and Merlin, he shares what he heard about the Grail.
   - **Across the trilogy.** He becomes close to both Merlin and Arthur, then claims the South and comes into conflict with Arthur. His Hogwarts House is open.
 - [[Bibles/Worldbuilding/Characters#The southern monarch — name undecided|Southern monarch]] — An expansionist king who supplies the army and royal authority for his alliance with Morgana. His name, dynasty, and fate are open.
 

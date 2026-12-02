@@ -18,7 +18,7 @@ A completed change of material by true Transfiguration is not the same as an ong
 
 **Book I.** Galahad guards the Grail on Avalon and has survived there for over five hundred years. Mordred hears about a hidden island at court and believes it might shelter him. Merlin sees a chance to reach the Grail. The quest and the confrontation are in [[Book I/Book-1-Skeleton#4. The island and the recognition|the Book I outline]].
 
-**Working direction.** Avalon and Galahad's longevity are linked to the Grail. Its apparent healing may come from an effect on time, and the original Merlin may have used it to manipulate time. Work out the rules after the cast discussion, with Book I's climax and [[Events#The Avalon reveal|the late reveal on Avalon]] in mind. What happens if the Grail leaves Avalon is open.
+**Working direction.** The Grail heals by altering time. Its effect on Avalon is linked to Galahad's longevity. Book I can show some of its healing near the climax. In the working history, the earlier Merlin used the Grail to bring the Round Table into the future and may have created it himself. That connection belongs to [[Events#The Avalon reveal|the later reveal on Avalon]]. Its exact operation, limits, and what happens if it leaves Avalon are open.
 
 See [[#Highland Portkey]] for the route to the island and [[#Hufflepuff's Cup]] for a possible connection between the relics.
 
@@ -47,6 +47,14 @@ An Arthurian element under consideration. It could help explore the role of dest
 ### Bleeding Lance
 
 An optional Arthurian relic kept in reserve. Its powers and role in this adaptation are open.
+
+## Family heirlooms
+
+### Arthur's ring and its companion heirloom
+
+Arthur's parents give him a ring to wear on a cord when he is taken north. They keep a second family heirloom that lets its wearer locate the ring, in the hope of finding him when it is safe. The link works in one direction, keeping the way south hidden from Arthur. Arthur's parents are Mordred's grandparents. Years later, they give the second piece to Mordred and send him north to find Arthur.
+
+**Book I.** The second piece gives Mordred a direction to follow. Hogwarts' concealment could make the signal clear only when Arthur is outside its protections. The two boys recognize each other's heirlooms when they meet and keep that recognition private. The companion piece's form, the exact range of the enchantment, and how the heirs recognize the pieces are open. See [[Book I/Book-1-Skeleton#2. The boy in the woods|Mordred's arrival]].
 
 ## Hogwarts artifacts
 

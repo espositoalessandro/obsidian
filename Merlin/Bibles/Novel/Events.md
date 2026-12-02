@@ -6,9 +6,11 @@
 
 **Current family/prophecy direction (29 November 2026):** Morgana is Arthur's much older sister in this life. After she grows powerful and hears a prophecy about her younger brother, their parents or other protectors flee the South with Arthur and conceal him in the North; Godric eventually seeks him out for Hogwarts. Morgana's prophecy also alludes to a repeating cycle and to her son as the instrument of Arthur's downfall. She may deliberately conceive and/or groom **Mordred**, her son and Arthur's nephew, as a weapon against Arthur. Precise chronology, ages, text of the prophecy, source and her exact interpretation are open. Merlin and Arthur need not be knowingly bound to the prophecy when they first meet.
 
+**The family heirlooms.** Arthur's parents leave him [[Magical-Items#Arthur's ring and its companion heirloom|a ring on a cord]] when he is taken north. They keep the other piece, which can locate the ring when they need to find him. As Mordred's grandparents, they later give him that piece and send him north to Arthur.
+
 ## Book-by-book guardrails
 
-- **Book I.** See [[Book I/Book-1-Skeleton#The village opening]] for the Southern search and Percival's death, then [[Book I/Book-1-Skeleton]] for the rescue of Mordred, the Grail quest, the two recognitions on Avalon, and Morgana learning that Arthur survived.
+- **Book I.** See [[Book I/Book-1-Skeleton#The village opening]] for the Southern search and Percival's death, then [[Book I/Book-1-Skeleton]] for Mordred following the heirloom north, his private recognition with Arthur, the Grail quest, and Merlin learning their family connection on Avalon before Morgana hears Arthur survived.
 - **Book II.** The threat of war, Excalibur, and the founders' growing disagreements put pressure on Merlin and Arthur. They may have their closest period before they begin to separate. Morgana may take the southern crown late in the book. Her death can fall in either Book II or Book III.
 - **Book III.** Arthur founds Camelot and Mordred claims the South. The proposed final confrontation puts Merlin between them. His earlier memories and the significance of Avalon come into focus. The caretaker's former title can be disclosed casually.
 - **Time structure:** A 20–30-year gap between Books II and III could permit a mature Camelot, Round Table, and generational stories, but is **strictly optional**. No Arthurian parentage or artifact cameo should force the trilogy to adopt it.

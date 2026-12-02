@@ -12,13 +12,17 @@
 
 ## Legendary relics
 
-- [[Bibles/Worldbuilding/Magical-Items#Holy Grail|Holy Grail]] — At the heart of Book I. Its effect on Avalon may come from time magic.
+- [[Bibles/Worldbuilding/Magical-Items#Holy Grail|Holy Grail]] — At the heart of Book I. Its healing works through time magic in the working version, with its history tied to the earlier Merlin and the Round Table.
 - [[Bibles/Worldbuilding/Magical-Items#Highland Portkey|Highland Portkey]] — The object said to lead to Avalon. Its form and rules are open.
 - [[Bibles/Worldbuilding/Magical-Items#Excalibur|Excalibur]] — Arthur seeks the sword and a claim the North will recognize in Book II.
 - [[Bibles/Worldbuilding/Magical-Items#Excalibur's scabbard|Excalibur's scabbard]] — A protection against bleeding in Malory. Its role here is open.
 - [[Bibles/Worldbuilding/Magical-Items#Round Table|Round Table]] — Arthur presided over twelve knights in the earlier life.
 - [[Bibles/Worldbuilding/Magical-Items#Siege Perilous|Siege Perilous]] — A possible way to explore destiny alongside the Grail.
 - [[Bibles/Worldbuilding/Magical-Items#Bleeding Lance|Bleeding Lance]] — An optional Grail relic.
+
+## Family heirlooms
+
+- [[Bibles/Worldbuilding/Magical-Items#Arthur's ring and its companion heirloom|Arthur's ring and its companion heirloom]] — Arthur wears the ring on a cord. The second piece leads Mordred to it.
 
 ## Hogwarts artifacts
 

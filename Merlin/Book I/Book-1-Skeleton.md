@@ -40,9 +40,10 @@ Book I starts in Merlin's fishing village, where a Southern search for magic end
 
 - While Merlin and Arthur are bickering outside Hogwarts' boundaries, a boy of around ten or eleven stumbles out of the woods, wounded, starving, and near death. They set the argument aside and get him to safety. This is their first genuine act of cooperation.
 - **Chapter 9 (working placement).** If Chapter 8 ends with the boys finding Mordred, open with Merlin and Arthur getting him to safety. Mordred asks them to tell no one about him. Later in the chapter, Salazar acts on his interest in how Merlin approaches magic and takes him into the [[Hogwarts#The Chamber of Secrets and Room of Requirement|Chamber of Secrets]] for the first time, offering him private instruction. The first full lesson could follow in Chapter 10. ^chapter-9
-- The boy is [[Characters#Mordred|Mordred]]. He has fled the South because he rejects Morgana's plans for him. His grandparents may have helped him escape. Give him room to recover and decide what to share. Neither Mordred nor Merlin knows that Arthur is Mordred's uncle.
-- [[Hogwarts#Purpose, independence, and secrecy|Hogwarts' protections]] prevent Merlin and Arthur from revealing its location to Mordred, including by bringing him there. They agree to keep his presence secret and help him outside the school. Where he shelters is open.
-- Morgana has sent a trained emissary north to retrieve Mordred. She believes her younger brother Arthur is dead and has no idea what he now looks like or where he is. At Hogwarts, Godric alone knows Arthur's family identity at this point.
+- The boy is [[Characters#Mordred|Mordred]]. He flees the South because he rejects Morgana's plans for him. His grandparents, who helped Arthur escape years earlier, send him north to find Arthur. They give him [[Magical-Items#Arthur's ring and its companion heirloom|the heirloom that can locate Arthur's ring]] and a general idea of where to start. One possible way to stage their meeting is for Mordred to pick up a clear direction when Arthur and Merlin are outside Hogwarts' protections.
+- **Recognition in Merlin's viewpoint.** Arthur and Mordred each recognize the piece the other is carrying while Merlin and Arthur help Mordred. They recognize each other without saying anything about it in front of Merlin. In a possible beat, Arthur pauses when Mordred's heirloom slips into view, and Mordred sees Arthur's ring on its cord. Arthur visits on his own later, and they speak privately about who sent Mordred and how they are related.
+- [[Hogwarts#Purpose, independence, and secrecy|Hogwarts' protections]] prevent Merlin and Arthur from revealing its location to Mordred, including by bringing him there. They agree to keep his presence secret and help him outside the school. One possible reason to be cautious about fetching an adult is that Mordred would leave if he thought someone might send him home. Where he shelters and exactly how they reach their agreement are open.
+- Morgana has sent a trained emissary north to retrieve Mordred. She believes her younger brother Arthur is dead and has no idea what he now looks like or where he is. Godric knows Arthur's family identity from before the rescue and keeps it private at Hogwarts.
 
 ## 3. The search and the Chamber
 
@@ -56,15 +57,15 @@ Book I starts in Merlin's fishing village, where a Southern search for magic end
 
 ### Mordred, Arthur, and the Grail
 
-1. Merlin and Arthur visit Mordred where he is hiding outside Hogwarts. As he recovers and starts to trust them, he tells them about the hidden island he heard of at court and why he hopes it could shelter him.
-2. The boys follow up in the Hogwarts library and take what they find back to Mordred, who can tell them how it compares with what he heard. Between the visits and the research, they discover the Holy Grail and start to connect it to the island.
-3. Arthur wants to help Mordred reach safety. Merlin sees a chance to get to the Grail and starts finding reasons to keep Arthur involved. The time they spend together builds genuine trust, and Mordred forms a friendship with each of them. Once Arthur understands what is at stake, he wants to keep the Grail away from the South and may want to destroy it.
+1. Merlin and Arthur visit Mordred where he is hiding outside Hogwarts. Finding Arthur gives Mordred a reason to stay. He comes to trust both boys as they keep his secret and respect his decisions about where to go. Arthur also spends time with him alone. While Merlin keeps his Chamber lessons private, Arthur keeps what he and Mordred learn about their family between them.
+2. Once Mordred trusts them enough to ask for help finding a safer place, he tells both boys what he heard at court about the hidden island and the Grail. They follow up in the Hogwarts library and bring what they find back to him. The amount Mordred already knows and the details the library confirms are open.
+3. Arthur wants to help Mordred reach safety. Merlin sees a chance to get to the Grail and starts finding reasons to keep Arthur involved. Mordred's confidence in him precedes the opportunity to pursue the relic. Once Arthur understands what is at stake, he wants to keep the Grail away from the South and may want to destroy it.
 
 ### Alternating chapters
 
 - [[#^chapter-9|Chapter 9]] starts with Mordred's rescue and request for secrecy. Salazar's invitation can come later in the chapter.
 - **Chapter 10 (working placement).** Focus on the first full Chamber lesson. Salazar gives Merlin something difficult enough to struggle with and hints at where the training may lead. ^chapter-10
-- **Chapter 11 (working placement).** Focus on the visits to Mordred and the library search. What Mordred remembers from court helps Merlin and Arthur connect the hidden island to the Grail. ^chapter-11
+- **Chapter 11 (working placement).** Focus on the visits to Mordred and the library search. Once Mordred trusts both boys, he tells them what he heard at court about the island and the Grail. Their research follows from his account. ^chapter-11
 - **Chapter 12 (working placement).** Return to the Chamber as Merlin begins to grasp what Salazar's darker techniques can do. Outside the Chamber, the boys have a Grail lead worth pursuing. By the end, something makes their search urgent enough to act on. What forces their hand is open. ^chapter-12
 
 ### From the search to the island
@@ -75,11 +76,11 @@ Book I starts in Merlin's fishing village, where a Southern search for magic end
 
 ## 4. The island and the recognition
 
-- **Chapter 15 (working placement).** On the island, Galahad recognizes Merlin. During the confrontation the emissary identifies Arthur in front of Merlin and Mordred and gets a message out to Morgana. Galahad makes the emissary's defeat possible. This is where the boys face the choice about what to do with the Grail. ^chapter-15
+- **Chapter 15 (working placement).** On the island, Galahad recognizes Merlin. During the confrontation the emissary names Arthur as Mordred's uncle and gets word of Arthur's survival to Morgana. Merlin learns the family connection here. Galahad makes the emissary's defeat possible. This is where the boys face the choice about what to do with the Grail. ^chapter-15
 - The island is **Avalon**, unnamed in Book I. The Grail has sustained its original guardian, [[Characters#Galahad|Galahad of the Round Table]], for more than five hundred years. Galahad recognizes Merlin from his earlier Arthurian life. Why he knows him becomes clear in Book III.
-- During the confrontation, the emissary realizes who Arthur is and says it aloud. This is when Merlin and Mordred learn that Arthur is Morgana's brother and Mordred's uncle. How the emissary puts it together is open.
+- During the confrontation, the emissary realizes who Arthur is and says it aloud. Merlin learns that Arthur is Morgana's brother and Mordred's uncle. He realizes that Arthur and Mordred already knew. How the emissary puts it together is open.
 - The emissary is a formidable wizard trained under Morgana. Galahad makes their defeat possible. A skill Merlin earned in the Chamber can pay off here through something within a student's reach. The emissary manages to send a message to Morgana before being defeated.
-- The exact climax is open. One possibility is that Galahad is injured while protecting the boys, and Merlin has to decide how to use the Grail and whether to leave it with its guardian. Revisit that sequence after working out the Grail's relationship to time.
+- The exact climax is open. One possibility is that Galahad is injured while protecting the boys, and Merlin has to decide how to use the Grail and whether to leave it with its guardian. The working idea is that the Grail heals by altering time. The climax can show some of that effect, with the full mechanics and its history with Merlin and the Round Table left for later.
 
 ## 5. The truth, the return, and the message
 
@@ -92,4 +93,4 @@ Book I starts in Merlin's fishing village, where a Southern search for magic end
 
 - [ ] Decide how Mordred escapes, what clues lead to the Portkey, and what makes Merlin and Arthur pursue it themselves. #merlin/decision
 - [ ] Work out Salazar's lessons, how the emissary identifies Arthur, and the confrontation on Avalon at chapter level. #merlin/decision
-- [ ] **After the cast discussion, return to the Grail and time.** Work out the rules and their bearing on both endings. See [[Magical-Items#Holy Grail|the Grail's working premise]]. #merlin/decision
+- [ ] Decide what to show of the [[Magical-Items#Holy Grail|Grail's time-based healing]] at the Book I climax. Revisit its full mechanics when developing the later reveal. #merlin/decision
