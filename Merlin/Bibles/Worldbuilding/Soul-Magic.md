@@ -1,0 +1,63 @@
+# Soul Magic — metaphysics and working rules
+
+> [[Power-System|Power system]] · [[Magical-Items|Magical items]] · [[Worldbuilding-Reference|Worldbuilding reference]] · [[Trilogy|Trilogy]]
+>
+> **Status:** Core ontology and the Killing Curse mechanism are established *for this adaptation*, not all literal Rowling canon. Specific exceptional cases and the deeper nature of departed existence remain deliberately open.
+
+## Soul, personhood, and body — established
+
+- A **soul is a real, nonphysical but magically affectable entity**, not ordinary matter. It is the seat of **consciousness, memory, personality, and individual identity**.
+- A **body** is the soul's ordinary physical vessel and means of interacting with the material world. Brain and bodily conditions may still affect the *expression and accessibility* of consciousness and memory; the body is not irrelevant.
+- **Biological life, the body, and the soul are distinct.** A body can remain biologically alive after its soul has been removed (Dementor's Kiss). A soul can persist without its original body (Voldemort after 1981).
+- A preserved **imprint** can exhibit someone's memories, personality, and apparent consciousness without containing that person's original soul. Whether a sufficiently faithful imprint truly *is* the same individual—or experiences anything subjectively—is **philosophically open**. Do not equate behavioral fidelity with proof of identical personhood.
+
+## Death and departure — established
+
+- **Death does not annihilate the soul.** Normally, the end of bodily life is accompanied by the soul's **departure**: an irreversible change of metaphysical *state*, not travel to another place. A separate geographical **afterlife/dead world does not exist** in our working model.
+- A **departed** soul continues to exist in some altered sense, but is no longer normally available to material-world magic. **Whether it is conscious, aware of the living, or capable of influencing them is unknown**, including to the author until a story requires otherwise.
+- **Resurrection of a departed person is impossible** under known magic. Perceiving a departed soul is not retrieving it, and reproducing a person's memories is not restoring their original soul.
+- Not every soul outside a body has **departed**. Soul **extraction** can remove it into the material world or into another containment without performing the irreversible transition; Horcrux anchors can also keep a disembodied creator's soul from departing.
+- **Destruction/annihilation of a soul** is a third concept, not a synonym for extraction or departure. Whether whole souls can be destroyed, and the final fate of a Dementor's captured soul, remain open.
+
+## Soul bonds, fragments, and Horcruxes — established
+
+- **Murder damages/fractures the perpetrator's soul.** A Horcrux requires additional deliberate magic to bind a separated fragment to a vessel; mere murder or incidental soul damage does not automatically make a Horcrux.
+- **Fragments remain metaphysically connected as parts of the same originally divided soul**, even when their consciousness and memories develop separately. This does **not** imply they share live memories, sensations, or decisions.
+- A Horcrux is an **artificially bound fragment** and anchor. As long as even one such anchor persists, the creator's remaining soul **cannot complete departure**, even if the body dies. It may persist weakly and disembodied, as Voldemort did after 1981; it is not automatically transferred into the Horcrux.
+- **Destroying a Horcrux** means destroying/undoing its protected vessel or anchor by means powerful enough to defeat the enchantment. Ordinary attacks and the Killing Curse on an inanimate Horcrux are insufficient; basilisk venom, Fiendfyre, and other canon methods remain meaningful.
+- **Natural soul–body bonds and artificial fragment–vessel bindings are different types of connections.** A spell that affects one need not affect the other.
+
+## Killing Curse and Dementor's Kiss — established working mechanism
+
+**Avada Kedavra** targets the **natural bond between a living organism and its soul**. It severs that bond and **forces departure**; it does not ordinarily annihilate or consume a soul. The body dies without needing any visible tissue damage.
+
+- With an **undivided soul**, severing the natural bond normally causes irreversible departure. Thus James and Lily's departed souls remain perceptible through the Resurrection Stone.
+- With a **Horcrux-anchored divided soul**, the curse can still sever the *natural* bond and kill the body, but the other artificial anchors **prevent the remaining soul from completing departure**. This explains Voldemort's bodiless persistence without saying the curse universally fails. The catastrophic *destruction* of his body in 1981 also involved the rebound of the curse against Lily's protection; do not generalize that violence to every AK victim.
+- **AK does not target arbitrary soul–vessel links.** Casting it at an **inanimate Horcrux** (e.g., the locket) cannot simply sever its artificial attachment. A **living Horcrux** remains susceptible to the death of its living vessel, although the exact interaction with its soul fragment must be treated case by case. Do not claim canon explicitly demonstrates AK killing Nagini.
+- **The Dementor's Kiss extracts** a soul instead of forcing it into the departed state. The body remains biologically alive. Dementors are said to consume souls, but this does **not** by itself establish annihilation. Whether they retain, imprison, digest, or eventually destroy what they consume is undecided.
+- **Harry in the Forbidden Forest (1998) remains an exceptional open case:** Voldemort's curse destroys/removes the fragment attached to Harry without permanently killing Harry, who also has Lily's protection and unusual blood ties to Voldemort. Do not invent a universal AK rule from this episode. Harry's fragment was an accidental attachment, not an ordinary intentionally crafted object Horcrux.
+
+## Ghosts and apparitions — established distinctions
+
+- **Ghosts are soul-less magical imprints of a person's consciousness and memories**, not surviving original souls. Thus Nearly Headless Nick is an apparent continuation of Nicholas, but whether he is *really* the same person is an unresolved identity question, like transferring a mind into an artificial substrate. His belief that others have “gone on” is not proof of an inhabited afterlife.
+- **Priori Incantatem** can manifest echoes of a wand's former victims (including Cedric): responsive reconstructions, **not evidence that the actual departed souls have returned**. Their apparent autonomy does not resolve whether imprints have subjective experience.
+- **The Resurrection Stone** exceptionally **peeks at/perceives departed souls** and makes an apparition available to the living. It does *not* draw a soul back into its living state, resurrect anyone, or prove that a departed soul is consciously answering; whether a manifestation communicates with the individual or is interpreted by the Stone remains open.
+- **The Veil** is a **lens onto departed souls/the boundary of departure**, *not* a doorway into a navigable dead world. Passing through appears to trigger departure; precise mechanics and the voices perceived by some observers remain open.
+- **King's Cross** is consistent with Harry being at a threshold from which return is still possible while a living anchor persists. The encounter with Dumbledore and whether it is literally his departed consciousness are *unresolved*; don't convert the scene into a map of an afterlife.
+
+## Limits of Soul Magic and enchanted items — established
+
+- A legendary item has no special **divine exemption**. The Peverell brothers may have made the Hallows by extraordinary wizardry; anything the Stone or Veil accomplishes must be compatible with magic a wizard can in principle reproduce, albeit perhaps only with exceptional knowledge, preparation, conditions, and energy.
+- **Observation is not intervention.** Detecting or depicting a departed soul at the boundary does **not** imply a living wizard can communicate freely with it, change it, reverse departure, or travel to a realm of the dead.
+- Extraordinary soul manipulation is subject to the story's general commitments to intention, learned patterns, finite power, and restrictions. It is **not** a convenient exception for ordinary distance/energy limits.
+- Souls may be **transferred, extracted, fractured, and artificially anchored** while still on the material side of departure. This does not imply they can be recovered *after* full departure.
+
+## Narrative consequences and unresolved questions
+
+- **Transfiguration:** An intact soul anchors identity and original form while a living body is transformed; the effects of fragmentation or extraction on that protection remain open. See [[Power-System#Living creatures, souls, and self-restoration]].
+- **Lily's sacrifice:** Its protection is canonical, but explaining it as a specific **bond between souls** remains a **hypothesis**, not a decided mechanism. Do not treat love or sacrifice as a reproducible spell recipe.
+- **Merlin, Arthur, and the Round Table:** If their return across lives involves the *same souls*, some mechanism must avoid or alter ordinary irreversible departure. Whether this is preservation before departure, a Grail effect, reincarnation, time magic, or a more radical account of identity is **unsettled**. Do not quietly make resurrection possible to solve the cycle. Merlin's missing memories might be inaccessible rather than destroyed; the cause remains open.
+- **Other open questions:** Why bodily life stops after AK while a soulless Kiss victim's body persists; what a departed soul actually *experiences*; whether souls are inherently magical; whether soul-based effects use the ordinary magical faculty; whether living things such as plants have souls; whether soul fragments share any less obvious properties; whether soul annihilation is possible; the degree to which an imprint can think.
+- **Teaching:** Soul Magic is hinted at in Book I and explicitly studied with Salazar in the Chamber in Book II. His blood-purity explanation is **his prejudice/theory**, not an established law of magic.
+
+**Continuity discipline:** Do not mistake philosophical uncertainty for a puzzle that needs an immediate tidy answer. Preserve the difference between **confirmed rules of our adaptation**, **observable canon phenomena**, and **specific unresolved mechanisms**.
