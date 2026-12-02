@@ -70,6 +70,12 @@ The trilogy can end with the beginnings of an **isolationist philosophy**, possi
 
 **No universal memory-erasing spell has been established.** Magical secrecy may develop gradually through concealed settlements, protective charms, selective memory modification, dwindling public knowledge, and much later formal regulation. Whether memory alteration plays any role in our trilogy, and its ethical implications, are **open**. A community-wide retreat is not a single flawless solution to prejudice; it can be both self-preservation and a choice made out of fear.
 
+### Merlin and Cadogan's later sanctuary network — preferred epilogue
+
+**After the trilogy**, Merlin and Cadogan may work with selected Muggle rulers to establish or secure **scattered hidden communities** for witches and wizards, following Merlin's earlier efforts to protect Muggles through agreements with those rulers. He comes to believe that ongoing public coexistence leaves both populations vulnerable, although separation still has moral and practical costs.
+
+**Chronology guardrail:** Hogwarts is **already founded, concealed, and independent** throughout Books I–III. In this epilogue it becomes part of a broader protected network, **not a new creation of Merlin's**. Earlier notes about Hengist founding Hogsmeade still hold. Kings helping the later network does **not** mean northern kings knew Hogwarts' precise location during the original war, nor that monarchs must be given access to every refuge. This remains a British antecedent to **much later** secrecy legislation, rather than a tenth-century International Statute.
+
 ## Flying brooms and games
 
 Early Hogwarts can use [[Magical-Items#Flying brooms|flying brooms]] for races and informal games. The surviving description of play at Queerditch Marsh gives one model for equipment, including [[Magical-Items#Enchanted rocks|enchanted rocks]]. The [[Magical-Items#Golden Snitch|Golden Snitch]] belongs to a later stage of Quidditch.
