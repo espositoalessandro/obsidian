@@ -15,6 +15,12 @@
 - **Book III.** Arthur founds Camelot and Mordred claims the South. The proposed final confrontation puts Merlin between them. His earlier memories and the significance of Avalon come into focus. The caretaker's former title can be disclosed casually.
 - **Time structure:** A 20–30-year gap between Books II and III could permit a mature Camelot, Round Table, and generational stories, but is **strictly optional**. No Arthurian parentage or artifact cameo should force the trilogy to adopt it.
 
+## Possible earlier cycle — Grail hypothesis (not established)
+
+An alternative backstory under consideration: about **500 years before Book I**, an earlier Merlin experiences a tragedy resembling the eventual fate of Arthur and the Round Table. Unable to accept that outcome, he works for **approximately forty years** to create the Holy Grail or devise its magic. It gives the **whole Round Table a fresh start in another Britain**, by a mechanism not yet defined. The corresponding Book III decision could be whether Merlin repeats the intervention or **lets the prophecy unfold without trying to restart the same people**, leaving open the possibility of a later Chosen One—perhaps Harry—breaking the pattern.
+
+**Do not treat as chronology or mechanism yet:** Whether all of this happened, which knights return and how, Galahad's special case, whether the Grail is Merlin's own creation, and whether Merlin can foresee a future Chosen One are unresolved. See [[Trilogy#Possible origin: Merlin refuses the first tragedy (not established)]].
+
 ## The Avalon reveal
 
 - **Set-up in Book I.** Percival dies in the village fire at the start of Book I. Later, Galahad recognizes Merlin on Avalon, though Merlin has no memory of him or their prior life.
