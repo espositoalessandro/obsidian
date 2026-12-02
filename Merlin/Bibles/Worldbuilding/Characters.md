@@ -146,6 +146,10 @@ Percival dies in the village fire early in Book I. He is the only one of the twe
 
 The original knight of the Round Table has guarded the [[Magical-Items#Holy Grail|Holy Grail]] on Avalon for over five hundred years. Its effect on the island has sustained him. He recognizes Merlin from their earlier life when Merlin arrives in Book I. That recognition sets up the [[Events#The Avalon reveal|Book III reveal]]. Galahad may be the one who tells Merlin about the knights and what Percival did for him in their earlier life. His precise role in the first confrontation and what happens if the Grail leaves Avalon remain open.
 
+### Lancelot
+
+**Book I.** Lancelot is a Slytherin of around sixteen and one of the strongest duellists among Salazar's private pupils. He comes from a magical family and feels at home among the Chamber's elite students. He takes Merlin seriously and gives him direct advice. He can assume that others grew up with the same training he did. Their bouts give Merlin an older peer to measure himself against. His later place in Arthur's circle is open.
+
 ### Cadogan — Gryffindor
 
 Chaotic, brave, impulsive, and hot-headed. He looks up to Merlin and Arthur and brings humour to their Hogwarts years. Arthur may eventually knight him at Camelot. He may become the storyteller who carries Merlin's reputation beyond the people who knew him.
@@ -196,15 +200,11 @@ Mordred sat at the original Round Table and has a [[#Mordred|counterpart in the 
 ### Guinevere
 **Arthurian reference / possible recurring character.** Traditionally Arthur's queen and central to the Camelot/Lancelot rupture. An earlier idea put **Merlin, Arthur, and Guinevere** together as a Hogwarts friendship trio, with a distant echo of Harry, Ron, and Hermione. Ravenclaw is a possible House. Her role at Hogwarts and her relationships are open.
 
-### Lancelot
-
-A knight of the original Round Table and a member of the present cast. His role in the current lifetime is open. Hufflepuff is a possible House if he appears at Hogwarts. In Arthurian tradition, his relationship with Guinevere contributes to Camelot's rupture.
-
 ### The original Round Table
 
 Arthur presides over twelve knights in the earlier life. Their paths through the present era take different forms, and readers should know each as a character by the time Merlin sees their past lives on Avalon. Galahad is already present in Book I as the guardian who has lived on Avalon through the intervening centuries. The exact mechanism that brings the others forward remains open. See [[Events#The Avalon reveal]].
 
-- **[[#Lancelot]]** — Devoted to Guinevere in the legends. His present role and relationships are open.
+- **[[#Lancelot]]** — An original knight of the Round Table. His relationship with Guinevere contributes to Camelot's rupture in the legends.
 - **Tristran** — Also spelled Tristan or Tristram. His Arthurian story links him to Isolde and King Mark. His role in the present is open. ^tristan
 - **[[#Percival]]** — A Grail knight in the earlier life. Merlin's oldest friend in the fishing village.
 - **[[#Galahad]]** — A Grail knight in the earlier life. Guards the Grail on Avalon in the present.
@@ -242,7 +242,6 @@ Arthur presides over twelve knights in the earlier life. Their paths through the
 ## Open cast decisions
 
 - [ ] Decide Guinevere's role at Hogwarts and whether she belongs in Ravenclaw. #merlin/decision
-- [ ] Decide Lancelot's role at Hogwarts and whether he belongs in Hufflepuff. #merlin/decision
 - [ ] Decide Mordred's House if he attends Hogwarts. #merlin/decision
 
 ## Earlier cast sketch

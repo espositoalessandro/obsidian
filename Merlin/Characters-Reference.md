@@ -31,6 +31,7 @@
 - [[Bibles/Worldbuilding/Characters#Helena Ravenclaw — future Grey Lady|Helena Ravenclaw]] — Rowena's daughter and the future Grey Lady. She is largely absent after fleeing with the diadem.
 - [[Bibles/Worldbuilding/Characters#Morgana's coven — individual members unnamed|Morgana's coven]] — A southern network of witches who advise courts and gather information. Individual members remain open.
 - [[Bibles/Worldbuilding/Characters#Morgana's emissary — unnamed|Morgana's emissary]] — Book I's antagonist, sent after Mordred. They recognize Arthur on Avalon and get word back to Morgana before their defeat.
+- [[Bibles/Worldbuilding/Characters#Lancelot|Lancelot]] — An older Slytherin and one of the strongest duellists in the Chamber. He gives Merlin a standard to aim for.
 - [[Bibles/Worldbuilding/Characters#Cadogan — Gryffindor|Cadogan]] — A chaotic, brave Gryffindor who looks up to Merlin and Arthur. Arthur may knight him at Camelot, and Cadogan may carry Merlin's story beyond Hogwarts.
 - [[Bibles/Worldbuilding/Characters#Hengist of Woodcroft — Hogsmeade's founder (appearance undecided)|Hengist of Woodcroft]] — The founder of Hogsmeade. He may organize a refuge near Hogwarts for adult witches, wizards, and their families.
 - [[Bibles/Worldbuilding/Characters#Peeves — potential background presence|Peeves]] — The Hogwarts poltergeist. His presence in the founding era remains optional.
@@ -47,7 +48,7 @@
 
 See [[Bibles/Worldbuilding/Characters#The original Round Table|the original roster]] and [[Bibles/Novel/Events#The Avalon reveal|the Book III reveal]].
 
-- [[Bibles/Worldbuilding/Characters#Lancelot|Lancelot]] — A knight of the old table and part of the returning cast. His present role and possible Hufflepuff placement are open.
+- [[Bibles/Worldbuilding/Characters#Lancelot|Lancelot]] — A knight of the old table who trains with Merlin in the Chamber in the present.
 - [[Bibles/Worldbuilding/Characters#^tristan|Tristran]] — Linked to Isolde and King Mark in legend. His present role is open.
 - [[Bibles/Worldbuilding/Characters#Percival|Percival]] — Merlin's oldest friend. Dies in the village fire, then appears in his earlier life on Avalon late in Book III.
 - [[Bibles/Worldbuilding/Characters#Galahad|Galahad]] — Guards the Grail on Avalon and remembers Merlin from the earlier life.
@@ -65,4 +66,4 @@ See [[Bibles/Worldbuilding/Characters#The original Round Table|the original rost
 - [[Bibles/Worldbuilding/Characters#Harry Potter|Harry Potter]] — A later figure singled out by prophecy. An echo of Arthur whose precise connection to the cycle is open.
 - [[Bibles/Worldbuilding/Characters#Ron Weasley and Hermione Granger|Ron Weasley]] and [[Bibles/Worldbuilding/Characters#Ron Weasley and Hermione Granger|Hermione Granger]] — Optional parallels for Merlin and Guinevere, respectively.
 
-- [[Bibles/Worldbuilding/Characters#Open cast decisions|Open cast decisions]] — Guinevere and Lancelot's Hogwarts roles and Houses, plus Mordred's House.
+- [[Bibles/Worldbuilding/Characters#Open cast decisions|Open cast decisions]] — Guinevere's Hogwarts role and House, plus Mordred's House.

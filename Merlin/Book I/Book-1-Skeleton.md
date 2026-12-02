@@ -49,8 +49,8 @@ Book I starts in Merlin's fishing village, where a Southern search for magic end
 
 ### The Chamber of Secrets
 
-1. Salazar brings Merlin into the Chamber and offers him private instruction alongside a couple of other pupils. Their identities are open. Merlin keeps the lessons secret from Arthur.
-2. Salazar starts with an exercise Merlin can attempt and fail at. As Merlin learns to [[Power-System#Innate magic and spellcasting|cast deliberately]] under pressure, Salazar introduces darker techniques the other founders would object to. Give Merlin room to see what the magic can do, weigh what it asks of him, and choose to keep learning. His ambition becomes skill through practice, and Salazar's approval starts to matter to him.
+1. Salazar brings Merlin into the Chamber and offers him private instruction alongside a small group of pupils from magical families. Most come from noble, wealthy, or influential households and are used to being singled out as exceptional. [[Characters#Lancelot|Lancelot]], an older Slytherin, is less smug than his peers and one of their strongest duellists. Merlin keeps the lessons secret from Arthur.
+2. Salazar starts with an exercise Merlin can attempt and fail at. As Merlin learns to [[Power-System#Innate magic and spellcasting|cast deliberately]] under pressure, Salazar introduces darker techniques the other founders would object to. Give Merlin room to see what the magic can do, weigh what it asks of him, and choose to keep learning. His ambition becomes skill through practice, and Salazar's approval starts to matter to him. A few bouts with Lancelot give Merlin a way to see how far he has come. Introduce Lancelot through those sessions and keep the wider Book I focus on Merlin and Arthur.
 3. Give the Chamber several substantial scenes with stakes of their own. Later, Arthur might catch Merlin using something he learned there. Seeing what Merlin was willing to do could shake Arthur's growing trust and make him wonder what else Merlin has kept from him. The technique, what Arthur sees, and when he sees it are open.
 
 ### Mordred, Arthur, and the Grail
