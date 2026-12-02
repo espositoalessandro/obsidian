@@ -2,6 +2,10 @@
 
 - [[Merlin-FF|Project index]]
 
+## Writing approach
+
+- [[Bibles/Novel/Writing-Bible|Writing bible]] — Favor unobtrusive seeds in ordinary dialogue and behavior; let later revelations change their meaning without insisting readers notice them immediately. This is a preference, not a rigid rule.
+
 ## Books
 
 - [[Book I/Book-1-Reference|Book I chapter reference]] - Short summaries and links to the outline.
