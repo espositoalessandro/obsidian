@@ -32,6 +32,7 @@
 - [[Bibles/Worldbuilding/Characters#Morgana's coven — individual members unnamed|Morgana's coven]] — A southern network of witches who advise courts and gather information. Individual members remain open.
 - [[Bibles/Worldbuilding/Characters#Morgana's emissary — unnamed|Morgana's emissary]] — Book I's antagonist, sent after Mordred. They recognize Arthur on Avalon and get word back to Morgana before their defeat.
 - [[Bibles/Worldbuilding/Characters#Lancelot|Lancelot]] — An older Slytherin and one of the strongest duellists in the Chamber. He gives Merlin a standard to aim for.
+- [[Bibles/Worldbuilding/Characters#^gawain|Gawain]], [[Bibles/Worldbuilding/Characters#^kay|Kay]], and [[Bibles/Worldbuilding/Characters#^bedivere|Bedivere]] — Friends in Arthur's wider Hogwarts circle. They stay in the background in Book I.
 - [[Bibles/Worldbuilding/Characters#Cadogan — Gryffindor|Cadogan]] — A chaotic, brave Gryffindor who looks up to Merlin and Arthur. Arthur may knight him at Camelot, and Cadogan may carry Merlin's story beyond Hogwarts.
 - [[Bibles/Worldbuilding/Characters#Hengist of Woodcroft — Hogsmeade's founder (appearance undecided)|Hengist of Woodcroft]] — The founder of Hogsmeade. He may organize a refuge near Hogwarts for adult witches, wizards, and their families.
 - [[Bibles/Worldbuilding/Characters#Peeves — potential background presence|Peeves]] — The Hogwarts poltergeist. His presence in the founding era remains optional.
@@ -53,9 +54,9 @@ See [[Bibles/Worldbuilding/Characters#The original Round Table|the original rost
 - [[Bibles/Worldbuilding/Characters#Percival|Percival]] — Merlin's oldest friend. Dies in the village fire, then appears in his earlier life on Avalon late in Book III.
 - [[Bibles/Worldbuilding/Characters#Galahad|Galahad]] — Guards the Grail on Avalon and remembers Merlin from the earlier life.
 - [[Bibles/Worldbuilding/Characters#^bors|Bors]] — A Grail knight with Percival and Galahad. His present role is open.
-- [[Bibles/Worldbuilding/Characters#^gawain|Gawain]] — Arthur's nephew in the Green Knight story. His present role is open.
-- [[Bibles/Worldbuilding/Characters#^bedivere|Bedivere]] — Returns Excalibur to the lake in Malory. His present role is open.
-- [[Bibles/Worldbuilding/Characters#^kay|Kay]] — Arthur's foster brother in some traditions. His present role is open.
+- [[Bibles/Worldbuilding/Characters#^gawain|Gawain]] — Arthur's nephew in the Green Knight story.
+- [[Bibles/Worldbuilding/Characters#^bedivere|Bedivere]] — Returns Excalibur to the lake in Malory.
+- [[Bibles/Worldbuilding/Characters#^kay|Kay]] — Arthur's foster brother in some traditions.
 - [[Bibles/Worldbuilding/Characters#^gareth|Gareth]] — Gawain's younger brother in Malory. His present role is open.
 - [[Bibles/Worldbuilding/Characters#^yvain|Yvain]] — The Knight of the Lion. His present role is open.
 - [[Bibles/Worldbuilding/Characters#^palamedes|Palamedes]] — Pursues the Questing Beast in the legends. His present role is open.

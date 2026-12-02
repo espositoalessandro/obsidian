@@ -32,6 +32,7 @@ Book I starts in Merlin's fishing village, where a Southern search for magic end
 - Merlin has no memory of his earlier life. He enters Slytherin as a beginner.
 - Hogwarts has been running for roughly forty to fifty years. Give Merlin time to discover the school through classes, friendships, House life, and encounters with the founders. Regular professors teach the curriculum, and the founders [[Hogwarts#Hogwarts governance and academic organization|govern the school as a council]].
 - Use Chapters 6 through 8 to establish ordinary lessons and school life before Merlin's private instruction begins.
+- Mention [[Characters#^gawain|Gawain]], [[Characters#^kay|Kay]], and [[Characters#^bedivere|Bedivere]] in passing as friends in Arthur's wider Hogwarts circle.
 - **Chapter 7.** Several events at Hogwarts keep putting Merlin and Arthur together. They despise each other, and each encounter gives them another reason to clash. Arthur still manages to surprise Merlin. The specific events are open. ^chapter-7
 - **Chapter 8.** The rivalry continues. One possible ending is for Merlin and Arthur to be bickering outside Hogwarts' boundaries when [[Characters#Mordred|Mordred]] stumbles out of the woods, wounded and starving. Helping him becomes their first act of cooperation. ^chapter-8
 

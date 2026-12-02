@@ -42,6 +42,8 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Open.** Childhood, how Godric finds him, what Arthur knows about Mordred before the reveal, when he learns the relevant prophecy, and the precise steps toward his break with Merlin. 'Pendragon' is available as a name or epithet.
 
+In Book I, [[#^gawain|Gawain]], [[#^kay|Kay]], and [[#^bedivere|Bedivere]] are part of Arthur's wider circle at Hogwarts. Mention them in passing as part of his ordinary school life.
+
 ### Morgana (Morgan le Fay)
 **Established:** Major antagonist of the present trilogy. Leads a **coven** of witches and serves as counsellor and magical ally to the monarch of the expansionist South. She is not simply the ruler's obedient servant: the king has armies, administration, and political ambitions of his own, while Morgana brings magical power, knowledge, agents, and her own objectives.
 
@@ -209,9 +211,9 @@ Arthur presides over twelve knights in the earlier life. Their paths through the
 - **[[#Percival]]** — A Grail knight in the earlier life. Merlin's oldest friend in the fishing village.
 - **[[#Galahad]]** — A Grail knight in the earlier life. Guards the Grail on Avalon in the present.
 - **Bors** — The third knight to complete the Grail quest in Malory. His role in the present is open. ^bors
-- **Gawain** — Arthur's nephew in the legends. He takes Arthur's place in the Green Knight's challenge. His role in the present is open. ^gawain
-- **Bedivere** — Stands by Arthur at the end and returns Excalibur to the lake in Malory. His role in the present is open. ^bedivere
-- **Kay** — Arthur's foster brother in some traditions. His role in the present is open. ^kay
+- **Gawain** — Arthur's nephew in the legends. He takes Arthur's place in the Green Knight's challenge. ^gawain
+- **Bedivere** — Stands by Arthur at the end and returns Excalibur to the lake in Malory. ^bedivere
+- **Kay** — Arthur's foster brother in some traditions. ^kay
 - **Gareth** — Gawain's younger brother in Malory, knighted by Lancelot. His role in the present is open. ^gareth
 - **Yvain** — The Knight of the Lion in the romances. His role in the present is open. ^yvain
 - **Palamedes** — The knight who pursues the Questing Beast. His role in the present is open. ^palamedes
