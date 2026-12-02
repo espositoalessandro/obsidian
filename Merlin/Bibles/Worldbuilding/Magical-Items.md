@@ -16,7 +16,7 @@ A completed change of material by true Transfiguration is not the same as an ong
 
 ### Holy Grail
 
-**Book I / established placement:** Galahad guards the Grail on Avalon and has survived there for over five hundred years. Mordred has heard of a hidden island and sees it as a possible refuge; the Grail quest reaches Avalon in Book I. Its healing is understood through **time-related magic**, though how this works is not yet fixed. See [[Book I/Book-1-Skeleton]] and [[Events#The Avalon reveal]].
+**Book I working route.** Grail legends tell of a hidden island, Avalon, reputed to hold great magical power. The island's reputation draws Merlin into the search. Once there, he feels an unexpected pull toward the Grail. What causes it remains open. The boys discover Galahad on the island, where he has guarded the Grail and survived for over five hundred years. The Grail heals through **time-related magic**, with the precise workings open. See [[Book I/Book-1-Skeleton]] and [[Events#The Avalon reveal]].
 
 **Strong working direction — original Merlin's experiment; exact workings open:** Following an earlier tragedy involving Arthur and the original Round Table, the **original Merlin** may have devoted decades (roughly forty years was proposed, not locked) to constructing the Holy Grail. His **public/intellectual aim** is another opportunity to **defeat the prophecy**; his intimate motive may be grief for Arthur and a promise to remain there for one another. A similar promise in the present Merlin and Arthur's relationship could echo this naturally, perhaps in Book II, **without becoming mandatory dialogue or obvious foreshadowing**. The first Merlin may not fully distinguish his ideal from his longing.
 

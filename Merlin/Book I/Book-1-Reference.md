@@ -1,6 +1,6 @@
 # Book I chapter reference
 
-- [[Merlin-FF|Project index]] · [[Novel-Reference|Novel reference]] · [[Book I/Book-1-Skeleton|Full Book I outline]]
+- [[Merlin-FF|Project index]] · [[Novel-Reference|Novel reference]] · [[Book I/Book-1-Skeleton|Full Book I outline]] · [[Book I/Book-1-Skeleton#Before drafting Book I|Pre-draft checklist]]
 
 ## Chapters index
 
@@ -13,15 +13,15 @@
 - [[Book I/Book-1-Skeleton#^chapter-6|Chapter 6]] - Merlin starts his lessons at Hogwarts and meets Arthur.
 - [[Book I/Book-1-Skeleton#^chapter-7|Chapter 7]] - Merlin and Arthur keep getting thrown together, and their dislike deepens.
 - [[Book I/Book-1-Skeleton#^chapter-8|Chapter 8]] - The rivalry continues. The chapter could end with them finding Mordred.
-- [[Book I/Book-1-Skeleton#^merlins-double-life|Chapters 9–12]] - Merlin's secret training alternates with the Grail investigation.
+- [[Book I/Book-1-Skeleton#^merlins-double-life|Chapters 9–12]] - Merlin's secret training alternates with the search for the island of the Grail legends.
   - [[Book I/Book-1-Skeleton#^chapter-9|Chapter 9]] - Mordred asks for secrecy. He and Arthur silently recognize each other's heirlooms. Later, Salazar could show Merlin the Chamber.
   - [[Book I/Book-1-Skeleton#^chapter-10|Chapter 10]] - Merlin's first full lesson in the Chamber.
-  - [[Book I/Book-1-Skeleton#^chapter-11|Chapter 11]] - Once Mordred trusts both boys, he tells them about the island and the Grail. They follow up in the library.
+  - [[Book I/Book-1-Skeleton#^chapter-11|Chapter 11]] - In the working route, the island's reputation for great power draws Merlin into the search.
 - [[Book I/Book-1-Skeleton#^book-1-finale|Chapters 12–16]] - The Grail search moves from Hogwarts to the Highlands and the island.
-  - [[Book I/Book-1-Skeleton#^chapter-12|Chapter 12]] - The Chamber training grows darker, and the Grail lead becomes urgent.
+  - [[Book I/Book-1-Skeleton#^chapter-12|Chapter 12]] - The Chamber training grows darker, and the lead on the island becomes urgent.
   - [[Book I/Book-1-Skeleton#^chapter-13|Chapter 13]] - The lead points to a Highland Portkey. Merlin and Arthur prepare to go after it.
   - [[Book I/Book-1-Skeleton#^chapter-14|Chapter 14]] - The boys fly into the Highlands. The emissary catches up with them at the Portkey.
-  - [[Book I/Book-1-Skeleton#^chapter-15|Chapter 15]] - Galahad recognizes Merlin, and the emissary reveals Arthur's family connection to Merlin.
+  - [[Book I/Book-1-Skeleton#^chapter-15|Chapter 15]] - Merlin feels drawn to the Grail. Galahad recognizes him, and the emissary reveals Arthur's family connection.
   - [[Book I/Book-1-Skeleton#^chapter-16|Chapter 16]] - Merlin tells Arthur the truth. In the coda, Morgana learns Arthur survived.
  
 ## Character and magic seeds
