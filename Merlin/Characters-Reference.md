@@ -8,10 +8,10 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 
 - [[Bibles/Worldbuilding/Characters#Merlin|Merlin]] — A curious, calculating Slytherin from a remote Norse village. He arrives at Hogwarts at thirteen or fourteen with no memory of his earlier life.
   - **Book I.** He loses Percival in the village fire. Salazar recruits him and later teaches him in the Chamber of Secrets. The Grail gives him a reason to get close to Arthur, and the attachment becomes genuine.
-  - **Across the trilogy.** He grows more careful about how he uses power. Recovering his memories forces him to decide whether to begin the cycle again.
+  - **Across the trilogy.** Initially flattered by Salazar's elitism, he learns through Arthur's repeated care to value people beyond talent or usefulness. He does not complete this change in Book I; it culminates in Book III, alongside his choice about the cycle and possible later advocacy for Muggle rights.
 - [[Bibles/Worldbuilding/Characters#Arthur|Arthur]] — A charismatic, hot-headed Gryffindor who is clever under pressure. Godric knows he is Morgana's younger brother and keeps it secret at Hogwarts.
   - **Book I.** He and Mordred recognize each other's heirlooms and speak privately about their family. The emissary reveals their connection to Merlin on Avalon.
-  - **Across the trilogy.** He seeks Excalibur and builds Camelot. His growing readiness to justify harsh choices drives him and Merlin apart.
+  - **Across the trilogy.** He seeks Excalibur and builds Camelot. His sincere protective instincts gradually harden into a willingness to make coercive or cruel choices for others' supposed good. He and Merlin partly acquire the convictions that divide them from each other.
 - [[Bibles/Worldbuilding/Characters#Morgana (Morgan le Fay)|Morgana]] — A coven leader and counsellor to the southern king. She offers protection to magical people in exchange for service.
   - **Arthur and Mordred.** She acts on a prophecy about Arthur and sends an emissary after her runaway son. She learns Arthur survived at the end of Book I.
   - **Open.** She may become queen late in Book II. How she takes the crown and when she dies remain undecided.
@@ -23,7 +23,7 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 ## Hogwarts founders
 
 - [[Bibles/Worldbuilding/Characters#Godric Gryffindor|Godric Gryffindor]] — A skilled duellist who leaves the South over the conscription of magical children and starts the refuge that becomes Hogwarts. Recruits Arthur and keeps his identity secret.
-- [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar Slytherin]] — A compelling mentor who recruits Merlin and teaches selected students in the Chamber. His views on magical ancestry strain his friendship with Godric.
+- [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar Slytherin]] — A compelling mentor who praises Merlin's potential and disdains the 'unworthy' in Book I. In Book II he teaches Soul Magic and uses selective findings about inheritance to defend a false hierarchy: half-bloods as wasted potential, Muggle-borns as inferior. His ideology strains his bonds with Merlin and Godric.
 - [[Bibles/Worldbuilding/Characters#Rowena Ravenclaw|Rowena Ravenclaw]] — A scholar and close friend of Helga. In the current plan, Helena has already taken her diadem, leaving Rowena with a loss she rarely speaks about.
 - [[Bibles/Worldbuilding/Characters#Helga Hufflepuff|Helga Hufflepuff]] — A generous teacher who welcomes students irrespective of ancestry. She practises food magic and provides refuge and work for house-elves.
 
