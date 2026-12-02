@@ -64,7 +64,7 @@ The alliance has a genuine appeal. Morgana can offer witches and wizards protect
 
 **Working direction:** She is Arthur's considerably older sister in this life. Her growing hunger for power precedes her discovery of a prophecy suggesting Arthur's role in her fall and implying a further repetition through her own son. She may deliberately conceive or raise Mordred as a weapon against her brother; whether motherhood is purely instrumental or complicated by affection is open. Arthur is hidden in the North to protect him from her, and she believes him dead until the Book I coda. Her emissary goes north for Mordred and sends back word that Arthur is alive there. The working direction is for Morgana to go from counsellor to ruling queen of the South in the latter part of Book II. How she gains the crown and whether she dies in Book II or Book III are open. London may be her political base.
 
-**Open:** Precise age gap, exact origin, powers, coven membership, place in the court, prophecy wording and interpretation, how she finds or targets Arthur, whether she remembers previous lives, how she treats Mordred, and the timing/circumstances of her defeat. 'Morgan le Fay' may function as an alternate or historical name.
+**Open:** Precise age gap, exact origin, powers, coven membership, place in the court, prophecy wording and interpretation, how she finds or targets Arthur, whether she knows anything about earlier prophetic cycles, how she treats Mordred, and the timing/circumstances of her defeat. 'Morgan le Fay' may function as an alternate or historical name.
 
 **Optional Soul Magic direction — not part of her established powers or plans:** Souls alone store magical energy, and a soul fragment anchored in an object (such as a Horcrux) could provide a finite reservoir. Exceptional Soul Magic might even alter the soul's capacity. These are **potential avenues for Morgana's research**, not a decision that she has Horcruxes, extracts souls, increases her reserves, or can access another person's power. **Do not default to giving her Voldemort's immortality method**; keep her actual methods open. See [[Soul-Magic#Magical energy reservoirs and capacity — established rules, advanced possibilities open]].
 
@@ -222,7 +222,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Working direction:** The folklore of healing, magical power, political manipulation, and Avalon can complicate a simple good/evil interpretation. Her role in Arthur's final passage to Avalon is available material, not a fixed scene.
 
-**Open:** How she relates to the present Morgana, whether she returns consciously, and her exact relationship to the first failed cycle.
+**Open:** Whether the Grail patterned the present Morgana on her at all, how the two histories relate, and her exact relationship to the first failed cycle. No shared soul or inherited memories are assumed.
 
 ### Mordred (earlier Arthurian reference)
 Mordred sat at the original Round Table and has a [[#Mordred|counterpart in the present cast]]. His parentage and relationship to Arthur in the earlier life are open.
@@ -234,7 +234,7 @@ Mordred sat at the original Round Table and has a [[#Mordred|counterpart in the 
 
 ### The original Round Table
 
-Arthur presides over twelve knights in the earlier life. Their paths through the present era take different forms, and readers should know each as a character by the time Merlin learns about their earlier counterparts on Avalon. Galahad is already present in Book I as the guardian who has lived on Avalon through the intervening centuries. The Grail might orchestrate **new counterparts with distinct souls**; it does not literally bring the dead knights forward. Its ability to influence new lives remains unresolved. See [[Events#The Avalon reveal]].
+Arthur presides over twelve knights in the earlier life. The Grail's intervention may produce **new counterparts with separate souls** in the present era. Readers should know each current counterpart as an independent character before Merlin eventually learns of the original Round Table on Avalon. Galahad is already present in Book I as the guardian who has lived on Avalon through the intervening centuries. The Grail might orchestrate **new counterparts with distinct souls**; it does not literally bring the dead knights forward. Its ability to influence new lives remains unresolved. See [[Events#The Avalon reveal]].
 
 - **[[#Lancelot]]** — An original knight of the Round Table. His relationship with Guinevere contributes to Camelot's rupture in the legends.
 - **Tristran** — Also spelled Tristan or Tristram. His Arthurian story links him to Isolde and King Mark. His role in the present is open. ^tristan
