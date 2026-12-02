@@ -41,6 +41,6 @@
 - [[Bibles/Worldbuilding/Magical-Items#Enchanted rocks|Enchanted rocks]] — Equipment recorded at Queerditch Marsh.
 - [[Bibles/Worldbuilding/Magical-Items#Golden Snitch|Golden Snitch]] — A later invention on the Quidditch timeline.
 - [[Bibles/Worldbuilding/Magical-Items#Floo powder|Floo powder]] — A later travel material, dated to the thirteenth century.
-- [[Bibles/Worldbuilding/Magical-Items#Horcruxes|Horcruxes]] — An ancient precedent for soul magic.
-- [[Bibles/Worldbuilding/Magical-Items#Deathly Hallows|Deathly Hallows]] — A canon example of linked legendary objects.
+- [[Bibles/Worldbuilding/Magical-Items#Horcruxes|Horcruxes]] — Artificial anchors preventing departure; AK does not undo an inanimate Horcrux's binding.
+- [[Bibles/Worldbuilding/Magical-Items#Deathly Hallows|Deathly Hallows]] — Wizard-made legendary magic: the Resurrection Stone perceives departed souls, not resurrects them. See [[Bibles/Worldbuilding/Soul-Magic|Soul Magic]].
 - [[Bibles/Worldbuilding/Magical-Items#Morgana Chocolate Frog card|Morgana Chocolate Frog card]] — A later canon reference for Morgana's name and legend.
