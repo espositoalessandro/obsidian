@@ -123,6 +123,17 @@ These are **deliberate adaptation rules**. They rationalize examples such as Dra
 
 **Storytelling test:** If a wizard could solve a distant problem just as easily as a nearby one by saying the right words, we have probably undermined the intended limitation. Do not bend the rule casually, but also do not turn it into a numerical tabletop system.
 
+## Canonical exceptions and unresolved phenomena
+
+**Confirmed deliberate departures from canon's portrayal of ordinary spellcasting:**
+
+1. ***Accio* in *Goblet of Fire*:** Harry summons his Firebolt from inside Hogwarts over a distance that would exceed the finite practical reach of direct magic in this adaptation. The summoning technique remains, but there is **no named-spell exception** to distance.
+2. **Unfamiliar spells in *Half-Blood Prince*:** Harry succeeds with techniques such as *Levicorpus*, *Sectumsempra*, and *Muffliato* merely after reading the Prince's annotations, without having learned the underlying magical operations. Here, words by themselves **cannot execute an unknown spell**. Practical training and a sufficiently learned pattern are needed; a written incantation is not an executable command.
+
+**Not confirmed contradictions; preserve as open questions:** Harry's wand acting independently against Voldemort might involve extraordinary wand links and potentially Soul Magic (the Horcrux link and twin cores are possible contributing factors, **not an established explanation**). Voldemort's unattended cave protections, including the Inferi during his bodiless years, raise questions about how souls, energy links, or finite reserves work when a creator lacks a body. Gubraithian Fire requires a consistent power source or some deeper principle and must not silently become free infinite energy; **whether Soul Magic is involved is undecided**. The Taboo and Dark Mark raise separate long-range communications questions. The Weasleys' autonomous Ford Anglia could draw energy from its enchanter Arthur Weasley through a creator-bound link under our ordinary enchantment rules; the sophistication of its independent behavior is a different open question. The Gringotts multiplying treasure must obey finite energy costs if adapted.
+
+**Classification rule:** Do not call a canonical feat contradictory simply because its mechanism has not yet been explored. Only a clear violation of an **established ordinary-magic rule** counts as a confirmed departure. Soul Magic is not a universal catch-all.
+
 ## Souls, sacrifice, and magic beyond ordinary spellcasting
 
 **Canon foundations:** A soul exists independently enough to be affected by magic. Murder damages the murderer's soul; a Horcrux exploits a torn fragment to anchor the maker to life. The Dementor's Kiss removes a soul while leaving the body alive. Lily Potter's choice to die rather than step aside for Voldemort gave Harry an extraordinary form of protection; Harry's later voluntary self-sacrifice provides a related example. **The books do not explicitly classify Lily's protection as soul magic.**
@@ -130,6 +141,8 @@ These are **deliberate adaptation rules**. They rationalize examples such as Dra
 **Working distinction:** Ordinary spellcasting is a learned, deliberate use of the magical faculty. Some exceptional magical consequences may instead arise from acts that affect the soul or from binding conditions involving identity, love, death, and choice, without someone consciously executing a conventional spell. This is a **possible category of magic**, not an agreed second power system.
 
 **Hypothesis — not established:** A voluntary life-for-life sacrifice might create a persistent magical **bond between souls**, rather than simply releasing greater magical output. Murder, which fractures a soul, and self-sacrifice, which might establish a bond, could be thematically opposite acts with different consequences. **Do not say Lily put a fragment of her soul inside Harry**; that would conflate the protection with a Horcrux and is unsupported. Strong maternal love alone is not the canonical trigger: the meaningful choice to give up one's life when survival was possible matters.
+
+**Narrative placement, now agreed:** Soul Magic is **foreshadowed in Book I** through unresolved phenomena and/or Salazar's hints, but Salazar begins to **teach it explicitly in the Chamber in Book II**. He relates its study to inherited traits and bloodline purity. This is his developing interpretation, **not proof** that pure-bloods have greater overall magical or moral worth. Soul Magic needs a coherent explanation of its own before it is used to account for apparently exceptional effects; **do not use it as an ad hoc exemption from ordinary spellcasting rules**.
 
 **Do not resolve yet:** Whether the soul is inherently magical; whether soul-based effects bypass or use the ordinary magical faculty; whether a Muggle's self-sacrifice could cause comparable protection; the exact relationship among soul, consciousness, identity, memory, and energy; whether soul bonds really explain Lily's protection; and the precise conditions or limits of this ancient magic. Do not turn Lily's sacrifice into a recipe that can reliably be repeated on command.
 
