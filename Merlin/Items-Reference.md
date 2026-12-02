@@ -12,7 +12,7 @@
 
 ## Legendary relics
 
-- [[Bibles/Worldbuilding/Magical-Items#Holy Grail|Holy Grail]] — At the heart of Book I. Its healing works through time magic in the working version. **Possible, unconfirmed origin:** Merlin spent around forty years creating it after an earlier tragedy to give the Round Table another chance. **Preferred payoff if true:** the present Merlin refuses to repeat it and devotes his later years to Britain.
+- [[Bibles/Worldbuilding/Magical-Items#Holy Grail|Holy Grail]] — At the heart of Book I. Healing and Avalon's longevity involve anomalous time. **Strong working hypothesis:** the original Merlin builds it after a failed prophecy, may **bind his entire soul into it**, and uses centuries of **small causal interventions** to arrange new individuals resembling his lost companions. New souls, **not resurrection or literal reincarnation**; costs, distance, consciousness, and exact mechanisms remain open. The present Merlin may eventually refuse further engineered attempts.
 - [[Bibles/Worldbuilding/Magical-Items#Highland Portkey|Highland Portkey]] — The object said to lead to Avalon. Its form and rules are open.
 - [[Bibles/Worldbuilding/Magical-Items#Excalibur|Excalibur]] — Arthur seeks the sword and a claim the North will recognize in Book II.
 - [[Bibles/Worldbuilding/Magical-Items#Excalibur's scabbard|Excalibur's scabbard]] — A protection against bleeding in Malory. Its role here is open.
@@ -32,7 +32,7 @@
 - [[Bibles/Worldbuilding/Magical-Items#Sorting Hat|Sorting Hat]] — The founders' enchanted hat, present during their tenure.
 - [[Bibles/Worldbuilding/Magical-Items#Book of Admittance|Book of Admittance]] — An admissions artifact in place by the castle's completion.
 - [[Bibles/Worldbuilding/Magical-Items#Quill of Acceptance|Quill of Acceptance]] — The Book's companion in Hogwarts admissions. An unusual reaction from the pair could draw Salazar to the village.
-- [[Bibles/Worldbuilding/Magical-Items#Hogwarts Pensieve|Hogwarts Pensieve]] — A memory vessel that predates the school.
+- [[Bibles/Worldbuilding/Magical-Items#Hogwarts Pensieve|Hogwarts Pensieve]] — Predates the school; **possible** creation by original Merlin as a tool for collecting the memories used to construct the Grail. Canonical maker unknown.
 
 ## Magical tools and canon references
 
