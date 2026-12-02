@@ -18,7 +18,11 @@ A completed change of material by true Transfiguration is not the same as an ong
 
 **Book I.** Galahad guards the Grail on Avalon and has survived there for over five hundred years. Mordred hears about a hidden island at court and believes it might shelter him. Merlin sees a chance to reach the Grail. The quest and the confrontation are in [[Book I/Book-1-Skeleton#4. The island and the recognition|the Book I outline]].
 
-**Working direction.** The Grail heals by altering time. Its effect on Avalon is linked to Galahad's longevity. Book I can show some of its healing near the climax. In the working history, the earlier Merlin used the Grail to bring the Round Table into the future and may have created it himself. That connection belongs to [[Events#The Avalon reveal|the later reveal on Avalon]]. Its exact operation, limits, and what happens if it leaves Avalon are open.
+**Working direction.** The Grail heals by altering time. Its effect on Avalon is linked to Galahad's longevity. Book I can show some of its healing near the climax. A previous working theory connected it to the earlier Merlin returning the Round Table to a future Britain; whether Merlin created it remains open. That connection belongs to [[Events#The Avalon reveal|the later reveal on Avalon]].
+
+**Additional possible origin — not canonized for this fic:** After a devastating Arthurian tragedy around **500 years before Book I**, Merlin might have spent **roughly forty years creating the Grail** because he could not accept the loss. It might then have given the **entire Round Table a new beginning in different lives or circumstances**. In Book III, Merlin might have to choose between using that mechanism again and allowing the larger prophetic cycle to proceed without his intervention, potentially to be broken by a later Chosen One such as Harry. This does **not** establish that the Grail reincarnates people, changes history, resurrects the dead, uses Soul Magic, or can predict Harry's arrival. Galahad's continued presence on Avalon is a separate unresolved constraint. See [[Trilogy#Possible origin: Merlin refuses the first tragedy (not established)]].
+
+Its exact operation, limits, and what happens if it leaves Avalon are open.
 
 See [[#Highland Portkey]] for the route to the island and [[#Hufflepuff's Cup]] for a possible connection between the relics.
 
