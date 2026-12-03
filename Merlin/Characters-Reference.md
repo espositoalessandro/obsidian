@@ -68,7 +68,7 @@ See [[Bibles/Worldbuilding/Characters#The original Round Table|the original rost
 
 ## Distant echoes
 
-- [[Bibles/Worldbuilding/Characters#Harry Potter|Harry Potter]] — A later figure whose possible prophecy becomes self-fulfilling because of Voldemort's response; a **thematic echo**, not Arthur's reincarnation or the Grail's target.
-- [[Bibles/Worldbuilding/Characters#Ron Weasley and Hermione Granger|Ron Weasley]] and [[Bibles/Worldbuilding/Characters#Ron Weasley and Hermione Granger|Hermione Granger]] — Distant echoes considered in an earlier cast sketch.
+- [[Bibles/Worldbuilding/Characters#Harry Potter|Harry Potter]] — Canonical background only: fulfills his own prophecy in the novels. **Not a planned coda, counterpart, or endpoint for this trilogy.**
+- [[Bibles/Worldbuilding/Characters#Ron Weasley and Hermione Granger|Ron Weasley and Hermione Granger]] — Superseded future-cast analogy, retained only as a record of earlier brainstorming.
 
 - [[Bibles/Worldbuilding/Characters#Open cast decisions|Open cast decisions]] — Guinevere's early friendship with Arthur, Lynette's invitation, the later division of loyalties, and Mordred's House.
