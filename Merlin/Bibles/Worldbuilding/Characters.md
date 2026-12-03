@@ -43,7 +43,7 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Established story function:** Morgana hears a prophecy about a ruler and interprets it as a warning about Arthur. The attempt to prevent the prophecy helps create the very adversary she fears. Arthur will be instrumental in Morgana's eventual defeat; what he does afterward matters just as much as defeating her.
 
-**Working parallel, not literal recurrence:** The first Arthur became attached to power and clashed with Mordred over a legitimate rival claim, **without any prophecy**. The Hogwarts-era Arthur might later fear Mordred *because he learns a Seer's possible prediction*, repeating the first Arthur's controlling behavior through a **different cause**. Harry is a much later **thematic echo** of a threatened child whose persecutor creates a nemesis; he shares neither Arthur's soul nor a predetermined destiny.
+**Working parallel, not literal recurrence:** The first Arthur became attached to power and clashed with Mordred over a legitimate rival claim, **without any prophecy**. The Hogwarts-era Arthur might later fear Mordred *because he learns a Seer's possible prediction*, repeating the first Arthur's controlling behavior through a **different cause**. The first and second Arthurian histories supply all the parallels needed for this trilogy. No later hero is required to complete the thematic pattern.
 
 **Working family/background direction:** Arthur is Morgana's much younger brother. After Morgana gains power and reads a prophecy as a warning about him, their parents (or other protectors) take Arthur away from the South and conceal him in the North. Godric later comes to recruit him to Hogwarts. Whether the parents survive, who raises Arthur, exactly what Morgana knows, and the childhood chronology are open. This replaces the earlier 'strangers in this life' idea.
 
@@ -250,13 +250,14 @@ Arthur presided over an earlier Round Table. The Hogwarts-era characters may ech
 - **Palamedes** — The knight who pursues the Questing Beast. His role in the present is open. ^palamedes
 - **[[#Mordred (earlier Arthurian reference)|Mordred]]** — A knight of the old table. In the present he is Morgana's son and Arthur's nephew.
 
-## Distant future / thematic echoes — not current cast
+## Canon background and superseded future-cast ideas — not trilogy characters
 
 ### Harry Potter
-**Working thematic direction:** Many centuries later, Harry is another figure caught in a similar **pattern** of prophecy and a ruler trying to prevent his downfall. **Harry is not Arthur's reincarnated soul** in the present model. The alternative final line about **'the Boy Who Had Lived'** should only be retained if it doesn't imply literal former lives. Harry's canonical decision to face death rather than perpetuate domination may answer a question that this trilogy raises.
+
+**Canonical background, not an epilogue or a role in this trilogy.** Voldemort's actions help create the adversary he fears, and Harry **fulfills his own prophecy** in the novels. That does not prove all possible futures are fixed or require the Merlin trilogy to culminate in Harry's life. No Harry appearance, future wink, chosen savior, soul connection or final-cycle resolution is planned.
 
 ### Ron Weasley and Hermione Granger
-**Earlier brainstorm.** Ron and Hermione were considered as distant echoes of Merlin and Guinevere in an earlier trio sketch. The current cast follows Merlin and Arthur as the two leads.
+**Superseded brainstorm.** Ron and Hermione were once considered as parallels in a far-future coda. There is **no planned modern-Hogwarts ending**; the central story follows Merlin and Arthur.
 
 ## Relationships
 
