@@ -14,7 +14,7 @@
 - [[Book I/Book-1-Skeleton#^chapter-7|Chapter 7]] - Merlin and Arthur keep getting thrown together, and their dislike deepens.
 - [[Book I/Book-1-Skeleton#^chapter-8|Chapter 8]] - The rivalry continues. The chapter could end with them finding Mordred.
 - [[Book I/Book-1-Skeleton#^merlins-double-life|Chapters 9–12]] - Merlin's secret training alternates with the search for the island of the Grail legends.
-  - [[Book I/Book-1-Skeleton#^chapter-9|Chapter 9]] - Mordred asks for secrecy. He and Arthur silently recognize each other's heirlooms. Later, Salazar could show Merlin the Chamber.
+  - [[Book I/Book-1-Skeleton#^chapter-9|Chapter 9]] - Arthur insists that they keep Mordred hidden. The two silently recognize each other's heirlooms. Later, Salazar could show Merlin the Chamber.
   - [[Book I/Book-1-Skeleton#^chapter-10|Chapter 10]] - Merlin's first full lesson in the Chamber.
   - [[Book I/Book-1-Skeleton#^chapter-11|Chapter 11]] - In the working route, the island's reputation for great power draws Merlin into the search.
 - [[Book I/Book-1-Skeleton#^book-1-finale|Chapters 12–16]] - The Grail search moves from Hogwarts to the Highlands and the island.
