@@ -16,7 +16,7 @@ Avalon and the Lady of the Lake could reveal older magic. See [[Magical-Items|th
 
 **Characters:** Merlin, Arthur, Morgana and Sir Cadogan must belong to our adaptation, with Cadogan's canonical association as Merlin's friend and a Round Table knight respected. Mordred's presence is required. Lancelot is part of the **Hogwarts-era cast as an independent person**, not a returned soul. His role at Hogwarts, like Guinevere's, is still open. An original Galahad belonged to the earlier Arthurian generation. Whether that knight actually survives to guard the Grail on Avalon in Book I, and by what mechanism, remain **open**; his parentage is likewise undecided.
 
-The earlier idea of Merlin, Arthur, and Guinevere forming a Hogwarts trio is still available but not necessary to the Grail's loose historical echoes. The parallel could eventually extend to **Harry as Arthur, Ron as Merlin, and Hermione as Guinevere**. **Harry as a thematic echo of Arthur—not the same soul, a repeated prediction, or a programmed successor—is central** to the proposed ending. The full trio mapping and Guinevere's Hogwarts role are possibilities. Each friendship needs to feel like something these people built in this lifetime.
+An earlier brainstorm imagined Merlin, Arthur and Guinevere as a Hogwarts trio and then mapped them onto Harry, Ron and Hermione in an ending. **The future-character mapping and Harry Potter coda are superseded.** The present story is about its own people, and its ending does not need to foreshadow or accommodate the later novels. Guinevere's role remains open on its own merits; every friendship should be earned in this lifetime.
 
 ### Names and Wizarding World references
 
