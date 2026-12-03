@@ -4,6 +4,8 @@
 
 ## Before Book I
 
+**Political names in this generation:** Morgana advises the reigning king of **Albion**, the expansionist southern kingdom. She may later take its crown; her son Mordred may eventually claim it. Arthur's future northern realm is **Camelot**. The first generation's former kingdom is **Logres**, ruled by Artorius; these are distinct realms, not a single kingdom revived.
+
 **Current family and prophecy direction.** Morgana is Arthur's much older sister. She interprets a prophecy about an unprecedented rise and betrayal within the family as a warning about herself and her brother. Their parents get Arthur out of the South and conceal him in the North, where Godric later recruits him for Hogwarts. Morgana believes Arthur died and has Mordred because she wants an heir. When she realizes her own son also fits her reading, she decides to kill him. Mordred's grandparents find out and send him north to Arthur. Morgana sends an emissary to retrieve Mordred and learns Arthur survived only at the close of Book I. Recovering a missing heir could be her public reason for sending the emissary. The exact chronology, the evidence of Arthur's supposed death, and how the prophecy was first spoken are open. See [[Trilogy#The prophecy and the cycle]].
 
 **The family heirlooms.** Arthur's parents leave him [[Magical-Items#Arthur's ring and its companion heirloom|a ring on a cord]] when he is taken north. They keep the other piece, which can locate the ring when they need to find him. As Mordred's grandparents, they later give him that piece and send him north to Arthur.
@@ -17,9 +19,9 @@
 
 ## Earlier Merlin's Grail experiment — strong working direction, mechanics open
 
-**First Arthurian era, roughly 500 years earlier.** Arthur establishes a few genuine years of peace and near-unity. His increasing attachment to power and Mordred's rival legitimate claim precipitate their fatal conflict. Britain fragments into competing kingdoms; wars and persecution of magical people resume. **There was no prophecy in this first tragedy.**
+**First Arthurian era, roughly 500 years earlier.** **Artorius** establishes a few genuine years of peace and near-unity through **Logres**. His increasing attachment to power and Mordred's rival legitimate claim precipitate their fatal conflict. Britain fragments into competing kingdoms; wars and persecution of magical people resume. **There was no prophecy in this first tragedy.**
 
-**Ambrosius's research and motive.** The original Merlin, possibly called **Ambrosius**, loses Arthur and the world they built. He creates the Pensieve and then the Holy Grail to examine whether an analogous peaceful Britain could arise again. His chosen reference consists of **his own biased memories**, strongly associated with Arthur. He binds his **entire soul** to the Grail before his bodily death to supply agency and finite energy.
+**Ambrosius's research and motive.** The original Merlin, **Ambrosius**, loses Artorius and the world they built. He creates the Pensieve and then the Holy Grail to examine whether an analogous peaceful Britain could arise again. His chosen reference consists of **his own biased memories**, strongly associated with Arthur. He binds his **entire soul** to the Grail before his bodily death to supply agency and finite energy.
 
 **A lens focused on beginnings.** The Grail sees branching **possible** paths converging upon a **loose starting configuration**, potentially around a new generation's births and formative circumstances. It is **blind beyond this focus**, so it cannot tell whether that generation will create peace or repeat the collapse. It cannot itself intervene in the physical world or create/modify souls: any shaping of history must come through independent living agents or normal events. Galahad's precise role, communication, survival, and motives remain open.
 
