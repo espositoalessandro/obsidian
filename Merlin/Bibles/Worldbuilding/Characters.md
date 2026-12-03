@@ -214,9 +214,9 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 ### Peeves — potential background presence
 **Optional:** Canonical Hogwarts poltergeist. A possibility raised during castle worldbuilding is that he was already present near the school's foundation, emerging from the unruly magical atmosphere of a school full of children. This can parallel the Room of Requirement as an unintended expression of the castle's accumulated enchantments, but **his appearance and origin are not story decisions**.
 
-## Past cast — the first Camelot (roughly five centuries earlier)
+## Past cast — Logres (roughly five centuries earlier)
 
-> These are the people actually established, or being considered, **within our first Camelot**, which fell **without prophecy**. See [[#The original Round Table]] and [[Events#The Avalon reveal]]. The present generation has distinct souls, not missing earlier-life memories. **Arthurian literary names below are a separate pool of references**: a source character is not automatically someone who existed in our first Camelot.
+> These are the people actually established, or being considered, **within Logres, the first Arthurian realm**, which fell **without prophecy**. See [[#The original Round Table]] and [[Events#The Avalon reveal]]. The present generation has distinct souls, not missing earlier-life memories. **Arthurian literary names below are a separate pool of references**: a source character is not automatically someone who existed in our first Camelot.
 
 ### Galahad
 
@@ -234,7 +234,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Boundaries and open questions:** Grail cannot act physically, reshape souls or observe outcomes beyond its focal configuration. Ambrosius's degree of consciousness, communications, time of binding, control over the focus, and ability to stop or leave the Grail remain undecided. Present Merlin is **an entirely different person and soul**, not his reincarnation. Any earlier promise with Arthur is optional, not the grail's established purpose.
 
-### Arthur Pendragon (earlier King Arthur)
+### Artorius (earlier King Arthur)
 
 **Current working name: Artorius.** This is the name we use for the **first** King Arthur, roughly five centuries before Hogwarts; the present Arthur keeps his own name. *Artorius* is a chosen adaptation name, not a claim that the legendary king was historically known by it. The choice remains provisional.
 
@@ -260,11 +260,11 @@ A knight of the **original** Round Table, roughly five centuries before the fish
 
 ### Lancelot of the first Round Table
 
-An **earlier** knight of Arthur's fellowship. His precise relationship with Arthur, Ambrosius, or a possible first-era Guinevere has not been decided. The [[#Lancelot|Hogwarts Slytherin]] is a different young man; the legendary Lancelot–Guinevere affair is **not** an established event in either of our two Camelots.
+An **earlier** knight of Artorius's fellowship. His precise relationship with Arthur, Ambrosius, or a possible first-era Guinevere has not been decided. The [[#Lancelot|Hogwarts Slytherin]] is a different young man; the legendary Lancelot–Guinevere affair is **not** an established event in either of our two Camelots.
 
 ### The original Round Table
 
-**Established:** The first Arthur presided over a fellowship of twelve knights. [[#Mordred of the first Camelot|Mordred]], [[#Percival of the first Round Table|Percival]], [[#Lancelot of the first Round Table|Lancelot]], and [[#Galahad|Galahad]] are currently identified with that generation. Their relationships and individual histories are not all defined, and **the other seats are not assigned**.
+**Established:** Artorius presided over a fellowship of twelve knights. [[#Mordred of the first Camelot|Mordred]], [[#Percival of the first Round Table|Percival]], [[#Lancelot of the first Round Table|Lancelot]], and [[#Galahad|Galahad]] are currently identified with that generation. Their relationships and individual histories are not all defined, and **the other seats are not assigned**.
 
 The Hogwarts-era Merlin may encounter **accounts of these earlier people**, but never recovered memories of having been them. The later Camelot is free to have a different fellowship, membership, and kinship structure. See [[Events#The Avalon reveal]].
 
