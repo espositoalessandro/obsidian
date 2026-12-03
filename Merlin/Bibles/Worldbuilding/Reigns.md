@@ -6,6 +6,12 @@
 
 The trilogy takes place roughly **40–50 years after Hogwarts was founded**, in an early medieval Britain inspired by the late tenth century. The story does not specify an exact year or recreate historical borders. Recognizable place names such as York, Wessex, Winchester, London, Alba, Strathclyde, and Moray give the setting a readable geography; monarchs, territorial ambitions, and many political relationships are fictionalized. *England* and *Scotland* need not be the names people use for the two broad regions during the trilogy; **the South** and **the North** remain useful narrative shorthand. A later epilogue may acknowledge the name *Scotland*.
 
+### Earlier Camelot and its collapse (about five centuries before Book I)
+
+In the first Arthurian generation, **Arthur achieved a few years of genuine peace and near-unity** across much of Britain. Witches, wizards, and Muggles had an exceptional period of relative coexistence and security. As Arthur became attached to his own authority, he treated Mordred's legitimate claim as a threat; their tragic confrontation killed both. This first catastrophe was **not caused by prophecy**. After Camelot fell, rival rulers and kingdoms reasserted control, warfare resumed, and the protection of magical communities eroded; persecution returned, though it was not uniform across every settlement.
+
+The political system of the original Camelot is **not** identical to the northern Camelot that the Hogwarts-era Arthur might found. Five centuries of history separate them. Ambrosius's grief for this remembered peace feeds the subjective model he provides the Grail, which eventually searches for **similar starting conditions**, not the same kingdom or guaranteed outcome. His personal memories are strongly biased toward Arthur. See [[Trilogy#The Grail and the choice to try again]].
+
 ### The South — protection in exchange for control
 
 The South is a relatively centralized, recently consolidated, expansionist monarchy with a conventional army, administration, and territorial ambitions of its own. The king seeks to extend his political control northward; **his war is a conflict between rulers and territories, not a crusade against Hogwarts**.
