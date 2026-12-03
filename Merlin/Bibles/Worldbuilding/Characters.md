@@ -216,7 +216,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 ## Past cast — Logres (roughly five centuries earlier)
 
-> These are the people actually established, or being considered, **within **Logres**, the earlier Arthurian realm. Its detailed history can borrow freely from Malory rather than being outlined separately. See [[#The original Round Table]] and [[Events#The Avalon reveal]]. The present generation has distinct souls, not missing earlier-life memories. **Arthurian literary names below are a separate pool of references**: a source character is not automatically someone who existed in our first Camelot.
+> These are the people actually established, or being considered, within **Logres**, the earlier Arthurian realm. Its detailed history can borrow from Malory **except its prophecies**: no Seers or prophecies existed before Ambrosius created the Grail. See [[#The original Round Table]] and [[Events#The Avalon reveal]]. The present generation has distinct souls, not missing earlier-life memories. **Arthurian literary names below are a separate pool of references**: a source character is not automatically someone who existed in our first Camelot.
 
 ### Galahad
 
@@ -238,7 +238,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Current working name: Artorius.** This is the name we use for the **first** King Arthur, roughly five centuries before Hogwarts; the present Arthur keeps his own name. *Artorius* is a chosen adaptation name, not a claim that the legendary king was historically known by it. The choice remains provisional.
 
-**Artorius**, king of **Logres**, was central to a period of peace remembered by Ambrosius. **He killed the earlier Mordred and received a fatal wound in return.** The particulars of his reign, his relationship with Mordred, whether prophecy or betrayal figured in the story, and why the final confrontation occurred **need not be invented now**; they may simply follow Malory or another Arthurian telling where useful. His soul departed and **does not return**; the present Arthur is an independent person.
+**Artorius**, king of **Logres**, was central to a period of peace remembered by Ambrosius. **He killed the earlier Mordred and received a fatal wound in return.** The particulars of his reign, his relationship with Mordred, whether betrayal figured in the story, and why the final confrontation occurred **need not be invented now**; they may follow Malory or another Arthurian telling where useful, **excluding prophecy**, which did not yet exist. His soul departed and **does not return**; the present Arthur is an independent person.
 
 **Open:** Details of the old reign and its final conflict, including how closely to follow Malory. **Fixed:** the two men exchange fatal blows, Logres falls, and Ambrosius's later response motivates the Grail.
 
@@ -252,7 +252,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 This **earlier Mordred** exchanged fatal blows with **Artorius** at the fall of Logres. His claim, motives, parentage, and relationship to Artorius may follow the medieval legend or remain unspecified. [[#Mordred|Present Mordred]] is a **different person** with his own mother, upbringing, and choices.
 
-**Literary precedent.** In Malory, Arthur is warned about a child who will cause his destruction; he tries to prevent it, Mordred survives, and they eventually destroy one another. Geoffrey of Monmouth instead presents Mordred as Arthur's nephew. We may adopt any of this for **Logres**, or leave its earlier events offstage. The Hogwarts-era Mordred remains an independent person with a different, currently planned family relationship.
+**Literary precedent.** In Malory, Arthur is warned about a child who will cause his destruction; he tries to prevent it, Mordred survives, and they eventually destroy one another. Geoffrey of Monmouth instead presents Mordred as Arthur's nephew. We may adopt the non-prophetic elements for **Logres**, or leave its earlier events offstage; Malory's warning to Arthur **cannot** occur before the Grail's creation. The Hogwarts-era Mordred remains an independent person with a different, currently planned family relationship.
 
 ### Percival of the first Round Table
 
@@ -270,7 +270,7 @@ The Hogwarts-era Merlin may encounter **accounts of these earlier people**, but 
 
 ## Arthurian literary references — not automatically cast members
 
-These are names, roles, and relationships from medieval Arthurian material. **Logres may follow these stories quite closely without requiring every detail to be documented in advance.** They are not a roster the present characters must reproduce.
+These are names, roles, and relationships from medieval Arthurian material. **Logres may follow these stories quite closely, but not any prophecy or Seer, as those arise only from Ambrosius's later Grail.** They are not a roster the present characters must reproduce.
 
 ### Guinevere in the legends
 
