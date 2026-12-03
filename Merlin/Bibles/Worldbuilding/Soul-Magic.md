@@ -75,7 +75,7 @@
 
 ## The Grail and two distinct Merlins — working direction
 
-**Two distinct souls, not reincarnation.** The creator of the Grail is the original Merlin (possibly called **Ambrosius**), who **binds his whole, unbroken soul into the Grail before bodily death**. The Hogwarts-era Merlin possesses a **separate, newly emerged soul** and a distinct identity. Arthur, Mordred, and any analogous companions in the second generation are likewise new people; the first Arthur and others who died have departed irreversibly. Similar configurations of relationships do not imply inherited souls, skills, memories or predetermined decisions.
+**Two distinct souls, not reincarnation.** The creator of the Grail is the original Merlin (**Ambrosius**, current working name), who **binds his whole, unbroken soul into the Grail before bodily death**. The Hogwarts-era Merlin possesses a **separate, newly emerged soul** and a distinct identity. Arthur, Mordred, and any analogous companions in the second generation are likewise new people; the first Arthur and others who died have departed irreversibly. Similar configurations of relationships do not imply inherited souls, skills, memories or predetermined decisions.
 
 **Containment without a Horcrux fracture.** The earlier Merlin's undivided soul remains anchored inside the Grail rather than passing into the departed state. The artifact's temporal observation draws agency and **finite magical energy** from that soul. The exact method of binding, consciousness, replenishment and any eventual release remain open. No ordinary object has become an independent magical battery, and the Grail is not a license for limitless power.
 
