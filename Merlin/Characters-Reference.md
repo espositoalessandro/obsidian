@@ -14,13 +14,13 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 - [[Bibles/Worldbuilding/Characters#Arthur|Arthur]] — A charismatic, hot-headed Gryffindor who is clever under pressure. Godric knows he is Morgana's younger brother and keeps it secret at Hogwarts.
   - **Book I.** He and Mordred recognize each other's heirlooms and speak privately about their family. Arthur insists on keeping Mordred hidden, fearing what people would think if they learned he was Morgana's brother. The emissary reveals their connection to Merlin on Avalon.
   - **Across the trilogy.** He seeks Excalibur and builds Camelot. His sincere protective instincts gradually harden into a willingness to make coercive or cruel choices for others' supposed good. He and Merlin partly acquire the convictions that divide them from each other.
-- [[Bibles/Worldbuilding/Characters#Morgana (Morgan le Fay)|Morgana]] — A coven leader and counsellor to the southern king. She offers protection to magical people in exchange for service.
+- [[Bibles/Worldbuilding/Characters#Morgana (Morgan le Fay)|Morgana]] — A coven leader and counsellor to the king of **Albion**. She offers protection to magical people in exchange for service.
   - **Arthur and Mordred.** She first fears Arthur under her reading of the prophecy. While she believes he is dead, she has Mordred as her heir, then resolves to kill him when she comes to fear him too. The emissary she sends after Mordred reports that Arthur is alive at the end of Book I.
   - **Open.** She may become queen late in Book II. How she takes the crown and when she dies remain undecided.
 - [[Bibles/Worldbuilding/Characters#Mordred|Mordred]] — Morgana's son and Arthur's nephew in the current plan. He is around ten or eleven when Merlin and Arthur find him wounded outside Hogwarts.
   - **Book I.** His grandparents get him away from Morgana after she decides to kill him and send him north to Arthur with a family heirloom. Why he needs to reach Avalon is a [[Book I/Book-1-Skeleton#Before drafting Book I|pre-draft decision]].
   - **Across the trilogy.** He becomes close to both Merlin and Arthur, then claims the South and comes into conflict with Arthur. His Hogwarts House is open.
-- [[Bibles/Worldbuilding/Characters#The southern monarch — name undecided|Southern monarch]] — An expansionist king who supplies the army and royal authority for his alliance with Morgana. His name, dynasty, and fate are open.
+- [[Bibles/Worldbuilding/Characters#The southern monarch — name undecided|King of Albion]] — An expansionist monarch who supplies the army and royal authority for his alliance with Morgana. His name, dynasty, and fate are open.
 
 ## Present cast — Hogwarts founders
 
@@ -45,10 +45,10 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 
 ## First Camelot — historical figures in our adaptation
 
-These are **not** older lives of Hogwarts students. The first Camelot fell without prophecy, and most details of its knights' private lives remain open.
+These are **not** older lives of Hogwarts students. **Logres**, Artorius's first-era realm, fell without prophecy, and most details of its knights' private lives remain open.
 
-- [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Ambrosius (earlier Merlin)]] — Different first-generation wizard. He lost Arthur and Camelot's peace, invented the Pensieve and Grail, and bound his own undivided soul into the latter.
-- [[Bibles/Worldbuilding/Characters#Arthur Pendragon (earlier King Arthur)|Artorius (earlier Arthur)]] — Founded a briefly peaceful and nearly unified Camelot, grew attached to power, fought the earlier Mordred, and died. His soul departed; the Hogwarts Arthur is independent.
+- [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Ambrosius (earlier Merlin)]] — Different first-generation wizard. He lost Artorius and Logres's peace, invented the Pensieve and Grail, and bound his own undivided soul into the latter.
+- [[Bibles/Worldbuilding/Characters#Arthur Pendragon (earlier King Arthur)|Artorius (earlier Arthur)]] — Founded a briefly peaceful and nearly unified **Logres**, grew attached to power, fought the earlier Mordred, and died. His soul departed; the Hogwarts Arthur is independent.
 - [[Bibles/Worldbuilding/Characters#Morgan le Fay (earlier Morgana)|Earlier Arthurian antagonist]] — Identity and name unsettled; *Morgause* is one possible name rather than a second established Morgana.
 - [[Bibles/Worldbuilding/Characters#Mordred of the first Camelot|Earlier Mordred]] — A rival claimant who fought the original Arthur. His family links remain open, unlike the planned Hogwarts-era uncle–nephew relationship.
 - [[Bibles/Worldbuilding/Characters#The original Round Table|Original Round Table]] — A fellowship of twelve; exact full roster **not** determined.
