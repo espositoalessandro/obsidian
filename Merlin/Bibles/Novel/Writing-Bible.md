@@ -27,6 +27,12 @@ Ask: *Would this exchange belong in the scene even if the hidden meaning never p
 
 **Exception:** Not every seed has to be subtle. Some plot developments warrant visible setup, especially when readers need information to follow a decision or understand immediate stakes. Use judgment; avoid making subtlety a gimmick of its own.
 
+## Long-form pacing and relationship — working preferences
+
+The trilogy can cover roughly a decade or more without tying each book to a school year or mandating a particular time skip. Book I may last a year or less; the later story should allow adolescence, adulthood, and political legitimacy to develop at a believable pace. Excalibur need not immediately confer kingship. Book II and Book III do not yet have a fixed dividing event.
+
+A crisis or escape in Book I can cause Merlin to recognize Arthur's competence without immediately transforming contempt into friendship or love. Their closeness may peak much later, after years spent working toward Camelot and enjoying a period of genuine peace. The eventual tragedy should matter because that peace was real, not because it was secretly doomed from its beginning. These are dramatic preferences and broad destinations, **not required scene beats, precise ages, or fixed book placements**.
+
 ## Prophecy and destiny — reveal guardrails
 
 - **No false fatalism.** A Seer glimpses a possible path and must speak the vision, but neither a prophecy nor the Grail compels its fulfillment. Let decisions made *after hearing* a prophecy create its consequences; show that alternatives genuinely existed.
