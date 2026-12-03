@@ -216,7 +216,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 ## Past cast — Logres (roughly five centuries earlier)
 
-> These are the people actually established, or being considered, **within Logres, the first Arthurian realm**, which fell **without prophecy**. See [[#The original Round Table]] and [[Events#The Avalon reveal]]. The present generation has distinct souls, not missing earlier-life memories. **Arthurian literary names below are a separate pool of references**: a source character is not automatically someone who existed in our first Camelot.
+> These are the people actually established, or being considered, **within **Logres**, the earlier Arthurian realm. Its detailed history can borrow freely from Malory rather than being outlined separately. See [[#The original Round Table]] and [[Events#The Avalon reveal]]. The present generation has distinct souls, not missing earlier-life memories. **Arthurian literary names below are a separate pool of references**: a source character is not automatically someone who existed in our first Camelot.
 
 ### Galahad
 
@@ -228,7 +228,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Established first-generation figure:** A brilliant wizard who lived roughly **five centuries** before the Hogwarts Merlin. *Ambrosius* is the **current working name** for this earlier Merlin, chosen to distinguish him from the Hogwarts-era boy; it can still change.
 
-**Historical wound:** He knew a few years of real peace and near-unity in **Logres**, under **Artorius**. Arthur's attachment to power and conflict with Mordred destroyed both men and the political experiment. Fragmented kingdoms, renewed wars, and magical persecution followed. **No prophecy existed in that first run.** Ambrosius mourned both Arthur and the world they created.
+**Historical wound:** He knew a period of genuine peace in **Logres**, under **Artorius**. At the end of that era, **Artorius and the earlier Mordred fatally wounded each other**; the kingdom's peace collapsed, and division and renewed persecution followed. **How they reached that confrontation is deliberately unoutlined**: Malory's story is a possible source, not a checklist. Ambrosius mourned Artorius and the world they shared. What he did **after** those deaths is our essential original backstory.
 
 **His inventions and error:** He **invented the Pensieve and Holy Grail**, using his own memories of **Logres's** golden years as a reference. Wanting conditions for peace to arise again, he inadvertently modeled *his personal peace with Arthur*: the artifact searches paths toward a similar **starting configuration**, not a guaranteed ending. His **entire undivided soul** remains bound to the Grail to provide agency and energy. Repeated observation accidentally exposed destiny to Seers, adding prophecy to the later generation.
 
@@ -238,21 +238,21 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Current working name: Artorius.** This is the name we use for the **first** King Arthur, roughly five centuries before Hogwarts; the present Arthur keeps his own name. *Artorius* is a chosen adaptation name, not a claim that the legendary king was historically known by it. The choice remains provisional.
 
-**Artorius**, the king of **Logres**, briefly brought much of Britain into **genuine peace and near-unity**. He was a figure of enormous hope to Ambrosius and others, and his presence colored Ambrosius's memories of what peace means. Artorius gradually became attached to the authority he had created. He considered Mordred's legitimate rival claim a threat; their ensuing conflict ultimately killed them both and destabilized Britain. **No prophecy drove his original downfall.** His soul departed and **does not return**; present Arthur is an independent person whose role may resemble his.
+**Artorius**, king of **Logres**, was central to a period of peace remembered by Ambrosius. **He killed the earlier Mordred and received a fatal wound in return.** The particulars of his reign, his relationship with Mordred, whether prophecy or betrayal figured in the story, and why the final confrontation occurred **need not be invented now**; they may simply follow Malory or another Arthurian telling where useful. His soul departed and **does not return**; the present Arthur is an independent person.
 
-**Open:** The sequence of his political deterioration, his relationship to Morgause, the exact nature of the earlier Mordred's southern claim, and the final confrontation.
+**Open:** Details of the old reign and its final conflict, including how closely to follow Malory. **Fixed:** the two men exchange fatal blows, Logres falls, and Ambrosius's later response motivates the Grail.
 
 ### Morgause (earlier antagonist of Logres)
 
-**Working name: Morgause.** This is the earlier antagonist's name in **Artorius and Ambrosius's generation**, serving a broadly comparable narrative role to **Morgana** in Albion's later era. They are **different women with different souls**. Their personalities, motivations, family relationships, magical abilities, and precise parts in their respective political histories need not match. The first generation had **no prophecy**; the circumstances of Artorius's conflict with Morgause must emerge from that era's politics and character choices.
+**Working name: Morgause.** She belongs to **Artorius and Ambrosius's generation**, distinct from **Morgana** in Albion's later era. They are **different women with different souls**. We do not need to develop Morgause's motives or exact part in Logres's fall unless they matter to Ambrosius's aftermath. Her background **may simply follow Malory**; there is no need to specify a separate, more complicated history.
 
-**Arthurian sources:** Malory's Morgause and Morgan le Fay are distinct characters, and the latter's associations with Avalon, healing, and Arthur's conflict remain available motifs. Using *Morgause* for our earlier antagonist does **not** automatically import Malory's genealogy, or establish that she is Artorius's sister or the earlier Mordred's mother.
+**Arthurian sources:** Malory's Morgause and Morgan le Fay are distinct characters, and the latter's associations with Avalon, healing, and Arthur's conflict remain available motifs. Using *Morgause* does **not require** Malory's genealogy, but it does not exclude it either. Her precise family ties need not be decided.
 
 ### Mordred of the first Camelot
 
-This **earlier Mordred** held a legitimate rival claim, clashed with the first Arthur, and died in their conflict. His name also appears among the original Round Table's knights. His parentage and personal relationship to Arthur in this version remain open. [[#Mordred|Present Mordred]] is a **different person** with his own mother, upbringing, and choices.
+This **earlier Mordred** exchanged fatal blows with **Artorius** at the fall of Logres. His claim, motives, parentage, and relationship to Artorius may follow the medieval legend or remain unspecified. [[#Mordred|Present Mordred]] is a **different person** with his own mother, upbringing, and choices.
 
-**Literary precedent.** In Malory, Arthur is warned about a child who will cause his destruction; he tries to prevent it, Mordred survives, and they eventually destroy one another. Geoffrey of Monmouth instead presents Mordred as Arthur's nephew. These variants illustrate how fear can manufacture an enemy. Our current adaptation makes the Hogwarts-era Mordred Morgana's son/Arthur's nephew as a working decision; it does not require recreating the earlier legend's parentage or circumstances.
+**Literary precedent.** In Malory, Arthur is warned about a child who will cause his destruction; he tries to prevent it, Mordred survives, and they eventually destroy one another. Geoffrey of Monmouth instead presents Mordred as Arthur's nephew. We may adopt any of this for **Logres**, or leave its earlier events offstage. The Hogwarts-era Mordred remains an independent person with a different, currently planned family relationship.
 
 ### Percival of the first Round Table
 
@@ -270,7 +270,7 @@ The Hogwarts-era Merlin may encounter **accounts of these earlier people**, but 
 
 ## Arthurian literary references — not automatically cast members
 
-These are names, roles, and relationships from medieval Arthurian material. They are **not a confirmed list of people from the first Camelot**, nor a roster that the present characters must reproduce.
+These are names, roles, and relationships from medieval Arthurian material. **Logres may follow these stories quite closely without requiring every detail to be documented in advance.** They are not a roster the present characters must reproduce.
 
 ### Guinevere in the legends
 
@@ -278,7 +278,7 @@ The queen and wife of Arthur in many Arthurian sources. Her relationship with La
 
 ### Morgause in Malory
 
-In Malory, Morgause is Arthur's half-sister and Mordred's mother, **distinct from Morgan le Fay**. Our [[#Morgause (earlier antagonist of Logres)|earlier Morgause]] borrows the name, **not an established family tree**. The historical antagonist of Logres and the Hogwarts-era Morgana must not be conflated.
+In Malory, Morgause is Arthur's half-sister and Mordred's mother, **distinct from Morgan le Fay**. Our [[#Morgause (earlier antagonist of Logres)|earlier Morgause]] may borrow this genealogy if it is useful; no separate genealogy needs outlining. The historical antagonist of Logres and the Hogwarts-era Morgana must not be conflated.
 
 ### Other Round Table names and motifs
 
