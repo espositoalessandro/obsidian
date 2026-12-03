@@ -2,7 +2,9 @@
 
 - [[Merlin-FF|Project index]] · [[Worldbuilding-Reference|Worldbuilding reference]] · [[Bibles/Worldbuilding/Characters|Full character bible]]
 
-## Central cast
+The character bible distinguishes **Hogwarts-era people**, **people of the first Camelot roughly 500 years earlier**, and **Arthurian literary references**. Repeated names are not evidence of shared souls, remembered lives, or obligatory parallel story roles. Original Galahad's possible survival remains an unresolved exception, not an established fact.
+
+## Present cast — central characters
 
 Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most prominent supporting character.
 
@@ -20,14 +22,14 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
   - **Across the trilogy.** He becomes close to both Merlin and Arthur, then claims the South and comes into conflict with Arthur. His Hogwarts House is open.
 - [[Bibles/Worldbuilding/Characters#The southern monarch — name undecided|Southern monarch]] — An expansionist king who supplies the army and royal authority for his alliance with Morgana. His name, dynasty, and fate are open.
 
-## Hogwarts founders
+## Present cast — Hogwarts founders
 
 - [[Bibles/Worldbuilding/Characters#Godric Gryffindor|Godric Gryffindor]] — A skilled duellist who leaves the South over the conscription of magical children and starts the refuge that becomes Hogwarts. Recruits Arthur and keeps his identity secret.
 - [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar Slytherin]] — A compelling mentor who praises Merlin's potential and disdains the 'unworthy' in Book I. In Book II he teaches Soul Magic and uses selective findings about inheritance to defend a false hierarchy: half-bloods as wasted potential, Muggle-borns as inferior. His ideology strains his bonds with Merlin and Godric.
 - [[Bibles/Worldbuilding/Characters#Rowena Ravenclaw|Rowena Ravenclaw]] — A scholar and close friend of Helga. In the current plan, Helena has already taken her diadem, leaving Rowena with a loss she rarely speaks about.
 - [[Bibles/Worldbuilding/Characters#Helga Hufflepuff|Helga Hufflepuff]] — A generous teacher who welcomes students irrespective of ancestry. She practises food magic and provides refuge and work for house-elves.
 
-## Supporting cast
+## Present cast — supporting characters
 
 - [[Bibles/Worldbuilding/Characters#Hogwarts caretaker — the future Bloody Baron (personal name undecided)|Hogwarts caretaker]] — The quiet, living caretaker during Merlin's school years. His former title may surface in Book III.
 - [[Bibles/Worldbuilding/Characters#Helena Ravenclaw — future Grey Lady|Helena Ravenclaw]] — Rowena's daughter and the future Grey Lady. She is largely absent after fleeing with the diadem.
@@ -35,36 +37,37 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 - [[Bibles/Worldbuilding/Characters#Morgana's emissary — unnamed|Morgana's emissary]] — Book I's antagonist, sent after Mordred. They recognize Arthur on Avalon and get word back to Morgana before their defeat.
 - [[Bibles/Worldbuilding/Characters#Lancelot|Lancelot]] — An older Slytherin and one of the strongest duellists in the Chamber. He gives Merlin a standard to aim for.
 - [[Bibles/Worldbuilding/Characters#Lynette|Lynette]] — A Ravenclaw whom Salazar invites into the Chamber. A sharp-tongued healer and one of Merlin's first friends there.
-- [[Bibles/Worldbuilding/Characters#Guinevere|Guinevere]] — A Hufflepuff and one of Arthur's close friends. She may side with Merlin when the two boys split.
-- [[Bibles/Worldbuilding/Characters#^gawain|Gawain]], [[Bibles/Worldbuilding/Characters#^kay|Kay]], and [[Bibles/Worldbuilding/Characters#^bedivere|Bedivere]] — Friends in Arthur's wider Hogwarts circle. They stay in the background in Book I.
+- [[Bibles/Worldbuilding/Characters#Guinevere|Guinevere]] — A **present-era** Hufflepuff and Arthur's close friend. She may side with Merlin when the boys split; she is not committed to becoming Arthur's queen.
+- [[Bibles/Worldbuilding/Characters#^gawain-present|Gawain]], [[Bibles/Worldbuilding/Characters#^kay-present|Kay]], and [[Bibles/Worldbuilding/Characters#^bedivere-present|Bedivere]] — Present-era friends in Arthur's wider Hogwarts circle, not the earlier literary figures. They stay in the background in Book I.
 - [[Bibles/Worldbuilding/Characters#Cadogan — Gryffindor|Cadogan]] — A chaotic, brave Gryffindor who loves both boys equally and is deeply torn when they split. Arthur may knight him at Camelot. **Preferred epilogue:** he remains Merlin's loyal friend and helps him establish hidden refuges with selected Muggle rulers.
 - [[Bibles/Worldbuilding/Characters#Hengist of Woodcroft — Hogsmeade's founder (appearance undecided)|Hengist of Woodcroft]] — The founder of Hogsmeade. He may organize a refuge near Hogwarts for adult witches, wizards, and their families.
 - [[Bibles/Worldbuilding/Characters#Peeves — potential background presence|Peeves]] — The Hogwarts poltergeist. His presence in the founding era remains optional.
 
-## Earlier Arthurian cast and literary references
+## First Camelot — historical figures in our adaptation
 
-- [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Ambrosius (earlier Merlin)]] — Distinct first-generation wizard who lost Arthur and Camelot's peace, invented the Pensieve and Grail, and bound his own soul inside it. The present Merlin has a **different soul**.
-- [[Bibles/Worldbuilding/Characters#Arthur Pendragon (earlier King Arthur)|Original Arthur]] — Founded an almost united, briefly peaceful Camelot but gradually clung to power, fought Mordred, and died. **No prophecy existed in that original tragedy.**
-- [[Bibles/Worldbuilding/Characters#Morgan le Fay (earlier Morgana)|Earlier Arthurian antagonist]] — Could be called **Morgause** rather than present **Morgana**; history, kinship and exact counterpart are open.
-- [[Bibles/Worldbuilding/Characters#Mordred (earlier Arthurian reference)|Mordred in legend]] — The child Arthur fears will bring him down. The literary versions inform the prophecy arc and use different family ties.
-- [[Bibles/Worldbuilding/Characters#Morgause|Morgause]] — Arthur's half-sister and Mordred's mother in Malory. Her place in this adaptation is open.
-- [[Bibles/Worldbuilding/Characters#Guinevere|Guinevere]] — Arthur's queen in legend. Her present self is a Hufflepuff and a friend of Arthur's.
-### The twelve knights
+These are **not** older lives of Hogwarts students. The first Camelot fell without prophecy, and most details of its knights' private lives remain open.
 
-See [[Bibles/Worldbuilding/Characters#The original Round Table|the original roster]] and [[Bibles/Novel/Events#The Avalon reveal|the Book III reveal]].
+- [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Earlier Merlin (possibly Ambrosius)]] — Different first-generation wizard. He lost Arthur and Camelot's peace, invented the Pensieve and Grail, and bound his own undivided soul into the latter.
+- [[Bibles/Worldbuilding/Characters#Arthur Pendragon (earlier King Arthur)|Earlier Arthur]] — Founded a briefly peaceful and nearly unified Camelot, grew attached to power, fought the earlier Mordred, and died. His soul departed; the Hogwarts Arthur is independent.
+- [[Bibles/Worldbuilding/Characters#Morgan le Fay (earlier Morgana)|Earlier Arthurian antagonist]] — Identity and name unsettled; *Morgause* is one possible name rather than a second established Morgana.
+- [[Bibles/Worldbuilding/Characters#Mordred of the first Camelot|Earlier Mordred]] — A rival claimant who fought the original Arthur. His family links remain open, unlike the planned Hogwarts-era uncle–nephew relationship.
+- [[Bibles/Worldbuilding/Characters#The original Round Table|Original Round Table]] — A fellowship of twelve; exact full roster **not** determined.
+- [[Bibles/Worldbuilding/Characters#Percival of the first Round Table|Earlier Percival]] — A knight who cared for Ambrosius. Not the village boy who dies at the start of Book I.
+- [[Bibles/Worldbuilding/Characters#Lancelot of the first Round Table|Earlier Lancelot]] — A knight distinct from the present Slytherin; the famous love triangle is only a literary model.
+- [[Bibles/Worldbuilding/Characters#Galahad|Original Galahad]] — One of the first Camelot's knights. Whether he is also the mysterious Avalon guardian five centuries later is **open**.
 
-- [[Bibles/Worldbuilding/Characters#Lancelot|Lancelot]] — A knight of the old table who trains with Merlin in the Chamber in the present.
-- [[Bibles/Worldbuilding/Characters#^tristan|Tristran]] — Linked to Isolde and King Mark in legend. His present role is open.
-- [[Bibles/Worldbuilding/Characters#Percival|Percival]] — Merlin's oldest friend. Dies in the village fire, then appears in his earlier life on Avalon late in Book III.
-- [[Bibles/Worldbuilding/Characters#Galahad|Galahad]] — An original knight. A surviving Avalon guardian is provisional; his centuries-long survival, communication and motivations remain open.
-- [[Bibles/Worldbuilding/Characters#^bors|Bors]] — A Grail knight with Percival and Galahad. His present role is open.
-- [[Bibles/Worldbuilding/Characters#^gawain|Gawain]] — Arthurian knight who could, but need not, loosely echo present **Cadogan**.
-- [[Bibles/Worldbuilding/Characters#^bedivere|Bedivere]] — Returns Excalibur to the lake in Malory.
-- [[Bibles/Worldbuilding/Characters#^kay|Kay]] — Arthur's foster brother in some traditions.
-- [[Bibles/Worldbuilding/Characters#^gareth|Gareth]] — Gawain's younger brother in Malory. His present role is open.
-- [[Bibles/Worldbuilding/Characters#^yvain|Yvain]] — The Knight of the Lion. His present role is open.
-- [[Bibles/Worldbuilding/Characters#^palamedes|Palamedes]] — Pursues the Questing Beast in the legends. His present role is open.
-- [[Bibles/Worldbuilding/Characters#Mordred|Mordred]] — A knight in the older life. In the present, he is Morgana's son and Arthur's nephew.
+## Arthurian source characters — optional motifs, not established first-cycle cast
+
+These describe the **legends**, not necessarily our historical first Camelot or the Hogwarts cast.
+
+- [[Bibles/Worldbuilding/Characters#Guinevere in the legends|Legendary Guinevere]] — Arthur's queen in many sources and connected to Lancelot. Her existence and role in the first Camelot are undecided. The [[Bibles/Worldbuilding/Characters#Guinevere|present Guinevere]] is independently a Hufflepuff friend of Arthur.
+- [[Bibles/Worldbuilding/Characters#Morgause|Literary Morgause]] — Arthur's half-sister and Mordred's mother in Malory. Her potential use as an earlier antagonist's name is not settled.
+- [[Bibles/Worldbuilding/Characters#^tristan|Legendary Tristran]] — Linked to Isolde and Mark; a [[Bibles/Worldbuilding/Characters#^tristan-present|present-era Tristran]] is possible, not a confirmed counterpart.
+- [[Bibles/Worldbuilding/Characters#^bors|Bors]] — Grail knight with Percival and Galahad in Malory.
+- [[Bibles/Worldbuilding/Characters#^gawain|Legendary Gawain]] — Arthur's nephew, associated with the Green Knight; the present [[Bibles/Worldbuilding/Characters#^gawain-present|Gawain]] is distinct.
+- [[Bibles/Worldbuilding/Characters#^bedivere|Legendary Bedivere]] — Returns Excalibur to the lake; the [[Bibles/Worldbuilding/Characters#^bedivere-present|Hogwarts Bedivere]] is distinct.
+- [[Bibles/Worldbuilding/Characters#^kay|Legendary Kay]] — Arthur's foster brother in some traditions; the [[Bibles/Worldbuilding/Characters#^kay-present|Hogwarts Kay]] is distinct.
+- [[Bibles/Worldbuilding/Characters#^gareth|Gareth]], [[Bibles/Worldbuilding/Characters#^yvain|Yvain]], and [[Bibles/Worldbuilding/Characters#^palamedes|Palamedes]] — Further literary knight names, not currently assigned a role in either Camelot.
 
 ## Distant echoes
 
