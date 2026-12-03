@@ -70,7 +70,7 @@ They turned into the next aisle.
 
 "I see."
 
-Taiga noticed he didn't asked anything. Normally, Leo would have wanted to know more about an old friend of Taiga, especially if it was another scout.
+Taiga noticed he didn’t ask anything else. Normally, Leo would have wanted to know more about an old friend of Taiga, especially if it was another scout.
 
 He was glad he didn't.
 
