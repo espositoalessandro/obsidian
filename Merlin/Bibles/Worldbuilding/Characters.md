@@ -61,8 +61,8 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Friends at Hogwarts.** [[#Guinevere]] is one of Arthur's close friends. His charisma shows in how easily he forms distinct friendships. [[#^gawain-present|Gawain]], [[#^kay-present|Kay]], and [[#^bedivere-present|Bedivere]] belong to his wider circle and come up in passing in Book I. Ragnelle is an optional candidate for another close school friend. If she joins the cast, she could later stay with Arthur out of conviction that he can hold the North together.
 
-### Morgana Pendragon (Morgan le Fay)
-**Name:** Morgana Pendragon; *Morgan le Fay* remains an optional epithet or alternate name.
+### Morgana Pendragon
+**Name:** Morgana Pendragon. No alternative name or epithet is planned.
 
 **Established:** Major antagonist of the present trilogy. Leads a **coven** of witches and serves as counsellor and magical ally to the king of **Albion**, the expansionist South. She is not simply the ruler's obedient servant: the king has armies, administration, and political ambitions of his own, while Morgana brings magical power, knowledge, agents, and her own objectives.
 
@@ -72,7 +72,7 @@ The alliance has a genuine appeal. Morgana can offer witches and wizards protect
 
 **Working direction:** Morgana is Arthur's considerably older sister. She reads the prophecy as a warning about her own rise and fears Arthur. While she believes he is dead, she has Mordred because she wants an heir to what she is building in the South. When she realizes that her son could be the relative described by the prophecy, she decides to kill him. Her parents get him out, and the emissary she sends to recover him reports that Arthur is alive at the end of Book I. Her rise from counsellor to ruling queen of Albion is planned for the latter part of Book II. How she gains the crown and whether she dies in Book II or Book III are open. London may be her political base.
 
-**Open:** Precise age gap, exact origin, powers, coven membership, place in the court, prophecy wording and interpretation, how she finds or targets Arthur, whether she knows anything about earlier prophetic cycles, how she treats Mordred, and the timing/circumstances of her defeat. This is a **possible-future prophecy, not a binding fate**; hearing it doesn't manipulate her mind. 'Morgan le Fay' may function as an alternate or historical name.
+**Open:** Precise age gap, exact origin, powers, coven membership, place in the court, prophecy wording and interpretation, how she finds or targets Arthur, whether she knows anything about earlier prophetic cycles, how she treats Mordred, and the timing/circumstances of her defeat. This is a **possible-future prophecy, not a binding fate**; hearing it doesn't manipulate her mind.
 
 **Optional Soul Magic direction — not part of her established powers or plans:** Souls alone store magical energy, and a soul fragment anchored in an object (such as a Horcrux) could provide a finite reservoir. Exceptional Soul Magic might even alter the soul's capacity. These are **potential avenues for Morgana's research**, not a decision that she has Horcruxes, extracts souls, increases her reserves, or can access another person's power. **Do not default to giving her Voldemort's immortality method**; keep her actual methods open. See [[Soul-Magic#Magical energy reservoirs and capacity — established rules, advanced possibilities open]].
 
