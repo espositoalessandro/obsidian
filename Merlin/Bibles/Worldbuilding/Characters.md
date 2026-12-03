@@ -224,7 +224,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 ### Merlin Ambrosius (earlier Merlin)
 
-**Established first-generation figure:** A brilliant wizard who lived roughly **five centuries** before the Hogwarts Merlin. *Ambrosius* is a **possible earlier name** that helps distinguish the two individuals, not a confirmed final choice.
+**Established first-generation figure:** A brilliant wizard who lived roughly **five centuries** before the Hogwarts Merlin. *Ambrosius* is the **current working name** for this earlier Merlin, chosen to distinguish him from the Hogwarts-era boy; it can still change.
 
 **Historical wound:** He knew a few years of real peace and near-unity under Arthur. Arthur's attachment to power and conflict with Mordred destroyed both men and the political experiment. Fragmented kingdoms, renewed wars, and magical persecution followed. **No prophecy existed in that first run.** Ambrosius mourned both Arthur and the world they created.
 
@@ -234,7 +234,9 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 ### Arthur Pendragon (earlier King Arthur)
 
-The first Arthur briefly brought much of Britain into **genuine peace and near-unity**. He was a figure of enormous hope to Ambrosius and others, and his presence colored Ambrosius's memories of what peace means. Arthur gradually became attached to the authority he had created. He considered Mordred's legitimate rival claim a threat; their ensuing conflict ultimately killed them both and destabilized Britain. **No prophecy drove his original downfall.** His soul departed and **does not return**; present Arthur is an independent person whose role may resemble his.
+**Current working name: Artorius.** This is the name we use for the **first** King Arthur, roughly five centuries before Hogwarts; the present Arthur keeps his own name. *Artorius* is a chosen adaptation name, not a claim that the legendary king was historically known by it. The choice remains provisional.
+
+Artorius briefly brought much of Britain into **genuine peace and near-unity**. He was a figure of enormous hope to Ambrosius and others, and his presence colored Ambrosius's memories of what peace means. Arthur gradually became attached to the authority he had created. He considered Mordred's legitimate rival claim a threat; their ensuing conflict ultimately killed them both and destabilized Britain. **No prophecy drove his original downfall.** His soul departed and **does not return**; present Arthur is an independent person whose role may resemble his.
 
 **Open:** The sequence of his political deterioration, his original relationship to Morgause or another antagonist, the exact nature of Mordred's southern claim, and the final confrontation.
 
