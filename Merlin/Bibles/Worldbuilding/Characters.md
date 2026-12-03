@@ -6,6 +6,8 @@
 >
 > **Status key:** **Established** = a decision for this story; **Working direction** = a preferred but changeable idea; **Open** = not decided. Canonical future events are identified separately from what the trilogy will actually depict.
 >
+> **Two eras, not one returning cast:** **Present** means Merlin's Hogwarts-era life and the later Camelot he helps build. **Past** means the first Camelot, roughly five centuries earlier. Similar names and roles do **not** identify the same person or soul. Only characters explicitly placed in the first Camelot belong to that historical cast; names and relationships from Arthurian literature remain **source material**, not automatically facts of either era. The possible exception of an *original* Galahad surviving into the present is still unconfirmed.
+>
 > **Continuity note (21 November 2026):** Our latest discussions supersede an older possibility in [[Trilogy]] in which Helena's death, the Bloody Baron's death, and Rowena's final illness occurred in Book II. They **do not need to happen during the trilogy**. The caretaker is a minor living character; his former title may be revealed casually in Book III. Likewise, a theft involving Helga is still only an old possibility, not a required character arc.
 >
 > **New working direction (29 November 2026):** Arthur and Morgana are siblings in this Hogwarts-era life (replacing the older idea that they meet as strangers). Mordred is a required present-era character and is provisionally Morgana's son and Arthur's nephew. The timing of Morgana's defeat, the possible long time skip, and the exact final confrontation are **not locked**. Arthurian references are subordinate to Harry Potter canon and the trilogy's own needs.
@@ -53,7 +55,7 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Open.** Childhood, how Godric finds him, the timing and detail of Arthur's private conversation with Mordred, when he learns the relevant prophecy, and the precise steps toward his break with Merlin. 'Pendragon' is available as a name or epithet.
 
-**Friends at Hogwarts.** [[#Guinevere]] is one of Arthur's close friends. His charisma shows in how easily he forms distinct friendships. [[#^gawain|Gawain]], [[#^kay|Kay]], and [[#^bedivere|Bedivere]] belong to his wider circle and come up in passing in Book I. Ragnelle is an optional candidate for another close school friend. If she joins the cast, she could later stay with Arthur out of conviction that he can hold the North together.
+**Friends at Hogwarts.** [[#Guinevere]] is one of Arthur's close friends. His charisma shows in how easily he forms distinct friendships. [[#^gawain-present|Gawain]], [[#^kay-present|Kay]], and [[#^bedivere-present|Bedivere]] belong to his wider circle and come up in passing in Book I. Ragnelle is an optional candidate for another close school friend. If she joins the cast, she could later stay with Arthur out of conviction that he can hold the North together.
 
 ### Morgana (Morgan le Fay)
 **Established:** Major antagonist of the present trilogy. Leads a **coven** of witches and serves as counsellor and magical ally to the monarch of the expansionist South. She is not simply the ruler's obedient servant: the king has armies, administration, and political ambitions of his own, while Morgana brings magical power, knowledge, agents, and her own objectives.
@@ -159,15 +161,15 @@ The main antagonist of Book I. Morgana sends them north to retrieve Mordred. The
 
 Merlin's oldest friend from the Norse fishing village and possibly his only close friend. Give them ordinary time together before the ships arrive. Percival looks out for Merlin when the South comes looking for a mage. What he does to protect him is open.
 
-Percival dies in the village fire early in Book I. He is the only one of the twelve to die in the opening, and the first of them to die in the present story. Merlin tries to avenge him, and Salazar takes Merlin away from the village. In the earlier life, Percival was a knight of the original Round Table who looked up to Merlin and watched out for him. Present Merlin may learn of the original Percival through an **external memory or record** at the [[Events#The Avalon reveal|Book III reveal on Avalon]], discovering a parallel to his **own separate friendship**, not recalling that earlier life. What Percival knew about the earlier life and exactly how Merlin learns the truth are open.
+Percival dies in the village fire early in Book I. He is the only one of the twelve to die in the opening, and the first of them to die in the present story. Merlin tries to avenge him, and Salazar takes Merlin away from the village. A **different Percival** belonged to the first Round Table. Merlin may later discover a parallel between the two friendships through [[#Percival of the first Round Table|external accounts of that knight]], not through a recovered past life.
 
-### Galahad
+### Avalon guardian — identity open
 
-**Earlier generation:** Galahad belonged to Arthur's original fellowship, five centuries before Book I. He might share Ambrosius's desire for a peaceful Britain, giving him **his own** reason to engage with the Grail's purpose, rather than spending centuries merely serving a friend's romance.
-
-**Present Book I planning:** A mysterious Galahad/guardian on Avalon is still a useful part of the working climax. But **whether the original knight survived all five centuries**, by what mechanism, whether he divided his soul, how he communicates with Ambrosius, and what he actually does for the experiment are **open**. Earlier assumptions that the Grail heals him, reverses time, or preserves him automatically are no longer settled: the Grail's defined function is **observation**, not physical intervention. A silent recognition of an analogous new Merlin or Arthur is optional, not evidence of shared identity.
+The Book I island climax may include a mysterious guardian, provisionally identified as [[#Galahad|the original Galahad]]. If that identification survives drafting, he would be **one person who lived across both eras**, not a new Galahad with the same name. Whether he survived, how, and what he knows remain open. The Grail itself does not grant established healing or agelessness.
 
 ### Lancelot
+
+**Hogwarts-era character, distinct from [[#Lancelot of the first Round Table|the first Camelot's Lancelot]].** His name is not proof of shared memories, family relationships, or a predetermined role in the new Camelot.
 
 **Book I.** Lancelot is a Slytherin of around sixteen and one of the strongest duellists among Salazar's private pupils. He comes from a magical family and feels at home among the Chamber's elite students. He takes Merlin seriously and gives him direct advice. He can assume that others grew up with the same training he did. Their bouts give Merlin an older peer to measure himself against. He and [[#Lynette]] become two of Merlin's first friends at Hogwarts. Lancelot may stand with Merlin when he and Arthur eventually split. What he witnessed in the Chamber could matter to that choice. His later relationship with Arthur is open.
 
@@ -179,9 +181,20 @@ Percival dies in the village fire early in Book I. He is the only one of the twe
 
 ### Guinevere
 
+**Present-era character, not [[#Guinevere in the legends|the legendary queen]] returned.** Her name does not commit this version to Arthur marrying her, a romance with Lancelot, or the same political role as the literary Guinevere.
+
 **Established.** A Hufflepuff and one of [[#Arthur|Arthur's]] close friends at Hogwarts. She enters the story through him and has a relationship with him of her own. Her first scenes and what she wants for herself at school are open.
 
-**Working direction.** Arthur could come to trust her to remind him what he has promised and who is relying on his word. She might later take Merlin's side when Arthur decides he can break a promise she still means to honour. Her choice should grow out of the convictions Arthur valued in her when they were friends. In the legends, she is Arthur's queen and figures in Camelot's rupture with Lancelot.
+**Working direction.** Arthur could come to trust her to remind him what he has promised and who is relying on his word. She might later take Merlin's side when Arthur decides he can break a promise she still means to honour. Her choice should grow out of the convictions Arthur valued in her when they were friends. Her future relationships and political role remain open; the legendary queen is only source material.
+
+### Arthur's wider Hogwarts circle
+
+These are **present-era school acquaintances**, not assumed survivors or reincarnations of the knights named in literary sources. Their individual arcs are mostly open.
+
+- **Gawain** — Part of Arthur's wider circle, mentioned in passing in Book I. ^gawain-present
+- **Kay** — Part of Arthur's wider circle, mentioned in passing in Book I. ^kay-present
+- **Bedivere** — Part of Arthur's wider circle, mentioned in passing in Book I. ^bedivere-present
+- **Tristran** — Possible later companion of Arthur; inclusion, friendships, and allegiances are not yet fixed. ^tristan-present
 
 ### Cadogan — Gryffindor
 
@@ -199,9 +212,15 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 ### Peeves — potential background presence
 **Optional:** Canonical Hogwarts poltergeist. A possibility raised during castle worldbuilding is that he was already present near the school's foundation, emerging from the unruly magical atmosphere of a school full of children. This can parallel the Room of Requirement as an unintended expression of the castle's accumulated enchantments, but **his appearance and origin are not story decisions**.
 
-## Past cast — previous Arthurian life
+## Past cast — the first Camelot (roughly five centuries earlier)
 
-> The earlier Arthurian era is roughly five centuries before the Hogwarts setting, **without any prophecy in its central tragedy**. See [[#The original Round Table]] and [[Events#The Avalon reveal]]. **Present counterparts are new people with distinct souls**, not returned originals with blocked memories. The precise Grail method of arranging similar circumstances remains open.
+> These are the people actually established, or being considered, **within our first Camelot**, which fell **without prophecy**. See [[#The original Round Table]] and [[Events#The Avalon reveal]]. The present generation has distinct souls, not missing earlier-life memories. **Arthurian literary names below are a separate pool of references**: a source character is not automatically someone who existed in our first Camelot.
+
+### Galahad
+
+**Earlier generation:** Galahad belonged to Arthur's original fellowship, five centuries before Book I. He might share Ambrosius's desire for a peaceful Britain, giving him **his own** reason to engage with the Grail's purpose, rather than spending centuries merely serving a friend's romance.
+
+**Present Book I planning:** A mysterious Galahad/guardian on Avalon is still a useful part of the working climax. But **whether the original knight survived all five centuries**, by what mechanism, whether he divided his soul, how he communicates with Ambrosius, and what he actually does for the experiment are **open**. Earlier assumptions that the Grail heals him, reverses time, or preserves him automatically are no longer settled: the Grail's defined function is **observation**, not physical intervention. A silent recognition of an analogous new Merlin or Arthur is optional, not evidence of shared identity.
 
 ### Merlin Ambrosius (earlier Merlin)
 
@@ -225,30 +244,50 @@ The first Arthur briefly brought much of Britain into **genuine peace and near-u
 
 **Arthurian reference:** Morgan le Fay's ties to Avalon, healing, and conflict with Arthur remain available source motifs, distinct from what this adaptation establishes. No shared souls or inherited memories between generations.
 
-### Mordred (earlier Arthurian reference)
-Mordred sat at the original Round Table and has a [[#Mordred|counterpart in the present cast]]. His parentage and relationship to Arthur in the earlier life are open.
+### Mordred of the first Camelot
+
+This **earlier Mordred** held a legitimate rival claim, clashed with the first Arthur, and died in their conflict. His name also appears among the original Round Table's knights. His parentage and personal relationship to Arthur in this version remain open. [[#Mordred|Present Mordred]] is a **different person** with his own mother, upbringing, and choices.
 
 **Literary precedent.** In Malory, Arthur is warned about a child who will cause his destruction; he tries to prevent it, Mordred survives, and they eventually destroy one another. Geoffrey of Monmouth instead presents Mordred as Arthur's nephew. These variants illustrate how fear can manufacture an enemy. Our current adaptation makes the Hogwarts-era Mordred Morgana's son/Arthur's nephew as a working decision; it does not require recreating the earlier legend's parentage or circumstances.
 
-### Morgause
-**Arthurian reference, not confirmed Hogwarts-era cast.** Arthur's half-sister in Malory and Mordred's mother; **distinct from Morgana**. Include her in the backstory only as needed for the chosen Mordred/Arthur adaptation.
+### Percival of the first Round Table
+
+A knight of the **original** Round Table, roughly five centuries before the fishing-village boy named [[#Percival|Percival]]. The earlier knight admired Ambrosius and looked out for him. A later external memory or record may let the present Merlin discover this resemblance at [[Events#The Avalon reveal|Avalon]], without mistaking the two friendships for one shared life. What this knight knew about Ambrosius's later project remains open.
+
+### Lancelot of the first Round Table
+
+An **earlier** knight of Arthur's fellowship. His precise relationship with Arthur, Ambrosius, or a possible first-era Guinevere has not been decided. The [[#Lancelot|Hogwarts Slytherin]] is a different young man; the legendary Lancelot–Guinevere affair is **not** an established event in either of our two Camelots.
 
 ### The original Round Table
 
-Arthur presided over an earlier Round Table. The Hogwarts-era characters may echo **some** earlier social roles or relationships, but no exact roster, name set, family tree, or soul continuity is required. An earlier knight (perhaps Gawain or a lesser-known figure) could loosely correspond to present Cadogan, or Cadogan may have no particular predecessor. The original Galahad's possible survival and its mechanism are open. See [[Events#The Avalon reveal]].
+**Established:** The first Arthur presided over a fellowship of twelve knights. [[#Mordred of the first Camelot|Mordred]], [[#Percival of the first Round Table|Percival]], [[#Lancelot of the first Round Table|Lancelot]], and [[#Galahad|Galahad]] are currently identified with that generation. Their relationships and individual histories are not all defined, and **the other seats are not assigned**.
 
-- **[[#Lancelot]]** — An original knight of the Round Table. His relationship with Guinevere contributes to Camelot's rupture in the legends.
-- **Tristran** — Also spelled Tristan or Tristram. His Arthurian story links him to Isolde and King Mark. His role in the present is open. ^tristan
-- **[[#Percival]]** — An earlier knight and an independently living friend of the present Merlin, who dies in the fishing village.
-- **[[#Galahad]]** — A Grail knight of the earlier generation. Whether the same knight survives to guard Avalon is open.
-- **Bors** — The third knight to complete the Grail quest in Malory. His role in the present is open. ^bors
-- **Gawain** — Arthur's nephew in the legends. He takes Arthur's place in the Green Knight's challenge. ^gawain
-- **Bedivere** — Stands by Arthur at the end and returns Excalibur to the lake in Malory. ^bedivere
-- **Kay** — Arthur's foster brother in some traditions. ^kay
-- **Gareth** — Gawain's younger brother in Malory, knighted by Lancelot. His role in the present is open. ^gareth
-- **Yvain** — The Knight of the Lion in the romances. His role in the present is open. ^yvain
-- **Palamedes** — The knight who pursues the Questing Beast. His role in the present is open. ^palamedes
-- **[[#Mordred (earlier Arthurian reference)|Mordred]]** — A knight of the old table. In the present he is Morgana's son and Arthur's nephew.
+The Hogwarts-era Merlin may encounter **accounts of these earlier people**, but never recovered memories of having been them. The later Camelot is free to have a different fellowship, membership, and kinship structure. See [[Events#The Avalon reveal]].
+
+## Arthurian literary references — not automatically cast members
+
+These are names, roles, and relationships from medieval Arthurian material. They are **not a confirmed list of people from the first Camelot**, nor a roster that the present characters must reproduce.
+
+### Guinevere in the legends
+
+The queen and wife of Arthur in many Arthurian sources. Her relationship with Lancelot contributes to Camelot's rupture in those **literary accounts**. Whether our **first Camelot** had a Guinevere, and what position or relationships she had if so, is **open**. [[#Guinevere|The present Hufflepuff Guinevere]] is a separate person whose future is not dictated by this model.
+
+### Morgause
+
+In Malory, Arthur's half-sister, Mordred's mother, and a figure **distinct from Morgan le Fay**. *Morgause* is also a possible name for the earlier antagonist role described under [[#Morgan le Fay (earlier Morgana)]], but neither that identification nor the first generation's family structure is established. This literary reference should not be mistaken for the Hogwarts-era Morgana.
+
+### Other Round Table names and motifs
+
+Names to draw from **if needed**, without assuming any one occupied a seat in the first Camelot or has a Hogwarts-era counterpart:
+
+- **Tristran** (Tristan/Tristram) — The legend associates him with Isolde and King Mark; a [[#^tristan-present|present-era Tristran]] is only a possible later supporting character. ^tristan
+- **Bors** — In Malory, completes the Grail quest with Percival and Galahad. ^bors
+- **Gawain** — Arthur's nephew in the legends and the knight of the Green Knight story; the [[#^gawain-present|Hogwarts Gawain]] is distinct. ^gawain
+- **Bedivere** — Returns Excalibur to the lake in Malory; the [[#^bedivere-present|Hogwarts Bedivere]] is distinct. ^bedivere
+- **Kay** — Arthur's foster brother in some traditions; the [[#^kay-present|Hogwarts Kay]] is distinct. ^kay
+- **Gareth** — Gawain's younger brother in Malory, knighted by Lancelot. ^gareth
+- **Yvain** — The Knight of the Lion in Arthurian romances. ^yvain
+- **Palamedes** — Pursues the Questing Beast in the legends. ^palamedes
 
 ## Canon background and superseded future-cast ideas — not trilogy characters
 
