@@ -240,13 +240,13 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Artorius**, the king of **Logres**, briefly brought much of Britain into **genuine peace and near-unity**. He was a figure of enormous hope to Ambrosius and others, and his presence colored Ambrosius's memories of what peace means. Artorius gradually became attached to the authority he had created. He considered Mordred's legitimate rival claim a threat; their ensuing conflict ultimately killed them both and destabilized Britain. **No prophecy drove his original downfall.** His soul departed and **does not return**; present Arthur is an independent person whose role may resemble his.
 
-**Open:** The sequence of his political deterioration, his original relationship to Morgause or another antagonist, the exact nature of Mordred's southern claim, and the final confrontation.
+**Open:** The sequence of his political deterioration, his relationship to Morgause, the exact nature of the earlier Mordred's southern claim, and the final confrontation.
 
-### Morgan le Fay (earlier Morgana)
+### Morgause (earlier antagonist of Logres)
 
-**The earlier antagonist's precise identity and name are open.** *Morgause* is now a **possible name** for the earlier figure occupying a role that the present Morgana occupies, rather than requiring the same Morgana in both eras. The historical women need not have identical motivations, families, powers, or even exactly equivalent roles. The first generation had **no prophecy**; whatever led to Arthur defeating his earlier foe must arise from politics and character.
+**Working name: Morgause.** This is the earlier antagonist's name in **Artorius and Ambrosius's generation**, serving a broadly comparable narrative role to **Morgana** in Albion's later era. They are **different women with different souls**. Their personalities, motivations, family relationships, magical abilities, and precise parts in their respective political histories need not match. The first generation had **no prophecy**; the circumstances of Artorius's conflict with Morgause must emerge from that era's politics and character choices.
 
-**Arthurian reference:** Morgan le Fay's ties to Avalon, healing, and conflict with Arthur remain available source motifs, distinct from what this adaptation establishes. No shared souls or inherited memories between generations.
+**Arthurian sources:** Malory's Morgause and Morgan le Fay are distinct characters, and the latter's associations with Avalon, healing, and Arthur's conflict remain available motifs. Using *Morgause* for our earlier antagonist does **not** automatically import Malory's genealogy, or establish that she is Artorius's sister or the earlier Mordred's mother.
 
 ### Mordred of the first Camelot
 
@@ -276,9 +276,9 @@ These are names, roles, and relationships from medieval Arthurian material. They
 
 The queen and wife of Arthur in many Arthurian sources. Her relationship with Lancelot contributes to Camelot's rupture in those **literary accounts**. Whether our **first Camelot** had a Guinevere, and what position or relationships she had if so, is **open**. [[#Guinevere|The present Hufflepuff Guinevere]] is a separate person whose future is not dictated by this model.
 
-### Morgause
+### Morgause in Malory
 
-In Malory, Arthur's half-sister, Mordred's mother, and a figure **distinct from Morgan le Fay**. *Morgause* is also a possible name for the earlier antagonist role described under [[#Morgan le Fay (earlier Morgana)]], but neither that identification nor the first generation's family structure is established. This literary reference should not be mistaken for the Hogwarts-era Morgana.
+In Malory, Morgause is Arthur's half-sister and Mordred's mother, **distinct from Morgan le Fay**. Our [[#Morgause (earlier antagonist of Logres)|earlier Morgause]] borrows the name, **not an established family tree**. The historical antagonist of Logres and the Hogwarts-era Morgana must not be conflated.
 
 ### Other Round Table names and motifs
 
