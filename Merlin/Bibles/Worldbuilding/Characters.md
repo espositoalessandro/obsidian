@@ -228,7 +228,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Established first-generation figure:** A brilliant wizard who lived roughly **five centuries** before the Hogwarts Merlin. *Ambrosius* is the **current working name** for this earlier Merlin, chosen to distinguish him from the Hogwarts-era boy; it can still change.
 
-**Historical wound:** He knew a period of genuine peace in **Logres**, under **Artorius**. At the end of that era, **Artorius and the earlier Mordred fatally wounded each other**; the kingdom's peace collapsed, and division and renewed persecution followed. **How they reached that confrontation is deliberately unoutlined**: Malory's story is a possible source, not a checklist. Ambrosius mourned Artorius and the world they shared. What he did **after** those deaths is our essential original backstory.
+**Historical wound:** He knew a period of genuine peace in **Logres**, under **Artorius**. At the end of that era, **Artorius and Medraut fatally wounded each other**; the kingdom's peace collapsed, and division and renewed persecution followed. **How they reached that confrontation is deliberately unoutlined**: Malory's story is a possible source, not a checklist. Ambrosius mourned Artorius and the world they shared. What he did **after** those deaths is our essential original backstory.
 
 **His inventions and error:** He **invented the Pensieve and Holy Grail**, using his own memories of **Logres's** golden years as a reference. Wanting conditions for peace to arise again, he inadvertently modeled *his personal peace with Arthur*: the artifact searches paths toward a similar **starting configuration**, not a guaranteed ending. His **entire undivided soul** remains bound to the Grail to provide agency and energy. Repeated observation accidentally exposed destiny to Seers, adding prophecy to the later generation.
 
@@ -238,7 +238,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Current working name: Artorius.** This is the name we use for the **first** King Arthur, roughly five centuries before Hogwarts; the present Arthur keeps his own name. *Artorius* is a chosen adaptation name, not a claim that the legendary king was historically known by it. The choice remains provisional.
 
-**Artorius**, king of **Logres**, was central to a period of peace remembered by Ambrosius. **He killed the earlier Mordred and received a fatal wound in return.** The particulars of his reign, his relationship with Mordred, whether betrayal figured in the story, and why the final confrontation occurred **need not be invented now**; they may follow Malory or another Arthurian telling where useful, **excluding prophecy**, which did not yet exist. His soul departed and **does not return**; the present Arthur is an independent person.
+**Artorius**, king of **Logres**, was central to a period of peace remembered by Ambrosius. **He killed Medraut and received a fatal wound in return.** The particulars of his reign, his relationship with Medraut, whether betrayal figured in the story, and why the final confrontation occurred **need not be invented now**; they may follow Malory or another Arthurian telling where useful, **excluding prophecy**, which did not yet exist. His soul departed and **does not return**; the present Arthur is an independent person.
 
 **Open:** Details of the old reign and its final conflict, including how closely to follow Malory. **Fixed:** the two men exchange fatal blows, Logres falls, and Ambrosius's later response motivates the Grail.
 
@@ -248,9 +248,9 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Arthurian sources:** Malory's Morgause and Morgan le Fay are distinct characters, and the latter's associations with Avalon, healing, and Arthur's conflict remain available motifs. Using *Morgause* does **not require** Malory's genealogy, but it does not exclude it either. Her precise family ties need not be decided.
 
-### Mordred of the first Camelot
+### Medraut (earlier Mordred of Logres)
 
-This **earlier Mordred** exchanged fatal blows with **Artorius** at the fall of Logres. His claim, motives, parentage, and relationship to Artorius may follow the medieval legend or remain unspecified. [[#Mordred|Present Mordred]] is a **different person** with his own mother, upbringing, and choices.
+**Medraut** is the working name for the **earlier Mordred** of Logres. He exchanged fatal blows with **Artorius** at the realm's fall. His claim, motives, parentage, and relationship to Artorius may follow the medieval legend or remain unspecified. [[#Mordred|Present Mordred]] is a **different person** with his own mother, upbringing, and choices.
 
 **Literary precedent.** In Malory, Arthur is warned about a child who will cause his destruction; he tries to prevent it, Mordred survives, and they eventually destroy one another. Geoffrey of Monmouth instead presents Mordred as Arthur's nephew. We may adopt the non-prophetic elements for **Logres**, or leave its earlier events offstage; Malory's warning to Arthur **cannot** occur before the Grail's creation. The Hogwarts-era Mordred remains an independent person with a different, currently planned family relationship.
 
@@ -264,7 +264,7 @@ An **earlier** knight of Artorius's fellowship. His precise relationship with Ar
 
 ### The original Round Table
 
-**Established:** Artorius presided over a fellowship of twelve knights. [[#Mordred of the first Camelot|Mordred]], [[#Percival of the first Round Table|Percival]], [[#Lancelot of the first Round Table|Lancelot]], and [[#Galahad|Galahad]] are currently identified with that generation. Their relationships and individual histories are not all defined, and **the other seats are not assigned**.
+**Established:** Artorius presided over a fellowship of twelve knights. [[#Medraut (earlier Mordred of Logres)|Medraut]], [[#Percival of the first Round Table|Percival]], [[#Lancelot of the first Round Table|Lancelot]], and [[#Galahad|Galahad]] are currently identified with that generation. Their relationships and individual histories are not all defined, and **the other seats are not assigned**.
 
 The Hogwarts-era Merlin may encounter **accounts of these earlier people**, but never recovered memories of having been them. The later Camelot is free to have a different fellowship, membership, and kinship structure. See [[Events#The Avalon reveal]].
 
