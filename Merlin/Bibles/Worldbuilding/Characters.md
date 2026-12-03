@@ -14,6 +14,8 @@
 
 ## Present cast — central characters
 
+**Political names:** **Logres** was the kingdom of the first king, **Artorius**, and **Camelot** is the later realm Arthur may build. **Albion** is the expansionist southern kingdom whose reigning monarch Morgana initially advises, and which she may later rule. These are working names; political borders and titles remain flexible.
+
 **Cast focus.** Merlin is the protagonist and main viewpoint, Arthur is his co-lead, and Mordred is the most important supporting character. The working order of prominence then runs through Morgana, Salazar, Lancelot, Godric, and Cadogan. It varies by book. Salazar has substantial page time as Merlin's teacher in Book I, while Morgana mostly acts through Mordred's flight and the emissary she sends after him.
 
 ### Merlin
@@ -58,13 +60,13 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 **Friends at Hogwarts.** [[#Guinevere]] is one of Arthur's close friends. His charisma shows in how easily he forms distinct friendships. [[#^gawain-present|Gawain]], [[#^kay-present|Kay]], and [[#^bedivere-present|Bedivere]] belong to his wider circle and come up in passing in Book I. Ragnelle is an optional candidate for another close school friend. If she joins the cast, she could later stay with Arthur out of conviction that he can hold the North together.
 
 ### Morgana (Morgan le Fay)
-**Established:** Major antagonist of the present trilogy. Leads a **coven** of witches and serves as counsellor and magical ally to the monarch of the expansionist South. She is not simply the ruler's obedient servant: the king has armies, administration, and political ambitions of his own, while Morgana brings magical power, knowledge, agents, and her own objectives.
+**Established:** Major antagonist of the present trilogy. Leads a **coven** of witches and serves as counsellor and magical ally to the king of **Albion**, the expansionist South. She is not simply the ruler's obedient servant: the king has armies, administration, and political ambitions of his own, while Morgana brings magical power, knowledge, agents, and her own objectives.
 
 The alliance has a genuine appeal. Morgana can offer witches and wizards protection from hostile local authorities, refuge, and status—but southern protection also creates obligations to the crown, including military service and the training of magical children as instruments of war. She should be convincing to some magical families, not merely an obviously deceitful villain. Her coven's members may be embedded in noble courts.
 
 **Established function:** Morgana is the first in the Hogwarts era to hear or act on the prophecy about an unprecedented rise and ruin within the family. Her attempts to avert it help create her enemy. Her defeat does **not** automatically end Arthur's danger or the larger cycle.
 
-**Working direction:** Morgana is Arthur's considerably older sister. She reads the prophecy as a warning about her own rise and fears Arthur. While she believes he is dead, she has Mordred because she wants an heir to what she is building in the South. When she realizes that her son could be the relative described by the prophecy, she decides to kill him. Her parents get him out, and the emissary she sends to recover him reports that Arthur is alive at the end of Book I. Her rise from counsellor to ruling queen of the South is planned for the latter part of Book II. How she gains the crown and whether she dies in Book II or Book III are open. London may be her political base.
+**Working direction:** Morgana is Arthur's considerably older sister. She reads the prophecy as a warning about her own rise and fears Arthur. While she believes he is dead, she has Mordred because she wants an heir to what she is building in the South. When she realizes that her son could be the relative described by the prophecy, she decides to kill him. Her parents get him out, and the emissary she sends to recover him reports that Arthur is alive at the end of Book I. Her rise from counsellor to ruling queen of Albion is planned for the latter part of Book II. How she gains the crown and whether she dies in Book II or Book III are open. London may be her political base.
 
 **Open:** Precise age gap, exact origin, powers, coven membership, place in the court, prophecy wording and interpretation, how she finds or targets Arthur, whether she knows anything about earlier prophetic cycles, how she treats Mordred, and the timing/circumstances of her defeat. This is a **possible-future prophecy, not a binding fate**; hearing it doesn't manipulate her mind. 'Morgan le Fay' may function as an alternate or historical name.
 
@@ -80,9 +82,9 @@ The alliance has a genuine appeal. Morgana can offer witches and wizards protect
 **Working culmination, not final choreography:** Mordred ultimately inflicts the fatal wound on Arthur. Merlin may initially stand with Mordred on principle, then impulsively intervene when Arthur seems about to lose because he still loves his old friend/lover. Merlin's interference gives Arthur the opening to defeat Mordred, but cannot prevent Arthur's death from an already-inflicted wound. Merlin may hold Arthur as he dies and grieve both men. What happens to Mordred, how the fight unfolds, and whether Avalon affects Arthur's final fate remain open until earned by the plot.
 
 ### The southern monarch — name undecided
-**Established role:** The ruler of a newly consolidated, expansionist southern kingdom (not a historical English king named as fact). Controls military and civic power, and allies with Morgana for magical expertise. His court increasingly recruits and trains magical children for service. He pursues his **own** political ambitions and should not be reduced to Morgana's puppet.
+**Established role:** The ruler of **Albion**, a newly consolidated, expansionist southern kingdom (not a historical English king named as fact). Controls military and civic power, and allies with Morgana for magical expertise. His court increasingly recruits and trains magical children for service. He pursues his **own** political ambitions and should not be reduced to Morgana's puppet.
 
-**Open:** Name, age, dynasty, temperament, private relationship with Morgana, military policies, and fate. The kingdom and its borders are fictionalized rather than mapped directly onto a historical reign.
+**Open:** Name, age, dynasty, temperament, private relationship with Morgana, military policies, and fate. Albion's borders are fictionalized rather than mapped directly onto a historical reign.
 
 ## Present cast — Hogwarts founders
 
@@ -226,9 +228,9 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Established first-generation figure:** A brilliant wizard who lived roughly **five centuries** before the Hogwarts Merlin. *Ambrosius* is the **current working name** for this earlier Merlin, chosen to distinguish him from the Hogwarts-era boy; it can still change.
 
-**Historical wound:** He knew a few years of real peace and near-unity under Arthur. Arthur's attachment to power and conflict with Mordred destroyed both men and the political experiment. Fragmented kingdoms, renewed wars, and magical persecution followed. **No prophecy existed in that first run.** Ambrosius mourned both Arthur and the world they created.
+**Historical wound:** He knew a few years of real peace and near-unity in **Logres**, under **Artorius**. Arthur's attachment to power and conflict with Mordred destroyed both men and the political experiment. Fragmented kingdoms, renewed wars, and magical persecution followed. **No prophecy existed in that first run.** Ambrosius mourned both Arthur and the world they created.
 
-**His inventions and error:** He **invented the Pensieve and Holy Grail**, using his own memories of Camelot's golden years as a reference. Wanting conditions for peace to arise again, he inadvertently modeled *his personal peace with Arthur*: the artifact searches paths toward a similar **starting configuration**, not a guaranteed ending. His **entire undivided soul** remains bound to the Grail to provide agency and energy. Repeated observation accidentally exposed destiny to Seers, adding prophecy to the later generation.
+**His inventions and error:** He **invented the Pensieve and Holy Grail**, using his own memories of **Logres's** golden years as a reference. Wanting conditions for peace to arise again, he inadvertently modeled *his personal peace with Arthur*: the artifact searches paths toward a similar **starting configuration**, not a guaranteed ending. His **entire undivided soul** remains bound to the Grail to provide agency and energy. Repeated observation accidentally exposed destiny to Seers, adding prophecy to the later generation.
 
 **Boundaries and open questions:** Grail cannot act physically, reshape souls or observe outcomes beyond its focal configuration. Ambrosius's degree of consciousness, communications, time of binding, control over the focus, and ability to stop or leave the Grail remain undecided. Present Merlin is **an entirely different person and soul**, not his reincarnation. Any earlier promise with Arthur is optional, not the grail's established purpose.
 
@@ -236,7 +238,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 **Current working name: Artorius.** This is the name we use for the **first** King Arthur, roughly five centuries before Hogwarts; the present Arthur keeps his own name. *Artorius* is a chosen adaptation name, not a claim that the legendary king was historically known by it. The choice remains provisional.
 
-Artorius briefly brought much of Britain into **genuine peace and near-unity**. He was a figure of enormous hope to Ambrosius and others, and his presence colored Ambrosius's memories of what peace means. Arthur gradually became attached to the authority he had created. He considered Mordred's legitimate rival claim a threat; their ensuing conflict ultimately killed them both and destabilized Britain. **No prophecy drove his original downfall.** His soul departed and **does not return**; present Arthur is an independent person whose role may resemble his.
+**Artorius**, the king of **Logres**, briefly brought much of Britain into **genuine peace and near-unity**. He was a figure of enormous hope to Ambrosius and others, and his presence colored Ambrosius's memories of what peace means. Artorius gradually became attached to the authority he had created. He considered Mordred's legitimate rival claim a threat; their ensuing conflict ultimately killed them both and destabilized Britain. **No prophecy drove his original downfall.** His soul departed and **does not return**; present Arthur is an independent person whose role may resemble his.
 
 **Open:** The sequence of his political deterioration, his original relationship to Morgause or another antagonist, the exact nature of Mordred's southern claim, and the final confrontation.
 
