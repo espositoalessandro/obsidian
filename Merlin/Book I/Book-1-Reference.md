@@ -36,5 +36,5 @@
 - [[Book I/Book-1-Skeleton#Arrival at Hogwarts|Arrival at Hogwarts]] - Merlin's first weeks at Hogwarts.
 - [[Book I/Book-1-Skeleton#2. The boy in the woods|The boy in the woods]] — Mordred comes north looking for Arthur. He recognizes him during the rescue.
 - [[Book I/Book-1-Skeleton#3. The search and the Chamber|The search and the Chamber]] — The trail leads toward a Highland Portkey while Merlin trains privately with Salazar.
-- [[Book I/Book-1-Skeleton#4. The island and the recognition|The island and the recognition]] — A possible guardian's recognition quietly seeds the earlier Camelot, while the emissary exposes Arthur's identity.
+- [[Book I/Book-1-Skeleton#4. The island and the recognition|The island and the recognition]] — A possible guardian's recognition quietly seeds **Logres**, Artorius's earlier realm, while the emissary exposes Arthur's identity.
 - [[Book I/Book-1-Skeleton#5. The truth, the return, and the message|The truth, the return, and the message]] — Merlin tells Arthur why he got close to him. Morgana learns Arthur survived.
