@@ -4,6 +4,14 @@
 
 Book I starts in Merlin's fishing village, where a Southern search for magic ends in fire and Percival's death. Merlin leaves with Salazar and enters the founders' Hogwarts. Ordinary school life and private training with Salazar run alongside a possible search for Avalon, the island linked to legends of the [[Magical-Items#Holy Grail|Holy Grail]]. Helping Mordred in the woods first brings Merlin and Arthur together. Merlin agrees to join the search purely for his own benefit and keeps that motive from Arthur. In the Avalon route, he's after a place reputed to hold great magical power. As the search brings him closer to Arthur, his attachment becomes genuine.
 
+## Current structural possibilities — deliberately flexible
+
+**A flight before Avalon.** Rather than planning to seek Avalon from the start, the boys may hide Mordred outside Hogwarts for several weeks. An accidental spell could trigger a Trace-like detection enchantment, bringing Morgana's emissary close enough to force them to flee north. A chapter or two of flight could let Merlin begin to respect Arthur's resourcefulness, without making them close friends or changing Merlin's ambitions overnight. Exactly how the enchantment operates, how the boys evade the emissary, and why they eventually reach Avalon are **unresolved**. The previously outlined deliberate hunt for Avalon's reputed power remains an alternative, not a mandatory sequence.
+
+**Character and timescale guardrails, not scene requirements.** Merlin may initially help for reasons of his own and conceal them, but the motive and any later confession need to fit whichever escape route we choose. Book I may take a year or less. The wider story may span a decade or more, giving Merlin, Arthur, and Mordred years to mature. Arthur's discovery of Excalibur, his recognition as king, Camelot's creation, and several years of genuine peace need space and do **not** have fixed book placements. The boundary between Books II and III remains open.
+
+**Status of the chapter plan below:** It records one useful route, not a schedule to preserve at all costs. The Avalon research, Highland Portkey, Emissary pursuit, and confession may shift or change as causal motivations are worked out.
+
 ## 1. Recruitment and first weeks
 
 ### The village opening
