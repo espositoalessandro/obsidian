@@ -15,7 +15,7 @@
 
 ## Reigns and magic
 
-- [[Bibles/Worldbuilding/Reigns#The South — protection in exchange for control|The South]] — The crown offers magical people protection in exchange for service.
+- [[Bibles/Worldbuilding/Reigns#Albion (the South) — protection in exchange for control|Albion (the South)]] — The expansionist monarchy Morgana advises, and may later rule, offers magical people protection in exchange for service.
 - [[Bibles/Worldbuilding/Reigns#The North — organized kingdoms, decentralized magical life|The North]] — Alba, Strathclyde, the Highlands, and coastal powers have interests of their own.
 - [[Bibles/Worldbuilding/Reigns#Possible long-view epilogue — successor kingdoms|Later England and Scotland]] — A fictionalized historical account of southern successors, Camelot's fragmentation, and continuing northern identity; not a claim that England or Alba were first founded then.
 - [[Bibles/Worldbuilding/Power-System#How deliberate magic works — established working rules|Casting and training]] — An innate magical faculty turns intention and learned mental patterns into action; wands and incantations are aids, not magic in themselves.
@@ -35,8 +35,8 @@
 - [[Bibles/Worldbuilding/Power-System#Canonical exceptions and unresolved phenomena|Canon departures]] — Only HP4's extreme *Accio* range and HP6's incantation-only casting are confirmed exceptions to our ordinary spellcasting rules. Other unusual phenomena remain open.
 - [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar's teaching and prejudice]] — Recognition of Merlin's ability in Book I becomes an intellectual and ethical conflict over Soul Magic and ancestry in Book II.
 
-- [[Bibles/Novel/Trilogy#The prophecy and the cycle|Seers and prophecy]] — The **first Camelot had no prophecy**. Grail observation accidentally exposed destiny's structure, enabling rare Seers to glimpse and involuntarily speak **possible futures**; listeners' choices, not magical compulsion, can fulfill them.
-- [[Bibles/Worldbuilding/Reigns#Earlier Camelot and its collapse (about five centuries before Book I)|First Camelot's collapse]] — Years of near-unity and magical tolerance end with Arthur and Mordred's deaths; fragmentation, wars, and persecution return.
+- [[Bibles/Novel/Trilogy#The prophecy and the cycle|Seers and prophecy]] — **Logres**, Artorius's first-era realm, had no prophecy. Grail observation accidentally exposed destiny's structure, enabling rare Seers to glimpse and involuntarily speak **possible futures**; listeners' choices, not magical compulsion, can fulfill them.
+- [[Bibles/Worldbuilding/Reigns#Logres and its collapse (about five centuries before Book I)|Logres's collapse]] — Years of near-unity and magical tolerance end with Artorius and the earlier Mordred's deaths; fragmentation, wars, and persecution return.
 
 ## Lore
 
