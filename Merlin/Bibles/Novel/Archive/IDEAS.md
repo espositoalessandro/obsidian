@@ -1,3 +1,5 @@
+> **Historical brainstorm — superseded where it conflicts with current canon.** These early ideas about literal reincarnation, memory recovery, identical returning knights, and an eternal prophetic cycle were considered and set aside. The active model is in [[Trilogy#The prophecy and the cycle]] and [[Magical-Items#Holy Grail]]: no prophecy in the first Arthurian tragedy; two distinct Merlins with different souls; the Grail's focus is a historical *starting configuration*, not a fixed future; its observations inadvertently create Seers whose spoken possibilities influence free choices.
+
 
 ### Core concepts
 
