@@ -47,8 +47,8 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 
 These are **not** older lives of Hogwarts students. The first Camelot fell without prophecy, and most details of its knights' private lives remain open.
 
-- [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Earlier Merlin (possibly Ambrosius)]] — Different first-generation wizard. He lost Arthur and Camelot's peace, invented the Pensieve and Grail, and bound his own undivided soul into the latter.
-- [[Bibles/Worldbuilding/Characters#Arthur Pendragon (earlier King Arthur)|Earlier Arthur]] — Founded a briefly peaceful and nearly unified Camelot, grew attached to power, fought the earlier Mordred, and died. His soul departed; the Hogwarts Arthur is independent.
+- [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Ambrosius (earlier Merlin)]] — Different first-generation wizard. He lost Arthur and Camelot's peace, invented the Pensieve and Grail, and bound his own undivided soul into the latter.
+- [[Bibles/Worldbuilding/Characters#Arthur Pendragon (earlier King Arthur)|Artorius (earlier Arthur)]] — Founded a briefly peaceful and nearly unified Camelot, grew attached to power, fought the earlier Mordred, and died. His soul departed; the Hogwarts Arthur is independent.
 - [[Bibles/Worldbuilding/Characters#Morgan le Fay (earlier Morgana)|Earlier Arthurian antagonist]] — Identity and name unsettled; *Morgause* is one possible name rather than a second established Morgana.
 - [[Bibles/Worldbuilding/Characters#Mordred of the first Camelot|Earlier Mordred]] — A rival claimant who fought the original Arthur. His family links remain open, unlike the planned Hogwarts-era uncle–nephew relationship.
 - [[Bibles/Worldbuilding/Characters#The original Round Table|Original Round Table]] — A fellowship of twelve; exact full roster **not** determined.
