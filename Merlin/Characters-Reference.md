@@ -49,7 +49,7 @@ These are **not** older lives of Hogwarts students. **Logres**, Artorius's first
 
 - [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Ambrosius (earlier Merlin)]] — Different first-generation wizard. He lost Artorius and Logres's peace, invented the Pensieve and Grail, and bound his own undivided soul into the latter.
 - [[Bibles/Worldbuilding/Characters#Artorius (earlier King Arthur)|Artorius (earlier Arthur)]] — Founded a briefly peaceful and nearly unified **Logres**, grew attached to power, fought the earlier Mordred, and died. His soul departed; the Hogwarts Arthur is independent.
-- [[Bibles/Worldbuilding/Characters#Morgan le Fay (earlier Morgana)|Earlier Arthurian antagonist]] — Identity and name unsettled; *Morgause* is one possible name rather than a second established Morgana.
+- [[Bibles/Worldbuilding/Characters#Morgause (earlier antagonist of Logres)|Morgause (earlier antagonist)]] — The antagonist of Artorius's era, distinct from Albion's Morgana. Name chosen as a working direction; personality, motives, powers and family relationships remain open.
 - [[Bibles/Worldbuilding/Characters#Mordred of the first Camelot|Earlier Mordred]] — A rival claimant who fought the original Arthur. His family links remain open, unlike the planned Hogwarts-era uncle–nephew relationship.
 - [[Bibles/Worldbuilding/Characters#The original Round Table|Original Round Table]] — A fellowship of twelve; exact full roster **not** determined.
 - [[Bibles/Worldbuilding/Characters#Percival of the first Round Table|Earlier Percival]] — A knight who cared for Ambrosius. Not the village boy who dies at the start of Book I.
@@ -61,7 +61,7 @@ These are **not** older lives of Hogwarts students. **Logres**, Artorius's first
 These describe the **legends**, not necessarily our historical first Camelot or the Hogwarts cast.
 
 - [[Bibles/Worldbuilding/Characters#Guinevere in the legends|Legendary Guinevere]] — Arthur's queen in many sources and connected to Lancelot. Her existence and role in the first Camelot are undecided. The [[Bibles/Worldbuilding/Characters#Guinevere|present Guinevere]] is independently a Hufflepuff friend of Arthur.
-- [[Bibles/Worldbuilding/Characters#Morgause|Literary Morgause]] — Arthur's half-sister and Mordred's mother in Malory. Her potential use as an earlier antagonist's name is not settled.
+- [[Bibles/Worldbuilding/Characters#Morgause in Malory|Literary Morgause]] — Arthur's half-sister and Mordred's mother in Malory. Those literary family relationships are **not** automatically those of the Logres antagonist.
 - [[Bibles/Worldbuilding/Characters#^tristan|Legendary Tristran]] — Linked to Isolde and Mark; a [[Bibles/Worldbuilding/Characters#^tristan-present|present-era Tristran]] is possible, not a confirmed counterpart.
 - [[Bibles/Worldbuilding/Characters#^bors|Bors]] — Grail knight with Percival and Galahad in Malory.
 - [[Bibles/Worldbuilding/Characters#^gawain|Legendary Gawain]] — Arthur's nephew, associated with the Green Knight; the present [[Bibles/Worldbuilding/Characters#^gawain-present|Gawain]] is distinct.
