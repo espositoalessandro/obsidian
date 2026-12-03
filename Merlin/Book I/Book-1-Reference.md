@@ -22,7 +22,7 @@
   - [[Book I/Book-1-Skeleton#^chapter-12|Chapter 12]] - The Chamber training grows darker, and the lead on the island becomes urgent.
   - [[Book I/Book-1-Skeleton#^chapter-13|Chapter 13]] - The lead points to a Highland Portkey. Merlin and Arthur prepare to go after it.
   - [[Book I/Book-1-Skeleton#^chapter-14|Chapter 14]] - The boys fly into the Highlands. The emissary catches up with them at the Portkey.
-  - [[Book I/Book-1-Skeleton#^chapter-15|Chapter 15]] - Merlin feels drawn to the Grail. Galahad recognizes him, and the emissary reveals Arthur's family connection.
+  - [[Book I/Book-1-Skeleton#^chapter-15|Chapter 15]] - Merlin feels drawn to the Grail; a **provisionally Galahad-like guardian** may recognize something in him. The emissary reveals Arthur's family connection. The guardian's identity and longevity remain open.
   - [[Book I/Book-1-Skeleton#^chapter-16|Chapter 16]] - Merlin admits he joined the search for his own benefit. In the coda, Morgana learns Arthur survived.
  
 ## Character and magic seeds
@@ -36,5 +36,5 @@
 - [[Book I/Book-1-Skeleton#Arrival at Hogwarts|Arrival at Hogwarts]] - Merlin's first weeks at Hogwarts.
 - [[Book I/Book-1-Skeleton#2. The boy in the woods|The boy in the woods]] — Mordred comes north looking for Arthur. He recognizes him during the rescue.
 - [[Book I/Book-1-Skeleton#3. The search and the Chamber|The search and the Chamber]] — The trail leads toward a Highland Portkey while Merlin trains privately with Salazar.
-- [[Book I/Book-1-Skeleton#4. The island and the recognition|The island and the recognition]] — Galahad recognizes Merlin, and the emissary exposes Arthur's identity.
+- [[Book I/Book-1-Skeleton#4. The island and the recognition|The island and the recognition]] — A possible guardian's recognition quietly seeds the earlier Camelot, while the emissary exposes Arthur's identity.
 - [[Book I/Book-1-Skeleton#5. The truth, the return, and the message|The truth, the return, and the message]] — Merlin tells Arthur why he got close to him. Morgana learns Arthur survived.
