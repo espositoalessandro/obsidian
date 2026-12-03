@@ -45,12 +45,12 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 
 ## Logres — historical figures in our adaptation
 
-These are **not** older lives of Hogwarts students. **Logres**, Artorius's first-era realm, fell after **Artorius and Mordred fatally wounded each other**. Everything leading there may draw on Malory without a separately plotted prequel.
+These are **not** older lives of Hogwarts students. **Logres**, Artorius's first-era realm, fell after **Artorius and Medraut fatally wounded each other**. Everything leading there may draw on Malory without a separately plotted prequel.
 
 - [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Ambrosius (earlier Merlin)]] — Different first-generation wizard. He lost Artorius and Logres's peace, invented the Pensieve and Grail, and bound his own undivided soul into the latter.
-- [[Bibles/Worldbuilding/Characters#Artorius (earlier King Arthur)|Artorius (earlier Arthur)]] — Ruled **Logres**, killed the earlier Mordred, and suffered a fatal wound in return. The events leading to the duel remain open. His soul departed; the Hogwarts Arthur is independent.
+- [[Bibles/Worldbuilding/Characters#Artorius (earlier King Arthur)|Artorius (earlier Arthur)]] — Ruled **Logres**, killed Medraut, and suffered a fatal wound in return. The events leading to the duel remain open. His soul departed; the Hogwarts Arthur is independent.
 - [[Bibles/Worldbuilding/Characters#Morgause (earlier antagonist of Logres)|Morgause (earlier antagonist)]] — The antagonist of Artorius's era, distinct from Albion's Morgana. Name chosen as a working direction; personality, motives, powers and family relationships remain open.
-- [[Bibles/Worldbuilding/Characters#Mordred of the first Camelot|Earlier Mordred]] — A rival claimant who fought the original Arthur. His family links remain open, unlike the planned Hogwarts-era uncle–nephew relationship.
+- [[Bibles/Worldbuilding/Characters#Medraut (earlier Mordred of Logres)|Medraut (earlier Mordred)]] — A rival claimant who fought Artorius. His family links remain open, unlike the planned Hogwarts-era uncle–nephew relationship.
 - [[Bibles/Worldbuilding/Characters#The original Round Table|Original Round Table]] — A fellowship of twelve; exact full roster **not** determined.
 - [[Bibles/Worldbuilding/Characters#Percival of the first Round Table|Earlier Percival]] — A knight who cared for Ambrosius. Not the village boy who dies at the start of Book I.
 - [[Bibles/Worldbuilding/Characters#Lancelot of the first Round Table|Earlier Lancelot]] — A knight distinct from the present Slytherin; the famous love triangle is only a literary model.
