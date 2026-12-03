@@ -35,7 +35,7 @@
 - [[Bibles/Worldbuilding/Power-System#Canonical exceptions and unresolved phenomena|Canon departures]] — Only HP4's extreme *Accio* range and HP6's incantation-only casting are confirmed exceptions to our ordinary spellcasting rules. Other unusual phenomena remain open.
 - [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar's teaching and prejudice]] — Recognition of Merlin's ability in Book I becomes an intellectual and ethical conflict over Soul Magic and ancestry in Book II.
 
-- [[Bibles/Novel/Trilogy#The prophecy and the cycle|Seers and prophecy]] — **Logres's** preceding history can follow Malory; whether early prophecy existed is **open**. The Grail's later observation accidentally exposed destiny's structure to rare Seers, who voice **possible futures**, not certainties. Its relationship to any pre-Grail visions can be explained later if needed.
+- [[Bibles/Novel/Trilogy#The prophecy and the cycle|Seers and prophecy]] — **Logres had no prophecy.** Ambrosius's Grail later **created the possibility of prophecy and the first Seers**, unintentionally exposing destiny's structure. Seers voice **possible futures**, not certainties. Malory's older prophetic elements are excluded from Logres.
 - [[Bibles/Worldbuilding/Reigns#Logres and its collapse (about five centuries before Book I)|Logres's collapse]] — After **Artorius and the earlier Mordred fatally wound each other**, Logres falls. What preceded that confrontation can follow Arthurian legend without a separate detailed outline.
 
 ## Lore
