@@ -26,3 +26,10 @@ If Galahad remembers the earlier Merlin, his dialogue and treatment of the boy m
 Ask: *Would this exchange belong in the scene even if the hidden meaning never paid off? Does the text invite suspicion too strongly? After the eventual reveal, is the second meaning fair?* If not, revise the **presentation** of the seed rather than adding a dramatic hint.
 
 **Exception:** Not every seed has to be subtle. Some plot developments warrant visible setup, especially when readers need information to follow a decision or understand immediate stakes. Use judgment; avoid making subtlety a gimmick of its own.
+
+## Prophecy and destiny — reveal guardrails
+
+- **No false fatalism.** A Seer glimpses a possible path and must speak the vision, but neither a prophecy nor the Grail compels its fulfillment. Let decisions made *after hearing* a prophecy create its consequences; show that alternatives genuinely existed.
+- **Distinct historical situations.** The first Camelot fell **without prophecy**. Morgana in the Hogwarts era and Voldemort much later respond to **different** predictions, not one immortal formula or a literal recurrence of souls.
+- **Do not telegraph the mechanism.** The Grail's focus on similar *beginnings* and its unintended creation of Seers should emerge from accumulated details and later context. Avoid lines that sound like an artifact, guardian, or Seer already knows the entire ending.
+- **Reader's emotional reference:** Ambrosius supplied a subjective memory of peace shaped by Arthur. The Grail mistakes that personal configuration for a universally desirable outcome; the ensuing tragedy depends on people's choices, not a rogue object deliberately making them suffer.
