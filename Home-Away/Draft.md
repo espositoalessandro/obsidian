@@ -152,27 +152,23 @@ Lloyd came in with a roll of drawings under his arm and sat across from Goro. He
 
 "Well," he said. "I finished the assessment of the sports ground. It needs an overhaul."
 
-Darius moved his glass onto a corner of the sheet. "Tell them about the crossing first."
+Darius moved his glass onto a corner of the sheet. "Tell them about the blocks first."
 
 "I was going to ease into it."
 
 "How bad is it?" Yoshinori asked.
 
-Taiga leaned forward. He recognized the shape of the field and the row of stations along the far side. Beyond those, the course bent down toward the trees before looping back to the finish. Lloyd had put an X across the bit nearest the trees.
-
-"The crossing at the bottom has to come out," Lloyd said. "And the steps leading down to it. Darius pulled up one of the boards this afternoon."
-
-"The boards underneath are worse," Darius said.
+"Most of the blocks on the obstacle course need rebuilding," Lloyd said. "We kept putting them off while we were doing the renovations. Now some of the boards are rotten and the frames are coming loose."
 
 "That was supposed to be on the list for cleaning," Goro said.
 
-"It was." Lloyd slid the drawing toward Goro, and Darius lifted his glass out of the way. "We patched the steps during the renovations. The ground under them is the problem now. The last rain washed away part of the bank. Put another crossing there and we'll lose that corner again."
+"It was." Lloyd slid the drawing toward him, and Darius lifted his glass out of the way.
 
-Taiga looked at the way the pencil line doubled back. He'd taken Leo past that end of the ground on the way to Buddy Falls. From the path he'd been able to see the tops of the posts. They'd looked fine.
+Taiga leaned forward. Lloyd had marked most of the blocks on the plan with an X. When he'd taken Leo past the course on Sunday, the worst he'd noticed was the chipped paint.
 
-"Can we go around it?" he asked.
+"How many can we keep?" he asked.
 
-"That's what I want to find out," Lloyd said. "I'd like to have a route we can try by Friday. First we need to see how much of the old one we can keep."
+"A few," Darius said. "We'll start with the worst ones tomorrow and see what we can save."
 
 "There's the pool, too," Darius said.
 
@@ -180,13 +176,13 @@ Yoichi laid down his fork. "Why the fuck did you say that looking at me?"
 
 "Because you have the keys."
 
-"The pool needs a proper clean," Lloyd said. "One side of the cover came loose over the winter. Have a look in there tomorrow and you'll see where the leaves went."
+"The pool needs draining and scrubbing," Lloyd said. "The filter's clogged with leaves and dirt. We'll have to clear that out too."
 
 "I can help with that after I finish in the equipment room," Yuri said. "Did anybody take the long-handled brushes out of the shed?"
 
 "I saw them when we did inventory," Leo said. "Behind the paddles."
 
-Yoshinori turned his clipboard over. "All right. Tomorrow we start with the course and the pool. We'll get the loose sections marked off and see what can be cleared before we order anything. Goro, can we put off the rest of the cabin checks?"
+Yoshinori turned his clipboard over. "All right. Tomorrow we start on the blocks and get the pool draining. Goro, can we put off the rest of the cabin checks?"
 
 "Until next week, as long as the ones we are using have been checked."
 
@@ -286,9 +282,9 @@ Taiga had been bracing himself for the moment Yoshinori asked him if this was al
 
 ***
 
-At the far end of the sports ground, a short flight of steps led down from the field to a timber crossing. From above, it looked the way it had on Sunday. Darius took them down along the bank, where Taiga could see mud through a gap between the steps and the deck. One corner of the crossing had sunk.
+Darius led them across the running track to the obstacle course. The climbing rope hung at the far end, and Taiga could see the pool through the fence. The painted blocks still looked the way they had on Sunday. Then Darius pushed down on the nearest one and the top shifted under his hand.
 
-Darius pointed them toward a row of boards he'd loosened. "Start with those. If there's anything we can reuse, put it up by the fence. I'll deal with the frame."
+"Start with this one," Darius said. He pointed out the boards he'd already loosened. "Stack anything we can reuse by the fence. I'll check the frame."
 
 Leo picked up a pry bar from the grass. "This one?"
 
@@ -304,7 +300,7 @@ Leo handed it over. Taiga grabbed it too quickly and bumped Leo's knuckles.
 
 He wedged the bar under the first board. The soft end split with a crack.
 
-"Easy," Darius said from the bank. "We can still use the other end of that one."
+"Easy," Darius said. "We can still use the other end of that one."
 
 "It's rotten."
 
@@ -322,23 +318,23 @@ The pool gate banged while Taiga and Leo were getting the next board ready to ca
 
 Taiga got his hands under his end of the board. "I've got it."
 
-They carried it up to the fence. On the first trip, Taiga had talked Leo through setting the board down on the slope. This time Leo waited for Taiga to shift his grip, then lowered his end with him. They left it on top of the others and went back for the next one.
+They carried it over to the fence. On their first trip, Taiga had set his end down before Leo was ready. This time Taiga waited for Leo to give him a nod, and they lowered it together. They left it on top of the others and went back for the next one.
 
 Near noon, Yoichi's voice carried over from the pool path.
 
-"IT'S CALLED A DRAIN FOR A REASON!"
+"MIND THE FUCKING HOSE!"
 
-"I KNOW WHAT A DRAIN IS!"
+"A LITTLE LATE FOR THAT!"
 
 Yoichi came around the fence first, carrying an empty bucket. Kieran followed with one pant leg soaked nearly to the knee and dirt across one sleeve.
 
-"Dumbass stepped straight into the channel," Yoichi said.
+"Dumbass tripped over the hose," Yoichi said. "Half a bucket down his boot."
 
-"It was covered in leaves."
+"I didn't see it."
 
-"That's why we were clearing it."
+"It's bright blue."
 
-"Yeah, I figured that out."
+"Yeah, I noticed." Kieran pulled the wet fabric away from his ankle. "Filter's clear, though."
 
 Leo laughed. Kieran turned to him. "It's not funny."
 
@@ -352,7 +348,7 @@ Yoichi put the bucket down outside the gate. "At least he works."
 
 That shut Kieran up for half a second. Then he smiled. "Fair."
 
-Taiga could remember Yoichi saying things in exactly that voice years ago, and Kieran holding off just long enough to make him think he'd managed to get a rise out of him. Across the path Kieran tugged the wet cuff of his jeans away from his ankle. He glanced up, saw Taiga, and went on walking.
+Taiga could remember Yoichi saying things in exactly that voice years ago, and Kieran holding off just long enough to make him think he'd managed to get a rise out of him. Across the path, Kieran glanced up, saw Taiga, and went on walking.
 
 ***
 
@@ -400,7 +396,7 @@ Yoichi looked at Leo. "Sunball, you tell everybody they're fine?"
 
 ***
 
-The afternoon assignment came from Darius. He took them along the firm side of the field and stopped at the low climbing wall. One of the boards had split at the edge, but the posts held when he leaned his weight into them.
+After lunch, Darius took them down the rest of the row with Lloyd. One of the lower blocks had a split board at the edge, but the frame held when Darius leaned his weight into it.
 
 "Keep this one," he told Lloyd.
 
@@ -414,19 +410,11 @@ Taiga took a step back to see the wall and the next station together. "That mean
 
 From behind the wall, Lloyd called, "I can print certificates!"
 
-"No," Darius said again. He took them on to the next post.
+"No," Darius said again. He took them on to the next block.
 
-By midafternoon they had a short stack of boards to keep and a long one for the discard pile. There was a fresh mark on the plan wherever a station could stay. The bottom end of the course was still a problem. Lloyd walked them down from the last station that had passed inspection, following the original route toward the old crossing. About six feet short of it he stopped and put his heel down in the grass. Water came up around the sides of his boot.
+By midafternoon they'd taken apart the worst two blocks. The old boards worth keeping went into a short stack by the fence. The discard pile was twice as high. Lloyd measured the base of one of the blocks and wrote the numbers on the back of his drawing.
 
-"How far does it go?" Leo asked.
-
-Taiga tried the edge where it looked dry. The grass slid under his boot, and he stepped back onto firm ground.
-
-"Far enough," he said.
-
-From there he could see the finish posts across the dip. On SportsFest days that last stretch went by so fast he'd barely had time to notice it was downhill. Lloyd had them try the route along the fence. By the time they reached the finish they'd doubled back past three stations and gone around half the field.
-
-Lloyd laid the drawing on the nearest fence rail and crossed out the last stretch. "Well. We know where it can't go."
+"We can start putting this one back together tomorrow," he said.
 
 On the way back Taiga stopped by the board he'd cracked that morning. It lay on the pile for Darius to check.
 
@@ -434,7 +422,7 @@ On the way back Taiga stopped by the board he'd cracked that morning. It lay on 
 
 Darius picked it up by the sound end. "Most of this one. Bring it to the shed."
 
-They spent the rest of the shift carrying timber to the shed. Down at the pool, Yuri had spread the cover out along the fence. Kieran was helping Yoichi lift a tub full of wet leaves into a wheelbarrow. It took them two tries. When they got it in, Yoichi took the handles and Kieran held the tub steady with both hands while Yoichi pushed. They went past the end of the field without stopping. Taiga had spent part of the morning imagining what sort of excuse Kieran would find to come over. He'd had all day to find one.
+They spent the rest of the shift carrying timber to the shed. The pool was still draining, and a brown line showed on the tiles above the water. Yuri had spread the cover out along the fence. Kieran was helping Yoichi lift a tub full of wet leaves into a wheelbarrow. It took them two tries. When they got it in, Yoichi took the handles and Kieran held the tub steady with both hands while Yoichi pushed. They went past the end of the field without stopping. Taiga had spent part of the morning imagining what sort of excuse Kieran would find to come over. He'd had all day to find one.
 
 By the time Taiga reached the shed, Leo had the last board propped against his hip and the door wedged open with his boot.
 
