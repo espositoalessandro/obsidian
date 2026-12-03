@@ -12,7 +12,7 @@
 
 - **Book I.** See [[Book I/Book-1-Skeleton#The village opening]] for the Southern search and Percival's death, then [[Book I/Book-1-Skeleton]] for Mordred following the heirloom north, his private recognition with Arthur, the Grail quest, and Merlin learning their family connection on Avalon before Morgana hears Arthur survived.
 - **Book II.** The threat of war, Excalibur, and the founders' growing disagreements put pressure on Merlin and Arthur. They may have their closest period before they begin to separate. Morgana may take the southern crown late in the book. Her death can fall in either Book II or Book III.
-- **Book III.** Arthur founds Camelot and Mordred claims the South. The proposed final confrontation puts Merlin between them. The **original Merlin's** history, his potential presence in the Grail, and the significance of Avalon come into focus; the present Merlin does **not** recover memories from previous lives. The caretaker's former title can be disclosed casually.
+- **Book III.** Arthur founds Camelot and Mordred claims the South. The proposed final confrontation puts Merlin between them. The **original Merlin's** history, his **established soul-binding within the Grail**, and the significance of Avalon come into focus; the present Merlin does **not** recover memories from previous lives. The caretaker's former title can be disclosed casually.
 - **Time structure:** A 20–30-year gap between Books II and III could permit a mature Camelot, Round Table, and generational stories, but is **strictly optional**. No Arthurian parentage or artifact cameo should force the trilogy to adopt it.
 
 ## Earlier Merlin's Grail experiment — strong working direction, mechanics open
