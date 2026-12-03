@@ -36,7 +36,7 @@
 - [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar's teaching and prejudice]] — Recognition of Merlin's ability in Book I becomes an intellectual and ethical conflict over Soul Magic and ancestry in Book II.
 
 - [[Bibles/Novel/Trilogy#The prophecy and the cycle|Seers and prophecy]] — **Logres had no prophecy.** Ambrosius's Grail later **created the possibility of prophecy and the first Seers**, unintentionally exposing destiny's structure. Seers voice **possible futures**, not certainties. Malory's older prophetic elements are excluded from Logres.
-- [[Bibles/Worldbuilding/Reigns#Logres and its collapse (about five centuries before Book I)|Logres's collapse]] — After **Artorius and the earlier Mordred fatally wound each other**, Logres falls. What preceded that confrontation can follow Arthurian legend without a separate detailed outline.
+- [[Bibles/Worldbuilding/Reigns#Logres and its collapse (about five centuries before Book I)|Logres's collapse]] — After **Artorius and Medraut fatally wound each other**, Logres falls. What preceded that confrontation can follow Arthurian legend without a separate detailed outline.
 
 ## Lore
 
