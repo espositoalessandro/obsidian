@@ -38,7 +38,9 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Open.** Merlin is a **foundling** raised in the fishing village, with no known biological parents there. Who raised him, how the Grail may have influenced the circumstances of his birth and upbringing, and his exact birthplace are open. **He does not have earlier-life memories to retrieve.** 'Ambrosius' remains available as a name for the earlier Merlin. Young Merlin's surname is open. Ketilsson is a possibility if a man named Ketil raised him. He could also use a byname from his childhood village, with Skarvik as a possible village name.
 
-### Arthur
+### Arthur Pendragon
+**Name:** Arthur Pendragon, the younger brother of Morgana Pendragon and maternal uncle of Mordred Pendragon. Their shared surname is established for this generation; it does not apply to Artorius, Morgause or Medraut.
+
 **Established:** Co-lead, Merlin's love interest, and eventual ideological antagonist. **Gryffindor** is our chosen House direction. He begins with recognizable courage, conviction, openness, and a stronger instinct than Merlin to reject ruthless measures. He should not be flatly innocent or morally infallible; the virtues that make him admirable can also make his later convictions frightening.
 
 **Established arc:** Arthur and Merlin grow toward one another, potentially move through a real period of happiness as a couple, and then gradually drift apart as the war intensifies. By Book III they become enemies, without the relationship having ceased to matter. Their moral trajectories cross: Merlin grows more thoughtful about power, while Arthur becomes increasingly capable of justifying violent or unforgiving choices. Arthur's fall should come through decisions, loss, fear, and vengeance—not a sudden personality reversal or simple hunger for power. Harvey Dent is a tonal reference; Gon/Killua are references for the development of the boys' bond, **not** prescribed character copies.
@@ -55,11 +57,13 @@ Merlin is not a Harry-like pure-hearted hero. He is curious, ambitious, power-co
 
 **Later development — book placement open.** Arthur seeks [[Magical-Items#Excalibur|Excalibur]] and a claim the northern regions will recognize. He earns allegiance over years, and the sword need not make him king immediately; a fifteen- or sixteen-year-old Arthur already ruling Camelot is not the preferred direction. He and Merlin can establish Camelot as adults and enjoy several years of genuine peace before politics harden their choices. When Mordred eventually claims the South, Arthur's response may threaten what they built. A possible later turning point is demanding Mordred's surrender as the price of peace.
 
-**Open.** Childhood, how Godric finds him, the timing and detail of Arthur's private conversation with Mordred, when he learns the relevant prophecy, and the precise steps toward his break with Merlin. 'Pendragon' is available as a name or epithet.
+**Open.** Childhood, how Godric finds him, the timing and detail of Arthur's private conversation with Mordred, when he learns the relevant prophecy, and the precise steps toward his break with Merlin. His surname is **Pendragon**, shared with Morgana and Mordred.
 
 **Friends at Hogwarts.** [[#Guinevere]] is one of Arthur's close friends. His charisma shows in how easily he forms distinct friendships. [[#^gawain-present|Gawain]], [[#^kay-present|Kay]], and [[#^bedivere-present|Bedivere]] belong to his wider circle and come up in passing in Book I. Ragnelle is an optional candidate for another close school friend. If she joins the cast, she could later stay with Arthur out of conviction that he can hold the North together.
 
-### Morgana (Morgan le Fay)
+### Morgana Pendragon (Morgan le Fay)
+**Name:** Morgana Pendragon; *Morgan le Fay* remains an optional epithet or alternate name.
+
 **Established:** Major antagonist of the present trilogy. Leads a **coven** of witches and serves as counsellor and magical ally to the king of **Albion**, the expansionist South. She is not simply the ruler's obedient servant: the king has armies, administration, and political ambitions of his own, while Morgana brings magical power, knowledge, agents, and her own objectives.
 
 The alliance has a genuine appeal. Morgana can offer witches and wizards protection from hostile local authorities, refuge, and status—but southern protection also creates obligations to the crown, including military service and the training of magical children as instruments of war. She should be convincing to some magical families, not merely an obviously deceitful villain. Her coven's members may be embedded in noble courts.
@@ -72,7 +76,9 @@ The alliance has a genuine appeal. Morgana can offer witches and wizards protect
 
 **Optional Soul Magic direction — not part of her established powers or plans:** Souls alone store magical energy, and a soul fragment anchored in an object (such as a Horcrux) could provide a finite reservoir. Exceptional Soul Magic might even alter the soul's capacity. These are **potential avenues for Morgana's research**, not a decision that she has Horcruxes, extracts souls, increases her reserves, or can access another person's power. **Do not default to giving her Voldemort's immortality method**; keep her actual methods open. See [[Soul-Magic#Magical energy reservoirs and capacity — established rules, advanced possibilities open]].
 
-### Mordred
+### Mordred Pendragon
+**Name:** Mordred Pendragon, Morgana's son and Arthur's nephew, uses the same family surname.
+
 **Established inclusion / working family:** Mordred must appear and ultimately matters to Arthur's downfall. The preferred family arrangement makes him **Morgana's son and Arthur's nephew**, rather than Arthur's biological son. This draws on the nephew tradition and permits Mordred to be near Arthur's age; no generation-long time skip is required. He is around ten or eleven when Merlin and Arthur find him wounded and starving outside Hogwarts in Book I. He flees because Morgana decides to kill him after coming to see him as a threat. His grandparents help him escape and send him north to find Arthur, using [[Magical-Items#Arthur's ring and its companion heirloom|the heirloom that locates Arthur's ring]]. He and Arthur recognize each other's pieces when they meet and speak privately about their family later. Why he needs to reach Avalon in the working route is open. See [[Book I/Book-1-Skeleton#Before drafting Book I|the pre-draft checklist]].
 
 **Working character direction:** Mordred grows up as Morgana's intended heir. He comes north because she comes to fear him and threatens his life. Murtagh from *Eragon* remains an emotional reference for a young man shaped by a powerful parent who has convictions and desires of his own. He and Arthur could genuinely become friends. Arthur may later decide the prophecy describes his own rule and come to fear Mordred for the same reason Morgana did, helping turn his nephew against him.
@@ -185,7 +191,7 @@ The Book I island climax may include a mysterious guardian, provisionally identi
 
 **Present-era character, not [[#Guinevere in the legends|the legendary queen]] returned.** Her name does not commit this version to Arthur marrying her, a romance with Lancelot, or the same political role as the literary Guinevere.
 
-**Established.** A Hufflepuff and one of [[#Arthur|Arthur's]] close friends at Hogwarts. She enters the story through him and has a relationship with him of her own. Her first scenes and what she wants for herself at school are open.
+**Established.** A Hufflepuff and one of [[#Arthur Pendragon|Arthur's]] close friends at Hogwarts. She enters the story through him and has a relationship with him of her own. Her first scenes and what she wants for herself at school are open.
 
 **Working direction.** Arthur could come to trust her to remind him what he has promised and who is relying on his word. She might later take Merlin's side when Arthur decides he can break a promise she still means to honour. Her choice should grow out of the convictions Arthur valued in her when they were friends. Her future relationships and political role remain open; the legendary queen is only source material.
 
@@ -250,7 +256,7 @@ Arthur may eventually knight him at Camelot. **Preferred later role:** despite t
 
 ### Medraut (earlier Mordred of Logres)
 
-**Medraut** is the working name for the **earlier Mordred** of Logres. He exchanged fatal blows with **Artorius** at the realm's fall. His claim, motives, parentage, and relationship to Artorius may follow the medieval legend or remain unspecified. [[#Mordred|Present Mordred]] is a **different person** with his own mother, upbringing, and choices.
+**Medraut** is the working name for the **earlier Mordred** of Logres. He exchanged fatal blows with **Artorius** at the realm's fall. His claim, motives, parentage, and relationship to Artorius may follow the medieval legend or remain unspecified. [[#Mordred Pendragon|Present Mordred]] is a **different person** with his own mother, upbringing, and choices.
 
 **Literary precedent.** In Malory, Arthur is warned about a child who will cause his destruction; he tries to prevent it, Mordred survives, and they eventually destroy one another. Geoffrey of Monmouth instead presents Mordred as Arthur's nephew. We may adopt the non-prophetic elements for **Logres**, or leave its earlier events offstage; Malory's warning to Arthur **cannot** occur before the Grail's creation. The Hogwarts-era Mordred remains an independent person with a different, currently planned family relationship.
 
