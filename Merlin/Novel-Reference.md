@@ -11,7 +11,7 @@
 - [[Book I/Book-1-Reference|Book I chapter reference]] - Short summaries and links to the outline.
 - [[Book I/Book-1-Skeleton|Book I outline]] — Percival and the village, recruitment, Chamber lessons, the Grail hunt, and the Avalon confrontation.
 - [[Bibles/Novel/Trilogy#Book II|Book II direction]] — Arthur seeks Excalibur as the North prepares for war.
-- [[Bibles/Novel/Trilogy#Book III|Book III direction]] — Arthur builds Camelot and Mordred claims the South.
+- [[Bibles/Novel/Trilogy#Book III|Book III direction]] — Arthur builds Camelot and Mordred claims **Albion**.
 
 ## Central character trajectories
 
@@ -22,10 +22,10 @@
 ## Events and story threads
 
 - [[Book I/Book-1-Skeleton#The village opening|The village opening]] — Ordinary life, the Southern search, and the fire that takes Percival.
-- [[Bibles/Novel/Events#The Avalon reveal|The Avalon reveal]] — Present Merlin may discover **external accounts** of the first Camelot and Ambrosius's entire soul bound in the Grail. The present boy has **no previous-life memories**.
+- [[Bibles/Novel/Events#The Avalon reveal|The Avalon reveal]] — Present Merlin may discover **external accounts** of **Logres**, Artorius's first kingdom and Ambrosius's entire soul bound in the Grail. The present boy has **no previous-life memories**.
 - [[Bibles/Novel/Events#Before Book I|Before Book I]] — Morgana hears the prophecy, and Arthur is taken north.
 - [[Bibles/Novel/Events#Book-by-book guardrails|Continuity across the books]] — Major developments, reveals, and the open question of a time skip.
-- [[Bibles/Novel/Trilogy#The prophecy and the cycle|Prophecy]] — **No prophecy in original Camelot**; the Grail inadvertently makes Seers possible. A Seer involuntarily speaks a possible future, and listeners' freely chosen reactions can bring it about.
+- [[Bibles/Novel/Trilogy#The prophecy and the cycle|Prophecy]] — **No prophecy in Logres**; the Grail inadvertently makes Seers possible. A Seer involuntarily speaks a possible future, and listeners' freely chosen reactions can bring it about.
 - [[Bibles/Novel/Trilogy#The Grail and the choice to try again|The Grail and two Merlins]] — **Ambrosius binds his entire soul** into the Grail. Its memories-biased focal lens seeks comparable **starting conditions**, not copied souls, revived companions or a guaranteed future. Present Merlin and Arthur are new people.
 - [[Bibles/Novel/Trilogy#Earlier Merlin's experiment — strong working direction (mechanics open)|The original Merlin's experiment]] — **Ambrosius invented the Pensieve**; his biased memories of Camelot's peace guide the Grail's search for converging possible histories. The Grail **cannot act physically** and sees nothing beyond its focal point; Galahad's role and any human interventions remain open.
 - [[Bibles/Novel/Trilogy#Preferred resolution and Merlin's later legacy (conditional on the Grail hypothesis)|Merlin's preferred resolution and legacy]] — The new Merlin may reject Ambrosius's narrowly focused attempt to reproduce the peace he remembers, instead accepting others' freedom. His lifetime of work improving Britain, alongside his role in Arthur's defeat, earns his reputation as a great wizard. Specific deeds remain open.
