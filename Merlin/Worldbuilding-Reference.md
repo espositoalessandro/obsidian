@@ -30,10 +30,13 @@
 ## Emerging magical disciplines and canonical departures
 
 - [[Bibles/Worldbuilding/Soul-Magic#Wand cores and creature souls — working hypothesis|Wand cores and souls]] — Working hypothesis that cores preserve either **small soul fragments or non-soul imprints** of donor creatures; mechanism, donor consent, fate after donor death, and any energy reserve remain unresolved. See [[Bibles/Worldbuilding/Magical-Items#Wands|wandlore]].
-- [[Bibles/Worldbuilding/Soul-Magic#The Grail and two distinct Merlins — working direction|Grail and soul continuity]] — The old Merlin's **whole soul might be bound to the Grail**, avoiding departure; present Merlin, Arthur, and the other counterparts have **distinct new souls**. The Grail may influence new souls' starting patterns and small events over centuries, with **finite power** and unknown mechanics. No literal memory recovery or resurrection.
+- [[Bibles/Worldbuilding/Soul-Magic#The Grail and two distinct Merlins — working direction|Grail and soul continuity]] — The original Merlin/Ambrosius binds his **whole soul** into the Grail. Hogwarts Merlin and other counterpart-like individuals have **independent new souls**. The Grail observes paths toward a **starting configuration**, not direct soul alteration or resurrection.
 - [[Bibles/Worldbuilding/Soul-Magic#Narrative consequences and unresolved questions|Soul Magic in the trilogy]] — Hinted at in Book I and introduced through Salazar's Chamber lessons in Book II; Merlin's cycle remains unexplained, and bloodline claims belong to Salazar, not established magical law.
 - [[Bibles/Worldbuilding/Power-System#Canonical exceptions and unresolved phenomena|Canon departures]] — Only HP4's extreme *Accio* range and HP6's incantation-only casting are confirmed exceptions to our ordinary spellcasting rules. Other unusual phenomena remain open.
 - [[Bibles/Worldbuilding/Characters#Salazar Slytherin|Salazar's teaching and prejudice]] — Recognition of Merlin's ability in Book I becomes an intellectual and ethical conflict over Soul Magic and ancestry in Book II.
+
+- [[Bibles/Novel/Trilogy#The prophecy and the cycle|Seers and prophecy]] — The **first Camelot had no prophecy**. Grail observation accidentally exposed destiny's structure, enabling rare Seers to glimpse and involuntarily speak **possible futures**; listeners' choices, not magical compulsion, can fulfill them.
+- [[Bibles/Worldbuilding/Reigns#Earlier Camelot and its collapse (about five centuries before Book I)|First Camelot's collapse]] — Years of near-unity and magical tolerance end with Arthur and Mordred's deaths; fragmentation, wars, and persecution return.
 
 ## Lore
 
