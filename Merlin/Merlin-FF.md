@@ -7,6 +7,7 @@
 - [[Bibles/Novel/Writing-Bible|Writing bible]] — Craft preferences, starting with subtle, organic foreshadowing.
 - [[Book I/Book-1-Reference|Book I chapter reference]] - Short summaries and links to the outline.
 - [[Book I/Book-1-Skeleton|Book I outline]] — The current drafting outline.
+- [[Book I/Book-1-Plot-Board|Book I plot board]] — Visual chapter timeline and clue threads.
 
 ## Open decisions
 

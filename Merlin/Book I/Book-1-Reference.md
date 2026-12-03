@@ -1,6 +1,7 @@
 # Book I chapter reference
 
 - [[Merlin-FF|Project index]] · [[Novel-Reference|Novel reference]] · [[Book I/Book-1-Skeleton|Full Book I outline]] · [[Book I/Book-1-Skeleton#Before drafting Book I|Pre-draft checklist]]
+- [[Book I/Book-1-Plot-Board|Book I plot board]] — Chapter progression, clues, and payoffs.
 
 ## Chapters index
 
