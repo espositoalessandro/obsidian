@@ -22,7 +22,7 @@ An earlier brainstorm imagined Merlin, Arthur and Guinevere as a Hogwarts trio a
 
 The early games and old Pottermore describe **Morgana, or Morgan le Fay**, as a medieval Dark sorceress, Arthur's half-sister, and an enemy of Merlin. See [[Magical-Items#Morgana Chocolate Frog card|Morgana's Chocolate Frog card]] for the later card depictions. Avalon could be associated with the earlier Arthurian era, with London as her seat during the Hogwarts era. The source material leaves room for our version of how she and Merlin became enemies. [Morgana in the novels](https://www.hp-lexicon.org/character/morgan-le-fay/), [the different card biographies](https://www.hp-lexicon.org/2016/12/29/famous-wizard-cards/#morgan-le-fay).
 
-Merlin and Arthur have no established hereditary surnames in the medieval Arthurian tradition. **Ambrosius** is another name Geoffrey of Monmouth gives Merlin. **Pendragon** is traditionally Uther's acquired epithet, and some retellings also apply it to Arthur. Wizarding World material generally uses Merlin and King Arthur.
+The Hogwarts-era family uses **Pendragon** as a hereditary surname in this adaptation: **Arthur Pendragon**, his older sister **Morgana Pendragon**, and her son **Mordred Pendragon**. This is a fictional naming choice, distinct from the original generation (**Artorius, Morgause and Medraut**). In medieval Arthurian tradition, *Pendragon* is associated with Uther as an epithet, while some retellings also apply it to Arthur. **Ambrosius** is another name Geoffrey of Monmouth gives Merlin. Wizarding World material generally uses Merlin and King Arthur.
 
 ## Adaptation's two Arthurian generations — updated foundation
 
