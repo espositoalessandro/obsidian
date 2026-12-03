@@ -6,9 +6,9 @@
 
 Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most prominent supporting character.
 
-- [[Bibles/Worldbuilding/Characters#Merlin|Merlin]] — A curious, calculating Slytherin from a remote Norse village. He arrives at Hogwarts at thirteen or fourteen with no memory of his earlier life.
+- [[Bibles/Worldbuilding/Characters#Merlin|Merlin]] — A curious, calculating Slytherin from a remote Norse village. He arrives at Hogwarts at thirteen or fourteen as a **foundling with his own distinct soul**, not a reincarnation with forgotten memories.
   - **Book I.** He loses Percival in the village fire. Salazar recruits him and later teaches him in the Chamber of Secrets. He hides that he joined the search solely for his own benefit. In the working route, he's after Avalon and feels drawn to the Grail once he reaches it. His attachment to Arthur becomes genuine.
-  - **Across the trilogy.** Initially flattered by Salazar's elitism, he learns through Arthur's repeated care to value people beyond talent or usefulness. His transformation culminates in Book III. **Preferred later direction:** after learning an earlier attempt already repeated the tragedy, he does not restart the cycle; instead, he spends his remaining life improving Britain, helping earn his reputation as a great wizard. The earlier Grail story remains provisional.
+  - **Across the trilogy.** Initially flattered by Salazar's elitism, he learns through Arthur's repeated care to value people beyond talent or usefulness. His transformation culminates in Book III. **Preferred later direction:** after learning that Ambrosius's biased search for lost peace inadvertently created the conditions for prophecy, he does not restart the cycle; instead, he spends his remaining life improving Britain, helping earn his reputation as a great wizard. The Grail's focal-lens framework is now the working foundation; its agents and exact mechanics remain open.
 - [[Bibles/Worldbuilding/Characters#Arthur|Arthur]] — A charismatic, hot-headed Gryffindor who is clever under pressure. Godric knows he is Morgana's younger brother and keeps it secret at Hogwarts.
   - **Book I.** He and Mordred recognize each other's heirlooms and speak privately about their family. Arthur insists on keeping Mordred hidden, fearing what people would think if they learned he was Morgana's brother. The emissary reveals their connection to Merlin on Avalon.
   - **Across the trilogy.** He seeks Excalibur and builds Camelot. His sincere protective instincts gradually harden into a willingness to make coercive or cruel choices for others' supposed good. He and Merlin partly acquire the convictions that divide them from each other.
@@ -43,9 +43,9 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 
 ## Earlier Arthurian cast and literary references
 
-- [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Merlin Ambrosius]] — The earlier Merlin may have helped arrange the cycle and left his future self without memories.
-- [[Bibles/Worldbuilding/Characters#Arthur Pendragon (earlier King Arthur)|Arthur Pendragon]] — The earlier king. A possible version has him turn against a child named in prophecy.
-- [[Bibles/Worldbuilding/Characters#Morgan le Fay (earlier Morgana)|Morgan le Fay]] — Arthur's Arthurian-era adversary, with ties to healing and Avalon. Her exact role is open.
+- [[Bibles/Worldbuilding/Characters#Merlin Ambrosius (earlier Merlin)|Ambrosius (earlier Merlin)]] — Distinct first-generation wizard who lost Arthur and Camelot's peace, invented the Pensieve and Grail, and bound his own soul inside it. The present Merlin has a **different soul**.
+- [[Bibles/Worldbuilding/Characters#Arthur Pendragon (earlier King Arthur)|Original Arthur]] — Founded an almost united, briefly peaceful Camelot but gradually clung to power, fought Mordred, and died. **No prophecy existed in that original tragedy.**
+- [[Bibles/Worldbuilding/Characters#Morgan le Fay (earlier Morgana)|Earlier Arthurian antagonist]] — Could be called **Morgause** rather than present **Morgana**; history, kinship and exact counterpart are open.
 - [[Bibles/Worldbuilding/Characters#Mordred (earlier Arthurian reference)|Mordred in legend]] — The child Arthur fears will bring him down. The literary versions inform the prophecy arc and use different family ties.
 - [[Bibles/Worldbuilding/Characters#Morgause|Morgause]] — Arthur's half-sister and Mordred's mother in Malory. Her place in this adaptation is open.
 - [[Bibles/Worldbuilding/Characters#Guinevere|Guinevere]] — Arthur's queen in legend. Her present self is a Hufflepuff and a friend of Arthur's.
@@ -56,9 +56,9 @@ See [[Bibles/Worldbuilding/Characters#The original Round Table|the original rost
 - [[Bibles/Worldbuilding/Characters#Lancelot|Lancelot]] — A knight of the old table who trains with Merlin in the Chamber in the present.
 - [[Bibles/Worldbuilding/Characters#^tristan|Tristran]] — Linked to Isolde and King Mark in legend. His present role is open.
 - [[Bibles/Worldbuilding/Characters#Percival|Percival]] — Merlin's oldest friend. Dies in the village fire, then appears in his earlier life on Avalon late in Book III.
-- [[Bibles/Worldbuilding/Characters#Galahad|Galahad]] — Guards the Grail on Avalon and remembers Merlin from the earlier life.
+- [[Bibles/Worldbuilding/Characters#Galahad|Galahad]] — An original knight. A surviving Avalon guardian is provisional; his centuries-long survival, communication and motivations remain open.
 - [[Bibles/Worldbuilding/Characters#^bors|Bors]] — A Grail knight with Percival and Galahad. His present role is open.
-- [[Bibles/Worldbuilding/Characters#^gawain|Gawain]] — Arthur's nephew in the Green Knight story.
+- [[Bibles/Worldbuilding/Characters#^gawain|Gawain]] — Arthurian knight who could, but need not, loosely echo present **Cadogan**.
 - [[Bibles/Worldbuilding/Characters#^bedivere|Bedivere]] — Returns Excalibur to the lake in Malory.
 - [[Bibles/Worldbuilding/Characters#^kay|Kay]] — Arthur's foster brother in some traditions.
 - [[Bibles/Worldbuilding/Characters#^gareth|Gareth]] — Gawain's younger brother in Malory. His present role is open.
@@ -68,7 +68,7 @@ See [[Bibles/Worldbuilding/Characters#The original Round Table|the original rost
 
 ## Distant echoes
 
-- [[Bibles/Worldbuilding/Characters#Harry Potter|Harry Potter]] — A later figure singled out by prophecy. An echo of Arthur whose precise connection to the cycle is open.
+- [[Bibles/Worldbuilding/Characters#Harry Potter|Harry Potter]] — A later figure whose possible prophecy becomes self-fulfilling because of Voldemort's response; a **thematic echo**, not Arthur's reincarnation or the Grail's target.
 - [[Bibles/Worldbuilding/Characters#Ron Weasley and Hermione Granger|Ron Weasley]] and [[Bibles/Worldbuilding/Characters#Ron Weasley and Hermione Granger|Hermione Granger]] — Distant echoes considered in an earlier cast sketch.
 
 - [[Bibles/Worldbuilding/Characters#Open cast decisions|Open cast decisions]] — Guinevere's early friendship with Arthur, Lynette's invitation, the later division of loyalties, and Mordred's House.
