@@ -55,7 +55,7 @@ The founders' disagreements may grow into Salazar and Godric's serious falling-o
 **Theme, without a promised final exception.** People attempting to control an unwanted future may actively pursue it. This is **not** evidence that no other future was possible: fate is not predetermined, but it cannot be **commanded**. A specific prophecy may be fulfilled; that does not make all conceivable futures inevitable, nor establish a cycle that another hero must someday break.
 
 - [ ] Settle the precise wording of Morgana's prophecy and its readings. #merlin/decision
-- [ ] Define the precise mechanism by which Ambrosius's Grail first makes prophecies/Seers possible, and how the effect persists, only if the story needs it. **There were no prophecies beforehand.** #merlin/decision
+**Already established:** by observing branching possible futures over centuries, the Grail unintentionally makes their structure perceptible to exceptionally sensitive people, producing the first Seers. **There were no prophecies beforehand.** We need not invent an additional explanation. The ability's long-term reach and persistence may be addressed later only if the plot requires it.
 
 ## The Grail and the choice to try again
 
