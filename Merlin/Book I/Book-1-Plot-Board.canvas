@@ -5,59 +5,89 @@
       "type": "group",
       "x": 0,
       "y": 200,
-      "width": 2592,
-      "height": 360,
+      "width": 2816,
+      "height": 340,
       "label": "CHAPTER PROGRESSION",
+      "color": "#866848"
+    },
+    {
+      "id": "0000000000000101",
+      "type": "group",
+      "x": 0,
+      "y": 620,
+      "width": 1320,
+      "height": 790,
+      "label": "THE VILLAGE · LOSS AND RECRUITMENT",
+      "color": "#866848"
+    },
+    {
+      "id": "0000000000000005",
+      "type": "group",
+      "x": 1496,
+      "y": 620,
+      "width": 1320,
+      "height": 790,
+      "label": "HOGWARTS · SALAZAR AND THE CHAMBER",
       "color": "#866848"
     },
     {
       "id": "0000000000000002",
       "type": "group",
       "x": 0,
-      "y": 611,
-      "width": 2592,
-      "height": 218,
-      "label": "ARTHUR’S IDENTITY",
+      "y": 1460,
+      "width": 1320,
+      "height": 790,
+      "label": "MORDRED · THE FAMILY SECRET",
+      "color": "#866848"
+    },
+    {
+      "id": "0000000000000004",
+      "type": "group",
+      "x": 1496,
+      "y": 1460,
+      "width": 1320,
+      "height": 790,
+      "label": "MERLIN & ARTHUR · FROM RIVALRY TO TRUST",
       "color": "#866848"
     },
     {
       "id": "0000000000000003",
       "type": "group",
       "x": 0,
-      "y": 875,
-      "width": 2592,
-      "height": 218,
+      "y": 2300,
+      "width": 1320,
+      "height": 790,
       "label": "THE SEARCH FOR AVALON · WORKING ROUTE",
       "color": "#866848"
     },
     {
-      "id": "0000000000000004",
+      "id": "0000000000000102",
       "type": "group",
-      "x": 0,
-      "y": 1139,
-      "width": 2592,
-      "height": 218,
-      "label": "MERLIN & ARTHUR",
-      "color": "#866848"
-    },
-    {
-      "id": "0000000000000005",
-      "type": "group",
-      "x": 0,
-      "y": 1403,
-      "width": 2592,
-      "height": 218,
-      "label": "SALAZAR & THE CHAMBER",
+      "x": 1496,
+      "y": 2300,
+      "width": 1320,
+      "height": 790,
+      "label": "AVALON · CONFRONTATION AND AFTERMATH",
       "color": "#866848"
     },
     {
       "id": "0000000000000006",
       "type": "group",
       "x": 0,
-      "y": 1667,
-      "width": 2592,
-      "height": 218,
-      "label": "BOOK III SEEDS",
+      "y": 3140,
+      "width": 1320,
+      "height": 600,
+      "label": "BOOK III · WHAT AVALON REVEALS",
+      "color": "6"
+    },
+    {
+      "id": "0000000000000103",
+      "type": "group",
+      "x": 1496,
+      "y": 3140,
+      "width": 1320,
+      "height": 600,
+      "label": "BOOKS II–III · THE WAR AND THE BREAK",
       "color": "6"
     },
     {
@@ -65,330 +95,850 @@
       "type": "text",
       "x": 0,
       "y": 0,
-      "width": 1750,
-      "height": 144,
+      "width": 1648,
+      "height": 146,
       "text": "# Book I · Plot Board\n\n[[Book I/Book-1-Reference|Chapter index]] · [[Book I/Book-1-Skeleton|Full outline]] · [[Book I/Book-1-Skeleton#Before drafting Book I|Pre-draft checklist]]"
     },
     {
       "id": "0000000000000008",
       "type": "text",
-      "x": 1810,
+      "x": 1712,
       "y": 0,
-      "width": 782,
-      "height": 144,
-      "text": "**Read left to right.** The top row follows the chapters. Red threads connect clues, choices, and payoffs. Gold cards hold comments and open decisions.",
+      "width": 1104,
+      "height": 146,
+      "text": "**How to read the board**\n\nFollow the top row for Chapters 1–16. The later chapter placements are provisional. Red threads connect causes, choices, and payoffs across sections. Gold cards hold comments and open decisions. Purple groups cover later books.",
       "color": "5"
     },
     {
       "id": "0000000000000009",
       "type": "text",
       "x": 48,
-      "y": 244,
-      "width": 540,
-      "height": 276,
+      "y": 240,
+      "width": 556,
+      "height": 260,
       "text": "### Ch. 1–4 · The fishing village\n\n- [[Book I/Book-1-Skeleton#^chapter-1|Ch. 1]] — Merlin and Percival. Unfamiliar ships appear.\n- [[Book I/Book-1-Skeleton#^chapter-2|Ch. 2]] — Southern soldiers seek a mage. Questions turn to violence.\n- [[Book I/Book-1-Skeleton#^chapter-3|Ch. 3]] — Percival dies in the fire. Salazar gets Merlin away.\n- [[Book I/Book-1-Skeleton#^chapter-4|Ch. 4]] — Merlin sees Hogwarts for the first time."
     },
     {
       "id": "000000000000000a",
       "type": "text",
-      "x": 700,
-      "y": 244,
-      "width": 540,
-      "height": 276,
+      "x": 716,
+      "y": 240,
+      "width": 556,
+      "height": 260,
       "text": "### Ch. 5–8 · Hogwarts and rivalry\n\n- [[Book I/Book-1-Skeleton#^chapter-5|Ch. 5]] — Merlin arrives at the founders’ school.\n- [[Book I/Book-1-Skeleton#^chapter-6|Ch. 6]] — Lessons begin. Merlin meets Arthur.\n- [[Book I/Book-1-Skeleton#^chapter-7|Ch. 7]] — The boys keep clashing.\n- [[Book I/Book-1-Skeleton#^chapter-8|Ch. 8]] — They find Mordred wounded in the woods."
     },
     {
       "id": "000000000000000b",
       "type": "text",
-      "x": 1352,
-      "y": 244,
-      "width": 540,
-      "height": 276,
-      "text": "### Ch. 9–12 · Two secrets\n\n- [[Book I/Book-1-Skeleton#^chapter-9|Ch. 9]] — Arthur insists they hide Mordred. Salazar invites Merlin into the Chamber.\n- [[Book I/Book-1-Skeleton#^chapter-10|Ch. 10]] — Merlin’s first full private lesson.\n- [[Book I/Book-1-Skeleton#^chapter-11|Ch. 11]] — Avalon’s reputation draws Merlin into the search.\n- [[Book I/Book-1-Skeleton#^chapter-12|Ch. 12]] — Darker training. The island lead becomes urgent."
+      "x": 1544,
+      "y": 240,
+      "width": 556,
+      "height": 260,
+      "text": "### Ch. 9–12 · Two secrets\n\n- [[Book I/Book-1-Skeleton#^chapter-9|Ch. 9]] — Arthur insists they hide Mordred. Salazar invites Merlin into the Chamber.\n- [[Book I/Book-1-Skeleton#^chapter-10|Ch. 10]] — Merlin’s first full private lesson.\n- [[Book I/Book-1-Skeleton#^chapter-11|Ch. 11]] — In the working route, Avalon’s reputation draws Merlin into the search.\n- [[Book I/Book-1-Skeleton#^chapter-12|Ch. 12]] — Darker training. The island lead becomes urgent."
     },
     {
       "id": "000000000000000c",
       "type": "text",
-      "x": 2004,
-      "y": 244,
-      "width": 540,
-      "height": 276,
+      "x": 2212,
+      "y": 240,
+      "width": 556,
+      "height": 260,
       "text": "### Ch. 13–16 · Highlands and Avalon\n\n- [[Book I/Book-1-Skeleton#^chapter-13|Ch. 13]] — A lead points to a Highland Portkey.\n- [[Book I/Book-1-Skeleton#^chapter-14|Ch. 14]] — The emissary catches up at the Portkey.\n- [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]] — Galahad, the Grail, and Arthur’s identity.\n- [[Book I/Book-1-Skeleton#^chapter-16|Ch. 16]] — Merlin confesses. Arthur seeks him out. Morgana learns Arthur survived."
-    },
-    {
-      "id": "000000000000000d",
-      "type": "text",
-      "x": 48,
-      "y": 645,
-      "width": 540,
-      "height": 150,
-      "text": "**The matching heirlooms**\n\nMordred follows his grandparents’ heirloom to Arthur. The boys recognize each other’s pieces without telling Merlin. [[Book I/Book-1-Skeleton#^chapter-9|Ch. 9]]"
-    },
-    {
-      "id": "000000000000000e",
-      "type": "text",
-      "x": 700,
-      "y": 645,
-      "width": 540,
-      "height": 150,
-      "text": "**Arthur insists on secrecy**\n\nSheltering Mordred also protects Arthur’s identity. He fears what people in the North would think if they knew he was Morgana’s brother. [[Book I/Book-1-Skeleton#^chapter-9|Ch. 9]]"
-    },
-    {
-      "id": "000000000000000f",
-      "type": "text",
-      "x": 1352,
-      "y": 645,
-      "width": 540,
-      "height": 150,
-      "text": "**The emissary exposes Arthur**\n\nOn Avalon, the emissary identifies Arthur as Mordred’s uncle. Merlin learns who Arthur is and realizes they both already knew. [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]]"
-    },
-    {
-      "id": "0000000000000010",
-      "type": "text",
-      "x": 2004,
-      "y": 645,
-      "width": 540,
-      "height": 150,
-      "text": "**Morgana finds out**\n\nThe emissary gets word out before being defeated. Morgana learns Arthur is alive in the North. [[Book I/Book-1-Skeleton#^chapter-16|Ch. 16]] → [[Trilogy#Book II|Book II]]"
-    },
-    {
-      "id": "0000000000000011",
-      "type": "text",
-      "x": 48,
-      "y": 909,
-      "width": 540,
-      "height": 150,
-      "text": "**An island of great power**\n\nThe legends give Merlin a reason to help Arthur and Mordred. The promise of seeing what magic can do there makes Avalon worth pursuing. [[Book I/Book-1-Skeleton#^chapter-11|Ch. 11]]"
-    },
-    {
-      "id": "0000000000000012",
-      "type": "text",
-      "x": 700,
-      "y": 909,
-      "width": 540,
-      "height": 150,
-      "text": "**The Highland Portkey**\n\nThe lead takes them out of Hogwarts. The emissary catches up, and the crossing could bring them to the island together. [[Book I/Book-1-Skeleton#^chapter-13|Ch. 13]]–[[Book I/Book-1-Skeleton#^chapter-14|14]]"
-    },
-    {
-      "id": "0000000000000013",
-      "type": "text",
-      "x": 1352,
-      "y": 909,
-      "width": 540,
-      "height": 150,
-      "text": "**The Grail draws Merlin in**\n\nOnce on the island, Merlin feels an unexpected pull toward the Grail. Galahad is a surprise. [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]]"
-    },
-    {
-      "id": "0000000000000014",
-      "type": "text",
-      "x": 2004,
-      "y": 909,
-      "width": 540,
-      "height": 150,
-      "text": "**Possible climax**\n\nIf Galahad is wounded, Merlin faces a choice about using the Grail and whether to leave it with its guardian. [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]]"
-    },
-    {
-      "id": "0000000000000015",
-      "type": "text",
-      "x": 48,
-      "y": 1173,
-      "width": 540,
-      "height": 150,
-      "text": "**Rivals at Hogwarts**\n\nMerlin initially reads Arthur’s helpfulness as naïveté or a bid for attention. Arthur’s everyday actions give Merlin reasons to reconsider. [[Book I/Book-1-Skeleton#^chapter-7|Ch. 7]]"
-    },
-    {
-      "id": "0000000000000016",
-      "type": "text",
-      "x": 700,
-      "y": 1173,
-      "width": 540,
-      "height": 150,
-      "text": "**They help Mordred**\n\nThe rescue is their first real cooperation. Arthur looks after Mordred and later asks Merlin for help. [[Book I/Book-1-Skeleton#^chapter-8|Ch. 8]]–[[Book I/Book-1-Skeleton#^chapter-9|9]]"
-    },
-    {
-      "id": "0000000000000017",
-      "type": "text",
-      "x": 1352,
-      "y": 1173,
-      "width": 540,
-      "height": 150,
-      "text": "**The attachment becomes genuine**\n\nMerlin begins with his own reasons for joining. Working with Arthur and seeing how he cares for Mordred changes what Merlin wants from him."
-    },
-    {
-      "id": "0000000000000018",
-      "type": "text",
-      "x": 2004,
-      "y": 1173,
-      "width": 540,
-      "height": 150,
-      "text": "**Arthur comes looking for him**\n\nMerlin tells Arthur what he originally wanted and why he drew close. Arthur has time to be hurt before choosing to seek him out. [[Book I/Book-1-Skeleton#^chapter-16|Ch. 16]]"
-    },
-    {
-      "id": "0000000000000019",
-      "type": "text",
-      "x": 48,
-      "y": 1437,
-      "width": 540,
-      "height": 150,
-      "text": "**Salazar watches Merlin**\n\nHe spends a month assessing Merlin in the village. An unusual reaction from the Book and Quill may have drawn him there."
-    },
-    {
-      "id": "000000000000001a",
-      "type": "text",
-      "x": 700,
-      "y": 1437,
-      "width": 540,
-      "height": 150,
-      "text": "**Private instruction**\n\nSecret lessons give Merlin practice and Salazar’s approval. The exercises get darker as Merlin chooses to keep learning. [[Book I/Book-1-Skeleton#^chapter-9|Ch. 9]]–[[Book I/Book-1-Skeleton#^chapter-12|12]]"
-    },
-    {
-      "id": "000000000000001b",
-      "type": "text",
-      "x": 1352,
-      "y": 1437,
-      "width": 540,
-      "height": 150,
-      "text": "**Possible payoff on Avalon**\n\nA skill earned in the Chamber could give Merlin a way to help within a student’s reach. Galahad makes the emissary’s defeat possible. [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]]"
     },
     {
       "id": "000000000000001c",
       "type": "text",
       "x": 48,
-      "y": 1701,
-      "width": 540,
-      "height": 150,
-      "text": "**Percival in the village**\n\nMerlin’s oldest friend dies in the fire. Their care for each other already matters before Merlin learns the older story. [[Book I/Book-1-Skeleton#^chapter-3|Ch. 3]]",
-      "color": "6"
+      "y": 666,
+      "width": 556,
+      "height": 162,
+      "text": "**Percival is Merlin’s oldest friend**\n\nGive them an ordinary day together before the village is threatened. Their friendship establishes how deeply Merlin can already care. [[Book I/Book-1-Skeleton#^chapter-1|Ch. 1]]"
     },
     {
-      "id": "000000000000001d",
+      "id": "0000000000000200",
       "type": "text",
-      "x": 700,
-      "y": 1701,
-      "width": 540,
-      "height": 150,
-      "text": "**The earlier Percival**\n\nIn Book III, Merlin may see how the original Percival looked out for the original Merlin. [[Events#The Avalon reveal|Avalon reveal]]",
-      "color": "6"
+      "x": 716,
+      "y": 666,
+      "width": 556,
+      "height": 162,
+      "text": "**The wrong ships arrive**\n\nThe village is waiting for its own boats. Unfamiliar ships on the horizon end the chapter. [[Book I/Book-1-Skeleton#^chapter-1|Ch. 1]]"
+    },
+    {
+      "id": "0000000000000201",
+      "type": "text",
+      "x": 48,
+      "y": 856,
+      "width": 556,
+      "height": 162,
+      "text": "**The South is looking for a mage**\n\nMorgana’s soldiers start with questions. They know someone magical lives nearby and grow impatient when nobody answers. [[Book I/Book-1-Skeleton#^chapter-2|Ch. 2]]"
+    },
+    {
+      "id": "0000000000000202",
+      "type": "text",
+      "x": 716,
+      "y": 856,
+      "width": 556,
+      "height": 162,
+      "text": "**Percival dies in the fire**\n\nMerlin goes after those responsible. In the outline, Salazar gets him away before he exposes his magic. The lead-up to the fire is open. [[Book I/Book-1-Skeleton#^chapter-3|Ch. 3]]"
+    },
+    {
+      "id": "0000000000000019",
+      "type": "text",
+      "x": 48,
+      "y": 1046,
+      "width": 556,
+      "height": 162,
+      "text": "**The storyteller was watching him**\n\nSalazar spends about a month assessing Merlin. An unusual reaction from the Book and Quill may have brought him there. [[Book I/Book-1-Skeleton#The village opening|Village outline]]"
+    },
+    {
+      "id": "0000000000000203",
+      "type": "text",
+      "x": 716,
+      "y": 1046,
+      "width": 556,
+      "height": 162,
+      "text": "**Merlin leaves with Salazar**\n\nThe fire gives him a reason to leave. How Merlin chooses Hogwarts is open. The chapter ends with his first sight of the castle. [[Book I/Book-1-Skeleton#^chapter-4|Ch. 4]]"
+    },
+    {
+      "id": "0000000000000f00",
+      "type": "text",
+      "x": 48,
+      "y": 1236,
+      "width": 556,
+      "height": 162,
+      "text": "**Optional: Merlin loses control**\n\nThe surge could kill the soldiers and leave Merlin unconscious. What Merlin sees and when the reader learns the extent are open. [[Book I/Book-1-Skeleton#Optional version of the fire|Variant]]",
+      "color": "3"
+    },
+    {
+      "id": "0000000000000204",
+      "type": "text",
+      "x": 716,
+      "y": 1236,
+      "width": 556,
+      "height": 162,
+      "text": "**Optional: Salazar leaves a seal**\n\nA cap on Merlin’s power could recur across different Chamber exercises. The seal and the timing of its discovery remain provisional. [[Book I/Book-1-Skeleton#Optional version of the fire|Variant]]",
+      "color": "3"
+    },
+    {
+      "id": "0000000000000205",
+      "type": "text",
+      "x": 1544,
+      "y": 666,
+      "width": 556,
+      "height": 162,
+      "text": "**Hogwarts in its early years**\n\nThe founders recruit through summer and return to teach in autumn. Salazar is the last one back. Give ordinary lessons room before the Chamber. [[Book I/Book-1-Skeleton#^chapter-5|Ch. 5]] · [[Book I/Book-1-Skeleton#^chapter-6|Ch. 6]]"
+    },
+    {
+      "id": "0000000000000206",
+      "type": "text",
+      "x": 2212,
+      "y": 666,
+      "width": 556,
+      "height": 162,
+      "text": "**Arthur’s circle**\n\nGuinevere is a close friend. Gawain, Kay, and Bedivere are background peers. Cadogan builds a friendship with both boys. [[Book I/Book-1-Skeleton#Arrival at Hogwarts|School cast]]"
+    },
+    {
+      "id": "0000000000000207",
+      "type": "text",
+      "x": 1544,
+      "y": 856,
+      "width": 556,
+      "height": 162,
+      "text": "**Merlin starts as a Slytherin beginner**\n\nHogwarts gives him a way to turn unusual aptitude and ambition into skills he has to earn. [[Characters#Merlin|Merlin]]"
+    },
+    {
+      "id": "0000000000000208",
+      "type": "text",
+      "x": 2212,
+      "y": 856,
+      "width": 556,
+      "height": 162,
+      "text": "**Being singled out feels good**\n\nSalazar’s attention makes Merlin feel worthy of special effort. Early on, he is receptive to how Salazar talks about less promising pupils. [[Characters#Salazar Slytherin|Salazar]]"
+    },
+    {
+      "id": "000000000000001a",
+      "type": "text",
+      "x": 1544,
+      "y": 1046,
+      "width": 556,
+      "height": 162,
+      "text": "**Salazar invites Merlin into the Chamber**\n\nThe private group is mostly from wealthy or influential magical families. Merlin can fail at the tasks Salazar sets. [[Book I/Book-1-Skeleton#^chapter-9|Ch. 9]] · [[Book I/Book-1-Skeleton#^chapter-10|Ch. 10]]"
+    },
+    {
+      "id": "0000000000000209",
+      "type": "text",
+      "x": 2212,
+      "y": 1046,
+      "width": 556,
+      "height": 162,
+      "text": "**Lancelot and Lynette**\n\n[[Characters#Lancelot|Lancelot]] is an older Slytherin and strong duellist. [[Characters#Lynette|Lynette]] is a Ravenclaw with a talent for healing. They become Merlin’s first Chamber friends."
+    },
+    {
+      "id": "000000000000001b",
+      "type": "text",
+      "x": 1544,
+      "y": 1236,
+      "width": 556,
+      "height": 162,
+      "text": "**From raw power to deliberate casting**\n\nMerlin practises under pressure. A skill won through those lessons could give him a way to help on Avalon. [[Book I/Book-1-Skeleton#The Chamber of Secrets|Training arc]]"
+    },
+    {
+      "id": "000000000000020a",
+      "type": "text",
+      "x": 2212,
+      "y": 1236,
+      "width": 556,
+      "height": 162,
+      "text": "**Training grows darker**\n\nMerlin sees the uses of techniques the other founders would object to and chooses to continue. [[Book I/Book-1-Skeleton#^chapter-12|Ch. 12]]"
+    },
+    {
+      "id": "000000000000020b",
+      "type": "text",
+      "x": 48,
+      "y": 1506,
+      "width": 556,
+      "height": 162,
+      "text": "**Morgana comes to fear her heir**\n\nShe thinks Arthur is dead. When her reading of the prophecy starts to fit her own son, she decides to kill him. [[Events#Before Book I|Family history]]"
+    },
+    {
+      "id": "000000000000000d",
+      "type": "text",
+      "x": 716,
+      "y": 1506,
+      "width": 556,
+      "height": 162,
+      "text": "**The one-way family heirlooms**\n\nArthur wears the ring. His parents give Mordred the piece that can locate it, so he can find his uncle. [[Magical-Items#Arthur's ring and its companion heirloom|Heirloom rules]]"
+    },
+    {
+      "id": "000000000000020c",
+      "type": "text",
+      "x": 48,
+      "y": 1696,
+      "width": 556,
+      "height": 162,
+      "text": "**Mordred’s grandparents send him north**\n\nHe follows the heirloom. Morgana sends an emissary to retrieve him. Exactly how he escaped and what happened on the way are open. [[Characters#Mordred|Mordred]]"
+    },
+    {
+      "id": "000000000000020d",
+      "type": "text",
+      "x": 716,
+      "y": 1696,
+      "width": 556,
+      "height": 162,
+      "text": "**Arthur and Mordred recognize the pieces**\n\nThey say nothing in front of Merlin. When Arthur visits alone, they speak privately about their family. [[Book I/Book-1-Skeleton#^chapter-9|Ch. 9]]"
+    },
+    {
+      "id": "000000000000020e",
+      "type": "text",
+      "x": 48,
+      "y": 1886,
+      "width": 556,
+      "height": 162,
+      "text": "**Hogwarts stays hidden**\n\nSchool protections keep the boys from bringing Mordred inside. Where he shelters outside the school is open. [[Book I/Book-1-Skeleton#2. The boy in the woods|Rescue and shelter]]"
+    },
+    {
+      "id": "000000000000000e",
+      "type": "text",
+      "x": 716,
+      "y": 1886,
+      "width": 556,
+      "height": 162,
+      "text": "**Arthur insists they keep Mordred hidden**\n\nTelling people about Mordred could expose Arthur. Morgana is feared in the North, and he worries about how people would see her brother. [[Book I/Book-1-Skeleton#^chapter-9|Ch. 9]]"
+    },
+    {
+      "id": "0000000000000021",
+      "type": "text",
+      "x": 48,
+      "y": 2076,
+      "width": 556,
+      "height": 162,
+      "text": "**Who knows what?**\n\nGodric already knows who Arthur is. Arthur is unaware he knows. Merlin learns about the family on Avalon. [[Characters#Arthur|Arthur]]",
+      "color": "3"
+    },
+    {
+      "id": "000000000000020f",
+      "type": "text",
+      "x": 716,
+      "y": 2076,
+      "width": 556,
+      "height": 162,
+      "text": "**Arthur asks Merlin for help**\n\nArthur first looks after Mordred himself. He turns to Merlin because Merlin already knows about the boy. [[Book I/Book-1-Skeleton#Mordred, Arthur, and the Grail|Mordred’s thread]]"
+    },
+    {
+      "id": "0000000000000015",
+      "type": "text",
+      "x": 1544,
+      "y": 1506,
+      "width": 556,
+      "height": 162,
+      "text": "**From first meeting to rivalry**\n\nHogwarts keeps throwing them together. Merlin reads Arthur’s sociability and moral confidence as attention-seeking or naïveté. [[Book I/Book-1-Skeleton#^chapter-6|Ch. 6]] · [[Book I/Book-1-Skeleton#^chapter-7|Ch. 7]]"
+    },
+    {
+      "id": "0000000000000210",
+      "type": "text",
+      "x": 2212,
+      "y": 1506,
+      "width": 556,
+      "height": 162,
+      "text": "**Arthur’s care starts to challenge Merlin’s view**\n\nShow it in ordinary school moments and in how he treats his friends. Mordred’s rescue gives Merlin a sharper reason to reconsider. [[Book I/Book-1-Skeleton#Arrival at Hogwarts|Emotional groundwork]]"
+    },
+    {
+      "id": "0000000000000016",
+      "type": "text",
+      "x": 1544,
+      "y": 1696,
+      "width": 556,
+      "height": 162,
+      "text": "**The boy in the woods**\n\nThey stop bickering when they find Mordred injured and starving. Getting him to safety is their first real cooperation. [[Book I/Book-1-Skeleton#^chapter-8|Ch. 8]] · [[Book I/Book-1-Skeleton#^chapter-9|Ch. 9]]"
+    },
+    {
+      "id": "0000000000000211",
+      "type": "text",
+      "x": 2212,
+      "y": 1696,
+      "width": 556,
+      "height": 162,
+      "text": "**Time outside Hogwarts**\n\nMordred comes to trust them. Merlin sees Arthur care for someone who has nothing to offer him. [[Book I/Book-1-Skeleton#Mordred, Arthur, and the Grail|The boys’ growing trust]]"
+    },
+    {
+      "id": "0000000000000023",
+      "type": "text",
+      "x": 1544,
+      "y": 1886,
+      "width": 556,
+      "height": 162,
+      "text": "**Two secrets run side by side**\n\nMerlin hides the Chamber. Arthur hides his kinship with Mordred. Merlin also keeps his interest in Avalon to himself. [[Book I/Book-1-Skeleton#^merlins-double-life|Ch. 9–12]]",
+      "color": "3"
+    },
+    {
+      "id": "0000000000000017",
+      "type": "text",
+      "x": 2212,
+      "y": 1886,
+      "width": 556,
+      "height": 162,
+      "text": "**Merlin’s attachment becomes genuine**\n\nHe begins with his own reasons for helping. What he sees in Arthur changes what he wants from him. His ambition and pride remain."
+    },
+    {
+      "id": "0000000000000024",
+      "type": "text",
+      "x": 1544,
+      "y": 2076,
+      "width": 556,
+      "height": 162,
+      "text": "**Possible strain on their trust**\n\nArthur might see Merlin use something he learned from Salazar. What he sees and when it happens are open. [[Book I/Book-1-Skeleton#The Chamber of Secrets|Chamber outline]]",
+      "color": "3"
+    },
+    {
+      "id": "0000000000000212",
+      "type": "text",
+      "x": 2212,
+      "y": 2076,
+      "width": 556,
+      "height": 162,
+      "text": "**The friendship can become something more**\n\nThe book ends with Arthur choosing to seek Merlin out after the confession. How far their closeness has gone is open. [[Book I/Book-1-Skeleton#^chapter-16|Ch. 16]]"
+    },
+    {
+      "id": "0000000000000011",
+      "type": "text",
+      "x": 48,
+      "y": 2346,
+      "width": 556,
+      "height": 162,
+      "text": "**The legends offer a place of great power**\n\nThe island’s reputation gives Merlin his first reason to agree to help. The healing Grail belongs to the boys’ legends. [[Book I/Book-1-Skeleton#^chapter-11|Ch. 11]]"
+    },
+    {
+      "id": "0000000000000213",
+      "type": "text",
+      "x": 716,
+      "y": 2346,
+      "width": 556,
+      "height": 162,
+      "text": "**Research at Hogwarts**\n\nLibrary work can alternate with time outside Hogwarts and Chamber training. The boys know the legends. Galahad will be a surprise. [[Book I/Book-1-Skeleton#Mordred, Arthur, and the Grail|Research thread]]"
+    },
+    {
+      "id": "0000000000000022",
+      "type": "text",
+      "x": 48,
+      "y": 2536,
+      "width": 556,
+      "height": 162,
+      "text": "**Before drafting Book I**\n\n• Why does Mordred need to reach Avalon?\n• How does Merlin first hear about it before joining?\n\n[[Book I/Book-1-Skeleton#Before drafting Book I|Pre-draft checklist]]",
+      "color": "3"
+    },
+    {
+      "id": "0000000000000214",
+      "type": "text",
+      "x": 716,
+      "y": 2536,
+      "width": 556,
+      "height": 162,
+      "text": "**Open: what makes them leave now?**\n\nThe island lead becomes urgent around Ch. 12. What forces their hand, identifies the Portkey, and makes them go themselves is open. [[Book I/Book-1-Skeleton#^chapter-12|Ch. 12]]",
+      "color": "3"
+    },
+    {
+      "id": "0000000000000215",
+      "type": "text",
+      "x": 48,
+      "y": 2726,
+      "width": 556,
+      "height": 162,
+      "text": "**Arthur wants to help Mordred**\n\nWhen Arthur grasps the stakes, he wants to keep the Grail from the South. Destroying it is a possibility. [[Book I/Book-1-Skeleton#Mordred, Arthur, and the Grail|Character motives]]"
+    },
+    {
+      "id": "0000000000000012",
+      "type": "text",
+      "x": 716,
+      "y": 2726,
+      "width": 556,
+      "height": 162,
+      "text": "**A lead points to the Highland Portkey**\n\nMerlin and Arthur prepare to fly out. The Portkey is said to take whoever touches it to the island in the legends. [[Book I/Book-1-Skeleton#^chapter-13|Ch. 13]] · [[Magical-Items#Highland Portkey|Portkey note]]"
+    },
+    {
+      "id": "0000000000000216",
+      "type": "text",
+      "x": 48,
+      "y": 2916,
+      "width": 556,
+      "height": 162,
+      "text": "**The emissary is pursuing Mordred**\n\nMorgana trained the emissary herself. Merlin and Arthur need Galahad’s help to overcome them. [[Characters#Morgana's emissary — unnamed|Emissary profile]]"
+    },
+    {
+      "id": "0000000000000217",
+      "type": "text",
+      "x": 716,
+      "y": 2916,
+      "width": 556,
+      "height": 162,
+      "text": "**The paths meet in the Highlands**\n\nThe emissary catches up. The Portkey could take them through together. Its activation and Mordred’s part in the flight are open. [[Book I/Book-1-Skeleton#^chapter-14|Ch. 14]]"
     },
     {
       "id": "000000000000001e",
       "type": "text",
-      "x": 1352,
-      "y": 1701,
-      "width": 540,
-      "height": 150,
-      "text": "**Galahad recognizes Merlin**\n\nThe guardian notices something of the earlier Merlin in the boy who stands before him. [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]]",
+      "x": 1544,
+      "y": 2346,
+      "width": 556,
+      "height": 162,
+      "text": "**The boys meet Galahad**\n\nThe original knight has guarded the Grail for over five hundred years. He recognizes something of the earlier Merlin in the boy. [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]] · [[Characters#Galahad|Galahad]]"
+    },
+    {
+      "id": "0000000000000013",
+      "type": "text",
+      "x": 2212,
+      "y": 2346,
+      "width": 556,
+      "height": 162,
+      "text": "**The Grail draws Merlin in**\n\nThe pull begins on the island. Its source is open. The notes call the island Avalon, while its name stays unrevealed in Book I. [[Magical-Items#Holy Grail|Grail lore]]"
+    },
+    {
+      "id": "0000000000000218",
+      "type": "text",
+      "x": 1544,
+      "y": 2536,
+      "width": 556,
+      "height": 162,
+      "text": "**Galahad makes the defeat possible**\n\nThe emissary is too powerful for the boys alone. A student-scale application of a Chamber skill is a possible contribution from Merlin. [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]]"
+    },
+    {
+      "id": "000000000000000f",
+      "type": "text",
+      "x": 2212,
+      "y": 2536,
+      "width": 556,
+      "height": 162,
+      "text": "**The emissary names Arthur out loud**\n\nMerlin learns his friend is Morgana’s brother and Mordred’s uncle. How the emissary works it out is open. [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]]"
+    },
+    {
+      "id": "0000000000000014",
+      "type": "text",
+      "x": 1544,
+      "y": 2726,
+      "width": 556,
+      "height": 162,
+      "text": "**Possible climax: Galahad is wounded**\n\nMerlin may use the Grail on him, then face whether to leave it behind. Healing through time is the working idea. The exact choice and mechanics are open. [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]]",
+      "color": "3"
+    },
+    {
+      "id": "0000000000000219",
+      "type": "text",
+      "x": 2212,
+      "y": 2726,
+      "width": 556,
+      "height": 162,
+      "text": "**Word gets out before defeat**\n\nThe emissary manages to send Morgana news of Arthur’s survival. [[Book I/Book-1-Skeleton#^chapter-15|Ch. 15]]"
+    },
+    {
+      "id": "0000000000000010",
+      "type": "text",
+      "x": 1544,
+      "y": 2916,
+      "width": 556,
+      "height": 162,
+      "text": "**Morgana learns Arthur survived**\n\nThe coda tells Morgana he is in the North. Hogwarts’ location remains secret. [[Book I/Book-1-Skeleton#^chapter-16|Ch. 16]]"
+    },
+    {
+      "id": "0000000000000018",
+      "type": "text",
+      "x": 2212,
+      "y": 2916,
+      "width": 556,
+      "height": 162,
+      "text": "**Merlin tells Arthur why he got close**\n\nArthur has time to absorb what Merlin says before he comes looking for him again. This is the book’s emotional ending. [[Book I/Book-1-Skeleton#^chapter-16|Ch. 16]]"
+    },
+    {
+      "id": "000000000000001d",
+      "type": "text",
+      "x": 48,
+      "y": 3186,
+      "width": 556,
+      "height": 162,
+      "text": "**Percival’s earlier counterpart**\n\nPresent Merlin may see how the original Percival looked after the original Merlin. The two friendships echo each other. [[Events#The Avalon reveal|Book III reveal]]",
+      "color": "6"
+    },
+    {
+      "id": "0000000000000025",
+      "type": "text",
+      "x": 716,
+      "y": 3186,
+      "width": 556,
+      "height": 162,
+      "text": "**Galahad’s recognition pays off**\n\nLet it pass as ordinary dialogue or behavior in Book I. Later, the reader can place it in the history of the original Round Table. [[Writing-Bible#Example to keep in mind: Galahad|Foreshadowing note]]",
+      "color": "3"
+    },
+    {
+      "id": "000000000000021a",
+      "type": "text",
+      "x": 716,
+      "y": 3376,
+      "width": 556,
+      "height": 162,
+      "text": "**The same island, a different understanding**\n\nGalahad’s longevity and the Grail’s healing point toward anomalous time. The exact time effect and how Merlin gets back in Book III are open. [[Magical-Items#Holy Grail|Grail lore]]",
       "color": "6"
     },
     {
       "id": "000000000000001f",
       "type": "text",
-      "x": 2004,
-      "y": 1701,
-      "width": 540,
-      "height": 150,
-      "text": "**The original Round Table**\n\nAvalon can give Merlin access to records, external memories, or an account of the earlier fellowship. [[Events#The Avalon reveal|Avalon reveal]]",
+      "x": 48,
+      "y": 3376,
+      "width": 556,
+      "height": 162,
+      "text": "**Evidence of the earlier Round Table**\n\nMerlin learns from external records, memories, Galahad, or another account. The earlier fellowship lived separate lives. [[Events#The Avalon reveal|Book III reveal]]",
       "color": "6"
     },
     {
-      "id": "0000000000000020",
+      "id": "000000000000021b",
       "type": "text",
-      "x": 2704,
-      "y": 244,
-      "width": 500,
-      "height": 142,
-      "text": "**Chapter placements**\n\nCh. 9–16 are working placements. The island is called Avalon in these notes. Its name stays unrevealed in Book I.",
-      "color": "3"
+      "x": 48,
+      "y": 3566,
+      "width": 556,
+      "height": 162,
+      "text": "**Working direction: the original Merlin’s attempt**\n\nHe may have bound his soul to the Grail and used it to nudge events over centuries. His response to Arthur’s arrival in Book I would be an optional quiet beat. [[Trilogy#The Grail and the choice to try again|Grail and cycle]]",
+      "color": "6"
     },
     {
-      "id": "0000000000000021",
+      "id": "000000000000021c",
       "type": "text",
-      "x": 2704,
-      "y": 629,
-      "width": 500,
-      "height": 181,
-      "text": "**Who knows what?**\n\nArthur and Mordred know their kinship. Godric knows Arthur’s identity, and Arthur is unaware he knows. Merlin finds out on Avalon.",
-      "color": "3"
+      "x": 716,
+      "y": 3566,
+      "width": 556,
+      "height": 162,
+      "text": "**Present Merlin can choose to end the attempt**\n\nThe preferred ending is for him to accept the loss and use his remaining years to improve Britain. The exact act and the earlier Merlin’s fate are open. [[Trilogy#Preferred resolution and Merlin's later legacy (conditional on the Grail hypothesis)|Merlin’s later legacy]]",
+      "color": "6"
     },
     {
-      "id": "0000000000000022",
+      "id": "000000000000021d",
       "type": "text",
-      "x": 2704,
-      "y": 888,
-      "width": 500,
-      "height": 198,
-      "text": "**Before drafting Book I**\n\n- Why does Mordred need to reach Avalon?\n- How does Merlin first hear about Avalon before he agrees to help?\n\n[[Book I/Book-1-Skeleton#Before drafting Book I|Open the checklist]]",
-      "color": "3"
+      "x": 1544,
+      "y": 3186,
+      "width": 556,
+      "height": 162,
+      "text": "**Book II: Arthur expects Morgana to come**\n\nOnce she knows he survived, Arthur begins looking for the power and standing to face her. [[Trilogy#Book II|Book II direction]]",
+      "color": "6"
     },
     {
-      "id": "0000000000000023",
+      "id": "000000000000021e",
       "type": "text",
-      "x": 2704,
-      "y": 1155,
-      "width": 500,
-      "height": 181,
-      "text": "**What they keep from each other**\n\nArthur keeps his reason for hiding Mordred private. Merlin keeps the Chamber and his initial motive for joining the search from Arthur.",
-      "color": "3"
+      "x": 2212,
+      "y": 3186,
+      "width": 556,
+      "height": 162,
+      "text": "**Excalibur opens a path to rule**\n\nMerlin initially helps. The sword supports Arthur’s claim in the North, and Arthur must still earn allegiance from communities with their own interests. [[Magical-Items#Excalibur|Excalibur]]",
+      "color": "6"
     },
     {
-      "id": "0000000000000024",
+      "id": "000000000000021f",
       "type": "text",
-      "x": 2004,
-      "y": 1437,
-      "width": 540,
-      "height": 150,
-      "text": "**What Arthur might see**\n\nA glimpse of Merlin using Chamber magic could shake Arthur’s trust. Formal Soul Magic instruction begins in Book II.",
-      "color": "3"
+      "x": 2212,
+      "y": 3376,
+      "width": 556,
+      "height": 162,
+      "text": "**The Chamber and the founders’ rift**\n\nSalazar teaches Soul Magic formally in Book II. His secret instruction may contribute to the break with Godric. [[Trilogy#Book II|Founders and Soul Magic]]",
+      "color": "6"
     },
     {
-      "id": "0000000000000025",
+      "id": "0000000000000220",
       "type": "text",
-      "x": 2704,
-      "y": 1683,
-      "width": 500,
-      "height": 185,
-      "text": "**Keep the recognition quiet**\n\nLeave Galahad’s reaction small enough to pass as ordinary dialogue. Merlin learns the older story through evidence outside his own memory.",
-      "color": "3"
+      "x": 1544,
+      "y": 3376,
+      "width": 556,
+      "height": 162,
+      "text": "**Arthur starts making choices for others**\n\nA working direction has him save people by deciding for an ally without consent. His protective instincts become a source of conflict with Merlin. [[Trilogy#Book II|Arthur’s turn]]",
+      "color": "6"
     },
     {
-      "id": "0000000000000f00",
+      "id": "0000000000000221",
       "type": "text",
-      "x": 2704,
-      "y": 407,
-      "width": 500,
-      "height": 153,
-      "color": "3",
-      "text": "**Optional opening variant**\n\nMerlin could lose control of his magic in the fire. Salazar’s possible seal and the full extent of the outburst can stay open. [[Book I/Book-1-Skeleton#Optional version of the fire|Outline note]]"
+      "x": 1544,
+      "y": 3566,
+      "width": 556,
+      "height": 162,
+      "text": "**Book III: Camelot and the South**\n\nArthur unites the North. Mordred claims the South as Morgana’s heir. The uncle who hid him and the boy he protected now lead rival powers. [[Trilogy#Book III|Book III direction]]",
+      "color": "6"
+    },
+    {
+      "id": "0000000000000222",
+      "type": "text",
+      "x": 2212,
+      "y": 3566,
+      "width": 556,
+      "height": 162,
+      "text": "**Merlin is caught between them**\n\nMordred inflicts Arthur’s fatal wound in the working climax. Merlin may intervene out of love for Arthur, then face what he does with the Grail and his grief. [[Trilogy#Book III|Working climax]]",
+      "color": "6"
     }
   ],
   "edges": [
     {
-      "id": "0000000000001000",
+      "id": "0000000000000500",
       "fromNode": "0000000000000009",
       "fromSide": "right",
       "toNode": "000000000000000a",
       "toSide": "left",
-      "toEnd": "arrow"
+      "toEnd": "arrow",
+      "color": "5"
     },
     {
-      "id": "0000000000001001",
+      "id": "0000000000000501",
       "fromNode": "000000000000000a",
       "fromSide": "right",
       "toNode": "000000000000000b",
       "toSide": "left",
-      "toEnd": "arrow"
+      "toEnd": "arrow",
+      "color": "5"
     },
     {
-      "id": "0000000000001002",
+      "id": "0000000000000502",
       "fromNode": "000000000000000b",
       "fromSide": "right",
       "toNode": "000000000000000c",
       "toSide": "left",
-      "toEnd": "arrow"
+      "toEnd": "arrow",
+      "color": "5"
     },
     {
-      "id": "0000000000001003",
+      "id": "0000000000000503",
+      "fromNode": "0000000000000009",
+      "fromSide": "bottom",
+      "toNode": "000000000000001c",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Village"
+    },
+    {
+      "id": "0000000000000504",
+      "fromNode": "000000000000000a",
+      "fromSide": "right",
+      "toNode": "0000000000000205",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Arrival"
+    },
+    {
+      "id": "0000000000000505",
+      "fromNode": "000000000000001c",
+      "fromSide": "right",
+      "toNode": "0000000000000200",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000506",
+      "fromNode": "0000000000000200",
+      "fromSide": "left",
+      "toNode": "0000000000000201",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000507",
+      "fromNode": "0000000000000201",
+      "fromSide": "right",
+      "toNode": "0000000000000202",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000508",
+      "fromNode": "0000000000000202",
+      "fromSide": "bottom",
+      "toNode": "0000000000000203",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000509",
+      "fromNode": "0000000000000019",
+      "fromSide": "right",
+      "toNode": "0000000000000203",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000050a",
+      "fromNode": "0000000000000202",
+      "fromSide": "left",
+      "toNode": "0000000000000f00",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Alternate"
+    },
+    {
+      "id": "000000000000050b",
+      "fromNode": "0000000000000f00",
+      "fromSide": "right",
+      "toNode": "0000000000000204",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000050c",
+      "fromNode": "0000000000000205",
+      "fromSide": "right",
+      "toNode": "0000000000000206",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000050d",
+      "fromNode": "0000000000000205",
+      "fromSide": "bottom",
+      "toNode": "0000000000000207",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000050e",
+      "fromNode": "0000000000000207",
+      "fromSide": "right",
+      "toNode": "0000000000000208",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000050f",
+      "fromNode": "0000000000000203",
+      "fromSide": "right",
+      "toNode": "000000000000001a",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Recruitment pays off"
+    },
+    {
+      "id": "0000000000000510",
+      "fromNode": "0000000000000208",
+      "fromSide": "left",
+      "toNode": "000000000000001a",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000511",
+      "fromNode": "000000000000001a",
+      "fromSide": "right",
+      "toNode": "0000000000000209",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000512",
+      "fromNode": "000000000000001a",
+      "fromSide": "bottom",
+      "toNode": "000000000000001b",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000513",
+      "fromNode": "000000000000001b",
+      "fromSide": "right",
+      "toNode": "000000000000020a",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000514",
+      "fromNode": "000000000000020b",
+      "fromSide": "bottom",
+      "toNode": "000000000000020c",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000515",
       "fromNode": "000000000000000d",
+      "fromSide": "bottom",
+      "toNode": "000000000000020d",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000516",
+      "fromNode": "000000000000020d",
+      "fromSide": "bottom",
+      "toNode": "000000000000000e",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000517",
+      "fromNode": "000000000000020c",
+      "fromSide": "right",
+      "toNode": "000000000000020d",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000518",
+      "fromNode": "000000000000000e",
+      "fromSide": "bottom",
+      "toNode": "000000000000020f",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000519",
+      "fromNode": "000000000000020e",
       "fromSide": "right",
       "toNode": "000000000000000e",
       "toSide": "left",
@@ -396,35 +946,166 @@
       "color": "1"
     },
     {
-      "id": "0000000000001004",
-      "fromNode": "000000000000000e",
+      "id": "000000000000051a",
+      "fromNode": "0000000000000016",
+      "fromSide": "left",
+      "toNode": "000000000000000e",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Arthur asks for secrecy"
+    },
+    {
+      "id": "000000000000051b",
+      "fromNode": "0000000000000015",
       "fromSide": "right",
-      "toNode": "000000000000000f",
+      "toNode": "0000000000000210",
       "toSide": "left",
       "toEnd": "arrow",
       "color": "1"
     },
     {
-      "id": "0000000000001005",
-      "fromNode": "000000000000000f",
+      "id": "000000000000051c",
+      "fromNode": "0000000000000015",
+      "fromSide": "bottom",
+      "toNode": "0000000000000016",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000051d",
+      "fromNode": "0000000000000210",
+      "fromSide": "bottom",
+      "toNode": "0000000000000211",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000051e",
+      "fromNode": "0000000000000016",
       "fromSide": "right",
-      "toNode": "0000000000000010",
+      "toNode": "0000000000000211",
       "toSide": "left",
       "toEnd": "arrow",
       "color": "1"
     },
     {
-      "id": "0000000000001006",
+      "id": "000000000000051f",
+      "fromNode": "0000000000000211",
+      "fromSide": "bottom",
+      "toNode": "0000000000000017",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000520",
+      "fromNode": "0000000000000023",
+      "fromSide": "bottom",
+      "toNode": "0000000000000024",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000521",
+      "fromNode": "0000000000000024",
+      "fromSide": "right",
+      "toNode": "0000000000000017",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Possible strain"
+    },
+    {
+      "id": "0000000000000522",
+      "fromNode": "0000000000000017",
+      "fromSide": "bottom",
+      "toNode": "0000000000000212",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000523",
+      "fromNode": "000000000000020f",
+      "fromSide": "bottom",
+      "toNode": "0000000000000213",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "The search takes shape"
+    },
+    {
+      "id": "0000000000000524",
       "fromNode": "0000000000000011",
       "fromSide": "right",
-      "toNode": "0000000000000012",
+      "toNode": "0000000000000213",
       "toSide": "left",
       "toEnd": "arrow",
       "color": "1"
     },
     {
-      "id": "0000000000001007",
+      "id": "0000000000000525",
+      "fromNode": "0000000000000022",
+      "fromSide": "top",
+      "toNode": "0000000000000011",
+      "toSide": "bottom",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Open motives"
+    },
+    {
+      "id": "0000000000000526",
+      "fromNode": "0000000000000213",
+      "fromSide": "bottom",
+      "toNode": "0000000000000214",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000527",
+      "fromNode": "0000000000000214",
+      "fromSide": "bottom",
+      "toNode": "0000000000000012",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000528",
       "fromNode": "0000000000000012",
+      "fromSide": "bottom",
+      "toNode": "0000000000000217",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000529",
+      "fromNode": "0000000000000216",
+      "fromSide": "right",
+      "toNode": "0000000000000217",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000052a",
+      "fromNode": "0000000000000217",
+      "fromSide": "right",
+      "toNode": "000000000000001e",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Reaches Avalon"
+    },
+    {
+      "id": "000000000000052b",
+      "fromNode": "000000000000001e",
       "fromSide": "right",
       "toNode": "0000000000000013",
       "toSide": "left",
@@ -432,76 +1113,249 @@
       "color": "1"
     },
     {
-      "id": "0000000000001008",
+      "id": "000000000000052c",
+      "fromNode": "000000000000001e",
+      "fromSide": "bottom",
+      "toNode": "0000000000000218",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000052d",
       "fromNode": "0000000000000013",
-      "fromSide": "right",
+      "fromSide": "left",
       "toNode": "0000000000000014",
-      "toSide": "left",
+      "toSide": "right",
       "toEnd": "arrow",
-      "color": "1"
+      "color": "1",
+      "label": "Possible choice"
     },
     {
-      "id": "0000000000001009",
-      "fromNode": "0000000000000015",
+      "id": "000000000000052e",
+      "fromNode": "0000000000000218",
       "fromSide": "right",
-      "toNode": "0000000000000016",
+      "toNode": "000000000000000f",
       "toSide": "left",
       "toEnd": "arrow",
       "color": "1"
     },
     {
-      "id": "000000000000100a",
-      "fromNode": "0000000000000016",
-      "fromSide": "right",
-      "toNode": "0000000000000017",
-      "toSide": "left",
+      "id": "000000000000052f",
+      "fromNode": "000000000000000f",
+      "fromSide": "bottom",
+      "toNode": "0000000000000219",
+      "toSide": "top",
       "toEnd": "arrow",
       "color": "1"
     },
     {
-      "id": "000000000000100b",
-      "fromNode": "0000000000000017",
+      "id": "0000000000000530",
+      "fromNode": "0000000000000219",
+      "fromSide": "left",
+      "toNode": "0000000000000010",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000531",
+      "fromNode": "0000000000000014",
       "fromSide": "right",
       "toNode": "0000000000000018",
       "toSide": "left",
       "toEnd": "arrow",
-      "color": "1"
+      "color": "1",
+      "label": "After the return"
     },
     {
-      "id": "000000000000100c",
-      "fromNode": "0000000000000019",
-      "fromSide": "right",
-      "toNode": "000000000000001a",
-      "toSide": "left",
+      "id": "0000000000000532",
+      "fromNode": "000000000000020a",
+      "fromSide": "bottom",
+      "toNode": "0000000000000210",
+      "toSide": "top",
       "toEnd": "arrow",
-      "color": "1"
+      "color": "1",
+      "label": "Contrasting lessons"
     },
     {
-      "id": "000000000000100d",
-      "fromNode": "000000000000001a",
-      "fromSide": "right",
-      "toNode": "000000000000001b",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "color": "1"
-    },
-    {
-      "id": "000000000000100e",
-      "fromNode": "000000000000001c",
-      "fromSide": "right",
-      "toNode": "000000000000001d",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "color": "1"
-    },
-    {
-      "id": "000000000000100f",
+      "id": "0000000000000533",
       "fromNode": "000000000000001e",
-      "fromSide": "right",
+      "fromSide": "left",
+      "toNode": "0000000000000025",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Recognition pays off"
+    },
+    {
+      "id": "0000000000000534",
+      "fromNode": "0000000000000014",
+      "fromSide": "left",
+      "toNode": "000000000000021a",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Time magic"
+    },
+    {
+      "id": "0000000000000535",
+      "fromNode": "0000000000000025",
+      "fromSide": "left",
       "toNode": "000000000000001f",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000536",
+      "fromNode": "000000000000001d",
+      "fromSide": "bottom",
+      "toNode": "000000000000001f",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000537",
+      "fromNode": "000000000000021a",
+      "fromSide": "left",
+      "toNode": "000000000000021b",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000538",
+      "fromNode": "000000000000001f",
+      "fromSide": "right",
+      "toNode": "000000000000021c",
       "toSide": "left",
       "toEnd": "arrow",
       "color": "1"
+    },
+    {
+      "id": "0000000000000539",
+      "fromNode": "000000000000021b",
+      "fromSide": "right",
+      "toNode": "000000000000021c",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000053a",
+      "fromNode": "0000000000000010",
+      "fromSide": "bottom",
+      "toNode": "000000000000021d",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Morgana will come"
+    },
+    {
+      "id": "000000000000053b",
+      "fromNode": "0000000000000018",
+      "fromSide": "bottom",
+      "toNode": "000000000000021e",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Merlin still helps"
+    },
+    {
+      "id": "000000000000053c",
+      "fromNode": "000000000000021d",
+      "fromSide": "right",
+      "toNode": "000000000000021e",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000053d",
+      "fromNode": "000000000000021e",
+      "fromSide": "left",
+      "toNode": "0000000000000220",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "000000000000053f",
+      "fromNode": "0000000000000220",
+      "fromSide": "right",
+      "toNode": "0000000000000222",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "0000000000000540",
+      "fromNode": "0000000000000221",
+      "fromSide": "right",
+      "toNode": "0000000000000222",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "00000000000009d9",
+      "fromNode": "000000000000020e",
+      "toNode": "0000000000000021",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "00000000000009da",
+      "fromNode": "000000000000020c",
+      "toNode": "000000000000020e",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Needs shelter"
+    },
+    {
+      "id": "00000000000009db",
+      "fromNode": "000000000000020d",
+      "toNode": "0000000000000023",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "What Merlin misses"
+    },
+    {
+      "id": "00000000000009dc",
+      "fromNode": "0000000000000215",
+      "toNode": "0000000000000012",
+      "fromSide": "right",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1"
+    },
+    {
+      "id": "00000000000009dd",
+      "fromNode": "000000000000001c",
+      "toNode": "000000000000001d",
+      "fromSide": "left",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Percival’s echo"
+    },
+    {
+      "id": "00000000000009de",
+      "fromNode": "000000000000020a",
+      "toNode": "000000000000021f",
+      "fromSide": "right",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "Salazar’s private teaching"
     }
   ]
 }
