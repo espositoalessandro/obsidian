@@ -30,6 +30,6 @@ Ask: *Would this exchange belong in the scene even if the hidden meaning never p
 ## Prophecy and destiny — reveal guardrails
 
 - **No false fatalism.** A Seer glimpses a possible path and must speak the vision, but neither a prophecy nor the Grail compels its fulfillment. Let decisions made *after hearing* a prophecy create its consequences; show that alternatives genuinely existed.
-- **Distinct historical situations.** The first Camelot fell **without prophecy**. Morgana in the Hogwarts era and Voldemort much later respond to **different** predictions, not one immortal formula or a literal recurrence of souls.
+- **Distinct historical situations.** The first Camelot fell **without prophecy**. Morgana and Arthur in the Hogwarts era respond to a **possible** prediction; their choices matter independently of the first Camelot's unprophesied fall. The narrative needs no later Harry Potter coda to finish the point.
 - **Do not telegraph the mechanism.** The Grail's focus on similar *beginnings* and its unintended creation of Seers should emerge from accumulated details and later context. Avoid lines that sound like an artifact, guardian, or Seer already knows the entire ending.
 - **Reader's emotional reference:** Ambrosius supplied a subjective memory of peace shaped by Arthur. The Grail mistakes that personal configuration for a universally desirable outcome; the ensuing tragedy depends on people's choices, not a rogue object deliberately making them suffer.
