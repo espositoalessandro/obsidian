@@ -45,7 +45,6 @@
 		{"id":"0000000000000089","type":"text","text":"### Merlin and Cadogan lay the foundation of a new Britain","x":12695,"y":1095,"width":380,"height":133},
 		{"id":"a100000000000036","type":"text","text":"### Mordred takes responsibility for Albion","x":8200,"y":1393,"width":470,"height":133,"color":"2"},
 		{"id":"bad415b38cdafa0d","type":"text","text":"### War resumes between Albion and Camelot","x":9380,"y":1095,"width":380,"height":133},
-		{"id":"0000000000000085","type":"text","text":"### Their school friends choose sides","x":8775,"y":73,"width":470,"height":133,"color":"3"},
 		{"id":"a100000000000037","type":"text","text":"### Mordred refuses to surrender his people\n","x":9335,"y":1393,"width":470,"height":133,"color":"2"},
 		{"id":"0000000000000097","type":"text","text":"### Gray · Shared events　 Green · Salazar　 Yellow ·  Friendships　 Blue · Merlin and Arthur　 Orange · Mordred　 Red · Morgana　 Purple · Ambrosius, the Grail and prophecy","x":-1520,"y":723,"width":1110,"height":133},
 		{"id":"000000000000007c","type":"text","text":"### Salazar and Godric fall out","x":8025,"y":428,"width":470,"height":133,"color":"4"},
@@ -58,8 +57,6 @@
 		{"id":"000000000000008f","type":"text","text":"### Ambrosius’s soul remains bound to the Grail on Avalon, with Galahad","x":3535,"y":2633,"width":470,"height":133,"color":"6"},
 		{"id":"0000000000000076","type":"text","text":"### Merlin learns Arthur is Morgana’s brother and Mordred’s uncle","x":4375,"y":783,"width":400,"height":133,"color":"5"},
 		{"id":"000000000000006f","type":"text","text":"### Merlin trains in the Chamber","x":3860,"y":428,"width":470,"height":133,"color":"4"},
-		{"id":"000000000000006e","type":"text","text":"### Lynette becomes Merlin’s friend","x":4245,"y":148,"width":470,"height":133,"color":"3"},
-		{"id":"000000000000006d","type":"text","text":"### Lancelot tests Merlin in practice bouts","x":4245,"y":-1,"width":470,"height":133,"color":"3"},
 		{"id":"a644efebf776e930","type":"text","text":"### They defeat the Emissary","x":4905,"y":1095,"width":380,"height":133},
 		{"id":"7371cf00b5cab06f","type":"text","text":"### Mordred is free and joins Hogwarts","x":4905,"y":1393,"width":380,"height":133,"color":"2"},
 		{"id":"c1e1a19bfc9ee338","type":"text","text":"### Merlin goes to Hogwarts","x":1488,"y":1097,"width":612,"height":133},
@@ -70,7 +67,11 @@
 		{"id":"a10000000000002e","type":"text","text":"### Merlin backs Arthur’s claim to northern allegiance","x":6025,"y":783,"width":350,"height":133,"color":"5"},
 		{"id":"948493d3c434d775","type":"text","text":"### Morgana is defeated","x":7180,"y":1748,"width":380,"height":133,"color":"1"},
 		{"id":"000000000000007e","type":"text","text":"### Arthur earns northern allegiance","x":6320,"y":1095,"width":380,"height":133},
-		{"id":"000000000000007f","type":"text","text":"### Arthur and Merlin build Camelot","x":6860,"y":1095,"width":380,"height":133}
+		{"id":"000000000000007f","type":"text","text":"### Arthur and Merlin build Camelot","x":6860,"y":1095,"width":380,"height":133},
+		{"id":"0000000000000085","type":"text","text":"### Their  friends choose sides","x":8775,"y":73,"width":470,"height":133,"color":"3"},
+		{"id":"21424fb1ee8d0bc4","type":"text","text":"### The Round Table is created","x":6815,"y":73,"width":470,"height":133,"color":"3"},
+		{"id":"000000000000006d","type":"text","text":"### Lancelot tests Merlin in practice bouts","x":4240,"y":80,"width":455,"height":65,"color":"3"},
+		{"id":"000000000000006e","type":"text","text":"### Lynette becomes Merlin’s friend","x":4240,"y":168,"width":455,"height":72,"color":"3"}
 	],
 	"edges":[
 		{"id":"000000000000e002","fromNode":"000000000000006b","fromSide":"right","toNode":"000000000000006c","toSide":"left","color":"4"},
@@ -79,9 +80,9 @@
 		{"id":"000000000000e005","fromNode":"000000000000006c","fromSide":"right","toNode":"000000000000006f","toSide":"left","color":"4"},
 		{"id":"000000000000e007","fromNode":"b94e6a83acb7a590","fromSide":"right","toNode":"000000000000007b","toSide":"left","color":"4"},
 		{"id":"000000000000e008","fromNode":"000000000000007b","fromSide":"right","toNode":"000000000000007c","toSide":"left","color":"4"},
-		{"id":"000000000000e00b","fromNode":"000000000000006e","fromSide":"right","toNode":"0000000000000085","toSide":"left","color":"3"},
+		{"id":"000000000000e00b","fromNode":"000000000000006e","fromSide":"right","toNode":"21424fb1ee8d0bc4","toSide":"left","color":"3"},
 		{"id":"000000000000e00f","fromNode":"0000000000000070","fromSide":"right","toNode":"ca2bc5fcd0f79dcf","toSide":"left","color":"5"},
-		{"id":"000000000000e012","fromNode":"0000000000000093","fromSide":"top","toNode":"0000000000000085","toSide":"left","color":"3","label":"\n"},
+		{"id":"000000000000e012","fromNode":"0000000000000093","fromSide":"top","toNode":"21424fb1ee8d0bc4","toSide":"left","color":"3","label":"\n"},
 		{"id":"000000000000e015","fromNode":"0000000000000075","fromSide":"top","toNode":"0000000000000076","toSide":"bottom","color":"1"},
 		{"id":"000000000000e022","fromNode":"0000000000000079","fromSide":"right","toNode":"0000000000000071","toSide":"left","color":"2"},
 		{"id":"000000000000e029","fromNode":"000000000000008e","fromSide":"right","toNode":"0000000000000078","toSide":"bottom","color":"1"},
@@ -107,7 +108,7 @@
 		{"id":"a0e7470b34936797","fromNode":"000000000000008e","fromSide":"right","toNode":"0000000000000079","toSide":"left","color":"1"},
 		{"id":"5e9fbe24c1d50ff5","fromNode":"05b91693f579bcf0","fromSide":"right","toNode":"c1e1a19bfc9ee338","toSide":"left","color":"4"},
 		{"id":"cf340bb486dd0d2d","fromNode":"ca2bc5fcd0f79dcf","fromSide":"top","toNode":"0000000000000093","toSide":"left","color":"3"},
-		{"id":"000000000000e00a","fromNode":"000000000000006d","fromSide":"right","toNode":"0000000000000085","toSide":"left","color":"3","label":"\n"},
+		{"id":"000000000000e00a","fromNode":"000000000000006d","fromSide":"right","toNode":"21424fb1ee8d0bc4","toSide":"left","color":"3","label":"\n"},
 		{"id":"ee78fbc70f6474e8","fromNode":"0000000000000077","fromSide":"right","toNode":"000000000000007d","toSide":"bottom","color":"1"},
 		{"id":"ca15244b3694fd20","fromNode":"000000000000007a","fromSide":"right","toNode":"4c6f9d89996f4094","toSide":"left","color":"1"},
 		{"id":"a9d441394a45787a","fromNode":"4c6f9d89996f4094","fromSide":"top","toNode":"0000000000000074","toSide":"bottom","color":"1"},
@@ -147,6 +148,8 @@
 		{"id":"08f7ef877877779d","fromNode":"bad415b38cdafa0d","fromSide":"right","toNode":"344fd99b3eed5cbf","toSide":"left"},
 		{"id":"235854b1a1fadeea","fromNode":"0000000000000080","fromSide":"top","toNode":"a10000000000002f","toSide":"bottom"},
 		{"id":"58bf4f29a84eea01","fromNode":"a644efebf776e930","fromSide":"bottom","toNode":"7371cf00b5cab06f","toSide":"top"},
-		{"id":"4d063cd08c212802","fromNode":"8e77806728758ddd","fromSide":"top","toNode":"0000000000000085","toSide":"bottom"}
+		{"id":"4d063cd08c212802","fromNode":"8e77806728758ddd","fromSide":"top","toNode":"0000000000000085","toSide":"bottom"},
+		{"id":"c272b116a6e2e213","fromNode":"000000000000007f","fromSide":"top","toNode":"21424fb1ee8d0bc4","toSide":"bottom"},
+		{"id":"ef74d4184147225e","fromNode":"21424fb1ee8d0bc4","fromSide":"right","toNode":"0000000000000085","toSide":"left","color":"3"}
 	]
 }
