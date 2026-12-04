@@ -76,7 +76,7 @@ Normal life resumed, and Taiga unpacked.
 
 **Evan:** By the way, I'm here as well!
 
-**Leo:** @Taiga? 
+**Leo:** **@Taiga**? 
 **Leo:** you returned to civilization?
 
 **Taiga:** unfortunately
@@ -143,7 +143,7 @@ Leo reached across the table and stole one of Enzo's fries.
 “Exactly.”
 
 Taiga went to get food before Enzo could turn the theft into a legal dispute.
-By the time he came back, Gav had apparently decided the raisin argument required evidence.
+By the time he came back, Gav had apparently decided the raisin argument required science.
 
 “Raisins have a higher sugar concentration by weight because most of the water is removed.”
 
@@ -218,34 +218,33 @@ He caught Taiga looking.
 
 He was holding a red cord with golden clasps at the ends. A golden pendant shaped like the outline of a sun hung from it.
 
-"Uh, sure."
+"Come here."
 
 Leo came over and handed him both ends.
 
-"Alright, turn."
+"Alright, turn," Taiga said.
 
-He smiled and turned his back to him.
-
-“See, this is why I keep you around.”
+He smiled and turned his back to him. “See, this is why I keep you around.”
 
 "Shut up."
 
-Taiga put the necklace around his neck and held the two ends in his hands. They were nastier than he expected.
+"Wow, feeling bossy today?"
+
+Taiga rolled his eyes put the necklace around his neck and held the two ends in his hands. They were nastier than he expected.
 Leo's damp hair kept making things harder.
 
-"Hold your hair."
+"These fuckin—Hold your hair."
 
 Leo gathered it forward with one hand. The movement made the muscles of his lean back flex a little. The area around his shoulder blade was extremely well toned, even if he wasn't particularly bulky.
 
 Taiga blinked. Clasps.
 
-He tried again.
-Whoever had made these things was a sadist.
+He tried again. Whoever had made these things was a sadist.
 
 His fingers kept brushing the back of Leo's neck. Taiga suddenly became very aware of all that bare skin less than thirty centimeters from his own.
-Oh, right. He was also wearing nothing but a towel around his waist.
+The fact that Taiga was wearing nothing but a towel around his waist didn't help much.
 
-"You good?" Leo asked.
+"Everything good?" Leo asked.
 
 "Why did they make them so fucking small?"
 
@@ -256,20 +255,17 @@ Taiga exhaled and tried once more. Again, he couldn't help but touch Leo with hi
 Something dropped lightly in his stomach and didn't stop there. The sensation traveled lower, behind the towel.
 He felt his dick twitch slightly.
 
-What the fuck?
 Panic immediately flooded his system. 
 
 He gave everything he had to focus on those freaking clasps and finally managed to snap them together.
 
-"Okay. Done."
+"O-Okay. Done."
 
 Taiga immediately turned toward his locker and pulled a pair of underwear from his bag.
 
 "Yay! Thank you!" Leo said.
 
-He didn't dare to look at him.
-
-"...Yeah."
+He didn't dare to look at him. "...Yeah."
 
 Taiga kept dressing as fast as he could.
 
@@ -297,12 +293,12 @@ Friday afternoon, the Apollo group chat began went on fire.
 
 **Evan:** You've been talking about this for the past week...
 
-**Gav:** If you play that remix from November I am unplugging the speaker myself.
+**Gav:** If you play that playlist from November I am unplugging the speaker myself.
 
 **Enzo:** that's censorship
 
 **Leo:** i support artistic freedom 
-**Leo:** but also he is right that remix was a crime
+**Leo:** but also he is right that playlist was a crime
 
 **Enzo:** you all got no taste
 
@@ -358,6 +354,7 @@ There were already more people than Taiga expected. Enough to make him reconside
 "Taiga!"
 
 Too late. Enzo had already spotted him.
+
 Taiga stopped near the staircase. "I'm leaving."
 
 "No, you can't."
@@ -452,7 +449,7 @@ Aaron squinted. "Explosion?"
 
 Scott shook his head.
 
-"Sunrise?" Leo guessed.
+"...Sun?" Leo guessed.
 
 Scott nodded quickly, then spread his fingers around his face like a mane.
 
@@ -483,9 +480,8 @@ Then he raised a fist to the ceiling and looked upward.
 
 Taiga's turn came four people later. He unfolded the slip:
 
-*Titanic.*
+*Titanic.* Fuck.
 
-Fuck.
 He stood up and spread both arms, slightly tilting his head upwards.
 
 "Jesus Christ?" Leo suggested. 
@@ -496,9 +492,8 @@ pretended to grab something and pulled it upward.
 "...Dancing?" Evan tried.
 
 Taiga shook his head. He pointed at the imaginary thing, then mimed it sinking.
-Enzo raised a hand.
 
-"Oh! Oh! I know that one! UGH- What was the name... Rich people drowning!"
+Enzo raised a hand. "Oh! Oh! I know that one! UGH- What was the name... Rich people drowning!"
 
 Taiga stopped and looked at him. 
 
@@ -544,7 +539,7 @@ The timer ran out while Leo was still on the floor.
 
 "That was terrible."
 
-"Production was on a budget."
+"Hey, production was on a budget here."
 
 Taiga lightly kicked him while he was still on the ground.
 
@@ -556,9 +551,8 @@ When he saw that it was almost jam-packed, he changed his mind.
 Okay, timeout. He needed a pause. 
 
 He still didn't feel like going back to his room, so he picked up his jacket and crossed the hall. Past the film room, at the end of the corridor, there was the balcony door already half open.
-Taiga pushed it wider and stopped.
 
-Leo was already outside, standing with both forearms resting on the railing and looking over the dark Sports Zone. No coat, just the green sweater.
+Taiga pushed it wider and stopped. Leo was already outside, standing with both forearms resting on the railing and looking over the dark Sports Zone. No coat, just the green sweater.
 
 He turned. Surprise crossed his face for a second, then a smile.
 
@@ -599,7 +593,7 @@ Leo exhaled into his hands. “Okay, this was a better plan in October.”
 
 "Reset from what?"
 
-Leo hesitated. "It's- uh... How do I put this?"
+Leo hesitated. "It's—uh... How do I put this?"
 
 He bit his lip for a second.
 
@@ -650,9 +644,7 @@ After a while, Leo said, "So!"
 
 "Afraid of wildfires?"
 
-Leo paused a second and narrowed his eyes.
-
-"Ah-ah, very funny."
+Leo paused a second and narrowed his eyes. "Ah-ah, very funny."
 
 Taiga smiled. After a brief pause, he said, "I ended up declaring CS."
 
