@@ -318,7 +318,17 @@ The pool gate banged while Taiga and Leo were getting the next board ready to ca
 
 Taiga got his hands under his end of the board. "I've got it."
 
-They carried it over to the fence. On their first trip, Taiga had set his end down before Leo was ready. This time Taiga waited for Leo to give him a nod, and they lowered it together. They left it on top of the others and went back for the next one.
+They carried it over to the fence. Taiga kept his fingers under his end until Leo nodded, then lowered it with him. The split ran farther up the board than he'd thought. Darius came over and drew a line across it in pencil.
+
+"We can cut it here."
+
+Taiga went back for the next one. It took another three trips to clear the top of the block. When he came back with the last board, Leo had sorted the pile so the ones Darius wanted to cut were all on one side.
+
+"What about this?" Taiga asked.
+
+Leo pointed to the smaller stack. "That one's good."
+
+Taiga put it down. "Thanks."
 
 Near noon, Yoichi's voice carried over from the pool path.
 
@@ -326,29 +336,15 @@ Near noon, Yoichi's voice carried over from the pool path.
 
 "A LITTLE LATE FOR THAT!"
 
-Yoichi came around the fence first, carrying an empty bucket. Kieran followed with one pant leg soaked nearly to the knee and dirt across one sleeve.
+Yoichi came around the fence first, carrying an empty bucket. Kieran followed with one pant leg soaked nearly to the knee.
 
 "Dumbass tripped over the hose," Yoichi said. "Half a bucket down his boot."
 
-"I didn't see it."
+"It's fine." Kieran pulled the wet fabric away from his ankle. "Filter's clear."
 
-"It's bright blue."
+"Great. Go change before Aiden sees you."
 
-"Yeah, I noticed." Kieran pulled the wet fabric away from his ankle. "Filter's clear, though."
-
-Leo laughed. Kieran turned to him. "It's not funny."
-
-"Dude, trust me. It is."
-
-Yoichi put the bucket down outside the gate. "At least he works."
-
-"You sound surprised," Kieran said.
-
-"I remember you."
-
-That shut Kieran up for half a second. Then he smiled. "Fair."
-
-Taiga could remember Yoichi saying things in exactly that voice years ago, and Kieran holding off just long enough to make him think he'd managed to get a rise out of him. Across the path, Kieran glanced up, saw Taiga, and went on walking.
+The two of them went up the path. Taiga watched until they were past the fence, then picked up the pry bar again. Darius was already at the next block.
 
 ***
 
@@ -358,41 +354,19 @@ Aiden came out with another tray. "Kieran, you getting enough?"
 
 "Yes, sir. Thank you."
 
-Aiden looked at the half-finished sandwich. "That's not an answer. Eat another one."
+Aiden looked at the half-finished sandwich. "Eat another one."
 
 "I can finish this first."
 
 "That's a better answer."
 
-Aiden moved on. Leo leaned toward Taiga.
-
-"Does everybody here monitor food intake?"
+Aiden moved on. Leo leaned toward Taiga. "Does everybody here monitor food intake?"
 
 "Aiden is basically a grandma."
 
 "I HEARD THAT," Aiden called from the kitchen.
 
-Kieran smiled down at his plate. "I remember him being even worse."
-
-"You've survived this before?" Leo asked.
-
-"Yeah." Kieran finished the bite he was chewing. "Sorry about yesterday, by the way. I probably made the supermarket awkward."
-
-Leo picked up the other half of his sandwich. "It was already a supermarket. The ceiling lights had done most of the work."
-
-Kieran laughed. Taiga did too before he could stop himself. Both of them looked at him, so he reached for his glass and turned it around until the chipped bit of the rim was on the other side.
-
-"You didn't do anything to me," Leo added. "You're fine."
-
-Kieran nodded. "Thanks."
-
-Yoichi looked at Leo. "Sunball, you tell everybody they're fine?"
-
-"Only people who apologize for existing in produce sections."
-
-"That was lame."
-
-"There he is."
+Leo dropped his head over his plate to laugh. Taiga finished his sandwich and took another one off the tray. By the time they got up, Kieran was helping Yuri carry the empty plates back to the kitchen.
 
 ***
 
@@ -404,41 +378,43 @@ After lunch, Darius took them down the rest of the row with Lloyd. One of the lo
 
 "One board." Darius showed Leo how to mark it on the drawing. "Leave the rest."
 
-Taiga took a step back to see the wall and the next station together. "That means we're basically certified."
+Taiga took a step back to let them both see. "That means we're basically certified."
 
 "No."
 
-From behind the wall, Lloyd called, "I can print certificates!"
+Lloyd looked up from the plan. "I can print certificates!"
 
 "No," Darius said again. He took them on to the next block.
 
-By midafternoon they'd taken apart the worst two blocks. The old boards worth keeping went into a short stack by the fence. The discard pile was twice as high. Lloyd measured the base of one of the blocks and wrote the numbers on the back of his drawing.
+By midafternoon they'd taken apart the worst two blocks. The old boards worth keeping went into a short stack by the fence. The discard pile was twice as high. Lloyd turned the drawing over to write down the measurements while Taiga held the tape along the base of one of the blocks.
 
-"We can start putting this one back together tomorrow," he said.
+The pool gate banged again.
 
-On the way back Taiga stopped by the board he'd cracked that morning. It lay on the pile for Darius to check.
+"What was that last one?" Lloyd asked.
 
-"How much of this one can you reuse?" he asked.
+Taiga checked the tape. "Forty-eight."
 
-Darius picked it up by the sound end. "Most of this one. Bring it to the shed."
+"We can start putting this one back together tomorrow."
 
-They spent the rest of the shift carrying timber to the shed. The pool was still draining, and a brown line showed on the tiles above the water. Yuri had spread the cover out along the fence. Kieran was helping Yoichi lift a tub full of wet leaves into a wheelbarrow. It took them two tries. When they got it in, Yoichi took the handles and Kieran held the tub steady with both hands while Yoichi pushed. They went past the end of the field without stopping. Taiga had spent part of the morning imagining what sort of excuse Kieran would find to come over. He'd had all day to find one.
+They carried the boards they'd saved to the shed. The pool was still draining, and a brown line showed on the tiles above the water. By the time Taiga and Leo took the last board in, Yuri was gathering up the empty buckets and Yoichi was folding the pool cover.
 
-By the time Taiga reached the shed, Leo had the last board propped against his hip and the door wedged open with his boot.
+"Against the back wall," Leo said, holding the board on edge. "I already checked."
 
-"Where did Darius say he wanted these?"
-
-"Against the back wall. I checked."
-
-"Good." Taiga took the other end. "Door's narrower than it looks."
+"Good. Mind the door."
 
 "I know. I hit it twice."
 
-Taiga laughed. They turned the board on its edge and carried it in.
+Taiga laughed. They got the board through on edge and laid it flat on the stack. On the way out, Taiga saw Kieran coming up the path with the brushes and caught the door before it swung shut.
+
+"Thanks," Kieran said.
+
+"Sure."
+
+Taiga let go once Kieran had it and went to catch up with Leo.
 
 ***
 
-By ten, the cabin had gone quiet. Leo sat cross-legged on his bunk with his phone balanced against one knee. Taiga lay on top of his blanket. The supermarket kept replaying in pieces. Kieran saying his name. The basket against his hip. *That sounds about right.* Then the sound of the car on the gravel that morning, when Taiga had still been sitting at the table with his coffee.
+By ten, the cabin had gone quiet. Leo sat cross-legged on his bunk with his phone balanced against one knee. Taiga lay on top of his blanket, trying to decide if he could be bothered to get up and turn the light off.
 
 Leo tapped something on his phone. "Enzo says Yoichi sounds like he'd bite somebody."
 
@@ -460,6 +436,6 @@ Taiga flattened a wrinkle in the blanket with the heel of his hand. The fabric b
 
 Leo put the phone down on the blanket. "Okay. You can leave it there if you want."
 
-Taiga wanted to pull Leo against him the way he had at the falls. He got up and sat on the edge of Leo's bunk. Leo shifted his knee out of the way, and Taiga held out his hand. Leo took it.
+Taiga got up and sat on the edge of Leo's bunk. Leo shifted his knee out of the way, and Taiga held out his hand. Leo took it.
 
 "Thanks for not asking more," Taiga said.
