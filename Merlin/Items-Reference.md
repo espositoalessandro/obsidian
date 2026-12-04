@@ -12,13 +12,13 @@
 
 ## Legendary relics
 
-- [[Bibles/Worldbuilding/Magical-Items#Holy Grail|Holy Grail]] — The original Merlin/Ambrosius binds his **entire soul** into a temporal **lens**. Calibrated to biased memories of the lost peaceful Camelot, it examines **possible paths converging on a loose starting configuration** and is **blind beyond the focus**. It **cannot directly intervene** or reshape souls. Its observation unintentionally exposes destiny's structure to rare **Seers**. Galahad's part, Avalon's healing reputation and physical longevity remain open.
+- [[Bibles/Worldbuilding/Magical-Items#Holy Grail|Holy Grail]] — The original Merlin/Ambrosius joins the surviving Round Table's final soul-bound legacy and eventually binds his **entire soul** into a temporal **lens**. Galahad contributes only part of his soul and remains mobile. Calibrated to biased memories of the lost peaceful Logres, it examines **possible paths converging on a loose starting configuration** and is **blind beyond the focus**. It **cannot directly intervene** or reshape souls. Its observation unintentionally exposes destiny's structure to rare **Seers**. Galahad's exact later role and survival mechanism, as well as Avalon's healing reputation, remain open; the Grail need not be located on Avalon.
 - [[Bibles/Worldbuilding/Magical-Items#Highland Portkey|Highland Portkey]] — The object said to lead to Avalon. Its form and rules are open.
-- [[Bibles/Worldbuilding/Magical-Items#Excalibur|Excalibur]] — Arthur seeks the sword and a claim the North will recognize in Book II.
+- [[Bibles/Worldbuilding/Magical-Items#Excalibur|Excalibur]] — Artorius's sword, enchanted by Ambrosius and set in an anvil; original Lancelot's entire bound soul sustains it. The present Arthur eventually draws it, but it **breaks during Morgana's defeat**, freeing Lancelot's soul to depart. The sword's selection criteria, powers and final battle mechanics remain open.
 - [[Bibles/Worldbuilding/Magical-Items#Excalibur's scabbard|Excalibur's scabbard]] — A protection against bleeding in Malory. Its role here is open.
 - [[Bibles/Worldbuilding/Magical-Items#Round Table|Round Table]] — Arthur presided over twelve knights in the earlier life.
-- [[Bibles/Worldbuilding/Magical-Items#Siege Perilous|Siege Perilous]] — A possible way to explore destiny alongside the Grail.
-- [[Bibles/Worldbuilding/Magical-Items#Bleeding Lance|Bleeding Lance]] — An optional Grail relic.
+- [[Bibles/Worldbuilding/Magical-Items#Siege Perilous|Siege Perilous]] — An ancient relic potentially made as part of the surviving Round Table's collective soul-bound endeavour; donor and powers undecided.
+- [[Bibles/Worldbuilding/Magical-Items#Bleeding Lance|Bleeding Lance]] — An ancient relic potentially linked to the surviving Round Table's sacrifice; exact power, donor and role undecided.
 
 ## Family heirlooms
 
