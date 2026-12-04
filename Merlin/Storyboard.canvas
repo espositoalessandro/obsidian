@@ -2,14 +2,10 @@
 	"nodes":[
 		{"id":"0000000000001f41","type":"group","x":5440,"y":-52,"width":7800,"height":2055,"color":"5","label":"BOOKS II–III · Excalibur, Camelot and the rival crowns"},
 		{"id":"0000000000001f40","type":"group","x":-45,"y":-52,"width":5405,"height":2055,"color":"5","label":"BOOK I · Hogwarts and Avalon"},
-		{"id":"0000000000001f43","type":"group","x":-2080,"y":2720,"width":12100,"height":740,"color":"6","label":"Logres, Ambrosius and the birth of prophecy"},
+		{"id":"0000000000001f43","type":"group","x":-2560,"y":2160,"width":12100,"height":740,"color":"6","label":"Logres, Ambrosius and the birth of prophecy"},
 		{"id":"0000000000000068","type":"text","text":"### Disguised as a storyteller, Salazar watches Merlin","x":0,"y":435,"width":470,"height":120,"color":"4"},
 		{"id":"a10000000000001d","type":"text","text":"### Salazar gets Merlin out of the village","x":560,"y":435,"width":470,"height":120,"color":"4"},
-		{"id":"000000000000008a","type":"text","text":"### Artorius and Medraut die, and Logres falls","x":-1920,"y":3215,"width":470,"height":120,"color":"6"},
-		{"id":"000000000000008b","type":"text","text":"### Ambrosius preserves his memories of Logres in a Pensieve","x":-1360,"y":3215,"width":470,"height":120,"color":"6"},
-		{"id":"000000000000008c","type":"text","text":"### Ambrosius makes the Grail to seek another beginning","x":-800,"y":3215,"width":470,"height":120,"color":"6"},
 		{"id":"0000000000000069","type":"text","text":"### Albion’s soldiers search the village for a mage","x":0,"y":1102,"width":380,"height":120},
-		{"id":"000000000000008f","type":"text","text":"### Ambrosius’s soul remains bound to the Grail on Avalon, with Galahad","x":2780,"y":3215,"width":470,"height":120,"color":"6"},
 		{"id":"000000000000006a","type":"text","text":"### Percival, a friend of Merlin, dies in the fire","x":605,"y":80,"width":380,"height":120,"color":"3"},
 		{"id":"0000000000000078","type":"text","text":"### Arthur’s parents hide him in the North","x":440,"y":790,"width":425,"height":120,"color":"5"},
 		{"id":"4c6f9d89996f4094","type":"text","text":"### The emissary finds them outside Hogwarts\n","x":3365,"y":1755,"width":300,"height":120,"color":"1"},
@@ -38,7 +34,6 @@
 		{"id":"05b91693f579bcf0","type":"text","text":"### Salazar takes Merlin to Hogwarts","x":1120,"y":435,"width":240,"height":120,"color":"4"},
 		{"id":"0000000000000079","type":"text","text":"### Mordred follows Arthur’s ring","x":1630,"y":1400,"width":470,"height":120,"color":"2"},
 		{"id":"c1e1a19bfc9ee338","type":"text","text":"### Merlin goes to Hogwarts","x":1488,"y":1096,"width":315,"height":112},
-		{"id":"000000000000008d","type":"text","text":"### The Grail’s search gives rise to the first Seers","x":440,"y":2760,"width":470,"height":120,"color":"6"},
 		{"id":"87a77e4e9bf595bc","type":"text","text":"### Morgana seeks mages\n","x":10,"y":1715,"width":360,"height":75,"color":"1"},
 		{"id":"000000000000008e","type":"text","text":"### Morgana hears a prophecy of ruin within her family","x":10,"y":1815,"width":360,"height":85,"color":"1"},
 		{"id":"1f147410e6e2d0ec","type":"text","text":"### Merlin cannot accept the outcome ","x":11080,"y":1102,"width":350,"height":115},
@@ -70,7 +65,12 @@
 		{"id":"0000000000000097","type":"text","text":"### Gray · Shared events　 Green · Salazar　 Yellow ·  Friendships　 Blue · Merlin and Arthur　 Orange · Mordred　 Red · Morgana　 Purple · Ambrosius, the Grail and prophecy","x":-1520,"y":730,"width":1110,"height":120},
 		{"id":"000000000000007c","type":"text","text":"### Salazar and Godric fall out","x":8025,"y":435,"width":470,"height":120,"color":"4"},
 		{"id":"000000000000007b","type":"text","text":"### Salazar teaches Soul Magic","x":7140,"y":435,"width":470,"height":120,"color":"4"},
-		{"id":"b94e6a83acb7a590","type":"text","text":"### Salazar's lessons grow darker","x":6230,"y":435,"width":470,"height":120,"color":"4"}
+		{"id":"b94e6a83acb7a590","type":"text","text":"### Salazar's lessons grow darker","x":6230,"y":435,"width":470,"height":120,"color":"4"},
+		{"id":"000000000000008a","type":"text","text":"### Artorius and Medraut die, and Logres falls","x":-2400,"y":2655,"width":470,"height":120,"color":"6"},
+		{"id":"000000000000008b","type":"text","text":"### Ambrosius preserves his memories of Logres in a Pensieve","x":-1840,"y":2655,"width":470,"height":120,"color":"6"},
+		{"id":"000000000000008c","type":"text","text":"### Ambrosius makes the Grail to seek another beginning","x":-1280,"y":2655,"width":470,"height":120,"color":"6"},
+		{"id":"000000000000008d","type":"text","text":"### The Grail’s search gives rise to the first Seers","x":-40,"y":2200,"width":470,"height":120,"color":"6"},
+		{"id":"000000000000008f","type":"text","text":"### Ambrosius’s soul remains bound to the Grail on Avalon, with Galahad","x":3535,"y":2640,"width":470,"height":120,"color":"6"}
 	],
 	"edges":[
 		{"id":"000000000000e002","fromNode":"000000000000006b","fromSide":"right","toNode":"000000000000006c","toSide":"left","color":"4"},
