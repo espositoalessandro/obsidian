@@ -3,33 +3,33 @@
 Taiga opened the room 317 door at 12:36 and found Caleb kneeling beside the mini-fridge with a thermometer in one hand.
 Obviously.
 
-Caleb looked over. “Hi.”
+Caleb looked over. "Hi."
 
-“Hi. What happened?”
+"Hi. What happened?"
 
-“Nothing.”
+"Nothing."
 
-“Then why are you measuring the refrigerator?”
+"Then why are you measuring the refrigerator?"
 
-“I unplugged it before leaving.”
+"I unplugged it before leaving."
 
-“So?”
+"So?"
 
-“It needs to stabilize before I put food back.”
+"It needs to stabilize before I put food back."
 
-Taiga looked at the three containers sitting on Caleb's desk. “You brought food from home.”
+Taiga looked at the three containers sitting on Caleb's desk. "You brought food from home."
 
-“Yes.”
+"Yes."
 
-“How much?”
+"How much?"
 
-Caleb looked at the containers. “Too much.”
+Caleb looked at the containers. "Too much."
 
-Taiga smiled and dropped his duffel and luggage beside his bed. 
+Taiga smiled and dropped his duffel and luggage beside his bed.
 
-“You had a good break?”
+"You had a good break?"
 
-Caleb stood. “Mostly. Maya came for New Year's. My mother asked about graduate school four times.”
+Caleb stood. "Mostly. Maya came for New Year's. My mother asked about graduate school four times."
 
 "Did you tell her that you're a freshman?"
 
@@ -39,15 +39,15 @@ Caleb stood. “Mostly. Maya came for New Year's. My mother asked about graduate
 
 "No."
 
-“Excellent.”
+"Excellent."
 
 Caleb put the thermometer on the shelf, then looked at Taiga's suitcase.
 
-“How was Camp Buddy?”
+"How was Camp Buddy?"
 
-“Still there.”
+"Still there."
 
-Five minutes later, Caleb asked whether Taiga had used the last of the printer paper before break. 
+Five minutes later, Caleb asked whether Taiga had used the last of the printer paper before break.
 
 Normal life resumed, and Taiga unpacked.
 
@@ -70,13 +70,13 @@ Normal life resumed, and Taiga unpacked.
 **Enzo:** it's for the record
 **Enzo:** the others may not know
 
-**Evan:** I could sense your presence from outside the entrance arc
+**Evan:** I could sense your presence from outside the entrance arch
 
 **Enzo:** 😎
 
 **Evan:** By the way, I'm here as well!
 
-**Leo:** **@Taiga**? 
+**Leo:** **@Taiga**?
 **Leo:** you returned to civilization?
 
 **Taiga:** unfortunately
@@ -93,20 +93,20 @@ Not packed, exactly. A lot of people still weren't back. But enough tables were 
 
 Taiga heard Enzo before he found them.
 
-“I'm saying there is no reason to put raisins in anything.”
+"I'm saying there is no reason to put raisins in anything."
 
-“That is not what you were saying,” Gav replied.
+"That is not what you were saying," Gav replied.
 
-“It was the central argument.”
+"It was the central argument."
 
-“No. Your central argument was that raisins are an insult to grapes.”
+"No. Your central argument was that raisins are an insult to grapes."
 
-“Which they are.”
+"Which they are."
 
 Two tables had been pushed together near the windows. Almost everyone was already there.
 Taiga immediately spotted the only blond head in the group. Leo spotted him too and beamed.
 
-“There he is!”
+"There he is!"
 
 For some stupid reason, Taiga's stomach decided to give a quick turn.
 He shook his head.
@@ -114,13 +114,13 @@ Whatever.
 
 "Hey."
 
-Enzo pointed a fry at Taiga. “Akatora, settle something. Raisins.”
+Enzo pointed a fry at Taiga. "Akatora, settle something. Raisins."
 
-“No.”
+"No."
 
-He slapped the table once. “Thank you.”
+He slapped the table once. "Thank you."
 
-“You didn't even ask the question yet,” Gav objected.
+"You didn't even ask the question yet," Gav objected.
 
 "That's still an answer."
 
@@ -134,20 +134,20 @@ Taiga hooked his jacket over the empty chair beside Gav.
 
 Leo reached across the table and stole one of Enzo's fries.
 
-“Hey!”
+"Hey!"
 
-“You were busy.”
+"You were busy."
 
-“I was talking.”
+"I was talking."
 
-“Exactly.”
+"Exactly."
 
 Taiga went to get food before Enzo could turn the theft into a legal dispute.
 By the time he came back, Gav had apparently decided the raisin argument required science.
 
-“Raisins have a higher sugar concentration by weight because most of the water is removed.”
+"Raisins have a higher sugar concentration by weight because most of the water is removed."
 
-“See? They're even bad for your teeth,” Enzo said.
+"See? They're even bad for your teeth," Enzo said.
 
 Scott raised his hand. "I like raisins, though..."
 
@@ -157,9 +157,9 @@ Taiga sat and opened his drink. The conversation moved on to their breaks.
 
 Evan had spent most of the break with family. Gav had apparently received a new chess set and then complained that the pieces were weighted badly. Aaron had trained twice during the break because, according to him, sitting still for three weeks would have killed him.
 
-“What about you, Scott?” Evan asked.
+"What about you, Scott?" Evan asked.
 
-Scott paused with his fork halfway to his mouth. “Uh—good. It was good.”
+Scott paused with his fork halfway to his mouth. "Uh—good. It was good."
 
 Across the table, Leo was telling Aaron something about a delayed connection on the way back. He moved his hands when he talked, nearly hit his cup, caught it at the last moment and kept going.
 
@@ -169,7 +169,7 @@ Across the table, Leo was telling Aaron something about a delayed connection on 
 
 Enzo looked offended. "I was mourning the warmth of our homeland."
 
-Leo looked at Taiga. “He complained from the airport to campus.”
+Leo looked at Taiga. "He complained from the airport to campus."
 
 "And you didn't?"
 
@@ -194,9 +194,9 @@ Finally, Mercer blew his whistle.
 
 "That was almost pathetic. I can see how much you've slacked off for three weeks. Conference season is about to start. Get back in shape as soon as possible if you want to take part in it."
 
-A couple of players groaned; others looked excited. 
+A couple of players groaned; others looked excited.
 
-“It's the schools in our conference playing each other for points,” Evan explained in the locker room. "It's more or less like a professional season. Two matches against each university. One point for a draw, three for a win."
+"It's the schools in our conference playing each other for points," Evan explained in the locker room. "It's more or less like a professional season. Two matches against each university. One point for a draw, three for a win."
 
 "How many teams are in it?" Taiga asked.
 
@@ -207,7 +207,7 @@ Great.
 The hot shower felt like a blessing. He could slowly feel his toes again.
 The locker room was nearly empty by the time Taiga came out. He had stayed under the hot water longer than necessary because the walk back to Residence was going to be miserable, and heat was currently free.
 
-When he came out with a towel around his waist, most of the team had already gone. Scott was closing his locker, Aaron was arguing with someone on the phone about train tickets, and Leo stood three lockers down from Taiga wearing only a pair of tracksuit pants, his hair still wet from the shower.
+When he came out with a towel around his waist, Scott was closing his locker, Aaron was arguing with someone on the phone about train tickets, and Leo stood three lockers down from Taiga wearing only a pair of tracksuit pants, his hair still wet from the shower.
 
 "Holy fuck—"
 
@@ -224,13 +224,13 @@ Leo came over and handed him both ends.
 
 "Alright, turn," Taiga said.
 
-He smiled and turned his back to him. “See, this is why I keep you around.”
+He smiled and turned his back to him. "See, this is why I keep you around."
 
 "Shut up."
 
 "Wow, feeling bossy today?"
 
-Taiga rolled his eyes put the necklace around his neck and held the two ends in his hands. They were nastier than he expected.
+Taiga rolled his eyes, put the necklace around Leo's neck and held the two ends in his hands. They were nastier than he expected.
 Leo's damp hair kept making things harder.
 
 "These fuckin—Hold your hair."
@@ -255,7 +255,7 @@ Taiga exhaled and tried once more. Again, he couldn't help but touch Leo with hi
 Something dropped lightly in his stomach and didn't stop there. The sensation traveled lower, behind the towel.
 He felt his dick twitch slightly.
 
-Panic immediately flooded his system. 
+Panic immediately flooded his system.
 
 He gave everything he had to focus on those freaking clasps and finally managed to snap them together.
 
@@ -271,21 +271,21 @@ Taiga kept dressing as fast as he could.
 
 ***
 
-By Friday, Olympus had regained its population and immediately become annoying again. The paths filled, the mess hall had lines, and the dorm common room was loud. 
+By Friday, Olympus had regained its population and immediately become annoying again. The paths filled, the mess hall had lines, and the dorm common room was loud.
 
 Nora returned with too many photos of Oliver, three complaints about her family and a new haircut Taiga failed to notice until she informed him he had failed to notice.
 
-“It's shorter!”
+"It's shorter!"
 
-Taiga looked. “Barely.”
+Taiga looked. "Barely."
 
-“It's at least six centimeters.”
+"It's at least six centimeters."
 
-“That's practically invisible.”
+"That's practically invisible."
 
-“...You're hopeless.”
+"...You're hopeless."
 
-Friday afternoon, the Apollo group chat began went on fire.
+Friday afternoon, the Apollo group chat went wild.
 
 **Enzo:** HOUSE PARTY TONIGHT
 
@@ -297,12 +297,12 @@ Friday afternoon, the Apollo group chat began went on fire.
 
 **Enzo:** that's censorship
 
-**Leo:** i support artistic freedom 
+**Leo:** i support artistic freedom
 **Leo:** but also he is right that playlist was a crime
 
 **Enzo:** you all got no taste
 
-Taiga read the messages while sitting in the library. 
+Taiga read the messages while sitting in the library.
 After ten minutes, Leo sent him a private message.
 
 **Leo:** you coming tonight?
@@ -392,7 +392,7 @@ A few minutes later Taiga had a soda, a plate with two slices of pizza and a pla
 
 By eight-thirty, more people had arrived. Zoe came in with two people Taiga vaguely recognized from around campus. Two volleyball players Taiga had seen around campus took over one end of the table. Somebody from track brought a card game that required shouting numbers.
 
-Eventually, charades took over. Mostly because of Enzo. 
+Eventually, charades took over. Mostly because of Enzo.
 
 "No private signals," he announced, pointing at Aaron and Sofia.
 
@@ -431,7 +431,7 @@ Gav looked personally wounded.
 
 "That's clearly a theropod posture."
 
-"SHUSH YOU CANNOT TALK." Enzo shouted.
+"SHUSH! YOU CANNOT TALK!" Enzo shouted.
 
 Gav groaned and tried again. This time he clearly mimicked a T-Rex posture.
 
@@ -459,11 +459,11 @@ Scott's shoulders dropped in relief.
 
 "That was a sunrise?"
 
-"It— it starts with one."
+"It- it starts with one."
 
 "He's technically right," Gav said.
 
-A few people later, Aaron's turn arrived.  
+A few people later, Aaron's turn arrived.
 He unfolded his slip and smiled. "Oh, easy."
 
 He put both hands on his hips, puffed out his chest and started walking around the center of the room like he owned it.
@@ -474,7 +474,7 @@ The room laughed and Aaron stopped. "Fuck you."
 
 Then he raised a fist to the ceiling and looked upward.
 
-"Ha!", Gav said. "Superman!"
+"Ha!" Gav said. "Superman!"
 
 "Yes."
 
@@ -484,18 +484,17 @@ Taiga's turn came four people later. He unfolded the slip:
 
 He stood up and spread both arms, slightly tilting his head upwards.
 
-"Jesus Christ?" Leo suggested. 
+"Jesus Christ?" Leo suggested.
 
-A few people laughed. Taiga lowered his arms and exhaled. He moved to the side, 
-pretended to grab something and pulled it upward.
+A few people laughed. Taiga lowered his arms and exhaled. He moved to the side, pretended to grab something and pulled it upward.
 
 "...Dancing?" Evan tried.
 
 Taiga shook his head. He pointed at the imaginary thing, then mimed it sinking.
 
-Enzo raised a hand. "Oh! Oh! I know that one! UGH- What was the name... Rich people drowning!"
+Enzo raised a hand. "Oh! Oh! I know that one! UGH—what was the name... Rich people drowning!"
 
-Taiga stopped and looked at him. 
+Taiga stopped and looked at him.
 
 "THAT COUNTS," Leo shouted.
 
@@ -515,10 +514,10 @@ Taiga stared at him. "You said Jesus Christ."
 
 "We'll see what you pull out."
 
-Leo's turn arrived ten minutes later. 
+Leo's turn arrived ten minutes later.
 He unfolded his slip and stood. He cradled an imaginary baby, then traced a circle over his head with one finger.
 
-"Uh- Nanny McPhee?" someone said.
+"Uh... Nanny McPhee?" someone said.
 
 Leo frowned and shook his head. He bent forward and started pawing at the floor with one foot.
 Sofia stared.
@@ -533,7 +532,7 @@ The timer ran out while Leo was still on the floor.
 
 "It was The Godfather," he said.
 
-"You were acting a horse?"
+"You were playing a horse?"
 
 "THE HORSE HEAD," Leo said, still laughing.
 
@@ -545,10 +544,10 @@ Taiga lightly kicked him while he was still on the ground.
 
 Charades dissolved half an hour later, and the room fragmented again.
 By eleven, it had become hot. Conversations stacked on top of one another and people moved constantly.
-Taiga looked at his empty cup and went to the kitchen to take another soda.
-When he saw that it was almost jam-packed, he changed his mind. 
+Taiga looked at his empty cup and went to the kitchen to get another soda.
+When he saw that it was almost jam-packed, he changed his mind.
 
-Okay, timeout. He needed a pause. 
+Okay, timeout. He needed a pause.
 
 He still didn't feel like going back to his room, so he picked up his jacket and crossed the hall. Past the film room, at the end of the corridor, there was the balcony door already half open.
 
@@ -558,34 +557,34 @@ He turned. Surprise crossed his face for a second, then a smile.
 
 "Oh, hey!"
 
-Taiga stepped outside and pulled the door mostly closed behind him. 
+Taiga stepped outside and pulled the door mostly closed behind him.
 
-“You're going to freeze.”
+"You're going to freeze."
 
-“Probably.”
+"Probably."
 
-“Then why are you out here?”
+"Then why are you out here?"
 
 Leo looked toward the windows behind them, where music thumped faintly through the glass.
 
-“I'm just taking some fresh air.”
+"I'm just getting some fresh air."
 
-“I thought crowds were your fresh air.”
+"I thought crowds were your fresh air."
 
-He laughed. “Sometimes even I need a pause.” 
+He laughed. "Sometimes even I need a pause."
 
 Then he turned to the railing. Taiga looked at him for a few seconds.
 
-“Okay. I'll leave you alone, then.”
+"Okay. I'll leave you alone, then."
 
 Taiga was about to go back inside when Leo turned suddenly and grabbed his sleeve.
 
-“No, no, it's okay. You can stay if you want. I don't mind.”
+"No, no, it's okay. You can stay if you want. I don't mind."
 
 Taiga stared at him without answering for a second, then moved beside him at the railing.
 The balcony overlooked the practice fields, where snow remained in thin gray-white lines along the edges nobody had walked. The pitch lights were off, and without them the Sports Zone looked unfamiliar.
 
-Leo exhaled into his hands. “Okay, this was a better plan in October.”
+Leo exhaled into his hands. "Okay, this was a better plan in October."
 
 "Then go inside."
 
@@ -613,7 +612,7 @@ After a pause, Leo continued. "Maybe sometimes, when I talk to too many differen
 
 "Yeah... It's like I'm trying to hold onto everything that's happening and all the things people tell me. I guess then my brain needs some time to digest it."
 
-Taiga thought about every stupid detail Leo seemed able to remember about every conversation. That made sense, somehow. 
+Taiga thought about every stupid detail Leo seemed able to remember about every conversation. That made sense, somehow.
 It also seemed exhausting. Taiga would have needed half a day to process half of the stuff.
 
 "Sounds rough."
@@ -626,7 +625,7 @@ It was more everything around it that didn't sit well with Taiga. But whatever.
 
 "I am!" Leo smiled. There was no hesitation in his voice. "I like when people rely on me."
 
-Taiga nodded, but didn't answer. 
+Taiga nodded, but didn't answer.
 
 After a while, Leo said, "So!"
 
@@ -656,6 +655,6 @@ Taiga smiled. After a brief pause, he said, "I ended up declaring CS."
 
 Taiga pulled out his phone and checked the schedule. Leo leaned over to see.
 
-"Oh," Leo smiled. "This is gonna be such a fun semester."
+"Oh." Leo smiled. "This is gonna be such a fun semester."
 
 Taiga smelled trouble.
