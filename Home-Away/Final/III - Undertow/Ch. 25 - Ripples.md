@@ -1,4 +1,4 @@
-### Chapter 25
+### Chapter 25 - Ripples
 
 "I didn't expect to see you here," Kieran said, adjusting the basket against his hip. 
 
@@ -259,4 +259,82 @@ Taiga looked up to see Yoichi and Kieran passing nearby to reach the pool, holdi
 "I can put this down if you need a minute."
 
 Taiga got his hands under his end of the board. "I've got it."
+
+***
+
+When Aiden came calling them for lunch, they had spent the morning pulling out the wooden panels without talking much. Taiga had tried focusing on working, but his eyes kept going towards Kieran working in the pool. 
+
+"Oh finally," Leo said, dropping his end of a panel. "I am starving."
+
+Taiga realized his stomach was grumbling as well. "Yeah, me too."
+
+At lunch, Kieran sat at the far end of the table next to Yuri. He'd changed his jeans, but there was still a muddy line around the side of one boot. Leo took the seat beside Taiga and tore his sandwich in half.
+
+Aiden came out with another tray. "Kieran, you getting enough?"
+
+"Yes, sir. Thank you."
+
+He looked at the half-finished sandwich. "Mmh. Doesn't look like it."
+
+"Y-Yeah, don't worry, I just take my time."
+
+Taiga glanced at him. Slow as ever. It always took him forever to finish a fucking sandwich.
+
+Aiden moved on. Leo leaned toward Taiga. "Does everybody here monitor food intake?"
+
+"Aiden is basically a grandma."
+
+"I HEARD THAT," Aiden called from the kitchen.
+
+Leo dropped his head over his plate to laugh. Taiga chuckled as well while taking another sandwich off the tray.
+
+***
+
+By midafternoon they'd taken apart the worst two blocks. The old boards worth keeping went into a short stack by the fence. The discard pile was twice as high.
+Lloyd turned the drawing over to write down the measurements while Taiga held the tape along the base of one of the blocks.
+
+"What was that last one?" Lloyd asked.
+
+Taiga checked the tape. "Forty-eight."
+
+"We can start putting this one back together tomorrow. I'm gonna need more lumber though, scraps will not be enough."
+
+"We can go now," Darius said. 
+
+Lloyd considered. "Mh. You're right, we wouldn't be able to do much more now anyway."
+
+Darius turned towards Taiga. "Can you handle the rest?"
+
+"Yeah."
+
+They carried the boards they'd saved to the shed, while Lloyd and Darius went out with the pick-up.
+The pool was still draining, and a brown line showed on the tiles above the water. By the time Taiga and Leo took the last board in, Yuri was gathering up the empty buckets and Yoichi was folding the pool cover.
+
+Leo brushed the sweat off his forehead with his hand. "Whew, I believe that's it."
+
+Taiga rested his hands over his hips. "Yeah, I think that's it."
+
+"Great job, sweethearts," Yuri said while passing by. "Why don't you go freshen up a bit before dinner?"
+
+"I'll gladly take the offer," Leo said.
+
+Taiga shook his head. "Lazy ass."
+
+"Hey, I'm full of mud, rotten wood and sweat."
+
+"Wilderness."
+
+"Oh, fuck off."
+
+***
+
+Back in the cabin, they left their dirty clothes right next to the door.
+
+"Brrr. Okay, now I'm freezing."
+
+Taiga pulled down his pants and dropped them in the pile.
+
+"Yeah, let's hit the showers."
+
+Leo didn't ask twice and finished getting naked. 
 
