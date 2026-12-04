@@ -99,3 +99,164 @@ Outside, the air had cooled. Taiga took two bags and Leo took the other two. The
 By the time they reached the camp arch, Leo had moved on to whether Aiden would let him make garlic bread.
 
 ***
+
+At dinner, Aiden set a bowl of pasta in the middle of the table. "Your friend has good priorities," he told Taiga.
+
+"I asked one question," Leo said.
+
+"And it was the right question."
+
+Yoichi pulled his chair in. "You sighed about pasta."
+
+"That was private."
+
+"You did it next to me."
+
+"That doesn't make it public."
+
+Lloyd came in with a roll of drawings under his arm and sat across from Goro. He managed about three bites before he cleared the bread basket out of the way and spread a sheet across his end of the table.
+
+"Well," he said. "I finished the assessment of the sports ground. It needs an... overhaul."
+
+Goro frowned. "What do you mean?"
+
+Darius moved his glass onto a corner of the sheet. "Tell them about the blocks first."
+
+"Hey, I was going to ease into it."
+
+"How bad is it?" Yoshinori asked.
+
+"Well... Most of the blocks on the obstacle course need rebuilding," Lloyd said. "We kept putting them off while we were doing the renovations. Now some of the boards are rotten and the frames are coming loose."
+
+"That was supposed to be on the list for cleaning," Goro said.
+
+"It was." Lloyd slid the drawing toward him, and Darius lifted his glass out of the way. "I wouldn't risk making campers run and jump over rotten boards. Someone could get hurt pretty seriously."
+
+Taiga leaned forward. Lloyd had marked most of the blocks on the plan with an X. When he'd taken Leo past the course on Sunday, the worst he'd noticed was the chipped paint.
+
+"How many can we keep?" Goro asked.
+
+"A few," Darius said. "We'll start with the worst ones tomorrow and see what we can save."
+
+"There's the pool, too," Yoshinori said.
+
+"The pool needs draining and scrubbing," Lloyd said. "The filter's clogged with leaves and dirt. We'll have to clear that out too."
+
+"I can help with that after I finish in the equipment room," Yuri said. "Did anybody take the long-handled brushes out of the shed?"
+
+"I saw them when we did inventory," Leo said. 
+
+Yoshinori turned his clipboard over. "All right. Tomorrow we start on the blocks and get the pool draining. Goro, can we put off the rest of the cabin checks?"
+
+"Until next week, as long as the ones we are using have been checked."
+
+"They have." Yoshinori made a note. His pencil hovered above the next line. "This could set us back a whole week. Not a disastrous problem, but I'd report it to Mr. Clermont."
+
+Goro was brushing his chin with his fingers. "I agree. I'll take care of that."
+
+Leo turned towards Taiga. "So... uh, what does this mean?"
+
+Taiga exhaled. "It means... that our week has just become significantly worse."
+
+***
+
+On Wednesday morning, Taiga and Leo were finishing their coffee in the mess hall while Yoshinori went over the assignments with Yoichi. Taiga heard a car coming up the gravel drive and looked out. He didn't recognize it, though.
+
+"Are we waiting for someone?"
+
+Yoshinori glanced at the window, then went outside.
+
+Leo yawned. "Who the hell could it be this early in the morning?"
+
+Taiga shrugged. "No idea."
+
+From the window, he could just see the driver's door open. A boot came down onto the gravel, then the rest of Kieran. He had a duffel over one shoulder and a pair of work gloves tucked into one hand.
+
+Taiga slowly set his mug down. 
+
+Leo leaned toward the window. "Wait, isn't that...?"
+
+Yoshinori waited in the camp grounds. Taiga noticed a smile on his face. He... wasn't surprised. At all.
+
+Kieran approached and shook his hand. Yoshinori welcomed him with something resembling a *good morning* and a *welcome back*. 
+
+Taiga couldn't believe what he was actually looking at, so he stood and went outside, with Leo tagging behind.
+
+Kieran immediately turned toward him. "Oh, morning, Taiga."
+
+"Wh- What are you doing here?"
+
+Kieran looked down at the gloves. "I called Scoutmaster Yoshi last night."
+
+"He asked if we still needed volunteers," Yoshinori intervened. "Yoichi needed someone with him at the pool."
+
+"What? You knew?"
+
+Yoshinori kept his unnerving calm. "Yes, he called me when you were already in the cabin."
+
+"I-I said I would consider it, though," Kieran said, "So perhaps that's why-"
+
+"I don't care. What are you doing here, Kieran?" Taiga repeated.
+
+"Taiga," Yoshinori said.
+
+Kieran put his hands forward. "N-No, it's alright. He's right to be upset, we met yesterday at the grocery store for the first time after... uh, a long time, so..."
+
+"You met yesterday?"
+
+"Y-Yeah, he told me that you guys were doing work here and that Taiga and Leo volunteered, so I figured that you might appreciate another pair of hands?"
+
+Taiga wasn't buying this. "Why?"
+
+"Taiga," repeated Yoshinori, "we are, in fact, in need of help. Especially after what Lloyd reported yesterday. I was considering calling a couple of other scoutmasters, so Kieran is really welcomed."
+
+He felt a vein pulsing on his temple. Unfortunately, Yoshinori was right. There was no need to turn down Kieran's offer or to create drama in advance.
+
+Yoichi burst out of the mess hall, still munching on a piece of toast. "What the heck is going on?"
+
+Kieran looked up. "Hey, Yoichi."
+
+He stared at him for a couple of seconds. "Been a while."
+
+"Eheh, yeah..."
+
+Yoichi nodded toward Kieran's hand. "Those gloves better not be decorative."
+
+"Oh- No, I promise to work hard."
+
+"You can leave your things in Cabin Three," Yoshinori told Kieran. "Yoichi, take him down to the pool after that. Yuri will join you when she's done."
+
+"Ugh, fine." Yoichi started down the steps.
+
+"Taiga, Leo, you're with Darius at the course," Yoshinori continued. "Lloyd will bring you his drawings."
+
+Leo backed up a step to let Yoichi pass. "Alright."
+
+Taiga bit his lips. "Let's go", He eventually said to him.
+
+***
+
+Darius led them across the running track to the obstacle course. The climbing rope hung at the far end, and Taiga could see the pool through the fence. The painted blocks still looked the way they had on Sunday. Then Darius pushed down on the nearest one and the top shifted under his hand.
+
+"Start with this one," Darius said. He pointed out the boards he'd already loosened. "Stack anything we can reuse by the fence. I'll check the frame."
+
+Leo nodded and handed a pry bar to Taiga. He wedged the bar under the first board, but the soft end split with a crack.
+
+"Easy," Darius said. "We can still use the other end of that one."
+
+"It's rotten."
+
+"Only at one end. It's good wood."
+
+Taiga moved the bar farther up. Leo crouched at the other end to hold the board steady. The rest came up in one piece, with the wood torn around the old nail holes.
+
+Taiga looked up to see Yoichi and Kieran passing nearby to reach the pool, holding the long-handled brushes. When Taiga looked down, Leo had his end of the board up and was waiting.
+
+"You know you look really pissed, right?" Leo said.
+
+"Yeah, I know."
+
+"Okay. I can put this down if you need a minute."
+
+Taiga got his hands under his end of the board. "I've got it."
+
