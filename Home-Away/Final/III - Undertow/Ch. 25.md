@@ -256,7 +256,7 @@ Taiga looked up to see Yoichi and Kieran passing nearby to reach the pool, holdi
 
 "Yeah, I know."
 
-"Okay. I can put this down if you need a minute."
+"I can put this down if you need a minute."
 
 Taiga got his hands under his end of the board. "I've got it."
 
