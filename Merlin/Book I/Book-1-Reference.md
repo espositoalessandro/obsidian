@@ -5,8 +5,8 @@
 
 ## Chapters index
 
-- [[Book I/Book-1-Skeleton#^chapter-1|Chapter 1]] — Merlin and Percival spend an ordinary day in the fishing village. Unfamiliar ships appear on the horizon.
-- [[Book I/Book-1-Skeleton#^chapter-2|Chapter 2]] — Southern soldiers camp outside the village and ask about a mage. The search ends in the first clear act of violence.
+- [[Book I/Book-1-Skeleton#^chapter-1|Chapter 1]] — Possible external introduction to ordinary village life, narrowing through Percival as he finds Merlin; establish their friendship before unfamiliar ships appear. No epic prologue presently preferred.
+- [[Book I/Book-1-Skeleton#^chapter-2|Chapter 2]] — Southern soldiers camp outside the village and ask about a mage. **Open:** the village may belong to Albion and the king may have ordered the coercive recruitment; Morgana's direct role is undecided. The search ends in the first clear act of violence.
 - [[Book I/Book-1-Skeleton#^chapter-3|Chapter 3]] — Percival dies in the fire. Merlin wants revenge, and Salazar gets him away.
   - [[Book I/Book-1-Skeleton#Optional version of the fire|Optional fire scene]] — Merlin's outburst and loss of consciousness, with a possible seal.
 - [[Book I/Book-1-Skeleton#^chapter-4|Chapter 4]] — Merlin travels with Salazar toward Hogwarts. The chapter ends with his first sight of the castle.

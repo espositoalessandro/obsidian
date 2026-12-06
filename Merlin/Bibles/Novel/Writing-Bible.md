@@ -27,6 +27,10 @@ Ask: *Would this exchange belong in the scene even if the hidden meaning never p
 
 **Exception:** Not every seed has to be subtle. Some plot developments warrant visible setup, especially when readers need information to follow a decision or understand immediate stakes. Use judgment; avoid making subtlety a gimmick of its own.
 
+## Viewpoint and epic scope — experiments, not rules
+
+Merlin remains the dominant close-third lens, allowing his judgments and relationships to change how Hogwarts and the world appear to the reader. A broader, more detached camera may introduce the village **before** Merlin appears. Short Book I Emissary interludes could offer a genuinely progressing pursuit with its own obstacles and choices; potential Book II Morgana-POV chapters could show how political ideals and genuine affection coexist with coercive decisions. **Do not commit to interludes merely for scope or villain aura.** Before changing viewpoint, decide what becomes possible for the reader that remaining with Merlin would not supply—and what secrets that perspective risks exposing.
+
 ## Long-form pacing and relationship — working preferences
 
 The trilogy can cover roughly a decade or more without tying each book to a school year or mandating a particular time skip. Book I may last a year or less; the later story should allow adolescence, adulthood, and political legitimacy to develop at a believable pace. Excalibur need not immediately confer kingship. Book II and Book III do not yet have a fixed dividing event.
