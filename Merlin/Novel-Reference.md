@@ -21,9 +21,9 @@
 
 ## Events and story threads
 
-- [[Book I/Book-1-Skeleton#The village opening|The village opening]] — Ordinary life, the Southern search, and the fire that takes Percival.
+- [[Book I/Book-1-Skeleton#The village opening|The village opening]] — Consider starting with villagers at work and narrowing toward Percival finding Merlin. The Southern search and fire that takes Percival follow soon; the village may lie within Albion, with the royal soldiers' orders still open.
 - [[Bibles/Novel/Events#The Avalon reveal|The Avalon reveal]] — Present Merlin may discover **external accounts** of **Logres**, Artorius's first kingdom and Ambrosius's entire soul bound in the Grail. The present boy has **no previous-life memories**.
-- [[Bibles/Novel/Events#Before Book I|Before Book I]] — Morgana hears the prophecy, and Arthur is taken north.
+- [[Bibles/Novel/Events#Before Book I|Before Book I]] — Arthur and Mordred leave Morgana's household for **distinct, unresolved reasons**; she may sincerely love both. Her changing response to the prophecy remains open.
 - [[Bibles/Novel/Events#Book-by-book guardrails|Continuity across the books]] — Major developments, reveals, and the open question of a time skip.
 - [[Bibles/Novel/Trilogy#The prophecy and the cycle|Prophecy]] — **No prophecy existed before Ambrosius's Grail**, so Logres may follow Malory **except his prophecies**. The Grail inadvertently creates the first Seers. A Seer involuntarily speaks a possible future, and listeners' freely chosen reactions can bring it about.
 - [[Bibles/Novel/Trilogy#The Grail and the choice to try again|The Grail and two Merlins]] — **Ambrosius binds his entire soul** into the Grail. Its memories-biased focal lens seeks comparable **starting conditions**, not copied souls, revived companions or a guaranteed future. Present Merlin and Arthur are new people.
