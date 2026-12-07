@@ -25,12 +25,12 @@ Mòr glared at him, narrowing her eyes. "Fergus asked about you, he needs help w
 Of course he knew about that. That's exactly why he was so far away from the shore. "Right, I forgot about that. I'll go now."
 "Yeah, I bet you forgot. Now *move*," she answered, pointing toward the village.
 
-"Oh, look who's finally waken up," the young man said with a mocking tone. "The princess has decided to grant us her royal presence."
+"Oh, look who's finally woken up," the younger man mocked. "The princess has decided to grant us her royal presence."
 Merlin took a stool and sat down with his net, ignoring him. "Mornin', Fergus. Sorry I'm late." He had no desire to argue with that idiot, but he'd never give him the satisfaction.
 Fergus passed him a small metal hook. "You'll still have to get these ready before sunset."
 Merlin took it and nodded. "Alright."
 The other man, though, didn't seem satisfied. "Oi! You deaf or something? I'm talking to you."
 "Enough of that, Cairpre," Fergus said. "I don't want to sit here hearing you two bickering. Merlin's here, so let's get this done."
-Cairpre looked at the older man with indignation. "What? But he-"
+Cairpre stared at Fergus indignantly. "What? But he—"
 "Enough, I said." His voice was firmer, this time. "I'll deal with him later."
 Cairpre opened his mouth, then thought better of it.
