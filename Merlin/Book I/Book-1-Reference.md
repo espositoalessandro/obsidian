@@ -5,12 +5,12 @@
 
 ## Chapters index
 
-- [[Book I/Book-1-Skeleton#^chapter-1|Chapter 1]] — Possible external introduction to ordinary village life, narrowing through Percival as he finds Merlin; establish their friendship before unfamiliar ships appear. No epic prologue presently preferred.
-- [[Book I/Book-1-Skeleton#^chapter-2|Chapter 2]] — Southern soldiers camp outside the village and ask about a mage. **Open:** the village may belong to Albion and the king may have ordered the coercive recruitment; Morgana's direct role is undecided. The search ends in the first clear act of violence.
-- [[Book I/Book-1-Skeleton#^chapter-3|Chapter 3]] — Percival dies in the fire. Merlin wants revenge, and Salazar gets him away.
-  - [[Book I/Book-1-Skeleton#Optional version of the fire|Optional fire scene]] — Merlin's outburst and loss of consciousness, with a possible seal.
+- [[Book I/Book-1-Skeleton#^chapter-1|Chapter 1]] — Establish the working fishing village, Merlin's restless ambition, and a caravan taking preserved fish to trade for pelts. A merchant may be Galahad subtly redirecting the destination; no special prologue. **Chapter placement flexible.**
+- [[Book I/Book-1-Skeleton#^chapter-2|Chapter 2]] — The caravan arrives at an unfamiliar village in the late afternoon. Merlin meets **nonmagical Percival** that evening; trading and the boys' acquaintance develop the next day. Percival is **wrongly accused of witchcraft** by evening. **Chapter placement flexible.**
+- [[Book I/Book-1-Skeleton#^chapter-3|Chapter 3]] — Merlin intervenes, unexpectedly unleashes magic, and flees. Percival **survives**, potentially helped by Merlin's outburst; Salazar finds Merlin. No village fire, death, rescue obligation, or vendetta against Albion. **Chapter placement flexible.**
+  - [[Book I/Book-1-Skeleton#Optional containment after the magical eruption|Optional containment]] — A possible seal following Merlin's uncontrolled magic, not the abandoned massacre.
 - [[Book I/Book-1-Skeleton#^chapter-4|Chapter 4]] — Merlin travels with Salazar toward Hogwarts. The chapter ends with his first sight of the castle.
-- [[Book I/Book-1-Skeleton#^chapter-5|Chapter 5]] — Merlin takes in the castle up close and learns how the founders recruit students in summer. Salazar is the last to return after spending a month assessing him.
+- [[Book I/Book-1-Skeleton#^chapter-5|Chapter 5]] — Merlin reaches Hogwarts and learns about the Founders' recruitment and magical education; the old month-long Salazar surveillance is no longer required.
 - [[Book I/Book-1-Skeleton#^chapter-6|Chapter 6]] - Merlin starts his lessons at Hogwarts and meets Arthur.
 - [[Book I/Book-1-Skeleton#^chapter-7|Chapter 7]] - Merlin and Arthur keep getting thrown together, and their dislike deepens.
 - [[Book I/Book-1-Skeleton#^chapter-8|Chapter 8]] - The rivalry continues. The chapter could end with them finding Mordred.

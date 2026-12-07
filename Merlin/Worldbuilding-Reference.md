@@ -15,7 +15,7 @@
 
 ## Reigns and magic
 
-- [[Bibles/Worldbuilding/Reigns#Albion (the South) — protection in exchange for control|Albion (the South)]] — The nonmagical king's expansionist monarchy offers magical people protection in exchange for service. Morgana may eventually seek their self-rule or supremacy; the king might have ordered the Book I soldiers' violence. Merlin's Norse village may itself be within Albion.
+- [[Bibles/Worldbuilding/Reigns#Albion (the South) — protection in exchange for control|Albion (the South)]] — The nonmagical king's centralized monarchy offers magical people protection in exchange for service; Morgana might seek magical self-rule or supremacy. **Book I now demonstrates Muggle persecution through a separate trading settlement, not an imperial attack on Merlin's village.** Albion's involvement in those communities is undecided.
 - [[Bibles/Worldbuilding/Reigns#The North — organized kingdoms, decentralized magical life|The North]] — Alba, Strathclyde, the Highlands, and coastal powers have interests of their own.
 - [[Bibles/Worldbuilding/Reigns#Possible long-view epilogue — successor kingdoms|Later England and Scotland]] — A fictionalized historical account of southern successors, Camelot's fragmentation, and continuing northern identity; not a claim that England or Alba were first founded then.
 - [[Bibles/Worldbuilding/Power-System#How deliberate magic works — established working rules|Casting and training]] — An innate magical faculty turns intention and learned mental patterns into action; wands and incantations are aids, not magic in themselves.

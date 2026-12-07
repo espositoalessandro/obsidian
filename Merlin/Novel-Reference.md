@@ -9,7 +9,7 @@
 ## Books
 
 - [[Book I/Book-1-Reference|Book I chapter reference]] - Short summaries and links to the outline.
-- [[Book I/Book-1-Skeleton|Book I outline]] — Percival and the village, recruitment, Chamber lessons, the Grail hunt, and the Avalon confrontation.
+- [[Book I/Book-1-Skeleton|Book I outline]] — Merlin's fishing village, the trading journey, Percival's false witchcraft accusation and Merlin's eruption/flight, recruitment by Salazar, Chamber lessons, Mordred, and the Avalon confrontation.
 - [[Bibles/Novel/Trilogy#Book II|Book II direction]] — Arthur seeks Excalibur as the North prepares for war.
 - [[Bibles/Novel/Trilogy#Book III|Book III direction]] — Arthur builds Camelot and Mordred claims **Albion**.
 
@@ -21,7 +21,7 @@
 
 ## Events and story threads
 
-- [[Book I/Book-1-Skeleton#The village opening|The village opening]] — Consider starting with villagers at work and narrowing toward Percival finding Merlin. The Southern search and fire that takes Percival follow soon; the village may lie within Albion, with the royal soldiers' orders still open.
+- [[Book I/Book-1-Skeleton#The village opening|The village opening]] — Fishermen returning with provisions for winter; Merlin accompanies a caravan trading fish for pelts. An ordinary-seeming merchant diverts the route. At the second settlement, **nonmagical Percival** is falsely accused of witchcraft; Merlin intervenes, manifests magic, and flees to Salazar. **Percival lives; no imperial raid or revenge plot.**
 - [[Bibles/Novel/Events#The Avalon reveal|The Avalon reveal]] — Present Merlin may discover **external accounts** of **Logres**, Artorius's first kingdom and Ambrosius's entire soul bound in the Grail. The present boy has **no previous-life memories**.
 - [[Bibles/Novel/Events#Before Book I|Before Book I]] — Arthur and Mordred leave Morgana's household for **distinct, unresolved reasons**; she may sincerely love both. Her changing response to the prophecy remains open.
 - [[Bibles/Novel/Events#Book-by-book guardrails|Continuity across the books]] — Major developments, reveals, and the open question of a time skip.

@@ -8,8 +8,8 @@ The character bible distinguishes **Hogwarts-era people**, **people of the first
 
 Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most prominent supporting character.
 
-- [[Bibles/Worldbuilding/Characters#Merlin|Merlin]] — A curious, calculating Slytherin from a remote Norse village. He arrives at Hogwarts at thirteen or fourteen as a **foundling with his own distinct soul**, not a reincarnation with forgotten memories.
-  - **Book I.** He loses Percival in the village fire. Salazar recruits him and later teaches him in the Chamber of Secrets. He hides that he joined the search solely for his own benefit. In the working route, he's after Avalon and feels drawn to the Grail once he reaches it. His attachment to Arthur becomes genuine.
+- [[Bibles/Worldbuilding/Characters#Merlin|Merlin]] — A curious, calculating, ambitious boy from a small fishing community. He sees his odd experiences as coincidences until a persecution incident exposes his magic. He enters Hogwarts at thirteen or fourteen with **his own distinct soul**, not an earlier life regained.
+  - **Book I.** At a trading settlement, Merlin helps **nonmagical Percival**, falsely accused of witchcraft. His uncontrolled magic becomes public; he flees and encounters Salazar, who brings him toward Hogwarts. Percival **survives**, and Merlin has no revenge or rescue obligation to Albion. Later he trains in the Chamber of Secrets and joins a possible search for Avalon for self-interested reasons, gradually caring for Arthur.
   - **Across the trilogy.** Initially flattered by Salazar's elitism, he learns through Arthur's repeated care to value people beyond talent or usefulness. His transformation culminates in Book III. **Preferred later direction:** after learning that Ambrosius's biased search for lost peace inadvertently created the conditions for prophecy, he does not restart the cycle; instead, he spends his remaining life improving Britain, helping earn his reputation as a great wizard. The Grail's focal-lens framework is now the working foundation; its agents and exact mechanics remain open.
 - [[Bibles/Worldbuilding/Characters#Arthur Pendragon|Arthur Pendragon]] — A charismatic, hot-headed Gryffindor who is clever under pressure. Godric knows he is Morgana's younger brother and keeps it secret at Hogwarts.
   - **Book I.** He and Mordred recognize each other's heirlooms and speak privately about their family. Arthur insists on keeping Mordred hidden, fearing what people would think if they learned he was Morgana's brother. The emissary reveals their connection to Merlin on Avalon.
@@ -30,6 +30,8 @@ Merlin is the protagonist, Arthur is his co-lead, and Mordred is the most promin
 - [[Bibles/Worldbuilding/Characters#Helga Hufflepuff|Helga Hufflepuff]] — A generous teacher who welcomes students irrespective of ancestry. She practises food magic and provides refuge and work for house-elves.
 
 ## Present cast — supporting characters
+
+- [[Bibles/Worldbuilding/Characters#Percival|Percival (present era)]] — **Nonmagical**, about Merlin's age; they meet during the Book I trading visit to Percival's settlement. He's wrongfully accused of witchcraft and survives Merlin's intervention. **Possible, not promised:** independent return in Book II; companion or partner for Merlin's later travels after Book III. His life must not exist solely to correct Merlin's prejudices.
 
 - [[Bibles/Worldbuilding/Characters#Hogwarts caretaker — the future Bloody Baron (personal name undecided)|Hogwarts caretaker]] — The quiet, living caretaker during Merlin's school years. His former title may surface in Book III.
 - [[Bibles/Worldbuilding/Characters#Helena Ravenclaw — future Grey Lady|Helena Ravenclaw]] — Rowena's daughter and the future Grey Lady. She is largely absent after fleeing with the diadem.
@@ -52,7 +54,7 @@ These are **not** older lives of Hogwarts students. **Logres**, Artorius's first
 - [[Bibles/Worldbuilding/Characters#Morgause (earlier antagonist of Logres)|Morgause (earlier antagonist)]] — The antagonist of Artorius's era, distinct from Albion's Morgana. Name chosen as a working direction; personality, motives, powers and family relationships remain open.
 - [[Bibles/Worldbuilding/Characters#Medraut (earlier Mordred of Logres)|Medraut (earlier Mordred)]] — A rival claimant who fought Artorius. His family links remain open, unlike the planned Hogwarts-era uncle–nephew relationship.
 - [[Bibles/Worldbuilding/Characters#The original Round Table|Original Round Table]] — A fellowship of twelve; exact full roster **not** determined.
-- [[Bibles/Worldbuilding/Characters#Percival of the first Round Table|Earlier Percival]] — A knight who cared for Ambrosius. Not the village boy who dies at the start of Book I.
+- [[Bibles/Worldbuilding/Characters#Percival of the first Round Table|Earlier Percival]] — A knight who cared for Ambrosius. Not the **nonmagical** boy Merlin meets during Book I's trading journey. The present boy survives.
 - [[Bibles/Worldbuilding/Characters#Lancelot of the first Round Table|Earlier Lancelot]] — A knight distinct from the present Slytherin; the famous love triangle is only a literary model.
 - [[Bibles/Worldbuilding/Characters#Galahad|Original Galahad]] — One of the first Camelot's knights. Whether he is also the mysterious Avalon guardian five centuries later is **open**.
 
