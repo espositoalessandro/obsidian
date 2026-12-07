@@ -1,0 +1,17 @@
+From the hills overlooking the loch, Dàisge looked scarcely large enough to have a name. 
+Its rooftops, darkened by recent rain, stood out against the white-peaked mountains, on the other side of the bay. A thin mist still lingered on the dark waters, as the sun had just appeared from behind the mountains, slowly awakening the whole bay.
+
+The village had been awake for hours: smoke was rising from the chimneys, people were filling buckets in the river flowing on the east side; a man was herding his geese back into their pen, cursing a child who was having fun in scaring them out.
+
+Near the shore, rows of drying racks were filled with fish, sending an awful smell throughout the houses. People were so used to it that nobody cared about that anymore: they would rather have them nearby and tolerate the smell than leaving their provisions to the hungry seagulls.
+
+A wooden pier stretched from the dark sand into the water, but no boat was docked there: fishermen were yet to return. 
+Yet the docks were brimming with activity. Wicker baskets had been arranged along the landing, while a pair of women were cleaning wooden boards beside the shore. Further up, two men were working on a fishing net, their fingers moving through the tangled cords as they searched for damaged knots.
+
+One of the men pulled a length of cord through the net. “Getting colder every morning,” he said, stopping to rub his hands together.
+"And it'll get colder still," the older man replied, inspecting a knot.
+"Could barely see the path when I came down this morning,” he continued. “And the sun's already setting earlier. Soon we'll have more darkness than daylight.”
+“As it does every year.”
+“Aye, but I don't remember the cold coming quite so early.” He glanced toward the mountains. “There's snow on the peaks already. Wouldn't surprise me if we had frost down here before the month's out.”
+“All the more reason to get the fish ready while we can.”
+The man blew into his hands and returned to his knot. "Y'er always so grumpy in the morning, Fergus."
