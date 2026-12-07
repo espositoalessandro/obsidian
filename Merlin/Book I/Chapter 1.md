@@ -37,3 +37,10 @@ Cairpre opened his mouth, then thought better of it. He returned to his net, mut
 Merlin focused on the knots, trying not to think about the upcoming lecture. He already knew the script: *if you eat is because everyone do their jobs, you must snap out of your nonsense and face reality, you are old enough to understand responsibilities...*
 Fergus had the bad habit to forget what he already told Merlin. Merlin, on the other hand, had the bad habit of remembering everything he was told.
 
+Shortly after noon, the first sails were spotted at the mouth of the bay. People immediately rushed to finish setting up the docks for their arrival: fixed nets were put aside to make space for more boards, empty baskets were put in specific points, tables were set up with knives and other gutting tools, drying racks were emptied from the fish that was ready for storage and a fire was started in the smoking house.
+A couple of hours later, the boats finally docked. Apparently, that morning had been fruitful. Fishermen with big smiles happily handed basket after basket, full of fish. That usually meant double the work.
+Merlin picked up a knife and started gutting and splitting the ones meant for the drying racks. There were plenty of them and people worked happily around him.
+"That's 12 lings, 32 cods, 15 haddocks and 11 saithes," he said when a man with a waxed board and a wooden stick passed beside his table. The man stopped for a second, looking at him, then noted that down and passed to next one.
+When cleaning and sorting was done, fishes were taken away from the docks, where people could clean and set up the working space to wash and fix nets and other equipment. Some of those went to the drying rack, others, like mackerels, to the smoke house.
+The rest went straight into the houses, where the women started cooking it.
+Merlin brought what he cleaned to the racks, already freed from what was ready, and began hanging them. 
