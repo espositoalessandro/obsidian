@@ -33,7 +33,7 @@ The other man, though, didn't seem satisfied. "Oi! You deaf or something? I'm ta
 "Enough of that, Cairpre," Fergus said. "I don't want to sit here hearing you two bickering. Merlin's here, so let's get this done."
 Cairpre stared at Fergus indignantly. "What? But he—"
 "Enough, I said." His voice was firmer, this time. "I'll deal with him later."
-Cairpre opened his mouth, then thought better of it. He returned to his net, muttering something only he could understood.
+Cairpre opened his mouth, then thought better of it. He returned to his net, muttering something only he could understand.
 Merlin focused on the knots, trying not to think about the upcoming lecture. He already knew the script: *if you eat is because everyone do their jobs, you must snap out of your nonsense and face reality, you are old enough to understand responsibilities...*
-Fergus had the bad habit to forget what he already told Merlin. Merlin, on the other hand, had the bad habit of remember everything he was told.
+Fergus had the bad habit to forget what he already told Merlin. Merlin, on the other hand, had the bad habit of remembering everything he was told.
 
