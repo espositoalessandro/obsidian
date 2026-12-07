@@ -1,11 +1,11 @@
 From the hills overlooking the loch, Dàisge looked scarcely large enough to have a name. 
-Its rooftops, darkened by recent rain, stood out against the white-peaked mountains, on the other side of the bay. A thin mist still lingered on the dark waters, as the sun had just appeared from behind the mountains, slowly awakening the whole bay.
+Its rooftops, darkened by recent rain, stood out against the snow-capped mountains on the other side of the bay. A thin mist still lingered on the dark waters, as the sun had just appeared from behind the mountains, slowly awakening the whole bay.
 
-The village had been awake for hours: smoke was rising from the chimneys, people were filling buckets in the river flowing on the east side; a man was herding his geese back into their pen, cursing a child who was having fun in scaring them out.
+The village had been awake for hours: smoke was rising from the chimneys, people filled buckets at the river flowing along the village's eastern edge; a man was herding his geese back into their pen, cursing a child who was amusing himself by frightening them out.
 
-Near the shore, rows of drying racks were filled with fish, sending an awful smell throughout the houses. People were so used to it that nobody cared about that anymore: they would rather have them nearby and tolerate the smell than leaving their provisions to the hungry seagulls.
+Near the shore, rows of drying racks were filled with fish, sending an awful smell throughout the houses. People were so used to it that nobody cared about that anymore: they would rather have them nearby and tolerate the smell than leave their provisions to the hungry seagulls.
 
-A wooden pier stretched from the dark sand into the water, but no boat was docked there: fishermen were yet to return. 
+A wooden pier stretched from the dark sand into the water, but no boat was docked there: the fishermen had yet to return. 
 Yet the docks were brimming with activity. Wicker baskets had been arranged along the landing, while a pair of women were cleaning wooden boards beside the shore. Further up, two men were working on a fishing net, their fingers moving through the tangled cords as they searched for damaged knots.
 
 One of the men pulled a length of cord through the net. “Getting colder every morning,” he said, stopping to rub his hands together.
@@ -14,11 +14,11 @@ One of the men pulled a length of cord through the net. “Getting colder every 
 “As it does every year.”
 “Aye, but I don't remember the cold coming quite so early.” He glanced toward the mountains. “There's snow on the peaks already. Wouldn't surprise me if we had frost down here before the month's out.”
 “All the more reason to get the fish ready while we can.”
-The younger man blew into his hands and returned to his knot. "Y'er always so grumpy in the morning, Fergus."
+The younger man blew into his hands and returned to his work. "Y'er always so grumpy in the morning, Fergus."
 "I just want to be done as soon as possible. And where the hell is that boy? He was supposed to help us this morning."
 "Tch. Probably slacking off, as always."
 
-Uphill, where the river flowed outside a small patch of woods, a boy was sitting on a flat boulder. Messy dark-rust hair hung over his dark eyes as he was fully absorbed by a small book in his hands.
+Uphill, where the river flowed outside a small patch of woods, a boy was sitting on a flat boulder. Messy dark-rust hair hung over his dark eyes as he was fully absorbed in a small book in his hands.
 His thin finger followed a line he was having trouble understanding. He knew letters, and he knew the words, but sometimes the way they were put together made little sense.
 
 "MERLIN!"
