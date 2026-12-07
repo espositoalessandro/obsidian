@@ -14,4 +14,14 @@ One of the men pulled a length of cord through the net. “Getting colder every 
 “As it does every year.”
 “Aye, but I don't remember the cold coming quite so early.” He glanced toward the mountains. “There's snow on the peaks already. Wouldn't surprise me if we had frost down here before the month's out.”
 “All the more reason to get the fish ready while we can.”
-The man blew into his hands and returned to his knot. "Y'er always so grumpy in the morning, Fergus."
+The younger man blew into his hands and returned to his knot. "Y'er always so grumpy in the morning, Fergus."
+"I just want to be done as soon as possible. And where the hell is that boy? He was supposed to help us this morning."
+"Tch. Probably slacking off, as always."
+
+Uphill, where the river flowed outside a small patch of woods, a boy was sitting on a flat boulder. Messy dark-rust hair hung over his dark eyes as he was fully absorbed by a small book in his hands.
+His thin finger followed a line he was having trouble understanding. He knew letters, and he knew the words, but sometimes the way they were put together made little sense.
+
+"MERLIN!"
+
+The boy closed his eyes and sighed with irritation. For a moment, he considered not answering or actually disappearing behind the trees. He knew better though; best not to cross Mòr so early in the morning.
+
