@@ -91,14 +91,14 @@
 		{"id":"ba8df81b4efe2a31","type":"text","text":"### Arthur befriends Gawain","x":2100,"y":-800,"width":430,"height":50,"color":"3"},
 		{"id":"e334a4bdd832bb4c","type":"text","text":"### Arthur befriends Guinevere","x":2100,"y":-740,"width":430,"height":50,"color":"3"},
 		{"id":"0000000000000077","type":"text","text":"### Morgana learns Arthur survived","x":5718,"y":2103,"width":260,"height":133,"color":"1"},
-		{"id":"21424fb1ee8d0bc4","type":"text","text":"### The Round Table is created","x":10372,"y":-80,"width":470,"height":133,"color":"3"},
 		{"id":"fea2986a9e7fba7e","type":"text","text":"### Merlin meets with Percival again","x":9253,"y":-80,"width":470,"height":133,"color":"3"},
-		{"id":"0000000000000085","type":"text","text":"### Their  friends choose sides","x":11800,"y":-80,"width":470,"height":133,"color":"3"},
-		{"id":"a100000000000028","type":"text","text":"### Cadogan and Percival help Merlin after the war","x":14105,"y":-80,"width":470,"height":133,"color":"3"},
 		{"id":"000000000000006d","type":"text","text":"### Lancelot tests Merlin in practice bouts","x":4103,"y":-380,"width":455,"height":50,"color":"3"},
 		{"id":"4ee9fa99423a80ac","type":"text","text":"### Lancelot tests Merlin in practice bouts","x":4103,"y":-380,"width":455,"height":50,"color":"3"},
 		{"id":"a10000000000001d","type":"text","text":"### Salazar gets Merlin to safety and reveals himself","x":165,"y":428,"width":435,"height":133,"color":"4"},
-		{"id":"05b91693f579bcf0","type":"text","text":"### Salazar takes Merlin to Hogwarts","x":957,"y":428,"width":380,"height":133,"color":"4"}
+		{"id":"05b91693f579bcf0","type":"text","text":"### Salazar takes Merlin to Hogwarts","x":957,"y":428,"width":380,"height":133,"color":"4"},
+		{"id":"21424fb1ee8d0bc4","type":"text","text":"### The Round Table is created","x":10380,"y":-520,"width":470,"height":333,"color":"3"},
+		{"id":"0000000000000085","type":"text","text":"### Their  friends choose sides","x":11800,"y":-320,"width":470,"height":133,"color":"3"},
+		{"id":"a100000000000028","type":"text","text":"### Cadogan and Percival help Merlin after the war","x":14105,"y":-80,"width":470,"height":133,"color":"3"}
 	],
 	"edges":[
 		{"id":"000000000000e002","fromNode":"000000000000006b","fromSide":"right","toNode":"000000000000006c","toSide":"left","color":"4"},
