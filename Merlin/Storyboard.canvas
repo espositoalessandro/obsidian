@@ -67,11 +67,6 @@
 		{"id":"ca2bc5fcd0f79dcf","type":"text","text":"### They keep clashing during school","x":1461,"y":1138,"width":265,"height":133,"color":"5"},
 		{"id":"6f40a2d98b16d00a","type":"text","text":"### They get involved in a flying challenge and both end up outside Hogwarts' boundary","x":1663,"y":1452,"width":368,"height":133},
 		{"id":"0000000000000079","type":"text","text":"### Mordred follows Arthur’s ring and ends up around Hogwarts because if Arthur is inside the castle the ring won't work","x":1638,"y":1760,"width":470,"height":133,"color":"2"},
-		{"id":"ba8df81b4efe2a31","type":"text","text":"### Arthur befriends Gawain","x":1743,"y":-320,"width":430,"height":50,"color":"3"},
-		{"id":"e334a4bdd832bb4c","type":"text","text":"### Arthur befriends Guinevere","x":1743,"y":-260,"width":430,"height":50,"color":"3"},
-		{"id":"66b3963f67344b88","type":"text","text":"### Arthur befriends Bedivere","x":1743,"y":-193,"width":430,"height":50,"color":"3"},
-		{"id":"0000000000000093","type":"text","text":"### Cadogan befriends both rivals","x":1743,"y":-60,"width":430,"height":50,"color":"3"},
-		{"id":"1cc83ec2496628f1","type":"text","text":"### Arthur befriends Kay","x":1743,"y":-127,"width":430,"height":50,"color":"3"},
 		{"id":"42a1bbf7e05efbb3","type":"text","text":"### Mordred flees Albion","x":136,"y":1760,"width":320,"height":133,"color":"2"},
 		{"id":"a720000000000002","type":"text","text":"### Arthur goes to Hogwarts","x":433,"y":783,"width":330,"height":133,"color":"#F6A0D2"},
 		{"id":"c1e1a19bfc9ee338","type":"text","text":"### Merlin goes to Hogwarts","x":763,"y":1452,"width":306,"height":134},
@@ -98,7 +93,12 @@
 		{"id":"0000000000000076","type":"text","text":"### Merlin learns Arthur is Morgana’s brother and Mordred’s uncle","x":4910,"y":1138,"width":400,"height":133,"color":"5"},
 		{"id":"0000000000000075","type":"text","text":"### The emissary exposes Arthur’s identity on Avalon","x":4920,"y":2103,"width":380,"height":133,"color":"1"},
 		{"id":"0000000000000074","type":"text","text":"### They look for Avalon","x":4010,"y":1450,"width":380,"height":133},
-		{"id":"0000000000000078","type":"text","text":"### Arthur’s parents hide him in the North","x":-1412,"y":783,"width":425,"height":133,"color":"#F6A0D2"}
+		{"id":"0000000000000078","type":"text","text":"### Arthur’s parents hide him in the North","x":-1412,"y":783,"width":425,"height":133,"color":"#F6A0D2"},
+		{"id":"ba8df81b4efe2a31","type":"text","text":"### Arthur befriends Gawain","x":1069,"y":-320,"width":430,"height":50,"color":"3"},
+		{"id":"e334a4bdd832bb4c","type":"text","text":"### Arthur befriends Guinevere","x":1069,"y":-260,"width":430,"height":50,"color":"3"},
+		{"id":"66b3963f67344b88","type":"text","text":"### Arthur befriends Bedivere","x":1069,"y":-193,"width":430,"height":50,"color":"3"},
+		{"id":"1cc83ec2496628f1","type":"text","text":"### Arthur befriends Kay","x":1069,"y":-127,"width":430,"height":50,"color":"3"},
+		{"id":"0000000000000093","type":"text","text":"### Cadogan befriends both rivals","x":1726,"y":-60,"width":430,"height":50,"color":"3"}
 	],
 	"edges":[
 		{"id":"000000000000e002","fromNode":"000000000000006b","fromSide":"right","toNode":"000000000000006c","toSide":"left","color":"4"},
