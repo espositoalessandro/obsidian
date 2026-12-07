@@ -29,8 +29,8 @@ Of course he knew about that. That's exactly why he was so far away from the sho
 Merlin took a stool and sat down with his net, ignoring him. "Mornin', Fergus. Sorry I'm late." He had no desire to argue with that idiot, but he'd never give him the satisfaction.
 Fergus passed him a small metal hook. "You'll still have to get these ready before sunset."
 Merlin took it and nodded. "Alright."
-The other men, though, didn't seem satisfied. "Oi, you little impertinent prick. I'm talkin' to you."
+The other man, though, didn't seem satisfied. "Oi! You deaf or something? I'm talking to you."
 "Enough of that, Cairpre," Fergus said. "I don't want to sit here hearing you two bickering. Merlin's here, so let's get this done."
 Cairpre looked at the older man with indignation. "What? But he-"
 "Enough, I said." His voice was firmer, this time. "I'll deal with him later."
-That was enough to shut him down for the next few hours. 
+Cairpre opened his mouth, then thought better of it.
