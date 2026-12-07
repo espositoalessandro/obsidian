@@ -2,27 +2,21 @@ From the hills overlooking the loch, Dàisge looked scarcely large enough to hav
 Its rooftops, darkened by recent rain, stood out against the snow-capped mountains on the other side of the bay. A thin mist still lingered on the dark waters, as the sun had just appeared from behind the mountains, slowly awakening the whole bay.
 
 The village had been awake for hours: smoke was rising from the chimneys, people filled buckets at the river flowing along the village's eastern edge; a man was herding his geese back into their pen, cursing a child who was amusing himself by frightening them out.
-
 Near the shore, rows of drying racks were filled with fish, sending an awful smell throughout the houses. People were so used to it that nobody cared about that anymore: they would rather have them nearby and tolerate the smell than leave their provisions to the hungry seagulls.
-
 A wooden pier stretched from the dark sand into the water, but no boat was docked there: the fishermen had yet to return. 
 Yet the docks were brimming with activity. Wicker baskets had been arranged along the landing, while a pair of women were cleaning wooden boards beside the shore. Further up, two men were working on a fishing net, their fingers moving through the tangled cords as they searched for damaged knots.
 
-One of the men pulled a length of cord through the net. “Getting colder every morning,” he said, stopping to rub his hands together.
+The younger man pulled a length of cord through the net. “Getting colder every morning,” he said, stopping to rub his hands together.
 "And it'll get colder still," the older man replied, inspecting a knot.
-"Could barely see the path when I came down this morning,” he continued. “And the sun's already setting earlier. Soon we'll have more darkness than daylight.”
-“As it does every year.”
 “Aye, but I don't remember the cold coming quite so early.” He glanced toward the mountains. “There's snow on the peaks already. Wouldn't surprise me if we had frost down here before the month's out.”
 “All the more reason to get the fish ready while we can.”
 The younger man blew into his hands and returned to his work. "Y'er always so grumpy in the morning, Fergus."
 "I just want to be done as soon as possible. And where the hell is that boy? He was supposed to help us this morning."
-"Tch. Probably slacking off, as always."
+The younger man made a despised face. "Tch. Probably slacking off, as always."
 
 Uphill, where the river flowed outside a small patch of woods, a boy was sitting on a flat boulder. Messy dark-rust hair hung over his dark eyes as he was fully absorbed in a small book in his hands.
 His thin finger followed a line he was having trouble understanding. He knew letters, and he knew the words, but sometimes the way they were put together made little sense.
-
 "MERLIN!"
-
 The boy closed his eyes and sighed with irritation. For a moment, he considered not answering or actually disappearing behind the trees. He knew better though; best not to cross Mòr so early in the morning.
 He shut his book and carefully ran the leather lace around it, closing it with a knot before slipping it into its woven pouch. He took one last breath of freedom, then stood, heading toward the voice repeating his name over and over.
 "Oh, there you are, you rascal. I've been calling you all the way from the docks!" Mòr said. She was a big and frightening woman who could make even the bravest warrior lower his head when confronting her. 
@@ -31,3 +25,12 @@ Mòr glared at him, narrowing her eyes. "Fergus asked about you, he needs help w
 Of course he knew about that. That's exactly why he was so far away from the shore. "Right, I forgot about that. I'll go now."
 "Yeah, I bet you forgot. Now *move*," she answered, pointing toward the village.
 
+"Oh, look who's finally waken up," the young man said with a mocking tone. "The princess has decided to grant us her royal presence."
+Merlin took a stool and sat down with his net, ignoring him. "Mornin', Fergus. Sorry I'm late." He had no desire to argue with that idiot, but he'd never give him the satisfaction.
+Fergus passed him a small metal hook. "You'll still have to get these ready before sunset."
+Merlin took it and nodded. "Alright."
+The other men, though, didn't seem satisfied. "Oi, you little impertinent prick. I'm talkin' to you."
+"Enough of that, Cairpre," Fergus said. "I don't want to sit here hearing you two bickering. Merlin's here, so let's get this done."
+Cairpre looked at the older man with indignation. "What? But he-"
+"Enough, I said." His voice was firmer, this time. "I'll deal with him later."
+That was enough to shut him down for the next few hours. 
