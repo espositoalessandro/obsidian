@@ -110,8 +110,10 @@ Salazar looked surprised by the question. "No, I'm not. Why do you ask?"
 Merlin shrugged. "I dunno. I imagine that the Empire is full of big cities. What's your job, by the way? You don't look like a merchant."
 "Indeed, I'm not," the stranger answered with a gentle laugh. "I'm a teacher, actually."
 "A teacher? What do you—right," Merlin stopped himself and exhaled impatiently, "your question?"
-Salazar slowly shook his head and answered anyway. "I cannot answer this one either. I'll ask you one last question, then I'm afraid we'll have to continue or beautiful game another time. I'm old, and I need to rest."
-The boy had already opened his mouth in protest, but he closed it with a pout.
-Salazar smiled and slid a wooden spoon on the table toward him. "Can you make this spoon move without touching it?"
-Merlin could feel his heartbeat increasing at that question. His expression changed and became more guarded and suspicious. "I cannot answer that," he said after a while.
+Salazar slowly shook his head and answered anyway. "I cannot answer this one either. But I'll give you one last question. I'll ask you one after that, then I'm afraid we'll have to continue or beautiful game another time. I'm old, and I need to rest."
+The boy had already opened his mouth in protest, but he closed it with a pout. "How does someone get into this school of yours?"
+Salazar slid a wooden spoon on the table toward him. "Can you make this spoon move without touching it?"
+Merlin could feel his heartbeat increasing at that question. His expression changed and became more guarded and suspicious. "That's not an answer."
+"Oh, but it is. It's both my answer and my question."
+"I cannot answer that," the boy said after a while.
 The stranger's face was unreadable. He observed Merlin for a few seconds, then his expression relaxed. "I see, that's fair. Now, if you'll excuse me..."
