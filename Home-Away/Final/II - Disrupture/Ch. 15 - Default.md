@@ -16,7 +16,7 @@ Leo put his bag on the desk and sat down anyway.
 
 "I don't believe it," Taiga said.
 
-A girl two rows down turned and waved at Leo, who smiled and waved back. Taiga raised an eyebrow at hm, who simply shrugged.
+A girl two rows down turned and waved at Leo, who smiled and waved back. Taiga raised an eyebrow at Leo, who simply shrugged.
 
 "In my defense, I barely know her."
 
@@ -28,7 +28,7 @@ Slightly.
 He started talking immediately after the professor announced class was over.
 
 Leo was still talking about the project requirements when Taiga turned toward the other staircase.
-"....And I don't mind a group project, but when they say 'shared responsibility,' what they usually mean is that one person is about to become extremely responsible for—"
+"...And I don't mind a group project, but when they say 'shared responsibility,' what they usually mean is that one person is about to become extremely responsible for—"
 
 "Where are you going?"
 
@@ -129,7 +129,7 @@ The cafeteria had a line, but it moved quickly. Leo's drink had so much milk tha
 
 Leo opened the assignment on his phone and tried to show him something.
 
-"We're done with that," Taiga protested
+"We're done with that," Taiga protested.
 
 "I know, but look."
 
@@ -347,7 +347,7 @@ Leo reacted with 😤
 Friday, the day before the first conference match, there was tension in the air.
 
 He could see it in all the other freshmen. When Mercer corrected them, Aaron got snappier, Leo laughed too much and Enzo didn't joke.
-Taiga knew it was too soon for him to play in a conference match, but he wasn't unscathed by the looming thought either.
+Taiga knew it was too soon for him to play in a conference match, but the thought still got to him.
 
 "Okay, that's it for today. See you in twenty at Apollo for film."
 
@@ -545,7 +545,7 @@ The first view of the pitch stopped him halfway through the doorway.
 He had expected the stands. Obviously. He had seen them from outside and knew what stadiums contained. From down here, though, they seemed to keep going upward.
 
 People were coming down the steps, looking for seats, waving at someone farther along a row. A few were already watching the players. Somebody near the front lifted a phone as Scott and the other goalkeepers crossed the grass.
-Leo came out beside him and went quiet too. For several seconds they stood there without saying anything. 
+Leo came out beside him and went quiet too. For several seconds they stood there without saying anything.
 
 Then Leo exhaled. "Holy shit."
 
@@ -579,7 +579,7 @@ They went out.
 
 Apollo and Helios Tech stopped in the corridor that opened into the pitch. They formed two lines behind the referees. Taiga felt his heart pounding hard.
 
-Another small feedback came from the speaker, then a voice rumbled through the stadium.
+Another short burst of feedback came through the speakers, then a voice rumbled through the stadium.
 
 "Good afternoon, everyone! This is Jirou, and welcome to another conference season!"
 
@@ -716,7 +716,7 @@ Three minutes later:
 
 **Leo:** we said no judging
 
-Taiga had also abandoned his plan of timing his shower with Leo's. Besides working really poorly, it involved knowing exactly where Leo was at any given time. Which made things worse.
+Taiga had also given up trying to time his showers to avoid Leo. Besides working really poorly, it involved knowing exactly where Leo was at any given time. Which made things worse.
 Plus, it was just stupid. Taiga could survive standing next to someone he considered hot without making a drama out of it.
 
 On Wednesday, Taiga was still shampooing his hair when the shower beside him came on and Leo started humming. Then singing.
