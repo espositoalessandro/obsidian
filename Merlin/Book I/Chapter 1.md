@@ -37,9 +37,19 @@ Merlin focused on the knots, trying not to think about the upcoming lecture. He 
 Fergus had the bad habit to forget what he already told Merlin. Merlin, on the other hand, had the bad habit of remembering everything he was told.
 
 Shortly after noon, the first sails were spotted at the mouth of the bay. People hurried to finish preparing the docks: the repaired nets were put aside to make room for more boards, empty baskets were set out, and tables were stocked with knives and other gutting tools. Fish ready for storage was taken down from the drying racks, and a fire was lit in the smokehouse.
-A couple of hours later, the boats finally docked. Apparently, that morning had been fruitful. 
-[expand]
-Smiling fishermen passed basket after basket of fish ashore. That usually meant double the work.
+The first boat drew alongside the pier, its sail already lowered. Fergus stepped forward to catch a rope thrown by one of the fishermen.
+"About time!" he called.
+"You wouldn't be complaining if you'd seen what we've brought back!" the fisherman answered, tying off the rope.
+"A good catch, then?"
+"Best we've had in weeks. Cod, mostly, and plenty of saithe. Wait till you see what Domnall's bringing!"
+"More work for us, then," Cairpre muttered.
+"Would you rather we came back empty-handed?"
+"I'd rather you gutted the bloody things yourselves."
+The fisherman laughed as he lifted a basket over the side. "Here, then. You can start with these."
+Cairpre stepped aside just as another basket was passed ashore.
+"Merlin! Give him a hand," Fergus called.
+
+More boats were approaching the landing, and the villagers hurried to make room. Before long, the pier was crowded with baskets, wet ropes, and fishermen calling for help.
 Merlin picked up a knife and started gutting and splitting the fish meant for the drying racks. There were plenty to process, and people worked happily around him.
 "That's twelve ling, thirty-two cod, fifteen haddock, and eleven saithe," he said when a man carrying a wax tablet and wooden stylus passed his table. The man paused, looked at him, recorded the figures, and moved on to the next table.
 Once the cleaning and sorting were done, the fish were carried away from the docks so the villagers could clear the work area and begin washing and repairing nets and other equipment. Some of the fish went to the drying racks; others, such as mackerel, went to the smokehouse.
