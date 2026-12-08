@@ -76,8 +76,22 @@ Around him, the volume of conversation started to rise as the mead disappeared f
 "Oi Merlin, have you already met our guest, here?" Fergus said at some point. The boy glanced at the stranger beside him. He was odd, that's for sure: almost bald with a long white beard ending with a silver ring. He looked emaciated, as if he hadn't eaten in a long time, although he spoke quite energetically.
 "No," he just said. Merchants and strangers were not unusual in Dàisge, but this one had indeed caught his attention a couple of times.
 "What is your name, young man?" he asked with a clean and polite voice.
-Merlin swallowed a mouthful of soup. "Merlin." The man smiled, his emerald-green eyes met Merlin's. "Then it is a pleasure to make your acquaintance, Merlin. My name is Salazar."
+Merlin swallowed a mouthful of soup. "Merlin." 
+The man smiled, his emerald-green eyes met Merlin's. "Then it is a pleasure to make your acquaintance, Merlin. My name is Salazar."
 There was something unsettling in his gaze, but Merlin held it. "That's a weird name. Where are you from?" he asked.
 The stranger chuckled. "May I say that yours is hardly common either? I come from a place far away from the sea."
 Something about the way he spoke piqued Merlin's curiosity. He didn't look like a merchant, nor did he speak like one. This one, the boy thought, had studied.
 "Watch out, Salazar," Fergus said, "if Merlin gets curious then he won't leave you alone for a second."
+Salazar smiled at him. "It's alright, Fergus. Curiosity is a sign of a sharp mind."
+"Oh, believe me. This one? This is as sharp as it gets. Watch out or you'll get cut," he said, laughing hard at his own joke. "Well, I'll leave you to it. I still need to understand how did they manage to bring that giant cod onboard." He then grabbed his cup and went toward the table across the hall.
+Merlin didn't waste any time. "Are you from the city?"
+Salazar took a sip from his wooden cup and laid it down. "More or less. Fergus tells me that you can read. I'm intrigued. Who taught you?" 
+Merlin felt the weight of his request. It sounded like a normal question, but it carried an authority that he had never experienced before. "I—A merchant. He used to come here every year and he taught me something." He was not used to be the one questioned.
+Salazar narrowed his eyes and his smile widened. "Fascinating. Listen, Merlin. How about we play a little game?"
+That caught him off-guard. "A... game?"
+"Yes, a game. We ask one question to each other in turns, promising not to lie if we choose to answer."
+"Why?"
+"Because I see you have a lake full of questions and the dam holding it is about to break. But I have some as well, and this way we can satisfy each other's curiosity."
+Merlin blinked. Salazar looked completely serious in his answer. "What if I don't want to answer?"
+The stranger's voice was calm and warm. "Then you simply don't. But if you do, you promise to be truthful. You can go first, if you like."
+Merlin pondered his proposal and decided to concede the old man his oddity. "Fine."
