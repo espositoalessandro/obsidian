@@ -61,23 +61,23 @@ Merlin stretched his neck and took a deep breath. His limbs were tired from the 
 "Merlin," the old man called. Merlin sighed and went toward him. "Yeah?"
 "Go get cleaned and join us in the hall tonight."
 Merlin waited, but Fergus added nothing else. "See you later, don't be late," and he left.
-Merlin stood there, watching the old man starting toward the houses, wondering what sort of punishment awaited him. Perhaps he'll have him washing all the dishes after dinner. Annoyed, he snorted and walked toward his house.
+Merlin stood there, watching the old man start toward the houses, wondering what sort of punishment awaited him. Perhaps he'd have him wash all the dishes after dinner. Annoyed, he snorted and walked toward his house.
 
-The boy lived alone in a small wooden house. There was barely enough space for a bed and a desk, with a chest in another corner, with his clothes inside. It was not much, but he was proud of what he had been able to build in a single summer. Afterall, he was sick of living in the same shared room with the other orphans. 
-A bucket full of water had been left beside the door. Merlin brought it outside and used it to wash off all the grim the fish had left on his arms. The air was already cold enough to make the process rather painful. He looked at the smoke coming out of the house next to his. *Perhaps I should build a stove before winter*, he wondered.
+The boy lived alone in a small wooden house. There was barely enough space for a bed and a desk, with a chest in another corner, with his clothes inside. It was not much, but he was proud of what he had been able to build in a single summer. After all, he was sick of living in the same shared room with the other orphans. 
+A bucket full of water had been left beside the door. Merlin brought it outside and used it to wash off all the grime the fish had left on his arms. The air was already cold enough to make the process rather painful. He looked at the smoke coming out of the house next to his. *Perhaps I should build a stove before winter*, he wondered.
 Back inside, he changed into clean clothes and left the pouch with the diary in the chest, hidden beneath the fabrics. Then he grabbed his woolen cloak and went outside.
 
 Smoke rose thickly from the largest house in Dàisge. Standing a little higher than the surrounding buildings, the hall was already filling with people. Inside, a long fire burned in the central hearth, its warmth reaching the wooden benches arranged along the walls. Tables had been set out for the evening meal, and the smell of cooked fish and fresh bread mingled with the smoke.
 "Ah, Merlin. You came," Fergus welcomed him from behind a table. He was turned toward the stranger, sitting next to him. "Come, sit here." He pointed at the other spot beside him.
-"Why did you want me here?" Merlin asked, climbing over the timber bench. He didn't like spending time with adults in the hall. The most interesting things they had to say was how a big fish nearly dragged someone into the water.
-"You hardly talk to anyone here. I thought it might be good for you a bit of socialization," Fergus answered with a rasping laugh. A few teeth were missing, and the others were as yellow as hay. Merlin looked at him with an annoyed frown. Before he could answer, someone dropped a couple of ladleful of fish stew in his bowl. "You worked good today, eat up!" said a man dragging a cauldron around. "Thanks, Niall," Merlin nodded, pulling the bowl closer.
+"Why did you want me here?" Merlin asked, climbing over the timber bench. He didn't like spending time with adults in the hall. The most interesting thing they had to say was how a big fish nearly dragged someone into the water.
+"You hardly talk to anyone here. I thought it might be do you good to socialize a little," Fergus answered with a rasping laugh. A few teeth were missing, and the others were as yellow as hay. Merlin looked at him with an annoyed frown. Before he could answer, someone dropped a couple of ladlefuls of fish stew in his bowl. "You worked hard today, eat up!" said a man dragging a cauldron around. "Thanks, Niall," Merlin nodded, pulling the bowl closer.
 Fergus had turned back toward the stranger, so he focused on his stew, hoping to be done as soon as possible.
 Around him, the volume of conversation started to rise as the mead disappeared from the cups. People laughed loudly, gestured theatrically and spoke to those beside them as they were speaking to someone on the other side of the village. Merlin hated it.
 "Oi Merlin, have you already met our guest, here?" Fergus said at some point. The boy glanced at the stranger beside him. He was odd, that's for sure: almost bald with a long white beard ending with a silver ring. He looked emaciated, as if he hadn't eaten in a long time, although he spoke quite energetically.
 "No," he just said. Merchants and strangers were not unusual in Dàisge, but this one had indeed caught his attention a couple of times.
 "What is your name, young man?" he asked with a clean and polite voice.
-Merlin swallowed a mouthful of soup. "Merlin." The man smiled, his emerald green eyes were locked into his. "Then it is a pleasure to make your acquaintance, Merlin. My name is Salazar."
+Merlin swallowed a mouthful of soup. "Merlin." The man smiled, his emerald-green eyes met Merlin's. "Then it is a pleasure to make your acquaintance, Merlin. My name is Salazar."
 There was something unsettling in his gaze, but Merlin held it. "That's a weird name. Where are you from?" he asked.
-The stranger chuckled. "May I say that yours is not much common either? I come from a place far away from the sea."
-Something in his way of talk poked at Merlin's curiosity. He didn't look like a merchant, nor did he speak like one. This one, the boy thought, had studied.
+The stranger chuckled. "May I say that yours is hardly common either? I come from a place far away from the sea."
+Something about the way he spoke piqued Merlin's curiosity. He didn't look like a merchant, nor did he speak like one. This one, the boy thought, had studied.
 "Watch out, Salazar," Fergus said, "if Merlin gets curious then he won't leave you alone for a second."
