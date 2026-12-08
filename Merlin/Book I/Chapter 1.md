@@ -45,6 +45,7 @@ The first boat drew alongside the pier, its sail already lowered. Fergus stepped
 "More work for us, then," Cairpre muttered.
 "Would you rather we came back empty-handed?"
 "I'd rather you gutted the bloody things yourselves."
+As much as Merlin disliked Cairpre, he couldn't help but agree with him.
 The fisherman laughed as he lifted a basket over the side. "Here, then. You can start with these."
 Cairpre stepped aside just as another basket was passed ashore.
 "Merlin! Give him a hand," Fergus called.
