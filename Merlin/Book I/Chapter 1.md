@@ -49,7 +49,6 @@ As much as Merlin disliked Cairpre, he couldn't help but agree with him.
 The fisherman laughed as he lifted a basket over the side. "Here, then. You can start with these."
 Cairpre stepped aside just as another basket was passed ashore.
 "Merlin! Give him a hand," Fergus called.
-
 More boats were approaching the landing, and the villagers hurried to make room. Before long, the pier was crowded with baskets, wet ropes, and fishermen calling for help.
 Merlin picked up a knife and started gutting and splitting the fish meant for the drying racks. There were plenty to process, and people worked happily around him.
 "That's twelve ling, thirty-two cod, fifteen haddock, and eleven saithe," he said when a man carrying a wax tablet and wooden stylus passed his table. The man paused, looked at him, recorded the figures, and moved on to the next table.
