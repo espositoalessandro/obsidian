@@ -116,4 +116,6 @@ Salazar slid a wooden spoon on the table toward him. "Can you make this spoon mo
 Merlin felt his heart begin to race. His eyes moved from the spoon to Salazar. "That's not an answer."
 "Oh, but it is. It's both my answer and my question."
 "I... cannot answer that," the boy said after a while.
-The stranger's face was unreadable. He observed Merlin for a few seconds, then his expression relaxed with a smile. "I see, that's fair. Now, if you'll excuse me..."
+The stranger's face was unreadable. He observed Merlin for a few seconds, then his expression relaxed with a smile. "I see, that's fair. Now, if you'll excuse me..." He stood up and walked out of the hall. 
+Merlin watched him until he crossed the doorstep.
+
