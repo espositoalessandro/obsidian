@@ -62,14 +62,16 @@ Merlin stretched his neck and took a deep breath. His limbs were tired from the 
 Merlin waited, but Fergus added nothing else. "See you later, don't be late," and he left.
 Merlin stood there, watching the old man start toward the houses, wondering what sort of punishment awaited him. Perhaps he'd have him wash all the dishes after dinner. Annoyed, he snorted and walked toward his house.
 
-The boy lived alone in a small wooden house. There was barely enough space for a bed and a desk, with a chest in another corner, with his clothes inside. It was not much, but he was proud of what he had been able to build in a single summer. After all, he was sick of living in the same shared room with the other orphans. 
+The boy lived alone in a small wooden hut. There was barely enough space for a bed and a desk; a chest was sitting in another corner with his clothes inside. It was not much, but he was proud of what he had been able to build in a single summer. After all, he was sick of living in the same shared room with the other orphans. 
 A bucket full of water had been left beside the door. Merlin brought it outside and used it to wash off all the grime the fish had left on his arms. The air was already cold enough to make the process rather painful. He looked at the smoke coming out of the house next to his. *Perhaps I should build a stove before winter*, he wondered.
 Back inside, he changed into clean clothes and left the pouch with the diary in the chest, hidden beneath the fabrics. Then he grabbed his woolen cloak and went outside.
 
 Smoke rose thickly from the largest house in Dàisge. Standing a little higher than the surrounding buildings, the hall was already filling with people. Inside, a long fire burned in the central hearth, its warmth reaching the wooden benches arranged along the walls. Tables had been set out for the evening meal, and the smell of cooked fish and fresh bread mingled with the smoke.
 "Ah, Merlin. You came," Fergus welcomed him from behind a table. He was turned toward the stranger, sitting next to him. "Come, sit here." He pointed at the other spot beside him.
 "Why did you want me here?" Merlin asked, climbing over the timber bench. He didn't like spending time with adults in the hall. The most interesting thing they had to say was how a big fish nearly dragged someone into the water.
-"You hardly talk to anyone here. I thought it might do you good to socialize a little," Fergus answered with a rasping laugh. A few teeth were missing, and the others were as yellow as hay. Merlin looked at him with an annoyed frown. Before he could answer, someone dropped a couple of ladlefuls of fish stew in his bowl. "You worked hard today, eat up!" said a man dragging a cauldron around. "Thanks, Niall," Merlin nodded, pulling the bowl closer.
+"You hardly talk to anyone here. I thought it might do you good to socialize a little," Fergus answered with a rasping laugh. A few teeth were missing, and the others were as yellow as hay. Merlin looked at him with an annoyed frown. 
+Before he could answer, someone dropped a couple of ladlefuls of fish stew in his bowl. "You worked hard today, eat up!" said a man dragging a cauldron around. 
+"Thanks, Niall," Merlin nodded, pulling the bowl closer.
 Fergus had turned back toward the stranger, so he focused on his stew, hoping to be done as soon as possible.
 Around him, the volume of conversation started to rise as the mead disappeared from the cups. People laughed loudly, gestured theatrically and spoke to those beside them as they were speaking to someone on the other side of the village. Merlin hated it.
 "Oi Merlin, have you already met our guest, here?" Fergus said at some point. The boy glanced at the stranger beside him. He was odd, that's for sure: almost bald with a long white beard ending with a silver ring. He looked emaciated, as if he hadn't eaten in a long time, although he spoke quite energetically.
@@ -92,8 +94,8 @@ That caught him off guard. "A... game?"
 "Why?"
 "Because I see you have a lake full of questions and the dam holding it is about to break. But I have some as well, and this way we can satisfy each other's curiosity."
 Merlin blinked. Salazar looked completely serious in his answer. "What if I don't want to answer?"
-The stranger's voice was calm and warm. "Then you simply don't. But if you do, you promise to be truthful. You can go first, if you like."
-Merlin considered the proposal and decided to indulge the old man's oddity. "Fine. How big is the city where you're from?"
+"Then you simply don't. But if you do, you promise to be truthful. You can go first, if you like." The stranger's voice was calm and warm. 
+Merlin considered the proposal and decided to indulge the old man's oddity. "Fine. How big is the place where you're from?"
 "I would say that you would find it astonishingly big. With stone walls and a castle. Now, tell me, why are you so interested in where I come from?"
 The boy hesitated a bit before answering. "Because these wooden houses are all I've ever seen. I want to know what the world is like."
 Salazar raised his eyebrow, as if the answer somehow impressed him. "And your question?"
