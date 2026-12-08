@@ -3,14 +3,13 @@ Its rooftops, darkened by recent rain, stood out against the snow-capped mountai
 
 The village had been awake for hours: smoke was rising from the chimneys, people filled buckets at the river flowing along the village's eastern edge; a man was herding his geese back into their pen, cursing a child who was amusing himself by frightening them out.
 Near the shore, rows of drying racks were filled with fish, sending an awful smell throughout the houses. People were so used to it that nobody cared about that anymore: they would rather have them nearby and tolerate the smell than leave their provisions to the hungry seagulls.
-A wooden pier stretched from the dark sand into the water, but no boat was docked there: the fishermen had yet to return. 
-Yet the docks were brimming with activity. Wicker baskets had been arranged along the landing, while a pair of women were cleaning wooden boards beside the shore. Further up, two men were working on a fishing net, their fingers moving through the tangled cords as they searched for damaged knots.
-
+A wooden pier stretched from the dark sand into the water, but no boat was docked there. The fishermen had yet to return, yet the docks were brimming with activity. 
+Wicker baskets had been arranged along the landing, while a pair of women were cleaning wooden boards beside the shore. Further up, two men were working on a fishing net, their fingers moving through the tangled cords as they searched for damaged knots.
 The younger man pulled a length of cord through the net. “Getting colder every morning,” he said, stopping to rub his hands together.
 "And it'll get colder still," the older man replied, inspecting a knot.
 “Aye, but I don't remember the cold coming quite so early.” He glanced toward the mountains. “There's snow on the peaks already. Wouldn't surprise me if we had frost down here before the month's out.”
 “All the more reason to get the fish ready while we can.”
-The younger man blew into his hands and returned to his work. "Y'er always so grumpy in the morning, Fergus."
+The younger man blew into his hands and returned to his work. "You're always so grumpy in the morning, Fergus."
 "I just want to be done as soon as possible. And where the hell is that boy? He was supposed to help us this morning."
 The younger man made a despised face. "Tch. Probably slacking off, as always."
 
@@ -27,7 +26,7 @@ Of course he knew about that. That's exactly why he was so far away from the sho
 
 "Oh, look who's finally woken up," the younger man mocked. "The princess has decided to grant us her royal presence."
 Merlin took a stool and sat down with his net, ignoring him. "Mornin', Fergus. Sorry I'm late." He had no desire to argue with that idiot, but he'd never give him the satisfaction.
-Fergus passed him a small metal hook. "You'll still have to get these ready before sunset."
+Fergus passed him a small metal hook. "You'll still have to get these ready before noon."
 Merlin took it and nodded. "Alright."
 The other man, though, didn't seem satisfied. "Oi! You deaf or something? I'm talking to you."
 "Enough of that, Cairpre," Fergus said. "I don't want to sit here hearing you two bickering. Merlin's here, so let's get this done."
@@ -38,7 +37,9 @@ Merlin focused on the knots, trying not to think about the upcoming lecture. He 
 Fergus had the bad habit to forget what he already told Merlin. Merlin, on the other hand, had the bad habit of remembering everything he was told.
 
 Shortly after noon, the first sails were spotted at the mouth of the bay. People hurried to finish preparing the docks: the repaired nets were put aside to make room for more boards, empty baskets were set out, and tables were stocked with knives and other gutting tools. Fish ready for storage was taken down from the drying racks, and a fire was lit in the smokehouse.
-A couple of hours later, the boats finally docked. Apparently, that morning had been fruitful. Smiling fishermen passed basket after basket of fish ashore. That usually meant double the work.
+A couple of hours later, the boats finally docked. Apparently, that morning had been fruitful. 
+[expand]
+Smiling fishermen passed basket after basket of fish ashore. That usually meant double the work.
 Merlin picked up a knife and started gutting and splitting the fish meant for the drying racks. There were plenty to process, and people worked happily around him.
 "That's twelve ling, thirty-two cod, fifteen haddock, and eleven saithe," he said when a man carrying a wax tablet and wooden stylus passed his table. The man paused, looked at him, recorded the figures, and moved on to the next table.
 Once the cleaning and sorting were done, the fish were carried away from the docks so the villagers could clear the work area and begin washing and repairing nets and other equipment. Some of the fish went to the drying racks; others, such as mackerel, went to the smokehouse.
