@@ -16,24 +16,19 @@ Leo put his bag on the desk and sat down anyway.
 
 "I don't believe it," Taiga said.
 
-A girl two rows down turned and waved at Leo, who smiled and waved back.
-Taiga raised an eyebrow.
+A girl two rows down turned and waved at Leo, who smiled and waved back. Taiga raised an eyebrow at hm, who simply shrugged.
 
 "In my defense, I barely know her."
 
-Taiga sighed.
-
 The professor began with the syllabus, moved through assessment and reached the first actual example with twelve minutes left.
 They spent most of the lesson taking notes and occasionally asking the other one to repeat a passage they had missed.
+Overall, that didn't go as badly as he had expected. The class was actually interesting and Leo proved to be more tolerable during lessons.
 
-Overall, that didn't go as badly as he had expected.
-The class was actually interesting and Leo proved to be more tolerable during lessons.
 Slightly.
-
 He started talking immediately after the professor announced class was over.
-Leo was still talking about the project requirements when Taiga turned toward the other staircase.
 
-"And I don't mind a group project, but when they say 'shared responsibility,' what they usually mean is that one person is about to become extremely responsible for—"
+Leo was still talking about the project requirements when Taiga turned toward the other staircase.
+"....And I don't mind a group project, but when they say 'shared responsibility,' what they usually mean is that one person is about to become extremely responsible for—"
 
 "Where are you going?"
 
@@ -63,11 +58,10 @@ Taiga raised a hand without turning.
 
 Tuesday brought the first Data Structures lab. The professor's assistant Owen had been fiddling with the projector for about five minutes.
 
-"Bear with me."
+"Bear with me," he said.
 
 Beside Taiga, Leo was unpacking a charger that had somehow tied itself around his headphones.
-Finally, Owen managed to show his desktop on the projector.
-He opened the assignment page.
+Finally, Owen managed to show his desktop on the projector and opened the assignment page.
 
 "Alright. Welcome to lab. We'll be working in groups of two or three people for most of the semester."
 
@@ -79,15 +73,11 @@ Taiga groaned. Leo looked delighted instead.
 
 The assignment was a singly linked list: insert, remove, search, reverse. Tests and a short explanation of the cost of each operation.
 
-"Requirements are on the course page," Owen said. "Read all of them. Including the bit under the heading that says 'Read this before asking me.'"
+"Requirements are on the course page," Owen explained. "Read all of them. Including the bit under the heading that says *Read this before asking me.*"
 
-Taiga opened the starter repository. They started working without much disagreement for the first fifteen minutes.
+Taiga opened the starter repository. They started working without much disagreement for the first fifteen minutes. Then he wrote a helper function for searching the list, because writing the same line of code twice sounded criminal.
 
-Then Taiga wrote a helper function for searching the list, because writing the same line of code twice sounded criminal.
-
-Leo didn't look as convinced.
-
-"What's that?"
+Leo didn't look as convinced. "What's that?"
 
 "It's a search function."
 
@@ -105,7 +95,7 @@ Taiga turned toward him. "You prefer copying things?"
 
 Taiga laughed despite himself. "It's one function."
 
-Leo pulled his own laptop over and showed him the version he'd started. It was shorter. It also repeated most of the traversal in two places, which Taiga immediately pointed out.
+Leo pulled his own laptop over and showed him the version he'd started. It was shorter, but it also repeated most of the traversal in two places, which Taiga immediately pointed out.
 
 They argued quietly over both screens until Owen stopped beside their table.
 
@@ -129,20 +119,17 @@ Leo put his face in one hand. "I know. I assumed the head was there."
 
 They fixed the failures. Taiga narrowed the helper to something with an actual specific purpose, and Leo conceded that one of his loops could probably disappear. By the time Owen came back, the tests were green and they had started disagreeing over the explanation instead.
 
-"This is fine. Submit the code today. You'll get a follow-up task for next week."
-
 At ten to four, Taiga closed the repository and reached under the desk for his charger. Leo stayed seated, winding his own cable around his hand.
 
 "Coffee before training?" he asked.
 
-Taiga looked at the time. Doable.
-
-"Alright."
+Taiga looked at the time. "Alright."
 
 The cafeteria had a line, but it moved quickly. Leo's drink had so much milk that the coffee barely added any color. Taiga ordered his black and they found a place at the standing counter by the window.
+
 Leo opened the assignment on his phone and tried to show him something.
 
-"We're done with that."
+"We're done with that," Taiga protested
 
 "I know, but look."
 
@@ -152,9 +139,7 @@ He had renamed the helper.
 
 "Clear responsibility. Better documentation."
 
-Taiga laughed and lightly kicked him.
-
-"Change it back before you submit."
+Taiga laughed and lightly kicked him. "Change it back before you submit."
 
 ***
 
@@ -169,7 +154,7 @@ Players exchanged concerned looks across the field. Aaron's smug expression disa
 Taiga gulped. The last words sounded a bit contradictory to the premise.
 
 In the lockers, everyone was talking about the upcoming season. Every freshman was bombarding older players with questions.
-Aaron was untying his boots more silently than usual. Enzo was reacting by being even louder. Leo was listening to something Evan was saying while pulling his shirt off.
+Aaron was untying his boots more silently than usual while Enzo reacted by being even louder. Leo was listening to something Evan was saying while pulling his shirt off.
 
 Taiga automatically looked up from his bench. Leo had his back to him, speaking with Evan. His back was still glistening with sweat, which made every muscle even more defined. He also spotted the bloody necklace.
 Something shifted in his stomach as he remembered his fingers touching his skin.
@@ -187,7 +172,6 @@ Taiga was in his room that evening. His phone buzzed beside the Discrete reading
 **Taiga:** what broke
 
 **Leo:** nothing yet
-
 **Leo:** do you think the helper needs its own test
 
 Taiga wasn't sure whether he was joking or serious. Apparently he was both, because he asked two useful follow-up questions when Taiga answered. Plus a stupid joke, obviously.
@@ -201,14 +185,13 @@ A photo followed shortly after: a sandwich whose contents were sliding out of on
 
 **Taiga:** you're sacrificing your dinner for that
 
-Six minutes later, a second photograph arrived.
-The sandwich was now on a plate in several pieces.
+Six minutes later, a second photograph arrived: the sandwich was now on a plate in several pieces.
 
 **Leo:** update
 
 Taiga laughed loudly enough that Caleb turned over.
 
-**Taiga:** congrats, now you have a salad
+**Taiga:** congrats, now you have salad
 
 **Leo:** 💀
 
@@ -242,7 +225,6 @@ Taiga looked around the class. There was no context.
 **Taiga:** what
 
 **Leo:** there are like 40 outside apollo
-
 **Leo:** where were they in december
 
 **Taiga:** somewhere warmer because they're not idiots
@@ -253,7 +235,7 @@ Taiga looked around the class. There was no context.
 
 **Leo:** i'll take it
 
-Taiga put the phone face down and returned to his notes.
+Taiga put the phone face down and returned to his notes with a sigh.
 
 ***
 
@@ -261,9 +243,7 @@ Thursday arrived, and training got rougher. With the first conference match one 
 
 "Rest this weekend. From Monday, we'll go back to training three days a week."
 
-Aaron complained the whole session. Apparently, training twice during the break hadn't made things easier.
-
-In the lockers, he was still arguing about whether Mercer's training plan was actually adequate.
+Aaron complained the whole session. Apparently, training twice during the break hadn't made things easier. In the lockers, he was still arguing about whether Mercer's training plan was actually adequate.
 
 "You did it twice in three weeks!" Enzo pointed out.
 
@@ -295,13 +275,10 @@ Taiga put the phone back in the bag.
 This was ridiculous. There were men changing all around him. There had been men changing all around him for months. Leo had not acquired a new body since last Tuesday.
 
 He spent the whole time in the shower studying every detail of the floor tiles. Still, he was perfectly aware of which stall Leo was in.
-Fuck.
 
 ***
 
-Leo leaned towards Taiga and whispered:
-
-"Do you think you could create a queue that eats itself?"
+Leo leaned towards Taiga and whispered, "Do you think you could create a queue that eats itself?"
 
 Taiga blinked. "What?"
 
@@ -313,7 +290,7 @@ They were in the middle of a Data Structures class. Professor Rao was introducin
 
 Leo rested his chin on his hand and narrowed his eyes, thinking it over.
 
-"Do you think that traversal would be O(n) or O(n squared)?"
+"Do you think that traversal's complexity would be linear or squared?"
 
 "If it's a closed loop, traversal never ends."
 
@@ -323,17 +300,13 @@ Class ended. Taiga and Leo stood and picked up their bags.
 
 "I'm going to the lib with Nora after lunch," Taiga said.
 
-"Uh... okay."
+"Uh... okay?"
 
-Taiga raised an eyebrow. "You want to come?"
+Taiga raised an eyebrow. "Want to come?"
 
-"Ah! Yes, sorry, I—" He shook his head. "Yeah, sure!"
+"Ah! Yes, sorry, I—" He shook his head. "Yeah, sure!" Then after a second, "Coffee after your Calculus class?"
 
-Then after a second, "Coffee after your Calculus class?"
-
-Taiga considered. He'd have time before lunch. Why not.
-
-"Yeah."
+Taiga considered. He'd have time before lunch. "Yeah."
 
 Leo smiled. "Great!"
 
@@ -358,13 +331,11 @@ Thursday afternoon, Taiga was in chemistry lab. While he waited for his solution
 **Taiga:** you looked interested
 
 **Leo:** they were looking at me as if i was food
-
 **Leo:** i was genuinely scared
 
 **Taiga:** of pigeons.
 
 **Leo:** 40 pigeons
-
 **Leo:** it's not the same
 
 **Taiga:** pussy
@@ -375,12 +346,12 @@ Leo reacted with 😤
 
 Friday, the day before the first conference match, there was tension in the air.
 
-He could see it in all the other freshmen. When Mercer corrected them, Aaron got snappier. Leo laughed too much. Enzo didn't joke.
+He could see it in all the other freshmen. When Mercer corrected them, Aaron got snappier, Leo laughed too much and Enzo didn't joke.
 Taiga knew it was too soon for him to play in a conference match, but he wasn't unscathed by the looming thought either.
 
 "Okay, that's it for today. See you in twenty at Apollo for film."
 
-Mercer dismissed them.
+Mercer dismissed them and people went for the locker room.
 
 This time, Taiga decided to change his approach. He rushed straight to the showers. That was way better than waiting outside like an idiot.
 
@@ -394,20 +365,17 @@ A few minutes later, the door beside his stall opened. Taiga recognized the humm
 Leo must've been doing this on purpose at this point.
 An image of a naked Leo with an evil grin chasing him around the locker room flashed in his mind.
 
-Yeah, definitely not something normal people usually do.
+...Yeah, definitely not something normal people usually do.
 
 "You good? You rushed into the shower like you have a meeting in five minutes."
 
-"I—"
-
-He cursed the universe.
-
-"I was getting cold."
+"I—" He cursed the universe. "I was getting cold."
 
 "Yeah, fair enough. I hate being all sweaty in cold air. Can't bodies understand that it's cool enough outside that they don't actually need to sweat?"
 
 Taiga forced his gaze on the floor tiles. He was barely listening to what Leo was saying.
 There was just a frosted panel in between them. And it did a questionable job of providing privacy. He could see Leo's blurred silhouette moving. In fact he could tell exactly what he was doing.
+
 No. Floor. Tiles. Shampoo.
 
 "...it's freaking snowing outside! Makes no sense. Don't you agree?"
@@ -447,15 +415,11 @@ Normally, yes, he would've been freaking out just to be on the bench of an actua
 
 "Yeah, but this is an official conference match between universities. That's a whole other tier!"
 
-He thought for a couple of seconds.
-
-"First five minutes. Keep it boring as hell."
+He thought for a couple of seconds. "First five minutes. Keep it boring as hell."
 
 Leo laughed. "You cannot recycle my wisdom."
 
-Taiga rinsed out the last of the shampoo, but didn't leave yet.
-
-"It worked for me, should work for you."
+Taiga rinsed out the last of the shampoo, but didn't leave yet. "It worked for me, should work for you."
 
 "Of course it worked! It was *my* advice."
 
@@ -469,13 +433,11 @@ They kept talking for a few minutes. Somehow, Taiga forgot to be freaked out for
 
 In the Apollo film room, Mercer pointed at the board with both formations on it.
 
-"They're fast. Aggressive. They'll attack fullbacks directly. Give them room to accelerate and they become a problem."
+"They're fast and aggressive. They'll attack fullbacks directly. Give them room to accelerate and they become a problem."
 
 Mercer played another sequence. A winger sent the ball into the box before the fullback could close him down. Helios's striker rose above his marker and headed it past the goalkeeper.
 
-Mercer paused the video.
-
-"There. They cross early, before the defense has time to get set."
+Mercer paused the video. "There. They cross early, before the defense has time to get set."
 
 Taiga leaned forward in his chair. They were actually fast. Faster than him, for sure. He had been watching the winger, but the cross had already reached the striker before the defenders caught up.
 
@@ -559,12 +521,10 @@ Across from him, Aaron was taking a photograph of his shirt.
 
 Aaron turned the phone around, got himself into the picture and took another.
 
-Leo stopped beside Taiga with his bag still over his shoulder.
-
-"Okay. This is nice."
+Leo stopped beside Taiga with his bag still over his shoulder. "Okay. This is actually cool."
 
 Then he found his shirt and sat beneath it.
-Taiga took his phone out before changing. The Camp Buddy group was a mess with 90+ unread messages. He'd deal with them later. A few people had also wished him good luck.
+Taiga took his phone out before changing. The Camp Buddy group was a mess with 90+ unread messages. He'd deal with them later. A few other people had also wished him good luck.
 
 **Caleb:** In case you end up playing, good luck for today.
 
@@ -575,7 +535,6 @@ Taiga took his phone out before changing. The Camp Buddy group was a mess with 9
 And Nora:
 
 **Nora:** Hey, good luck for today
-
 **Nora:** I'll be on the bleachers!
 
 **Taiga:** go home
@@ -586,10 +545,9 @@ The first view of the pitch stopped him halfway through the doorway.
 He had expected the stands. Obviously. He had seen them from outside and knew what stadiums contained. From down here, though, they seemed to keep going upward.
 
 People were coming down the steps, looking for seats, waving at someone farther along a row. A few were already watching the players. Somebody near the front lifted a phone as Scott and the other goalkeepers crossed the grass.
+Leo came out beside him and went quiet too. For several seconds they stood there without saying anything. 
 
-Leo came out beside him and went quiet too. For several seconds they stood there without saying anything. Then Leo exhaled.
-
-"Holy shit."
+Then Leo exhaled. "Holy shit."
 
 "Yeah."
 
@@ -621,6 +579,8 @@ They went out.
 
 Apollo and Helios Tech stopped in the corridor that opened into the pitch. They formed two lines behind the referees. Taiga felt his heart pounding hard.
 
+Another small feedback came from the speaker, then a voice rumbled through the stadium.
+
 "Good afternoon, everyone! This is Jirou, and welcome to another conference season!"
 
 Cheers followed and Taiga's stomach dropped.
@@ -637,7 +597,7 @@ The stadium exploded when both teams entered the pitch. Every name the announcer
 
 They lined up facing each other and started shaking hands.
 
-"Number 11, Evan Cole! Number 23, Aaron Bennett! Number 24, Julio Mendez! Number 27, Vincenzo Delos Reyes!"
+"...Number 11, Evan Cole! Number 23, Aaron Bennett! Number 24, Julio Mendez! Number 27, Vincenzo Delos Reyes!"
 
 Taiga's breath was already heavy when he reached the bench.
 
@@ -656,7 +616,7 @@ Enzo dropped back to help Jonah, Aaron stopped giving his winger so much room, a
 Leo started coming back too far for the ball, got told to stay higher and actually did it.
 When he found Evan running up the left, Taiga leaned forward with the rest of the bench.
 
-Evan crossed. Jordan scored. Taiga was still clapping when Scott started ordering everyone back.
+Evan crossed and Jordan scored. Taiga was still clapping when Scott started ordering everyone back.
 
 Helios equalized shortly after halftime. One runner got away from Enzo, one cross reached their striker, and Scott couldn't quite keep the header out.
 
@@ -667,11 +627,10 @@ The shot went into the far corner.
 The whole stadium exploded and Taiga nearly knocked over the guy beside him.
 
 The remaining minutes involved far too many crosses and repeated checks of a clock that barely seemed to move.
-When the whistle finally went, he dropped back onto the bench.
 
-Two-one. First three points.
+When the whistle finally went, Taiga dropped back onto the bench.
 
-He hadn't played a fucking minute, and he still needed a moment before getting up.
+Two-one. First three points. He hadn't played a fucking minute, and he still needed a moment before getting up.
 
 When the players came over, Aaron was grinning and showing Evan the mud down one side of his shorts.
 
@@ -699,19 +658,16 @@ Leo stopped beside them and bent to put his hands on his knees. His hair had com
 
 He straightened and looked back at the pitch. Taiga followed his gaze. People were getting up, finding coats and leaving the stadium.
 
-Leo bumped his arm.
-
-"Come on. I'm freezing now."
+Leo bumped his arm. "Come on. I'm freezing now."
 
 They went inside with the others. In the locker room, everyone was still talking about the match. Taiga got so involved in a discussion with Evan that he failed to notice Leo changing behind him. He only realized after he'd finished showering.
+
 Progress, he guessed.
 
 By the time they were dressed, Enzo had already started asking where they were eating.
 Leo was still fastening his bag when Taiga got his jacket on.
 
-Taiga waited beside the bench.
-
-"Ready?"
+Taiga waited beside the bench. "Ready?"
 
 "Yep."
 
@@ -745,13 +701,11 @@ Taiga stopped walking.
 Or
 
 **Leo:** this guy on the train is eating an entire bell pepper
-
 **Leo:** like an apple
 
 **Taiga:** leave him alone
 
 **Leo:** hey i'm not judging
-
 **Leo:** just studying human wildlife
 
 Three minutes later:
@@ -763,14 +717,11 @@ Three minutes later:
 **Leo:** we said no judging
 
 Taiga had also abandoned his plan of timing his shower with Leo's. Besides working really poorly, it involved knowing exactly where Leo was at any given time. Which made things worse.
-
 Plus, it was just stupid. Taiga could survive standing next to someone he considered hot without making a drama out of it.
 
-On Wednesday, Taiga was still shampooing his hair when the shower beside him came on and Leo started humming.
-Then singing.
+On Wednesday, Taiga was still shampooing his hair when the shower beside him came on and Leo started humming. Then singing.
 
 Taiga sighed. He could still see a pink figure moving behind the frosted panel. He then looked down: no sign of activity.
-
 Why on Earth did he expect to get a boner simply because Leo was standing a meter away?
 He exhaled and felt his shoulders drop.
 
@@ -814,7 +765,7 @@ He found Leo waiting for him outside his class.
 
 Taiga shoved him toward the staircase as Leo laughed.
 
-They were sitting in the cafeteria in the University Center when Apollo's group chat made both their phones buzz.
+They were sitting in the cafeteria in the University Center when Apollo's group chat made both their phones buzz insistently.
 
 **Enzo:** artemis home game tonight!
 
@@ -833,7 +784,7 @@ They were sitting in the cafeteria in the University Center when Apollo's group 
 **Leo:** i'm in
 **Leo:** i know almost nothing about volleyball but i have lungs and enthusiasm
 
-Taiga wasn't entirely convinced. Volleyball plus new people? Meh.
+Taiga wasn't entirely convinced. Volleyball plus new people?
 
 "You coming?" Leo asked.
 
@@ -879,9 +830,7 @@ Leo checked. "Okay, fine. I'm adding that."
 
 Leo started laughing. "Okay. You pick."
 
-Taiga considered it while Leo drank his coffee.
-
-"Something that eats grass, I guess."
+Taiga considered it while Leo drank his coffee. "Something that eats grass, I guess."
 
 "Like cows?"
 
