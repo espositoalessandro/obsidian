@@ -69,7 +69,7 @@ Back inside, he changed into clean clothes and left the pouch with the diary in 
 Smoke rose thickly from the largest house in Dàisge. Standing a little higher than the surrounding buildings, the hall was already filling with people. Inside, a long fire burned in the central hearth, its warmth reaching the wooden benches arranged along the walls. Tables had been set out for the evening meal, and the smell of cooked fish and fresh bread mingled with the smoke.
 "Ah, Merlin. You came," Fergus welcomed him from behind a table. He was turned toward the stranger, sitting next to him. "Come, sit here." He pointed at the other spot beside him.
 "Why did you want me here?" Merlin asked, climbing over the timber bench. He didn't like spending time with adults in the hall. The most interesting thing they had to say was how a big fish nearly dragged someone into the water.
-"You hardly talk to anyone here. I thought it might be do you good to socialize a little," Fergus answered with a rasping laugh. A few teeth were missing, and the others were as yellow as hay. Merlin looked at him with an annoyed frown. Before he could answer, someone dropped a couple of ladlefuls of fish stew in his bowl. "You worked hard today, eat up!" said a man dragging a cauldron around. "Thanks, Niall," Merlin nodded, pulling the bowl closer.
+"You hardly talk to anyone here. I thought it might do you good to socialize a little," Fergus answered with a rasping laugh. A few teeth were missing, and the others were as yellow as hay. Merlin looked at him with an annoyed frown. Before he could answer, someone dropped a couple of ladlefuls of fish stew in his bowl. "You worked hard today, eat up!" said a man dragging a cauldron around. "Thanks, Niall," Merlin nodded, pulling the bowl closer.
 Fergus had turned back toward the stranger, so he focused on his stew, hoping to be done as soon as possible.
 Around him, the volume of conversation started to rise as the mead disappeared from the cups. People laughed loudly, gestured theatrically and spoke to those beside them as they were speaking to someone on the other side of the village. Merlin hated it.
 "Oi Merlin, have you already met our guest, here?" Fergus said at some point. The boy glanced at the stranger beside him. He was odd, that's for sure: almost bald with a long white beard ending with a silver ring. He looked emaciated, as if he hadn't eaten in a long time, although he spoke quite energetically.
@@ -82,35 +82,35 @@ The stranger chuckled. "May I say that yours is hardly common either? I come fro
 Something about the way he spoke piqued Merlin's curiosity. He didn't look like a merchant, nor did he speak like one. This one, the boy thought, had studied.
 "Watch out, Salazar," Fergus said, "if Merlin gets curious then he won't leave you alone for a second."
 Salazar smiled at him. "It's alright, Fergus. Curiosity is a sign of a sharp mind."
-"Oh, believe me. This one? This is as sharp as it gets. Watch out or you'll get cut," he said, laughing hard at his own joke. "Well, I'll leave you to it. I still need to understand how did they manage to bring that giant cod onboard." He then grabbed his cup and went toward the table across the hall.
+"Oh, believe me. This one? This is as sharp as it gets. Watch out or you'll get cut," he said, laughing hard at his own joke. "Well, I'll leave you to it. I still need to understand how they managed to bring that giant cod aboard." He then grabbed his cup and went toward the table across the hall.
 Merlin didn't waste any time. "Are you from the city?"
 Salazar took a sip from his wooden cup and laid it down. "More or less. Fergus tells me that you can read. I'm intrigued. Who taught you?" 
-"I—A merchant. He used to come here every year and he taught me something." He was not used to be the one questioned.
+"I—A merchant. He used to come here every year and he taught me something." He wasn't used to being the one questioned.
 Salazar narrowed his eyes and his smile widened. "Fascinating. Listen, Merlin. How about we play a little game?"
-That caught him off-guard. "A... game?"
-"Yes, a game. We ask one question to each other in turns, promising not to lie if we choose to answer."
+That caught him off guard. "A... game?"
+"Yes, a game. We take turns asking each other questions, promising not to lie if we choose to answer."
 "Why?"
 "Because I see you have a lake full of questions and the dam holding it is about to break. But I have some as well, and this way we can satisfy each other's curiosity."
 Merlin blinked. Salazar looked completely serious in his answer. "What if I don't want to answer?"
 The stranger's voice was calm and warm. "Then you simply don't. But if you do, you promise to be truthful. You can go first, if you like."
-Merlin pondered his proposal and decided to concede the old man his oddity. "Fine. How big is the city where you're from?"
+Merlin considered the proposal and decided to indulge the old man's oddity. "Fine. How big is the city where you're from?"
 "I would say that you would find it astonishingly big. With stone walls and a castle. Now, tell me, why are you so interested in where I come from?"
-The boy hesitated a bit before answering. "Because these wooden houses it's all I've seen in my lifetime. I want to know how the world is."
+The boy hesitated a bit before answering. "Because these wooden houses are all I've ever seen. I want to know what the world is like."
 Salazar raised his eyebrow, as if the answer somehow impressed him. "And your question?"
-"How is it called?"
+"What's it called?"
 "That, I'm afraid, I cannot answer."
 "What? Why—"
 The man raised a finger. "Ah, ah. Remember, one question each."
 Merlin felt the irritation rising up. "Fine." He couldn't help but feel that the old man was just amusing himself.
 "Why do you want to see the world?" Salazar asked. 
 "Because otherwise I'd waste my whole life cutting fish," Merlin answered without thinking. "I want more," he added.
-The old men caressed his beard. "I see..."
+The old man stroked his beard. "I see..."
 "Are you... from the Empire?"
 Salazar looked surprised by the question. "No, I'm not. Why do you ask?"
 Merlin shrugged. "I dunno. I imagine that the Empire is full of big cities. What's your job, by the way? You don't look like a merchant."
 "Indeed, I'm not," the stranger answered with a gentle laugh. "I'm a teacher, actually."
 "A teacher? What do you—right," Merlin stopped himself and exhaled impatiently, "your question?"
-Salazar slowly shook his head and answered anyway. "If you were about to ask what do I teach, then I cannot answer this one either. But I'll give you one last question. I'll ask you one after that, then I'm afraid we'll have to continue or beautiful game another time. I'm old, and I need to rest."
+Salazar slowly shook his head and answered anyway. "If you were about to ask what I teach, then I cannot answer this one either. But I'll give you one last question. I'll ask you one after that, then I'm afraid we'll have to continue our little game another time. I'm old, and I need to rest."
 The boy had already opened his mouth in protest, but he closed it with a pout. "How does someone become your student?"
 Salazar slid a wooden spoon on the table toward him. "Can you make this spoon move without touching it?"
 Merlin felt his heart begin to race. His eyes moved from the spoon to Salazar. "That's not an answer."
