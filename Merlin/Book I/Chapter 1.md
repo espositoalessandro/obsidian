@@ -119,3 +119,16 @@ Merlin felt his heart begin to race. His eyes moved from the spoon to Salazar. "
 The stranger's face was unreadable. He observed Merlin for a few seconds, then his expression relaxed with a smile. "I see, that's fair. Now, if you'll excuse me..." He stood up and walked out of the hall. 
 Merlin watched him until he crossed the doorstep.
 
+Somebody knocked at the door. The small book stood open over his desk, with just a couple of candles illuminating the whole room. Merlin had come back from the hall less than an hour ago, so whoever it was had already bothered him.
+"Merlin, open up." He recognized Fergus voice outside. Perhaps he wasn't done yet with him?
+The boy stood and lifted the wooden board holding the door shut. Fergus stepped in without asking, and stopped for a second looking around.
+"Man, I still can't believe you already moved. You're growing up fast, perhaps too fast."
+Merlin immediately recognized the prelude to the lecture. He decided to play it safe. "I should thank you and the others for having helped me building this."
+"Don't mention it. Look..." The old man glanced at the book on the desk. "Today's catch was big enough to let us trade some of the old fish. The caravan is leaving tomorrow, before sunrise and—"
+"And I guess I have to help loading the carts," Merlin completed.
+Fergus let out a laugh. "No. I want you to go with them."
+The boy frowned. "Why?"
+"Why? Because they need help. And I figured that it's about time you start getting out of the village. I've seen how you look at the merchants...." he took a breath. "Look, I know how you feel about this place. Right now, this is the best I can offer you. Do you want to go or no?"
+Merlin bit his lips for a second. "Yeah, I want to."
+Fergus nodded. "Good. If you're late, they'll leave without you," he said before leaving without adding anything else.
+A proper chance to see another village and another land. That was enough to keep him awake most of the night.
