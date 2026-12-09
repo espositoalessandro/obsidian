@@ -211,3 +211,15 @@ Merlin kept working for a while. He understood the feeling of having no peer, bu
 The boy turned his head and bit his lip. "Shite, gotta go." He rushed toward the path, then turned toward Merlin. "How 'bout I show ye around tomorrow?"
 "If they let me."
 A big smile appeared on Perce's face. "Great! See ye!" And he ran away, leaving Merlin alone with the last basket.
+
+Merlin carried the last basket inside, where he found Fergus and Domnall sitting at a long table with Conall. Cairpre was already eating.
+The hall was crowded. Men and women sat around the tables, sharing food and talking loudly over one another. A few children were playing near the hearth, occasionally earning a scolding when they got too close to the fire. The air was warm and thick with the smell of roasted meat and woodsmoke.
+"About time," Fergus said when he spotted him. "Come, get something warm in ye."
+Merlin sat beside Domnall, relieved to finally give his legs a rest. Someone brought him a bowl of stew and a piece of bread. He hadn't realized how hungry he was until the first spoonful.
+The adults were discussing tomorrow's trade. Conall spoke of the hunters who lived farther up the glen, of the paths they took through the mountains and the settlements beyond them. Merlin listened while he ate, occasionally looking up when someone mentioned a place he didn't recognize.
+As the evening wore on, the hall gradually emptied. Families gathered their belongings, children were called away from the hearth, and the conversations grew quieter. Before long, only a handful of villagers remained.
+Conall stood and stretched his back. "Well, I reckon it's time we all got some rest." He turned toward Fergus. "There's plenty of room by the hearth once we move those benches. Ye can sleep here tonight."
+Fergus thanked him, and Merlin followed Domnall outside to retrieve their belongings. The night air was bitterly cold after the warmth of the hall, and Merlin hurried back inside as soon as he had his bedroll. By the time they had spread them out near the dying fire, Cairpre was already complaining about having to sleep on the floor.
+"Would ye rather sleep outside?" Fergus asked.
+Cairpre grunted and pulled his blanket over himself. Merlin lay down beside Domnall, covering himself with Mòr's cloak. His whole body ached from the journey, but his thoughts kept returning to the places Conall had mentioned during supper. He wanted to ask Fergus about them in the morning.
+He was still trying to remember their names when sleep finally overtook him.
