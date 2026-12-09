@@ -144,5 +144,11 @@ Cairpre was blowing into his hands. "Aye, alright."
 "Aye," Fergus replied while climbing on his cart.
 Cairpre looked like he was about to complain, but he simply grunted and took his horse. Merlin sat beside Domnall, without saying a word. That twerp's face had given him enough satisfaction.
 "Merlin!"
-He turned, Mòr was hurrying toward him with a bunch of fabric on her hands.
-"Ye daft idiot! Ye cannae go out there like that. Ye'll freeze yer arse off!"
+He turned, Mòr was hurrying toward him with a bunch of fabric on her hands. "Ye daft idiot! Ye cannae go out there like that. Ye'll freeze yer arse off!" She shoved a heavy woolen cloak over his legs. 
+Merlin recognized it immediately, it was her husband's. "Mòr, I can't—"
+"Oh, shut up. Better on ye than collecting dust in a bloody chest. And don't worry, ye'll pay for it one day." Then she left before he could even thank her properly.
+"'Tis a fine gift she gave ye," Domnall commented when they finally departed. "Take good care of it."
+"Why did she gave it to me? I'm not even her son," Merlin said, still holding the cloak on his legs.
+"Aye, but she's been caring for ye since we found ye."
+Merlin was the oldest orphan in the village and Mòr was the closest thing he could imagine being a mother. While she was stern and severe, she had always shown a soft spot for him. He put it on his shoulder and immediately felt the warmth of the fabric. "Where are we going, anyway?" he asked at some point.
+Domnall pointed at the mountains east of the village, where the sun rose from. "There's a glen behind the Beinn Liath Mhòr, the Grey Mountain. "
