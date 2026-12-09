@@ -117,7 +117,7 @@ The boy had already opened his mouth in protest, but he closed it with a pout. "
 Salazar slid a wooden spoon on the table toward him. "Can you make this spoon move without touching it?"
 Merlin felt his heart begin to race. His eyes moved from the spoon to Salazar. "That's not an answer."
 "Oh, but it is. It's both my answer and my question."
-He stared at the spoon. "I... cannot answer that," the boy said after a while.
+The boy stared at the spoon. "I... cannot answer that," he said after a while.
 The stranger's face was unreadable. He observed Merlin for a few seconds, then his expression relaxed with a smile. "I see, that's fair. Well, it was a pleasure meeting you, Merlin. I hope we can speak again soon. Now, if you'll excuse me..." He stood up and walked out of the hall. 
 Merlin watched him until he crossed the doorstep.
 
