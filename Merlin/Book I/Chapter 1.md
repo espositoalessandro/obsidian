@@ -127,7 +127,7 @@ The boy stood and lifted the wooden board holding the door shut. Fergus stepped 
 "I still cannae believe ye've moved out already. Growing up fast, perhaps too fast."
 Merlin immediately recognized the prelude to the lecture. He decided to play it safe. "I should thank ye and the others for helping me build this."
 "Dinnae mention it. Look..." The old man glanced at the book on the desk. "Today's catch was big enough to let us trade some of our dried fish. The caravan is leaving tomorrow, before sunrise and—"
-"And I guess ye want me helping load the carts," Merlin completed.
+"And I guess ye want me helping load the horses," Merlin completed.
 Fergus let out a laugh. "No. I want ye to come with us."
 The boy frowned. "Why?"
 "Why? Because we need help. And I figured it's about time ye started getting out of the village..." he took a breath. "Look, I ken how ye feel about this place. Right now, this is the best I can offer ye. Do ye want to go or no?"
@@ -135,20 +135,20 @@ Merlin bit his lips for a second. "Aye. I want to."
 Fergus nodded. "Good. If ye're late, we'll leave without ye," he said before leaving without adding anything else.
 A proper chance to see another village. That was enough to keep him awake most of the night.
 
-Before the sun had risen from behind the mountains, the carts were already near the docks. Someone was tying the horses, while others brought baskets full of dried fish. Merlin was helping loading them on the carts.
+Before the sun had risen from behind the mountains, the packhorses were already waiting near the docks. Someone was fitting the pack saddles, while others brought baskets full of dried fish. Merlin was helping secure the baskets to the saddles.
 "Right, that's it," one of the fishermen said. "Bring back plenty of pelts, ye lot. This winter's gonna be harsh."
-Fergus was checking all the baskets on last time. "Aye, dinnae worry about that. Cairpre, ye take that one," he said pointing at one cart.
+Fergus was checking the straps one last time. "Aye, dinnae worry about that. Cairpre, ye lead that one," he said, pointing at one of the horses.
 Cairpre was blowing into his hands. "Aye, alright."
 "Merlin, ye're with Domnall."
 "What?" Cairpre said. "He's coming wi' us?"
-"Aye," Fergus replied while climbing on his cart.
-Cairpre looked like he was about to complain, but he simply grunted and took his horse. Merlin sat beside Domnall, without saying a word. That twerp's face had given him enough satisfaction.
+"Aye," Fergus replied, taking hold of his horse's lead rope.
+Cairpre looked like he was about to complain, but he simply grunted and took hold of his horse's lead rope. Merlin fell into step beside Domnall, without saying a word. That twerp's face had given him enough satisfaction.
 "Merlin!"
-He turned, Mòr was hurrying toward him with a bunch of fabric on her hands. "Ye daft idiot! Ye cannae go out there like that. Ye'll freeze yer arse off!" She shoved a heavy woolen cloak over his legs. 
+He turned, Mòr was hurrying toward him with a bunch of fabric on her hands. "Ye daft idiot! Ye cannae go out there like that. Ye'll freeze yer arse off!" She draped a heavy woolen cloak over his shoulders. 
 Merlin recognized it immediately, it was her husband's. "Mòr, I can't—"
 "Oh, shut up. Better on ye than collecting dust in a bloody chest. And don't worry, ye'll pay for it one day." Then she left before he could even thank her properly.
 "'Tis a fine gift she gave ye," Domnall commented when they finally departed. "Take good care of it."
-"Why did she gave it to me? I'm not even her son," Merlin said, still holding the cloak on his legs.
+"Why did she gave it to me? I'm not even her son," Merlin said, clutching the cloak around himself.
 "Aye, but she's been caring for ye since we found ye."
-Merlin was the oldest orphan in the village and Mòr was the closest thing he could imagine being a mother. While she was stern and severe, she had always shown a soft spot for him. He put it on his shoulder and immediately felt the warmth of the fabric. "Where are we going, anyway?" he asked at some point.
+Merlin was the oldest orphan in the village and Mòr was the closest thing he could imagine being a mother. While she was stern and severe, she had always shown a soft spot for him. He adjusted the cloak around his shoulders and felt the warmth of the fabric. "Where are we going, anyway?" he asked at some point.
 Domnall pointed at the mountains east of the village, where the sun rose from. "There's a glen behind the Beinn Liath Mhòr, the Grey Mountain. The village we're headed is there. We should get there in the evening."
