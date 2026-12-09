@@ -7,7 +7,7 @@ A wooden pier stretched from the dark sand into the water, but no boat was docke
 Wicker baskets had been arranged along the landing, while a pair of women were cleaning wooden boards beside the shore. Further up, two men were working on a fishing net, their fingers moving through the tangled cords as they searched for damaged knots.
 The younger man pulled a length of cord through the net. “Getting colder every morning,” he said, stopping to rub his hands together.
 "Aye, and it'll get colder still," the older man replied, inspecting a knot.
-“Aye, but I dinnae remember the cold coming quite so early.” He glanced toward the mountains. “There's snow on the peaks already. Wouldnae surprise me if we had frost down here before the month's out.”
+“But I dinnae remember the cold coming quite so early.” He glanced toward the mountains. “There's snow on the peaks already. Wouldnae surprise me if we had frost down here before the month's out.”
 “All the more reason to get the fish ready while we can.”
 The younger man blew into his hands and returned to his work. "Ye're always so grumpy in the morning, Fergus."
 "I just want to be done as soon as possible. And where the hell is that lad? He was meant to help us this morning."
@@ -82,7 +82,7 @@ The man smiled, his emerald-green eyes met Merlin's. "Then it is a pleasure to m
 There was something unsettling in his gaze, but Merlin held it. "That's a weird name. Where are you from?" he asked.
 The stranger chuckled. "May I say that yours is hardly common either? I come from a place far away from the sea."
 Something about the way he spoke piqued Merlin's curiosity. He didn't look like a merchant, nor did he speak like one. This one, the boy thought, had studied.
-"Watch out, Salazar," Fergus said, "once Merlin gets curious, he willnae leave ye alone for a second."
+"Watch out, Salazar," Fergus said, "once Merlin gets curious, he willnae leave ye alone for a bloody second."
 Salazar smiled at him. "It's alright, Fergus. Curiosity is a sign of a sharp mind."
 "Oh, believe me. This one? Sharp as they come. Watch out, or ye'll get cut," he said, laughing hard at his own joke. "Well, I'll leave ye to it. Still need to find out how they managed to bring that giant cod aboard." He then grabbed his cup and went toward the table across the hall.
 Merlin didn't waste any time. "Are you from the city?"
