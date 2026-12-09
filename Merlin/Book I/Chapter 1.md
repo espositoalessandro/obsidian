@@ -130,7 +130,7 @@ Merlin immediately recognized the prelude to the lecture. He decided to play it 
 "And I guess I have to help loading the carts," Merlin completed.
 Fergus let out a laugh. "No. I want ye to come with us."
 The boy frowned. "Why?"
-"Why? Because they need help. And I figured it's about time ye started getting out of the village..." he took a breath. "Look, I ken how ye feel about this place. Right now, this is the best I can offer ye. Do ye want to go or no?"
+"Why? Because we need help. And I figured it's about time ye started getting out of the village..." he took a breath. "Look, I ken how ye feel about this place. Right now, this is the best I can offer ye. Do ye want to go or no?"
 Merlin bit his lips for a second. "Yeah, I want to."
 Fergus nodded. "Good. If ye're late, we'll leave without ye," he said before leaving without adding anything else.
 A proper chance to see another village. That was enough to keep him awake most of the night.
