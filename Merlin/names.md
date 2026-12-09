@@ -1,19 +1,20 @@
 ## **Male names**
 
-|Name|Impression|
-|---|---|
-|**Donnchad**|Sturdy, traditional|
-|**Fergus**|Strong, straightforward|
-|**Cormac**|Distinctive, dignified|
-|**Aed**|Short, ancient|
-|**Domnall**|Familiar, dependable|
-|**Conall**|Simple, memorable|
-|**Eochaid**|Particularly old-fashioned|
-|**Fiachra**|Distinctive, lively|
-|**Cinaed**|Early Scottish royal association|
-|**Máel Coluim**|Traditional, religious|
-|**Niall**|Short and recognizable|
-|**Cairpre**|Rugged, unusual|
+| Name            | Impression                       |
+| --------------- | -------------------------------- |
+| **Donnchad**    | Sturdy, traditional              |
+| **Fergus**      | Strong, straightforward          |
+| **Cormac**      | Distinctive, dignified           |
+| **Aed**         | Short, ancient                   |
+| **Domnall**     | Familiar, dependable             |
+| **Conall**      | Simple, memorable                |
+| **Eochaid**     | Particularly old-fashioned       |
+| **Fiachra**     | Distinctive, lively              |
+| **Cinaed**      | Early Scottish royal association |
+| **Máel Coluim** | Traditional, religious           |
+| **Niall**       | Short and recognizable           |
+| **Cairpre**     | Rugged, unusual                  |
+|                 |                                  |
 
 ## **Female names**
 

@@ -154,5 +154,22 @@ Then Mòr left, without adding anything else.
 "Aye, but she's been caring for ye since we found ye."
 Merlin was the oldest orphan in the village and Mòr was the closest thing he could imagine being a mother. While she was stern and severe, she had always shown a soft spot for him. He adjusted the cloak around his shoulders and felt the warmth of the fabric. "Where are we going, anyway?" he asked at some point.
 Domnall pointed at the mountains east of the village, where the sun rose from. "There's a glen behind the Beinn Liath Mhòr, the Grey Mountain. The village we're headed is there. We should arrive in the evening."
-Merlin looked at the imposing mountain with a spark in his eyes. He spent half of his life wondering what was behind it, and now he was about to discover it.
+Merlin looked at the imposing mountains with a spark in his eyes. He spent half of his life wondering what was behind them, and now he was about to discover it.
 
+They reached the turning point at around noon. Merlin's legs were heavy and he had to put his cloak on the horse. A huge lake appeared in front of them, surrounded by vivid green trees.
+"That's loch Clair," Fergus announced. "We'll rest here for a while, the horses need to drink."
+Merlin welcomed the news, since his breath was already short.
+"Tired already, ye wimp?" Cairpre mocked him.
+He didn't answer, although the desire of shoving him into the lake was strong to resist. 
+They unloaded the horses near the southern bank and lead them to the fresh water. Merlin filled his leather wineskin as well and stared at the view. The sun shone over the hills behind the loch, blinding him with its reflection. The water was still as he had never seen before, like a mirror. Birds chirped around him and there was green everywhere: no bare mountains or dry land. It was beautiful. 
+They were halfway through their rations, when another traveler passed nearby, coming from the direction they were headed. Just like them, he was leading a packhorse with baskets over his back. The stranger, in a green hoodied cloak, spotted them and raised his hand. Fergus greeted him as well, and stood. "Greetings, traveler, are ye perhaps coming from the glen Charrann?"
+"Greetings, gents. Aye, I'm coming from the village of Inbhir Charrann."
+"That's wonderful, we're headed there! Any trouble along the road?"
+The stranger lowered his hood glanced at their baskets. Merlin noticed a huge scar crossing his right eye. "Road's fine, but if ye'r going there to trade for pelts, I suggest ye try elsewhere. I went there and they barely had a couple to spare for me." He nodded towards his baskets. "Unlucky year, for them."
+Fergus grimaced. "Och, I see. Thank ye for the tip, stranger. May the gods bless your path."
+"Yours too, friends," he responded with a nod, before proceeding on his way.
+"Bloody Hell," the old man cursed kicking a stone.
+Domnall approached him. "What now, Fer? We trust his words and go back empty handed?"
+"Aye, why should we trust the words of a stranger?" Cairpre said.
+"Because that's how you survive outside the village, ye idiot," Fergus barked. "What reason should he have to lie, uh?" He passed a hand over his face and thought for a moment. "We could try the folks in gleann Dochartaich. They got woods nearby, perhaps they have some pelts to spare."
+Domnall considered. "Aye, 'tis not far from here. Worth a shot, I'd say."
