@@ -18,11 +18,11 @@ His thin finger followed a line he was having trouble understanding. He knew let
 "MERLIN!"
 The boy closed his eyes and sighed with irritation. For a moment, he considered not answering or actually disappearing behind the trees. He knew better though; best not to cross Mòr so early in the morning.
 He shut his book and carefully ran the leather lace around it, closing it with a knot before slipping it into its woven pouch. He took one last breath of freedom, then stood, heading toward the voice repeating his name over and over.
-"Och, there ye are, ya rascal. Been calling all the way from the docks!" Mòr said. She was a big and frightening woman who could make even the bravest warrior lower his head when confronting her. 
+"Och, there ye are, ye rascal. I've been calling ye all the way from the docks!" Mòr said. She was a big and frightening woman who could make even the bravest warrior lower his head when confronting her. 
 Merlin, though, didn't even flinch under her severe gaze. "I was right here, I didn't hear you," he said with a shrug.
-Mòr glared at him, narrowing her eyes. "Fergus asked 'bout'cha, he needs help with the nets. He also mentioned ye shoold already ken that."
+Mòr glared at him, narrowing her eyes. "Fergus was asking after ye. He needs help with the nets, and ye ken fine well ye should've been there."
 Of course he knew about that. That's exactly why he was so far away from the shore. "Right, I forgot about that. I'll go now."
-"Aye, bet ye forgot. Now *move*," she answered, pointing toward the village.
+"Aye, I bet ye forgot. Now *move*," she answered, pointing toward the village.
 
 "Oh, look who's finally woken up," the younger man mocked. "The princess has decided to grant us her royal presence."
 Merlin took a stool and sat down with his net, ignoring him. "Mornin', Fergus. Sorry I'm late." He had no desire to argue with that idiot, but he'd never give him the satisfaction.
@@ -145,4 +145,4 @@ Cairpre was blowing into his hands. "Alright."
 Cairpre looked like he was about to complain, but he simply grunted and took his horse. Merlin sat beside Domnall, without saying a word. That twerp's face had given him enough satisfaction.
 "Merlin!"
 He turned, Mòr was hurrying toward him with a bunch of fabric on her hands.
-"Ya idiot. Ye cannae go oot there like that, ya'll freeze yer arse."
+"Ye daft idiot! Ye cannae go out there like that. Ye'll freeze yer arse off!"
