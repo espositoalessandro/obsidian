@@ -161,10 +161,8 @@ The trail bent around the hillside shortly before noon, bringing them to the sho
 Merlin welcomed the news, since his breath was already short.
 "Tired already, ye wimp?" Cairpre mocked him.
 He didn't answer, although the urge to shove Cairpre into the loch was hard to resist. 
-They unloaded the horses near the southern bank and led them to the fresh water. Merlin filled his leather waterskin and stopped to admire the view. Sunlight danced across the water, which lay almost perfectly still. Unlike the loch back home, there were no waves breaking against the shore, no fishing boats moving across its surface. Trees grew close to the water, their reflections stretching toward the opposite bank. Somewhere nearby, birds were singing.
-
-It was beautiful. 
-They were halfway through their meal when another traveler passed nearby, coming from the direction they were headed. Just like them, he was leading a packhorse with baskets over his back. The stranger, in a green hooded cloak, spotted them and raised his hand. Fergus greeted him as well, and stood. "Greetings, traveler, are ye perhaps coming from the glen Charrann?"
+They unloaded the horses near the southern bank and led them to the fresh water. Merlin filled his leather waterskin and stopped to admire the view. Sunlight danced across the water, which lay almost perfectly still. Unlike the loch back home, there were no waves breaking against the shore, no fishing boats moving across its surface. Trees grew close to the water, their reflections stretching toward the opposite bank and somewhere nearby, birds were singing.
+They were halfway through their meal when another traveler passed nearby, coming from the direction they were headed. Just like them, he was leading a packhorse with baskets over his back. The stranger, in a green hooded cloak, spotted them and raised his hand. Fergus greeted him as well, and stood. "Greetings, traveler, are ye perhaps coming from the gleann Charrann?"
 "Greetings, gents. Aye, I'm coming from the village of Inbhir Charrann."
 "That's wonderful, we're headed there! Any trouble along the road?"
 The stranger lowered his hood and glanced at their baskets. Merlin noticed a huge scar crossing his right eye. "Road's fine, but if ye're going there to trade for pelts, I suggest ye try elsewhere. I went there and they barely had a couple to spare for me." He nodded towards his baskets. "Unlucky year, for them."
@@ -177,3 +175,15 @@ Domnall approached him. "What now, Fer? We trust his word and go back empty-hand
 "How should I ken? Maybe he doesnae know what he's talking about."
 Fergus considered that. "Maybe. But if he's telling the truth, we'll waste the rest of the day getting there." He rubbed his face. "We could try the folk in Gleann Dochartaich instead. They've got woods nearby. Perhaps they'll have some pelts to spare."
 Domnall considered. "Aye, 'tis not far from here. Worth a shot, I'd say."
+"You know them?" Merlin asked.
+"Not much, only been there a couple of times," Fergus admitted. "But it's our best shot. Alright, let's move on. Their village is a bit farther, but we should still be able to arrive before the sun sets."
+
+By the time the loch a' Chroisg came into view from behind the trees, the sun was casting a golden light through the highlands from their backs. Cold air began creeping in, forcing Merlin to put his cloak back.
+A small village stood on its banks, with smoke already coming out from the chimneys. Merlin frowned a little: it wasn't much different from Dàisge, afterall. Perhaps slightly bigger.
+"Let me do the talk, ye shut yer traps," muttered Fergus, when a few men approached them.
+"Welcome, strangers. What brings you in this glen?" said one man. Merlin noticed that they all carried swords on their sides.
+"Greetings, friends. I'm Fergus and we're merchants from the village of Dàisge. We have lots of fish, and we're looking for pelts before the winter arrives."
+"Ah, then ye're even more welcome, Fergus from Dàisge. Fish is scarce in this loch, but the forest is generous enough for both," the man said with a smile. "My name is Conall. Come, ye can rest tonight and tomorrow we'll trade." He opened his hand toward toward the village.
+Fergus bowed slightly. "Ye're very generous, Conall. We appreciate yer hospitality."
+Conall lead them through the houses. Merlin felt the suspicious look of the villagers as they passed, but no one commented. His gaze locked with a boy for a second: he couldn't be much older than him, and he was staring at Merlin with a curious look. Then he smiled and waved his hand to greet him. Merlin raised his in response, before turning back to his companions.
+They reached what looked like the biggest house. "You can leave the horses here," Conall said pointing at a small fence.
