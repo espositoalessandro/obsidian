@@ -19,7 +19,7 @@ His thin finger followed a line he was having trouble understanding. He knew let
 The boy closed his eyes and sighed with irritation. For a moment, he considered not answering or actually disappearing behind the trees. He knew better though; best not to cross Mòr so early in the morning.
 He shut his book and carefully ran the leather lace around it, closing it with a knot before slipping it into its woven pouch. He took one last breath of freedom, then stood, heading toward the voice repeating his name over and over.
 "Och, there ye are, ye rascal. I've been calling ye all the way from the docks!" Mòr said. She was a big and frightening woman who could make even the bravest warrior lower his head when confronting her. 
-Merlin, though, didn't even flinch under her severe gaze. "I was right here, I didn't hear you," he said with a shrug.
+Merlin, though, didn't even flinch under her severe gaze. "I was right here. Didn't hear ye," he said with a shrug.
 Mòr glared at him, narrowing her eyes. "Fergus was asking after ye. He needs help with the nets, and ye ken fine well ye should've been there."
 Of course he knew about that. That's exactly why he was so far away from the shore. "Right, I forgot about that. I'll go now."
 "Aye, I bet ye forgot. Now *move*," she answered, pointing toward the village.
@@ -57,7 +57,7 @@ The rest went straight into the houses, where the women began cooking them.
 Merlin carried the fish he'd cleaned to the racks, now cleared of the previous batch, and began hanging them. 
 By the time the last baskets had been emptied and the working boards washed clean, the sun had already begun its descent behind the hills. The docks, so crowded and noisy only a few hours earlier, gradually fell quiet. Nets were hung to dry, tools were put away, and the villagers made their way uphill, eager to wash the smell of fish from their hands and find something warm to eat.
 Merlin stretched his neck and took a deep breath. His limbs were tired from the long day and he was already savoring the peace of his room. Then, he saw Fergus approaching and groaned.
-"Merlin," the old man called. Merlin sighed and went toward him. "Yeah?"
+"Merlin," the old man called. Merlin sighed and went toward him. "Aye?"
 "Go get washed and join us in the hall tonight, lad."
 Merlin waited, but Fergus added nothing else. "See ye later. Dinnae be late," and he left.
 Merlin stood there, watching the old man start toward the houses, wondering what sort of punishment awaited him. Perhaps he'd have him wash all the dishes after dinner. Annoyed, he snorted and walked toward his house.
@@ -68,7 +68,7 @@ Back inside, he changed into clean clothes and left the pouch with the diary in 
 
 Smoke rose thickly from the largest house in Dàisge. Standing a little higher than the surrounding buildings, the hall was already filling with people. Inside, a long fire burned in the central hearth, its warmth reaching the wooden benches arranged along the walls. Tables had been set out for the evening meal, and the smell of cooked fish and fresh bread mingled with the smoke.
 "Ah, Merlin. There ye are," Fergus welcomed him from behind a table. He was turned toward the stranger, sitting next to him. "Come, sit here." He pointed at the other spot beside him.
-"Why did you want me here?" Merlin asked, climbing over the timber bench. He didn't like spending time with adults in the hall. The most interesting thing they had to say was how a big fish nearly dragged someone into the water.
+"What did ye want me here for?" Merlin asked, climbing over the timber bench. He didn't like spending time with adults in the hall. The most interesting thing they had to say was how a big fish nearly dragged someone into the water.
 "Ye hardly speak to anyone here. Thought it might do ye good to talk to folk for once," Fergus answered with a rasping laugh. A few teeth were missing, and the others were as yellow as hay. Merlin looked at him with an annoyed frown. 
 Before he could answer, someone dropped a couple of ladlefuls of fish stew in his bowl. "Good day's work, lad. Here, eat up!" said a man dragging a cauldron around. 
 "Thanks, Niall," Merlin nodded, pulling the bowl closer.
@@ -79,13 +79,13 @@ Around him, the volume of conversation started to rise as the mead disappeared f
 "What is your name, young man?" he asked with a clean and polite voice.
 Merlin swallowed a mouthful of soup. "Merlin." 
 The man smiled, his emerald-green eyes met Merlin's. "Then it is a pleasure to make your acquaintance, Merlin. My name is Salazar."
-There was something unsettling in his gaze, but Merlin held it. "That's a weird name. Where are you from?" he asked.
+There was something unsettling in his gaze, but Merlin held it. "That's a weird name. Where're ye from?" he asked.
 The stranger chuckled. "May I say that yours is hardly common either? I come from a place far away from the sea."
 Something about the way he spoke piqued Merlin's curiosity. He didn't look like a merchant, nor did he speak like one. This one, the boy thought, had studied.
 "Watch out, Salazar," Fergus said, "once Merlin gets curious, he willnae leave ye alone for a bloody second."
 Salazar smiled at him. "It's alright, Fergus. Curiosity is a sign of a sharp mind."
 "Oh, believe me. This one? Sharp as they come. Watch out, or ye'll get cut," he said, laughing hard at his own joke. "Well, I'll leave ye to it. Still need to find out how they managed to bring that giant cod aboard." He then grabbed his cup and went toward the table across the hall.
-Merlin didn't waste any time. "Are you from the city?"
+Merlin didn't waste any time. "Are ye from the city?"
 Salazar took a sip from his wooden cup and laid it down. "More or less. Fergus tells me that you can read. I'm intrigued. Who taught you?" 
 "I—A merchant. He used to come here every year and he taught me something." He wasn't used to being the one questioned.
 Salazar narrowed his eyes and his smile widened. "Fascinating. Listen, Merlin. How about we play a little game?"
@@ -125,13 +125,13 @@ Somebody knocked at the door. The small book stood open over his desk, with just
 "Merlin, open up." He recognized Fergus voice outside. Perhaps he wasn't done yet with him?
 The boy stood and lifted the wooden board holding the door shut. Fergus stepped in without asking, and stopped for a second looking around.
 "I still cannae believe ye've moved out already. Growing up fast, perhaps too fast."
-Merlin immediately recognized the prelude to the lecture. He decided to play it safe. "I should thank you and the others for having helped me building this."
+Merlin immediately recognized the prelude to the lecture. He decided to play it safe. "I should thank ye and the others for helping me build this."
 "Dinnae mention it. Look..." The old man glanced at the book on the desk. "Today's catch was big enough to let us trade some of our dried fish. The caravan is leaving tomorrow, before sunrise and—"
-"And I guess I have to help loading the carts," Merlin completed.
+"And I guess ye want me helping load the carts," Merlin completed.
 Fergus let out a laugh. "No. I want ye to come with us."
 The boy frowned. "Why?"
 "Why? Because they need help. And I figured it's about time ye started getting out of the village..." he took a breath. "Look, I ken how ye feel about this place. Right now, this is the best I can offer ye. Do ye want to go or no?"
-Merlin bit his lips for a second. "Yeah, I want to."
+Merlin bit his lips for a second. "Aye. I want to."
 Fergus nodded. "Good. If ye're late, we'll leave without ye," he said before leaving without adding anything else.
 A proper chance to see another village. That was enough to keep him awake most of the night.
 
