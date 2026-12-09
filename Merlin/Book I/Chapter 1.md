@@ -192,7 +192,7 @@ Cairpre started complaining almost immediately, muttering something about long t
 He was halfway through the baskets, when he noticed the boy again, staring at him from the pathway. 
 "Hey," the boy said when their eyes met once more. He had long ash blond hair, falling over his shoulders. "Are ye folks from the coast?"
 Merlin turned back to the horses and continued working. "Aye."
-"How cool! I've never seen the salty water." The boy had appeared beside him. "What's yer name?"
+"Really? I've never seen the salty water." The boy had appeared beside him. "What's yer name?"
 "Merlin."
 "I'm Perce, it's nice to meet ye, Merlin! People come here from time to time, but it's always adults. How old are ye?" His voice was very brimming with excitement.
 Merlin already wanted to disappear inside the house. "I'm fourteen."
@@ -204,7 +204,7 @@ The blonde boy picked the other handle. "Wait, I'll help ye."
 "Thanks."
 "So how come ye came here?" Perce asked again.
 "Because... I was bored."
-The boy looked at him with an understanding face, staying silent for a couple of seconds. "I get ya. I'm the only one of my age here, and I get bored really often as well. People are always busy working, hunting or talking to other adults."
+The boy looked at him with an understanding face, staying silent for a couple of seconds. "I get ya. There's not much to do here, either. Everyone's always busy working, hunting, or talking about things I don't care about."
 Merlin kept working for a while. He understood the feeling of having no peer, but he would never seek the company of an adult. "Yeah," he said eventually.
 "Well luckily—"
 "PERCIVAL! WHERE THE HELL ARE YE?" a voice rumbled through the houses.
