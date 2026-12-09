@@ -128,9 +128,9 @@ The boy stood and lifted the wooden board holding the door shut. Fergus stepped 
 Merlin immediately recognized the prelude to the lecture. He decided to play it safe. "I should thank you and the others for having helped me building this."
 "Don't mention it. Look..." The old man glanced at the book on the desk. "Today's catch was big enough to let us trade some of our dried fish. The caravan is leaving tomorrow, before sunrise and—"
 "And I guess I have to help loading the carts," Merlin completed.
-Fergus let out a laugh. "No. I want you to go with them."
+Fergus let out a laugh. "No. I want you to come with us."
 The boy frowned. "Why?"
 "Why? Because they need help. And I figured that it's about time you start getting out of the village..." he took a breath. "Look, I know how you feel about this place. Right now, this is the best I can offer you. Do you want to go or no?"
 Merlin bit his lips for a second. "Yeah, I want to."
-Fergus nodded. "Good. If you're late, they'll leave without you," he said before leaving without adding anything else.
+Fergus nodded. "Good. If you're late, we'll leave without you," he said before leaving without adding anything else.
 A proper chance to see another village. That was enough to keep him awake most of the night.
