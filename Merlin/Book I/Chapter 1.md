@@ -151,4 +151,4 @@ Merlin recognized it immediately, it was her husband's. "Mòr, I can't—"
 "Why did she gave it to me? I'm not even her son," Merlin said, still holding the cloak on his legs.
 "Aye, but she's been caring for ye since we found ye."
 Merlin was the oldest orphan in the village and Mòr was the closest thing he could imagine being a mother. While she was stern and severe, she had always shown a soft spot for him. He put it on his shoulder and immediately felt the warmth of the fabric. "Where are we going, anyway?" he asked at some point.
-Domnall pointed at the mountains east of the village, where the sun rose from. "There's a glen behind the Beinn Liath Mhòr, the Grey Mountain. "
+Domnall pointed at the mountains east of the village, where the sun rose from. "There's a glen behind the Beinn Liath Mhòr, the Grey Mountain. The village we're headed is there. We should get there in the evening."
