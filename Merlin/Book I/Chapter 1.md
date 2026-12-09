@@ -134,3 +134,15 @@ The boy frowned. "Why?"
 Merlin bit his lips for a second. "Yeah, I want to."
 Fergus nodded. "Good. If you're late, we'll leave without you," he said before leaving without adding anything else.
 A proper chance to see another village. That was enough to keep him awake most of the night.
+
+Before the sun had risen from behind the mountains, the carts were already near the docks. Someone was tying the horses, while others brought baskets full of dried fish. Merlin was helping loading them on the carts.
+"Okay, that's it," one of the fishermen said. "Make sure to bring lots of pelts, you lot. This winter's gonna be harsh."
+Fergus was checking all the baskets on last time. "Aye, don't worry 'bout that. Cairpre, you take that one," he said pointing at one cart.
+Cairpre was blowing into his hands. "Alright."
+"Merlin, you're with Domnall."
+"What?" Cairpre said. "He's coming with us?"
+"Yeah," Fergus replied while climbing on his cart.
+Cairpre looked like he was about to complain, but he simply grunted and took his horse. Merlin sat beside Domnall, without saying a word. That twerp's face had given him enough satisfaction.
+"Merlin!"
+He turned, Mòr was hurrying toward him with a bunch of fabric on her hands.
+"You idiot, you canne go out there like that, you'll freeze your arse."
