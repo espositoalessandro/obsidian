@@ -6,12 +6,12 @@ Near the shore, rows of drying racks were filled with fish, sending an awful sme
 A wooden pier stretched from the dark sand into the water, but no boat was docked there. The fishermen had yet to return, yet the docks were brimming with activity. 
 Wicker baskets had been arranged along the landing, while a pair of women were cleaning wooden boards beside the shore. Further up, two men were working on a fishing net, their fingers moving through the tangled cords as they searched for damaged knots.
 The younger man pulled a length of cord through the net. “Getting colder every morning,” he said, stopping to rub his hands together.
-"And it'll get colder still," the older man replied, inspecting a knot.
-“Aye, but I don't remember the cold coming quite so early.” He glanced toward the mountains. “There's snow on the peaks already. Wouldn't surprise me if we had frost down here before the month's out.”
+"Aye, and it'll get colder still," the older man replied, inspecting a knot.
+“Aye, but I dinnae remember the cold coming quite so early.” He glanced toward the mountains. “There's snow on the peaks already. Wouldnae surprise me if we had frost down here before the month's out.”
 “All the more reason to get the fish ready while we can.”
-The younger man blew into his hands and returned to his work. "You're always so grumpy in the morning, Fergus."
-"I just want to be done as soon as possible. And where the hell is that boy? He was supposed to help us this morning."
-The younger man made a despised face. "Tch. Probably slacking off, as always."
+The younger man blew into his hands and returned to his work. "Ye're always so grumpy in the morning, Fergus."
+"I just want to be done as soon as possible. And where the hell is that lad? He was meant to help us this morning."
+The younger man made a despised face. "Tch. Probably shirking his work, as always."
 
 Uphill, where the river flowed outside a small patch of woods, a boy was sitting on a flat boulder. Messy dark-rust hair hung over his dark eyes as he was fully absorbed in a small book in his hands.
 His thin finger followed a line he was having trouble understanding. He knew letters, and he knew the words, but sometimes the way they were put together made little sense.
@@ -24,12 +24,12 @@ Mòr glared at him, narrowing her eyes. "Fergus was asking after ye. He needs he
 Of course he knew about that. That's exactly why he was so far away from the shore. "Right, I forgot about that. I'll go now."
 "Aye, I bet ye forgot. Now *move*," she answered, pointing toward the village.
 
-"Oh, look who's finally woken up," the younger man mocked. "The princess has decided to grant us her royal presence."
+"Look who's finally woken up," the younger man mocked. "The princess has decided tae grace us wi' her royal presence."
 Merlin took a stool and sat down with his net, ignoring him. "Mornin', Fergus. Sorry I'm late." He had no desire to argue with that idiot, but he'd never give him the satisfaction.
-Fergus passed him a small metal hook. "You'll still have to get these ready before noon."
+Fergus passed him a small metal hook. "Ye'll still have to get these ready before noon."
 Merlin took it and nodded. "Alright."
-The other man, though, didn't seem satisfied. "Oi! You deaf or something? I'm talking to you."
-"Enough of that, Cairpre," Fergus said. "I don't want to sit here hearing you two bickering. Merlin's here, so let's get this done."
+The other man, though, didn't seem satisfied. "Oi! Are ye deaf or something? I'm talking to ye."
+"Enough of that, Cairpre," Fergus said. "I dinnae want to hear ye two bickering. Merlin's here, so let's get this done."
 Cairpre stared at Fergus indignantly. "What? But he—"
 "Enough, I said." His voice was firmer, this time. "I'll deal with him later."
 Cairpre opened his mouth, then thought better of it. He returned to his net, muttering something only he could understand.
@@ -39,14 +39,14 @@ Fergus had the bad habit to forget what he already told Merlin. Merlin, on the o
 Shortly after noon, the first sails were spotted at the mouth of the bay. People hurried to finish preparing the docks: the repaired nets were put aside to make room for more boards, empty baskets were set out, and tables were stocked with knives and other gutting tools. Fish ready for storage was taken down from the drying racks, and a fire was lit in the smokehouse.
 The first boat drew alongside the pier, its sail already lowered. Fergus stepped forward to catch a rope thrown by one of the fishermen.
 "About time!" he called.
-"You wouldn't be complaining if you'd seen what we've brought back!" the fisherman answered, tying off the rope.
+"Ye wouldnae be complaining if ye'd seen what we've brought back!" the fisherman answered, tying off the rope.
 "A good catch, then?"
-"Best we've had in weeks. Cod, mostly, and plenty of saithe. Wait till you see what Domnall's bringing!"
+"Best we've had in weeks. Cod, mostly, and plenty of saithe. Wait till ye see what Domnall's bringing!"
 "More work for us, then," Cairpre muttered.
-"Would you rather we came back empty-handed?"
-"I'd rather you gutted the bloody things yourselves."
+"Would ye rather we came back empty-handed?"
+"I'd rather ye gutted the bloody things yerselves."
 As much as Merlin disliked Cairpre, he couldn't help but agree with him.
-The fisherman laughed as he lifted a basket over the side. "Here, then. You can start with these."
+The fisherman laughed as he lifted a basket over the side. "Here, then. Ye can start with these."
 Cairpre stepped aside just as another basket was passed ashore.
 "Merlin! Give him a hand," Fergus called.
 More boats were approaching the landing, and the villagers hurried to make room. Before long, the pier was crowded with baskets, wet ropes, and fishermen calling for help.
@@ -58,8 +58,8 @@ Merlin carried the fish he'd cleaned to the racks, now cleared of the previous b
 By the time the last baskets had been emptied and the working boards washed clean, the sun had already begun its descent behind the hills. The docks, so crowded and noisy only a few hours earlier, gradually fell quiet. Nets were hung to dry, tools were put away, and the villagers made their way uphill, eager to wash the smell of fish from their hands and find something warm to eat.
 Merlin stretched his neck and took a deep breath. His limbs were tired from the long day and he was already savoring the peace of his room. Then, he saw Fergus approaching and groaned.
 "Merlin," the old man called. Merlin sighed and went toward him. "Yeah?"
-"Go get cleaned and join us in the hall tonight."
-Merlin waited, but Fergus added nothing else. "See you later, don't be late," and he left.
+"Go get washed and join us in the hall tonight, lad."
+Merlin waited, but Fergus added nothing else. "See ye later. Dinnae be late," and he left.
 Merlin stood there, watching the old man start toward the houses, wondering what sort of punishment awaited him. Perhaps he'd have him wash all the dishes after dinner. Annoyed, he snorted and walked toward his house.
 
 The boy lived alone in a small wooden hut. There was barely enough space for a bed and a desk; a chest was sitting in another corner with his clothes inside. It was not much, but he was proud of what he had been able to build in a single summer. After all, he was sick of living in the same shared room with the other orphans. 
@@ -67,14 +67,14 @@ A bucket full of water had been left beside the door. Merlin brought it outside 
 Back inside, he changed into clean clothes and left the pouch with the diary in the chest, hidden beneath the fabrics. Then he grabbed his woolen cloak and went outside.
 
 Smoke rose thickly from the largest house in Dàisge. Standing a little higher than the surrounding buildings, the hall was already filling with people. Inside, a long fire burned in the central hearth, its warmth reaching the wooden benches arranged along the walls. Tables had been set out for the evening meal, and the smell of cooked fish and fresh bread mingled with the smoke.
-"Ah, Merlin. You came," Fergus welcomed him from behind a table. He was turned toward the stranger, sitting next to him. "Come, sit here." He pointed at the other spot beside him.
+"Ah, Merlin. There ye are," Fergus welcomed him from behind a table. He was turned toward the stranger, sitting next to him. "Come, sit here." He pointed at the other spot beside him.
 "Why did you want me here?" Merlin asked, climbing over the timber bench. He didn't like spending time with adults in the hall. The most interesting thing they had to say was how a big fish nearly dragged someone into the water.
-"You hardly talk to anyone here. I thought it might do you good to socialize a little," Fergus answered with a rasping laugh. A few teeth were missing, and the others were as yellow as hay. Merlin looked at him with an annoyed frown. 
-Before he could answer, someone dropped a couple of ladlefuls of fish stew in his bowl. "You worked hard today, eat up!" said a man dragging a cauldron around. 
+"Ye hardly speak to anyone here. Thought it might do ye good to talk to folk for once," Fergus answered with a rasping laugh. A few teeth were missing, and the others were as yellow as hay. Merlin looked at him with an annoyed frown. 
+Before he could answer, someone dropped a couple of ladlefuls of fish stew in his bowl. "Good day's work, lad. Here, eat up!" said a man dragging a cauldron around. 
 "Thanks, Niall," Merlin nodded, pulling the bowl closer.
 Fergus had turned back toward the stranger, so he focused on his stew, hoping to be done as soon as possible.
 Around him, the volume of conversation started to rise as the mead disappeared from the cups. People laughed loudly, gestured theatrically and spoke to those beside them as they were speaking to someone on the other side of the village. Merlin hated it.
-"Oi Merlin, have you already met our guest, here?" Fergus said at some point. The boy glanced at the stranger beside him. He was odd, that's for sure: almost bald with a long white beard ending with a silver ring. He looked emaciated, as if he hadn't eaten in a long time, although he spoke quite energetically.
+"Oi, Merlin, have ye met our guest here?" Fergus said at some point. The boy glanced at the stranger beside him. He was odd, that's for sure: almost bald with a long white beard ending with a silver ring. He looked emaciated, as if he hadn't eaten in a long time, although he spoke quite energetically.
 "No," he just said. Merchants and strangers were not unusual in Dàisge, but this one had indeed caught his attention a couple of times.
 "What is your name, young man?" he asked with a clean and polite voice.
 Merlin swallowed a mouthful of soup. "Merlin." 
@@ -82,9 +82,9 @@ The man smiled, his emerald-green eyes met Merlin's. "Then it is a pleasure to m
 There was something unsettling in his gaze, but Merlin held it. "That's a weird name. Where are you from?" he asked.
 The stranger chuckled. "May I say that yours is hardly common either? I come from a place far away from the sea."
 Something about the way he spoke piqued Merlin's curiosity. He didn't look like a merchant, nor did he speak like one. This one, the boy thought, had studied.
-"Watch out, Salazar," Fergus said, "if Merlin gets curious then he won't leave you alone for a second."
+"Watch out, Salazar," Fergus said, "once Merlin gets curious, he willnae leave ye alone for a second."
 Salazar smiled at him. "It's alright, Fergus. Curiosity is a sign of a sharp mind."
-"Oh, believe me. This one? This is as sharp as it gets. Watch out or you'll get cut," he said, laughing hard at his own joke. "Well, I'll leave you to it. I still need to understand how they managed to bring that giant cod aboard." He then grabbed his cup and went toward the table across the hall.
+"Oh, believe me. This one? Sharp as they come. Watch out, or ye'll get cut," he said, laughing hard at his own joke. "Well, I'll leave ye to it. Still need to find out how they managed to bring that giant cod aboard." He then grabbed his cup and went toward the table across the hall.
 Merlin didn't waste any time. "Are you from the city?"
 Salazar took a sip from his wooden cup and laid it down. "More or less. Fergus tells me that you can read. I'm intrigued. Who taught you?" 
 "I—A merchant. He used to come here every year and he taught me something." He wasn't used to being the one questioned.
@@ -124,24 +124,24 @@ Merlin watched him until he crossed the doorstep.
 Somebody knocked at the door. The small book stood open over his desk, with just a couple of candles illuminating the whole room. Merlin had come back from the hall less than an hour ago, so whoever it was had already bothered him.
 "Merlin, open up." He recognized Fergus voice outside. Perhaps he wasn't done yet with him?
 The boy stood and lifted the wooden board holding the door shut. Fergus stepped in without asking, and stopped for a second looking around.
-"Man, I still can't believe you already moved. You're growing up fast, perhaps too fast."
+"I still cannae believe ye've moved out already. Growing up fast, perhaps too fast."
 Merlin immediately recognized the prelude to the lecture. He decided to play it safe. "I should thank you and the others for having helped me building this."
-"Don't mention it. Look..." The old man glanced at the book on the desk. "Today's catch was big enough to let us trade some of our dried fish. The caravan is leaving tomorrow, before sunrise and—"
+"Dinnae mention it. Look..." The old man glanced at the book on the desk. "Today's catch was big enough to let us trade some of our dried fish. The caravan is leaving tomorrow, before sunrise and—"
 "And I guess I have to help loading the carts," Merlin completed.
-Fergus let out a laugh. "No. I want you to come with us."
+Fergus let out a laugh. "No. I want ye to come with us."
 The boy frowned. "Why?"
-"Why? Because they need help. And I figured that it's about time you start getting out of the village..." he took a breath. "Look, I know how you feel about this place. Right now, this is the best I can offer you. Do you want to go or no?"
+"Why? Because they need help. And I figured it's about time ye started getting out of the village..." he took a breath. "Look, I ken how ye feel about this place. Right now, this is the best I can offer ye. Do ye want to go or no?"
 Merlin bit his lips for a second. "Yeah, I want to."
-Fergus nodded. "Good. If you're late, we'll leave without you," he said before leaving without adding anything else.
+Fergus nodded. "Good. If ye're late, we'll leave without ye," he said before leaving without adding anything else.
 A proper chance to see another village. That was enough to keep him awake most of the night.
 
 Before the sun had risen from behind the mountains, the carts were already near the docks. Someone was tying the horses, while others brought baskets full of dried fish. Merlin was helping loading them on the carts.
-"Okay, that's it," one of the fishermen said. "Make sure to bring lots of pelts, you lot. This winter's gonna be harsh."
-Fergus was checking all the baskets on last time. "Aye, don't worry 'bout that. Cairpre, you take that one," he said pointing at one cart.
-Cairpre was blowing into his hands. "Alright."
-"Merlin, you're with Domnall."
-"What?" Cairpre said. "He's coming with us?"
-"Yeah," Fergus replied while climbing on his cart.
+"Right, that's it," one of the fishermen said. "Bring back plenty of pelts, ye lot. This winter's gonna be harsh."
+Fergus was checking all the baskets on last time. "Aye, dinnae worry about that. Cairpre, ye take that one," he said pointing at one cart.
+Cairpre was blowing into his hands. "Aye, alright."
+"Merlin, ye're with Domnall."
+"What?" Cairpre said. "He's coming wi' us?"
+"Aye," Fergus replied while climbing on his cart.
 Cairpre looked like he was about to complain, but he simply grunted and took his horse. Merlin sat beside Domnall, without saying a word. That twerp's face had given him enough satisfaction.
 "Merlin!"
 He turned, Mòr was hurrying toward him with a bunch of fabric on her hands.
