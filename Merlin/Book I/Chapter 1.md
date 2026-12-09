@@ -187,3 +187,27 @@ A small village stood on its banks, with smoke already coming out from the chimn
 Fergus bowed slightly. "Ye're very generous, Conall. We appreciate yer hospitality."
 Conall lead them through the houses. Merlin felt the suspicious look of the villagers as they passed, but no one commented. His gaze locked with a boy for a second: he couldn't be much older than him, and he was staring at Merlin with a curious look. Then he smiled and waved his hand to greet him. Merlin raised his in response, before turning back to his companions.
 They reached what looked like the biggest house. "You can leave the horses here," Conall said pointing at a small fence.
+"Alright," Fergus nodded, "Merlin, Cairpre. Unload the baskets and then meet us inside," he said before following Domnall and Conall. 
+Cairpre started complaining almost immediately, muttering something about long travel and cold. Merlin wasn't exactly happy either, but he began undoing the belts around the beasts in silence.
+He was halfway through the baskets, when he noticed the boy again, staring at him from the pathway. 
+"Hey," the boy said when their eyes met once more. He had long ash blond hair, falling over his shoulders. "Are ye folks from the coast?"
+Merlin turned back to the horses and continued working. "Aye."
+"How cool! I've never seen the salty water." The boy had appeared beside him. "What's yer name?"
+"Merlin."
+"I'm Perce, it's nice to meet ye, Merlin! People come here from time to time, but it's always adults. How old are ye?" His voice was very brimming with excitement.
+Merlin already wanted to disappear inside the house. "I'm fourteen."
+"I knew it! I'm thirteen, we're almost the same age! How come you went with them? Aren't ye too young?"
+He heard a grasping laugh from Cairpre. "Looks like ye met yer match, Merlin. He's even more annoyin' then ye." He dropped a basked beside the wooden wall. "Well, I'm done with my part. See ye inside." And he went in.
+Perce frowned. "I don't like him," he said.
+Merlin let out a laugh before he could help himself. "Aye, he's an arse. Ignore him." Then he grabbed another basket.
+The blonde boy picked the other handle. "Wait, I'll help ye."
+"Thanks."
+"So how come ye came here?" Perce asked again.
+"Because... I was bored."
+The boy looked at him with an understanding face, staying silent for a couple of seconds. "I get ya. I'm the only one of my age here, and I get bored really often as well. People are always busy working, hunting or talking to other adults."
+Merlin kept working for a while. He understood the feeling of having no peer, but he would never seek the company of an adult. "Yeah," he said eventually.
+"Well luckily—"
+"PERCIVAL! WHERE THE HELL ARE YE?" a voice rumbled through the houses.
+The boy turned his head and bit his lip "Shite, gotta go." He rushed toward the path, then turned toward Merlin. "How 'bout I show ye around tomorrow?"
+"If they let me."
+A big smile appeared on Perce's face. "Great! See ye!" And he ran away, leaving Merlin alone with the last basket.
