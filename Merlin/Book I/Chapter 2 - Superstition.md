@@ -60,3 +60,27 @@ The old man shook his head. "Hush. 'Tis not our business."
 Merlin saw that Conall looked genuinely scared by the situation. "Aye, now calm down everyone," he said. Then he pointed at Merlin, Percival and the three goons. "Come with me, now."
 Merlin felt Fergus clenching his fingers on his shoulder, before lightly pushing him forward. "Go," he muttered. 
 With his eyes pounding hard, he followed Conall and the others.
+
+Conall lead them to a circular hut. "Wait here," he said. Then he knocked twice and went in, disappearing for a few minutes. 
+Merlin glanced at Percy, who was fiddling with his shaking hands with an uneven breath. He tried to say something, but no word came out of his mouth. The boy was staring at the ground, blinking nervously.
+Then, the door opened and Conall waved them in.
+The Elder's hut was small and humble. A small hearth at the center with a fire illuminating the room. There were no windows, and as soon as Conall closed the door, they left the daylight outside.
+A heavy smell of pinewood, smoke and herbs filled the air. Three hoodied figures were sitting around the fire, with their face concealed.
+"Come forth, lad," one of them spoke. His voice was deep and old. "Tell us what you saw."
+Conall gently pushed Percy forward. He gave Merlin a quick, scared glance before approaching the fire.
+"I..." he started, with his voice shaking. "I w-was walking with M-Merlin to the Hall. Then... we m-met Cormac, Eochaid and Cairpre along the w-way. C-Cairpre..." he gulped, pausing a second. "He w-was angry with Merlin, I don't ken why."
+The three figures stayed silent behind the fire, surrounded by the lingering smoke that had condensed into a thin mist.
+"He... s-started to mess with M-Merlin and I t-tried to help. Then... Cormac shoved m-me and grabbed Merlin, while Eochaid—"
+Eochaid took a step, "Elders, that isn't—"
+"Silence." A female voice rumbled in the hut with authority, giving Merlin goosebumps. Eochaid lowered his head and stepped back. "Continue, Perceval," the voice gently said.
+"E-Eochaid... he p-pined me down. T-Then..." Percy froze, incapably of speaking further.
+"Then you saw something you can not explain," a third voice completed.
+Percy bit his lip and nodded.
+"Merlin, do you agree with everything Perceval said?"
+Merlin looked up. "Yes, that's the truth."
+"You three. Do you have anything to add?"
+Cairpre looked like he was about to reply, but he met Cormac and Eochaid gaze who were shaking their heads.
+Silence followed for a while, the one of the Elders spoke. "Take the lads outside, Conall. And bring those who claim to have witnessed the scene."
+"Aye," Conall answered. "Come, lads."
+Outside, the crowd had already gathered. Conall brought in the people the Elders asked about, while the boys were left to wait outside. Merlin noticed that this time, there was an uncanny silence among the people. He leaned toward Percy. "What's going to happen now?" he whispered.
+"I... don't know. B-But, whatever the Elders decide, their authority is indisputable."
