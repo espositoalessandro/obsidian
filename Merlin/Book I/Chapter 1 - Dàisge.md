@@ -194,23 +194,23 @@ He was halfway through the baskets when he noticed the boy again, staring at him
 Merlin turned back to the horses and continued working. "Aye."
 "Really? I've never seen the salty water." The boy had appeared beside him. "What's yer name?"
 "Merlin."
-"I'm Perce. It's nice to meet ye, Merlin! People come here from time to time, but it's always adults. How old are ye?" His voice brimmed with excitement.
+"I'm Percy. It's nice to meet ye, Merlin! People come here from time to time, but it's always adults. How old are ye?" His voice brimmed with excitement.
 Merlin already wanted to disappear inside the house. "I'm fourteen."
 "I knew it! I'm thirteen. We're almost the same age! How come ye went with them? Aren't ye too young?"
 Cairpre gave a snorting laugh. "Looks like ye met yer match, Merlin. He's even more annoyin' than ye." He dropped a basket beside the wooden wall. "Well, I'm done with my part. See ye inside." And he went in.
-Perce frowned. "I don't like him," he said.
+Percy frowned. "I don't like him," he said.
 Merlin laughed before he could stop himself. "Aye, he's an arse. Ignore him." Then he grabbed another basket.
 The blond boy took hold of the other handle. "Wait, I'll help ye."
 "Thanks."
-"So how come ye came here?" Perce asked again.
+"So how come ye came here?" Percy asked again.
 "Because... I was bored."
 The boy gave him an understanding look, staying silent for a couple of seconds. "I get ya. There's not much to do here, either. Everyone's always busy working, hunting, or talking about things I don't care about."
 Merlin kept working for a while. He understood the feeling of having no peer, but he would never seek the company of an adult. "Yeah," he said eventually.
 "Well luckily—"
-"PERCIVAL! WHERE THE HELL ARE YE?" a voice rumbled through the houses.
+"PERCEVAL! WHERE THE HELL ARE YE?" a voice rumbled through the houses.
 The boy turned his head and bit his lip. "Shite, gotta go." He rushed toward the path, then turned toward Merlin. "How 'bout I show ye around tomorrow?"
 "If they let me."
-A big smile appeared on Perce's face. "Great! See ye!" And he ran away, leaving Merlin alone with the last basket.
+A big smile appeared on Percy's face. "Great! See ye!" And he ran away, leaving Merlin alone with the last basket.
 
 Merlin carried the last basket inside, where he found Fergus and Domnall sitting at a long table with Conall. Cairpre was already eating.
 The hall was crowded. Men and women sat around the tables, sharing food and talking loudly over one another. A few children were playing near the hearth, occasionally earning a scolding when they got too close to the fire. The air was warm and thick with the smell of roasted meat and woodsmoke.
