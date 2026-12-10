@@ -92,7 +92,7 @@ Relief hit Merlin all of sudden, and he smiled at Percy.
 The villagers exchanged surprised looks and whispers, while Merlin felt something heavy dropping in his stomach.
 "While it is impossible to define its true source, it is also evident that Perceval was its conduit."
 Percy's face had gone pale. Merlin felt a hand pressing over his shoulder and saw Fergus standing behind him.
-"It has already happened in the past," the third elder continued, "that foul magic had found its way through human emotions. And we know that once one is chosen as a conduit, he becomes cursed for life."
+"It has already happened in the past," the third elder continued, "that foul magic had found its way into our world through human emotions. And we know that once one is chosen as a conduit, they becomes cursed for life."
 "No!" Merlin exhaled, but Fergus held him firmer.
 "Hence, while we asserted that Perceval had apparently no intention in attacking Cormac, we cannot deny that he has become a danger for our community."
 A pause followed. Merlin noticed the Elders were hesitating, until the lady spoke again.
