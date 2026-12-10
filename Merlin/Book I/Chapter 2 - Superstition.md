@@ -84,3 +84,16 @@ Silence followed for a while, the one of the Elders spoke. "Take the lads outsid
 "Aye," Conall answered. "Come, lads."
 Outside, the crowd had already gathered. Conall brought in the people the Elders asked about, while the boys were left to wait outside. Merlin noticed that this time, there was an uncanny silence among the people. He leaned toward Percy. "What's going to happen now?" he whispered.
 "I... don't ken. B-But, whatever the Elders decide, nobody can argue with them."
+
+Minutes passed, and villagers exited from the hut one after another, while others were told to get in. After almost an hour, the last person crossed the doorstep and joined the crowd. Merlin looked nervously around. Conall was speaking with Fergus and a few other men, while several other people were whispering to each other, occasionally stealing glances at him and Percy.
+Finally, the door opened again and the three Elders came out. They stood right outside the door and lowered their hoodies. Their faces was almost entirely covered in tattoos, and they were all very old. The women spoke first. "We have listened to your testimony and we understand your fears. We have established that Cairpre, Eochaid and Cormac have assaulted without proper justification these lads. One of them is a guest of ours, hence they have broken the sacredness of our hospitality. For this, Eochaid and Cormac will be exiled from our glen until the next full moon. Since Cairpre didn't assault Perceval, which is a member of our community, we hold no jurisdiction over him, and he will be prosecuted according to his village's customs."
+Relief hit Merlin all of sudden, and he smiled at Percy.
+"We also addressed the more important matter of the inexplicable event that followed," another Elder continued. Merlin's smile slowly faded away. "And we acknowledge its magical nature."
+The villagers exchanged surprised looks and whispers, while Merlin felt something heavy dropping in his stomach.
+"While it is impossible to define its true source, it is also evident that Perceval was its conduit."
+Percy's face had gone pale. Merlin felt a hand pressing over his shoulder and saw Fergus standing behind him.
+"It has already happened in the past," the third elder continued, "that foul magic had found its way through human emotions. And we know that once one is chosen as a conduit, he becomes cursed for life."
+"No!" Merlin exhaled, but Fergus held him firmer.
+"Hence, while we asserted that Perceval had apparently no intention in attacking Cormac, we cannot deny that he has become a danger for our community."
+A pause followed. Merlin noticed the Elders were hesitating, until the lady spoke again.
+"And for that, we have no other choices but to sentence him to death."
