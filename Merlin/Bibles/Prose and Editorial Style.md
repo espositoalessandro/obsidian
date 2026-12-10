@@ -332,7 +332,7 @@ A thematic echo may be present without being explained. The editor should not re
 
 ## 10. Examples from Chapter 1: what to protect and what to question
 
-Reference chapter: [[Book I/Chapter 1]].
+Reference chapter: [[Chapter 1 - Dàisge]].
 
 | Element | Editorial treatment | Reason |
 | --- | --- | --- |
