@@ -35,9 +35,9 @@ Never in his life had Merlin desired to stick a knife in someone as he was right
 Anger got suddenly replaced by dread. Pure terror overtook him. "I... don't know," he said, feeling his legs shaking hard. "But whatever happened, Percy was trying to help me! He attacked no one!"
 "I knew it!" Another man shouted. "That lad had caused nothing else but trouble since he was born! We knew he was a bad omen from the very start!"
 "Aye, we all knew it," a woman answered, nodding. "Perceval is a sign of misfortune, that's what we believed. But he's not a sign! Everything was dark magic all along!"
-The crowd suddenly erupted in cheers. "He killed his own mother to crawl into this world, just to bring ruin on us!" someone said.
-Conall appeared from the crowd as another cheer covered every other sound, rushing on the scene. Fergus and Domnall followed shortly after.
-"What in the name of the gods happened here?" Conall said. "Perceval? What have you done this time?"
+Another man faced the woman. "What are ye talkin' about? 'Tis our boy! Are ye lost yer fuckin' mind?"
+The crowd started arguing and, as the noise grew louder, Conall appeared among the villagers. He rushed to the scene, shoving people on his path. Fergus and Domnall followed shortly after.
+"What in the name of the gods happened here?" He said. "Perceval? What have you done this time?"
 Percy started crying desperately. "I d-did nothing, I swear! I don't know what happened but i-it wasn't me!"
 "It was them!" Merlin said, pointing at Cairpre. "They harassed us when we were just trying to walk past. That one was holding me, Percy just tried to help and they attacked him!"
 Conall glared at Cormac. "Again? I thought I was clear enough last time."
