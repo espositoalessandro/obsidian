@@ -162,11 +162,11 @@ Merlin welcomed the news, since his breath was already short.
 "Tired already, ye wimp?" Cairpre mocked him.
 He didn't answer, although the urge to shove Cairpre into the loch was hard to resist. 
 They unloaded the horses near the southern bank and led them to the fresh water. Merlin filled his leather waterskin and stopped to admire the view. Sunlight danced across the water, which lay almost perfectly still. Unlike the loch back home, there were no waves breaking against the shore, no fishing boats moving across its surface. Trees grew close to the water, their reflections stretching toward the opposite bank. Somewhere nearby, birds were singing.
-They were halfway through their meal when another traveler passed nearby, coming from the direction they were headed. Just like them, he was leading a packhorse with baskets over his back. The stranger, in a green hooded cloak, spotted them and raised his hand. Fergus greeted him as well, and stood. "Greetings, traveler, are ye perhaps coming from the gleann Charrann?"
+They were halfway through their meal when another wanderer passed nearby, coming from the direction they were headed. Just like them, he was leading a packhorse with baskets over his back. The stranger, in a green hooded cloak, spotted them and raised his hand. Fergus greeted him as well, and stood. "Greetings, traveler, are ye perhaps coming from the gleann Charrann?"
 "Greetings, gents. Aye, I'm coming from the village of Inbhir Charrann."
 "That's wonderful, we're headed there! Any trouble along the road?"
 The stranger lowered his hood and glanced at their baskets. Merlin noticed a huge scar crossing his right eye. "Road's fine, but if ye're going there to trade for pelts, I suggest ye try elsewhere. I went there and they barely had a couple to spare for me." He nodded towards his baskets. "Unlucky year for them."
-Fergus grimaced. "Och, I see. Thank ye for the tip, stranger. May the gods bless your path."
+Fergus grimaced. "Och, I see. Thank ye for the tip, stranger. May the gods bless yer path."
 "Yours too, friends," he responded with a nod, before proceeding on his way.
 "Bloody hell," the old man cursed, kicking a stone.
 Domnall approached him. "What now, Fer? We trust his word and go back empty-handed?"
