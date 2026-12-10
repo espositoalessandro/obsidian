@@ -13,7 +13,7 @@ The younger man blew into his hands and returned to his work. "Ye're always so g
 "I just want to be done as soon as possible. And where the hell is that lad? He was meant to help us this morning."
 The younger man made a face of disgust. "Tch. Probably shirking his work, as always."
 
-Uphill, where the river flowed outside a small patch of woods, a boy was sitting on a flat boulder. Messy dark-rust hair hung over his dark eyes as he was fully absorbed in a small book in his hands.
+Uphill, where the river flowed outside a small patch of woods, a young boy was sitting on a flat boulder. Messy dark-rust hair hung over his dark eyes as he was fully absorbed in a small book in his hands.
 His thin finger followed a line he was having trouble understanding. He knew letters, and he knew the words, but sometimes the way they were put together made little sense.
 "MERLIN!"
 The boy closed his eyes and sighed with irritation. For a moment, he considered not answering or actually disappearing behind the trees. He knew better though; best not to cross Mòr so early in the morning.
@@ -28,7 +28,7 @@ Of course he knew about that. That's exactly why he was so far away from the sho
 Merlin pulled up a stool and sat down with his net, ignoring him. "Mornin', Fergus. Sorry I'm late." He had no desire to argue with that idiot, but he'd never give him the satisfaction.
 Fergus passed him a small metal hook. "Ye'll still have to get these ready before noon."
 Merlin took it and nodded. "Alright."
-The other man, though, didn't seem satisfied. "Oi! Are ye deaf or something? I'm talking to ye."
+The other man, though, didn't seem satisfied. "Oi! Ye deaf or something? I'm talkin' to ye."
 "Enough of that, Cairpre," Fergus said. "I dinnae want to hear ye two bickering. Merlin's here, so let's get this done."
 Cairpre stared at Fergus indignantly. "What? But he—"
 "Enough, I said." His voice was firmer, this time. "I'll deal with him later."
@@ -50,7 +50,7 @@ The fisherman laughed as he lifted a basket over the side. "Here, then. Ye can s
 Cairpre stepped aside just as another basket was passed ashore.
 "Merlin! Give him a hand," Fergus called.
 More boats were approaching the landing, and the villagers hurried to make room. Before long, the pier was crowded with baskets, wet ropes, and fishermen calling for help.
-Merlin picked up a knife and started gutting and splitting the fish meant for the drying racks. There were plenty to process, and people worked happily around him.
+Merlin picked up a knife and started gutting and splitting the fish meant for the drying racks. There were plenty to process, and people worked happily around him. By the time he reached the last basket, the salt and fish slime had dried against his fingers. He flexed them around the knife's handle, trying to ease the stiffness, before reaching for another cod.
 "That's twelve ling, thirty-two cod, fifteen haddock, and eleven saithe," he said when a man carrying a wax tablet and wooden stylus passed his table. The man paused, looked at him, recorded the figures, and moved on to the next table.
 Once the cleaning and sorting were done, the fish were carried away from the docks so the villagers could clear the work area and begin washing and repairing nets and other equipment. Some of the fish went to the drying racks; others, such as mackerel, went to the smokehouse.
 The rest went straight into the houses, where the women began cooking them.
