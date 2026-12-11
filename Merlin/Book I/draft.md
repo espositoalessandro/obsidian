@@ -120,9 +120,9 @@ Percy lifted his wrist again.
 
 "Then why's he still waiting for it?"
 
-"He isn't. I gave him the other one."
+"I was going to take it to him after I showed Merlin around."
 
-The woman stared at him for a moment, then laughed under her breath. "You'll wear me out one day. And who's this?"
+The woman stared at him for a moment, then sighed. "You'll wear me out one day. And who's this?"
 
 "Merlin. He's from Dàisge. I told ye about him."
 
@@ -130,7 +130,7 @@ The woman stared at him for a moment, then laughed under her breath. "You'll wea
 
 "Yes, thank you."
 
-"Good. Take some cheese with ye, then. And Perceval, if yer father asks where ye've gone, tell him I sent ye."
+"Good. Take some cheese with ye, then. And Perceval, don't forget that cord. Yer father's waiting for it."
 
 Percy accepted two small pieces wrapped in cloth and handed one to Merlin as soon as they were out of sight.
 
@@ -338,8 +338,12 @@ By the time they emerged from the trees, the sun was high above the glen. Smoke 
 
 Percy stopped dead.
 
-For one dreadful moment he stared at his empty wrist. Then he remembered, laughed, and shoved Merlin lightly with his shoulder.
+He stared at the cord still looped around his wrist.
 
-"Ye're an arse."
+"Oh, shite."
+
+"Yer mother's going to wear out before supper," Merlin said.
+
+Percy shoved him lightly with his shoulder. "Ye're an arse."
 
 Merlin grinned and followed him down toward the houses.
