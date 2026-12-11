@@ -159,7 +159,7 @@ With a rasping laugh, Merlin felt the other guy grabbing his arms from behind. H
 "No one to save yer arse here, Merlin. Got to say, been waitin' for this for a while now." Cairpre approached, snapping his knuckles. 
 Percy stood and tried to free Merlin. "No, wait, let him go!" he screamed while trying to pull the arm of the guy holding him. 
 The other grabbed his hair, pulling him down. "I'm so fed up with yer yapping, ye pussy."
-Percy started screaming in pain, "Ye're hurting me!" he said, trying to push Cormac away.
+Percy screamed in pain. "Ye're hurting me!" he cried, trying to push Cormac away.
 "'Tis 'bout time w—WOAH!"
 Before he could complete his sentence, Cormac found himself midair a couple of meters from the ground, as if something invisible was holding him by his ankle. "OH GODS, HELP ME! HELP!" he shouted.
 Percy looked at the hanging boy with terror, standing up and trying to reach for his hand. "WHAT- Cormac!" he cried, extending his arm as high as he could to grab him. 
@@ -186,7 +186,7 @@ He started crying desperately. "I d-did nothing, I swear! I don't know what happ
 Conall glared at Cormac. "Again? I thought I was clear enough last time."
 Meanwhile, Fergus approached Cairpre with a cold gaze that Merlin had never seen from him. "What did ye do, ye moron?" He grabbed his collar and pulled him closer. "That true? Did ye attack that poor lad?"
 "I-We were just messin' with 'em! No one laid a finger on anyone!" Cairpre answered. Merlin gladly saw fear in his eyes.
-"That's the last time I bring you. Ye're spending the rest of yer life gutting fish, for all I care." Fergus said, spitting at his feet. Then he turned to Conall, "I'm sorry 'bout this, Conall. These lads clearly overdid with the mead, judging by their smell."
+"That's the last time I bring you. Ye're spending the rest of yer life gutting fish, for all I care," Fergus said, spitting at his feet. Then he turned to Conall, "I'm sorry 'bout this, Conall. These lads clearly overdid with the mead, judging by their smell."
 "'Tis alright, Fergus. Not the first time these idiots have messed with people. Guess they found proper company."
 "What about what Perceval did, then?" the woman from the crowd shouted again. "We saw it, there's no other explanation besides magic here!"
 Conall frowned. "What are ye talkin' 'bout?"
@@ -214,7 +214,7 @@ Conall gently pushed Percy forward. He gave Merlin a quick, scared glance before
 "I..." he started, with his voice shaking. "I w-was walking with Merlin to the Hall. Then... we met Cormac, Eochaid and Cairpre along the way. C-Cairpre..." He gulped, pausing a second. "He was angry with Merlin, I don't ken why."
 The three figures stayed silent behind the fire, surrounded by the lingering smoke that had condensed into a thin mist.
 "He... s-started to mess with Merlin and I tried to help. Then... Eochaid shoved m-me and grabbed Merlin, while Cormac—"
-Eochaid took a step, "Elders, that isn't—"
+Eochaid took a step. "Elders, that isn't—"
 "Silence." A female voice rumbled in the hut with authority, giving Merlin goosebumps. Eochaid lowered his head and stepped back. "Continue, Perceval," the voice gently said.
 "C-Cormac... he pinned me down. Then..." Percy froze, incapably of speaking further.
 "Then you saw something you cannot explain," a third voice completed.
