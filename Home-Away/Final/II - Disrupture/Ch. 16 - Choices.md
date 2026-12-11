@@ -1,6 +1,6 @@
 ### Chapter 16 - Choices
 
-"Okay. Before dismissing you, there's another thing."
+"Before dismissing you, there's another thing," Mercer said.
 
 They were in the film room, after Friday afternoon practice.
 
@@ -50,9 +50,7 @@ Aaron was weirdly silent.
 
 "No, it's—"
 
-He made a face.
-
-"Dunno, I'm only just getting used to how Mercer wants us to play. Now we have to train with another team, on their campus, at high altitude and with another coach?"
+He made a face. "Dunno, I'm only just getting used to how Mercer wants us to play. Now we have to train with another team, on their campus, at high altitude and with another coach?"
 
 Taiga nodded. "Yeah."
 
@@ -62,7 +60,7 @@ Taiga adjusted his strap and followed the others to the volleyball arena.
 
 ***
 
-Enzo had his sign rolled up in his bag. He still refused to reveal the content, although he clearly had issues with glitter.
+Outside the volleyball arena, Enzo had his sign rolled up in his bag. He still refused to reveal the content, although he clearly had issues with glitter.
 
 "You got the skin of a killer," Leo said, giggling.
 
@@ -102,7 +100,7 @@ The voice settled it.
 
 Right. The speech. The one Taiga hadn't listened to.
 
-"Woah, no shit. You're the president's roommate? That's extremely cool!" Leo said.
+"Woah, no shit! You're the president's roommate? That's extremely cool!" Leo said with excitement.
 
 "I-It's no big deal. I'm just a regular student like you," Avan said.
 
@@ -164,13 +162,13 @@ Leo caught Taiga's forearm with both hands.
 
 "Come on, come on—"
 
-Yuuto dropped the ball behind the block. The defender reached it too late.
+Yuuto dropped the ball behind the block, and the defender reached it too late.
 
 Their whole row stood. Enzo's sign blocked half the court, and Leo let go to clap. Taiga pushed the cardboard away with one hand.
 
 "Move that fucking thing!"
 
-When they sat down again, Taiga glanced at his forearm. Leo was just celebrating. No big deal.
+When they sat down again, Taiga glanced at his forearm.
 
 Olympus took the set, then the fourth. Avan folded his program and applauded with the rest of them. Leo was still arguing about the last point when they started gathering their things.
 
@@ -201,9 +199,7 @@ Taiga raised an eyebrow. "Yuuto said 'club' though."
 
 "Y-Yes, because..."
 
-Avan was going slightly red.
-
-"Ehm. Because we used to host movie nights in our room. He called it that, but it's not a club."
+Avan was going slightly red. "Ehm. Because we used to host movie nights in our room. He called it that, but it's not a club."
 
 "Aww, shame," Leo said. "I'd love to join a film club."
 
@@ -271,10 +267,8 @@ They finished twelve minutes before the end. Dylan submitted, packed and left fo
 **Leo:** i hope 🥲
 **Leo:** don't leave
 
-He looked over. Leo was staring at his laptop with his chin in one hand. Rachel was typing.
-
-Taiga opened the notes for the follow-up task.
-When Leo finally arrived, he dropped his bag onto the empty chair.
+He looked over. Leo was staring at his laptop with his chin in one hand while Rachel was typing.
+Taiga opened the notes for the follow-up task. When Leo finally arrived, he dropped his bag onto the empty chair.
 
 "We were checking the wrong slot. For eleven minutes."
 
@@ -286,10 +280,9 @@ He leaned over Taiga's laptop to see what he was reading. His leg pressed agains
 
 "Oh, don't look at next week yet. I've only just survived this one."
 
-Taiga closed the page.
-Why the hell was he recording every accidental contact now? Leo's leg stayed there until they stood.
+Taiga closed the page. Why the hell was he recording every accidental contact now? Although, Leo's leg stayed there until they stood.
 
-"Coffee?"
+"Coffee?" He asked.
 
 "Please."
 
@@ -315,19 +308,15 @@ Taiga turned his notebook around. Zoe put the sandwich on top of her manga and r
 
 "That's cool. Gimme the pen."
 
-She took the pen he offered her, tried it, shook it and tried again.
-
-"I think this is dead."
+She took the pen he offered her, tried it, shook it and tried again. "I think this is dead."
 
 Leo gave her his. She wrote the first case under Taiga's argument and circled the place where he'd started using the assumption.
 
 "This step is fine. It just doesn't do that part for you."
 
-Taiga read it. She was right, annoyingly.
+Taiga read it. She was right, annoyingly. "Fine."
 
-"Fine."
-
-"And yours?"
+"And yours?" Leo asked.
 
 Zoe pulled up a photograph of a notebook page. Half the calculation was squeezed into the margin beside a drawing of a cat with a sword.
 
@@ -345,8 +334,7 @@ What if...
 Taiga shifted his foot a little, taking his knee away. Barely a couple of centimeters. He kept looking at the notebook.
 Nothing happened for a few seconds and Taiga relaxed.
 
-Then Leo adjusted his leg. The side of his knee came back against Taiga's.
-Taiga stopped moving. The familiar uneasiness came back.
+Then Leo adjusted his leg. The side of his knee came back against Taiga's. He stopped moving as the familiar uneasiness came back all of sudden.
 
 "Right?" Zoe asked.
 
@@ -354,7 +342,7 @@ He looked up. "What?"
 
 "That gives you a counterexample."
 
-"Yeah."
+"...Yeah."
 
 Leo turned toward him. "What? It doesn't. We were saying it doesn't."
 
@@ -387,7 +375,7 @@ This was getting out of hand.
 But then, why didn't Taiga just move his own leg away? He had space. He could pull away whenever he wanted.
 
 Instead, he glanced up from his notes at Leo as he pressed his knee lightly against Leo's.
-For a second Leo stopped writing.
+For a moment, Leo stopped writing.
 
 Oh, fuck.
 
@@ -415,10 +403,7 @@ Taiga locked the phone and went back to the assignment.
 
 His partner pointed at the screen. "If you take the last one out, what happens when you add another?"
 
-They tried it. The new item went into the queue. Getting it back out took another six minutes and a correction Taiga should have spotted earlier.
-
-He left the comments alone.
-
+They tried it. The new item went into the queue. Getting it back out took another six minutes and a correction Taiga should have spotted earlier. He left the comments alone.
 After a while, he reached for his phone.
 
 **Taiga:** this guy puts the opening curly brace of the function on a new line
@@ -496,7 +481,7 @@ Taiga saw him burying his face in his hands.
 The whistle went while Scott was telling everyone to get up for one more ball.
 Taiga stayed on his feet. Beside him, someone swore and kicked an empty bottle under the bench.
 
-On the pitch, Leo stood with his hands on his hips. Aaron had already started walking toward the tunnel. Evan was patting Enzo's shoulder.
+On the pitch, Leo stood with his hands on his hips. Aaron had already started walking toward the tunnel while Evan was patting Enzo's shoulder.
 
 ***
 
@@ -527,13 +512,9 @@ Very unconvincing.
 After the shower, Leo was already gone by the time Taiga zipped his bag.
 He found him sitting on a bench outside the stadium, with an unopened bottle of water resting between his hands and his bag lying on the ground.
 
-Taiga stopped in front of him.
+Taiga stopped in front of him. "Hey."
 
-"Hey."
-
-Leo looked up.
-
-"Oh, hey. Sorry I ran off, I needed some water."
+Leo looked up. "Oh, hey. Sorry I ran off, I needed some water."
 
 He held out the bottle of water.
 
@@ -558,9 +539,7 @@ Then Leo turned the bottle in his hands.
 
 "How do you feel about that?"
 
-Taiga looked at the pathway.
-
-"I didn't even play."
+Taiga looked at the pathway. "I didn't even play."
 
 "Nope, but you can still feel bad about it."
 
@@ -630,7 +609,7 @@ Leo hesitated. "I don't know, I mean... I might not be very good company right n
 
 Taiga rolled his eyes and stood up, grabbing both his and Leo's bags.
 
-"Hey!"
+"Hey!" Leo protested.
 
 He had already started towards the University Center.
 
@@ -646,9 +625,9 @@ Leo looked at Taiga, who had already moved his laptop into the space between the
 
 Leo smiled. "Nothing."
 
-Owen started explaining the assignment. Taiga opened the starter repository.
+Owen started explaining the assignment. 
 
-"Requirements first."
+Taiga opened the starter repository. "Requirements first."
 
 "I know."
 
