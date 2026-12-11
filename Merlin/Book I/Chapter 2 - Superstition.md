@@ -11,7 +11,6 @@ Merlin felt his temple starting to pulse.
 Percy tried to step in between them. "Woah, guys, why don't we chill—"
 One of the other goons shoved him forcefully, sending him into the mud. "Ye mind yer business."
 With his heart beating faster now, Merlin tried to keep his voice calm. "Looks like ye find some worthy friends, Cairpre. Why don't ye go play with them elsewhere?"
-"Nae," Cairpre said with a malevolent laugh, "I think I want to play with ye. Lads, why don't we teach this twerp a lesson?"
 With a rasping laugh, Merlin felt the other guy grabbing his arms from behind. He tried to break free, but that guy was huge.
 "No one to save yer arse here, Merlin. Got to say, been waitin' for this for a while now." Cairpre approached, snapping his knuckles. 
 Percy stood and tried to free Merlin. "No, wait, let him go!" he screamed while trying to pull the arm of the guy holding him. 
