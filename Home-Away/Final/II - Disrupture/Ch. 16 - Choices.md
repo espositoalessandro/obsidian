@@ -26,7 +26,7 @@ Gav raised his hand. "How about our classes, though?"
 
 Enzo looked horrified.
 
-"You'll receive the itinerary and the athletics letter tonight. That'll answer any question about logistics. Now."
+"You'll receive the itinerary and the athletics letter tonight. That'll answer any questions about logistics. Now."
 
 He pointed at the magnetic board behind him.
 
@@ -282,7 +282,7 @@ He leaned over Taiga's laptop to see what he was reading. His leg pressed agains
 
 Taiga closed the page. Why the hell was he recording every accidental contact now? Although, Leo's leg stayed there until they stood.
 
-"Coffee?" He asked.
+"Coffee?" he asked.
 
 "Please."
 
@@ -334,7 +334,7 @@ What if...
 Taiga shifted his foot a little, taking his knee away. Barely a couple of centimeters. He kept looking at the notebook.
 Nothing happened for a few seconds and Taiga relaxed.
 
-Then Leo adjusted his leg. The side of his knee came back against Taiga's. He stopped moving as the familiar uneasiness came back all of sudden.
+Then Leo adjusted his leg. The side of his knee came back against Taiga's. Taiga went still as the familiar uneasiness came back all of a sudden.
 
 "Right?" Zoe asked.
 
@@ -625,13 +625,12 @@ Leo looked at Taiga, who had already moved his laptop into the space between the
 
 Leo smiled. "Nothing."
 
-Owen started explaining the assignment. 
+Owen started explaining the assignment.
 
 Taiga opened the starter repository. "Requirements first."
 
 "I know."
 
-Taiga shifted the laptop back to the middle.
 Leo looked at him, then at the screen. His smile widened.
 
 "Okay. Let's go."
