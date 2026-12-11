@@ -1,4 +1,148 @@
-[After having spent the whole morning wandering about, Merlin and Percy come back to the village.]
+The following day, the first thing Merlin heard was a horse whinnying outside, followed by a man's inpatient voice.
+For a moment he couldn't remember where he was. The roof above him was higher than the one in his hut, and the faint light entering through the open doorway fell across benches he didn't recognize. He heard footsteps beside his bedroll. "Come on, lads. Time to wake up."
+He blinked as Fergus stepped into his field of view.
+He sat up and pushed Mòr's cloak off his shoulders. His legs still ached from yesterday's journey, especially around the knees, but the warmth of the hall had kept the worst of the night cold away. Beside him, Domnall was folding his bedding. Cairpre lay on his back with one arm over his face, apparently determined to ignore the morning.
+"Up, sleephead," Domnall told him with a light kick. "You'll sleep the day away."
+"Aye, aye, I'm up," Cairpre muttered.
+"Aye? Then ye can help me with these."
+While they carried their belongings back to the horses, people started filling up the hall. A woman was tending the hearth, where a pot of porridge steamed over the flames, and two men stood near the doorway talking about a broken fence farther up the glen. 
+When Merlin returned, Fergus was already at the table, breaking a piece of bread into his bowl. Conall sat opposite him, listening as Fergus explained which fish they'd brought and how much they hoped to trade.
+"There's hunters coming down from the upper slopes this morning," Conall said. "And I've sent word to the folk with sheep. We'll see what they've got put aside."
+"Good," Fergus answered. "I'd rather be on the road tomorrow than lose another day waiting."
+Merlin sat on the bench beside him. A woman brought him porridge and a small piece of cheese, which he ate while listening to the discussion. There were hides to inspect, pelts to count, and some disagreement already about whether sheep's wool could make up for the shortage of furs. Merlin had intended to ask Fergus about the paths Conall had mentioned the night before, but it quickly became apparent that neither man was interested in talking about anything except trade.
+"Well, neither of ye will be much use to us today," Fergus said once they'd finished eating. He looked from Merlin to Cairpre. "Domnall and I will see to the goods. Ye can walk about the village, but dinnae make trouble for anyone. And stay out of people's way."
+"Gladly," Cairpre muttered.
+Fergus gave him a longer look. "That was meant especially for ye."
+Cairpre scoffed, then got up and disappeared through the doorway without another word.
+Merlin remained seated a little longer, finishing his bread. He could have helped with the negotiations, or at least watched them, but Fergus had made it clear that he wasn't wanted. Besides, he had no intention of spending his first full day away from Dàisge counting fish.
+
+The morning was cool, though the sky had cleared overnight. The loch lay beyond a strip of grass and pale stones, its surface broken only by ripples where the wind reached across it. A few birds were picking through the reeds near the bank. Behind Merlin, the village was stirring: he could hear a hammer striking wood, sheep bleating somewhere beyond the houses, and the muffled conversations of people going about their work.
+He crouched beside the shore and picked up a flat stone, turning it over in his hand. The water looked nothing like the sea loch at Dàisge. There was no salt crust on the rocks, no tide line marked by stranded weed, and no smell of fish carried on the wind. Even the silence felt different. Back home, the water was always moving against something—boats, piers, the shore beneath the village. Here, when the wind stopped, the loch seemed almost to hold its breath.
+He was preparing to throw the rock, eager to see how it would bounce on those calm waters, when another one passed barely a meter beside him, bouncing at least five times before disappearing into a line of ripples.
+Merlin turned and saw the same boy of yesterday, with his long ash-blond hair tied loosely away from his face, smiling broadly. "Mornin' Merlin! Did ye sleep well?"
+Merlin frowned and turned back at the lake. "Aye." Then he threw his own rock, but it barely skipped twice. He looked at the ripples expanding with disappointment.
+"Maybe it had a wrong shape," Percy said appearing beside him.
+"What do ye want?" Merlin said with an annoyed voice.
+The boy didn't even flinch at his answer. "Ye sad ye'd let me show ye around!"
+Merlin picked up another stone. "I said *if* they let me."
+"And did they?"
+He tossed it, but this time it sank immediately. "Aye."
+"Great! So, do ye want to see the village?" Percy said with an increasingly excited voice.
+"Fine."
+In the daylight, Coille Glaise looked rather different from the village Merlin had seen on arrival. It was still a cluster of low buildings gathered close to the water, with smoke rising from turf roofs and muddy paths connecting one yard to another. At first glance it might have been another Dàisge. But as Percy led him away from the hall, the differences became difficult to ignore.
+There were no boats drawn up along the bank, no heaps of fishing nets waiting to be repaired, and no long racks covered in split fish. Instead, several wooden frames stood beside the houses with hides stretched tightly across them. One man was scraping the inside of a skin with a curved tool while another worked on a saddle strap. Bundles of wool hung beneath an awning, and a pair of dogs lay outside a shed, watching the boys pass without bothering to rise.
+Beyond the last houses, enclosed patches of grass climbed the lower slopes of the glen. Sheep grazed behind rough fences, and farther off Merlin could make out a few cattle being driven toward higher ground. The land had a softer shape here, where the mountains opened to leave room for pasture, though the forest rose dark and thick beyond it.
+They passed an enclosure where a man was mending a gate. He called out to Percy. "Hey, Perceval. Did yer father found that missing sheep?"
+"Morning Aed, aye he found behind the hill this morning," he answered.
+The man smiled and turned back to his gate. "Lucky devil he is, then. Glad to hear it."
+They walked a bit more, then Merlin asked "Your father's a shepherd?"
+"Most of us are. Animals are communal in our village, men take turns in herding them." He then pointed at a hut in front of them. "And that's my house."
+As they approached, the house looked pretty much the same as the ones in Dàisge, although Merlin noticed lots of carvings on the timber and the door. Most of them looked like symbols and animals, but he couldn't make much of them. A woman was arranging small rounds of cheese on a wooden board. She looked up when they approached.
+"There ye are," she said. "I sent ye out to find yer father."
+"I found him, the sheep is safe behind the fence," Percy answered promptly.
+"Oh, thank to the gods. Did ye give him the cheese?"
+"Aye, dun' worry."
+The woman then glanced at Merlin. "Who's this lad?"
+"Merlin. He's with the people from the village on the sea, I told ye about 'em."
+"Ah, right." She wiped her hands on her apron and gave Merlin a warm nod. "I hope ye slept well."
+"Yes, thank you," Merlin answered politely.
+"Hope me boy is not bothering ye a lot. Not many peers 'round here, everyone grows up too fast."
+"Come on, ma," Percy protested embarrassed.
+The woman smiled and wrapped two pieces of cheese in a cloth. "Go, take these with ye and be careful," she said, giving them the packages.
+"Thanks," Merlin said.
+Perceval waved her as he was already on his way. "Aye, thanks 'ma! See ye later."
+"So, yer mother makes cheese?"
+"Aye, best in the glen!" he answered while nibbling on his piece. 
+Merlin took a bite as well: it was sharper than the cheese he knew from Dàisge, and rather good. "So what do ye do here?" he asked.
+"Not much, to be honest. Sometime I go with my father herding the animals on the hills, other times I help my mother with the milk. Sometimes, I go hunting my father's friend, although they mostly use me to carry stuff. Which is not so amusing, trust me."
+"Must be nice to wander on these hills," Merlin commented, looking around.
+"Not when it rains or there's a foot of snow," Percy commented with a face. "How 'bout ye?"
+"Not much either, mostly I help fishermen preparing fish or nets."
+"Don't ye go fishing with 'em?"
+"I... try to avoid it. I don't really like spending a whole day listening to them."
+Percival burst in a laugh. "I can imagine, ye don't seem like the guy who enjoys adults."
+Merlin frowned at him. "What does that mean?"
+The smile didn't leave the boy's face. "Sometimes I think that adults are boring too. All they talk about are food, women and animals. Ye don't strike me as a lad who likes talking 'bout that stuff," he said with a shrug.
+Merlin looked at him for a moment. "Yeah," he admitted.
+They continued past more houses whose doorposts were marked with carvings. Spirals cut into the timber, branching shapes like antlers, and circles with smaller marks arranged around their edges. At the entrance to one yard, a string of polished stones and small bones hung beneath the lintel. Another family had set a carved wooden figure beside the threshold, its face worn smooth by weather and years of handling.
+Merlin stopped in front of it. "What's that for?"
+Percy followed his gaze. "Oh, that is to keep evil forces and ill fortune outside. We've been making these way before I was born."
+Merlin leaned closer to examine the carving. Its hands were folded across its chest, and the wood around its feet had darkened where rainwater collected. "Do ye have these all over the village?"
+"Not all the same. Some families keep the old marks over their doors. The hunters leave things for the gods before they go into the forest. Ma says her grandmother used to tie little offerings to the trees." He looked at Merlin. "Don't ye have anything like that?"
+"People ask the gods for safe journeys and good catches. But I've never seen so many carvings."
+"Maybe our gods need more reminding," Percy said with a smirk. That made Merlin laugh.
+Near the edge of the village, the path widened into a trampled space beside a woodpile where three young men stood, talking. Merlin recognized Cairpre at once, though it took him a moment to see that the other two were locals. One was broad across the shoulders, with dark hair cropped close to his head; the other, slightly taller, was turning a knife over in his hands as he spoke. He noticed that Percy's expression changed. He took Merlin lightly by the sleeve and guided him toward the opposite side of the path. "Let's go this way."
+"What? Why?"
+"That's Cormac and Eochaid." Percy lowered his voice. "Best leave them alone."
+Merlin looked back. Cairpre was laughing at something Cormac had said, slapping him on the shoulder as though they'd known each other for years.
+"Yer friend seems to get along with them," Percy added.
+"Of course," Merlin muttered, unsurprised. "What's wrong with them?"
+"They like bothering folk." Percy shrugged, as if that settled the matter. "Cormac's been told off more times than I can count. Usually for drinking or starting fights."
+"And the other one?"
+"Eochaid? He thinks everything Cormac says is clever."
+Merlin snorted. "Then he must be very easily impressed."
+"Aye," Percy said with an uncertain smile. "Come on. There's somewhere better I want to show ye."
+
+They followed the path beyond the last enclosures, where the slope rose gently toward the trees.
+Merlin had expected a forest, but he hadn't expected it to begin so abruptly. One moment he could see the village behind him and the open glen stretching toward the mountains. A few steps later, the trunks crowded together, and the ground beneath his feet had changed from grass and loose stones to damp earth, roots, and last year's leaves.
+Pines rose high above them, their reddish bark catching what little sunlight reached between the branches. Birch and rowan filled the spaces below, and dense patches of bracken crowded the narrow trail. The air smelled of wet wood and crushed greenery. Somewhere farther in, water moved over stones, though Merlin couldn't see it.
+He slowed, looking upward.
+He'd seen woods before. The slopes around Dàisge had scattered stands of trees, and he'd passed plenty on the journey here. But he'd never been surrounded by so many that the sky itself seemed broken into little pieces between the branches. Even the wind sounded different. Instead of sweeping openly across the loch, it moved overhead through needles and leaves, while the air around them remained almost still.
+Percy walked ahead without hesitation, stepping over roots and ducking beneath low branches. Merlin followed, increasingly aware that the trail was narrower than he'd thought. "Sure you know where we're going?"
+"Aye, don't worry. Been there hundreds of times."
+Merlin glanced backward. He could no longer see the village, and the path behind them was partly hidden by bracken. "How can ye be sure?"
+Percy pointed through the trees. "The stream runs down toward the loch. Follow it and you'll get home. And see how the hill rises there? If ye keep that slope on yer left, you're heading the right way."
+Merlin studied the ground and the trees, committing the directions to memory. Percy seemed pleased that he was taking it seriously.
+They crossed a narrow stream over a fallen trunk, Merlin holding his arms out for balance, holding the pouch with his small book higher up, while Percy hopped across as though it were no wider than a puddle. On the other side, the boy crouched beside a patch of soft earth. "Look here," he whispered.
+Merlin knelt next to him. There were several impressions in the mud, each split into two narrow points.
+"That an animal?" he guessed.
+"Aye, deers! Came through this morning, I'd say."
+He stared at the footprint, acknowledging that he'd barely recognized that it belonged to a living being. "How can ye tell?"
+"The edges haven't fallen in yet. And it rained a little before dawn." Percy pointed to a second set of marks farther along the bank. "There might still be one near the clearing."
+Merlin straightened immediately. "Can we see it?"
+"Yes, but don't make any noise."
+Percy led him away from the stream and through a stand of closely grown pines. The ground was springy beneath their feet, covered in brown needles, and they had to bend low to pass beneath several branches. 
+Beyond them lay a patch of grass touched by sunlight. A small deer stood near its edge, nosing among the plants, its ears turning at the faintest sound.
+Percy caught Merlin's sleeve before he could step forward and raised a finger to his lips.
+For a few moments they watched in silence. Merlin could see the animal's flanks moving with each breath, and the way it paused every so often to lift its head and listen. He'd seen deer at a distance on the hills near Dàisge, but never one so close. He leaned to get a better look, making a dry branch crack beneath his boot.
+The deer raised its head, stared directly toward the trees, and vanished into the undergrowth.
+"Aw, come on! But didn't see us," Merlin complained.
+Percy was giggling. "They're careful creatures. Ye must be a shadow when moving in the forest."
+"How can I be aware of every bloody twig on the ground?"
+"Experience," the boy answered with a hint of superiority.
+
+They stayed in the clear a bit more, sitting on a fallen log to finish the cheese Percy's mother had given them.
+"What's that thing ye're carrying around? I saw it on ye even yesterday," the boy asked pointing at Merlin's pouch.
+Merlin briefly followed his gaze. "A book."
+Percy raised an eyebrow in a doubtful look. "Pfffft, sure. Come on, what is it?"
+He widened his eyes in surprise when Merlin showed him. "See? Told ye."
+"How do you have a *book*? And... can ye actually read it?"
+Merlin stared at the leather cover for a moment. The book was barely bigger than his hand. "A merchant used to stop a couple of times in our village, every year. He traded stuff from the big cities south, and somehow he knew hot to read. So, every time he stopped by, he taught me a bit ever since I was a child."
+"Used to?" Percy asked with a careful expression.
+"Aye. This summer his caravan passed by, but they told me that he didn't survive the winter. Some kind of illness had taken him. So they gave me this, his only book, where I learned from."
+The boy lowered his head. "I'm sorry..."
+Merlin nodded, making a face as the memories of their lessons resurfaced.
+They stood in silence for a while. "So, what's it about?" Percy asked eventually.
+"'Tis just a story. It's about a brave knight that doesn't see he could have saved an ill king because he didn't want to ask questions. It was considered rude for a knight, apparently. Tch, imagine that," He added, sarcastically. 
+"Can you show me?"
+Merlin turned in surprise. "Like... ye want me to read it?"
+Percy nodded with enthusiasm.
+"I'm not that good yet." He felt a bit of embarrassment creeping in.
+"Come on, I wanna hear how an actual book sounds like!" Percy insisted.
+Merlin took a breath and opened the book. He found the part he had read the most and started reading it out loud. It wasn't perfect by any means, but he managed to get most of the words out without many interruptions.
+
+"So..." Percy's face looked confused. "The knight didn't want to ask about those weird items being carried in front of him and so he couldn't discover they might have cured the king...?"
+"Pretty much, yes." Merlin closed the book and put it back in its pouch.
+"I don't get it."
+"Perhaps is some kind of metaphor to-"
+"Wait, what's a metaphor?"
+Merlin looked at him, trying to find the words to explain the concept.
+
+They stayed there talking for a while. Merlin was telling him how he wanted to see the world beyond his village. "I'd rather see more of this," he said.
+Percy looked around the clearing, puzzled. "The trees?"
+"The forest. The places beyond it. Everything."
+"Well, there's plenty of that." Percy got up, brushed the needles from his trousers, and offered Merlin his hand. "But there's not much use seeing it all if ye starve on the way. We ought to get back." 
+Merlin accepted the hand and stood. He was beginning to feel hungry again himself.
 
 It was little past noon when Merlin and Percy headed back to the village. Most of the people were inside, eating or resting, and there was an unwelcoming quiet around. They turned around a house to head for the hall, when Merlin heard a laugh he knew too well. 
 Cairpre was holding a wooden mug, telling something to two other guys, who apparently found it extremely funny. They looked around their twenties, same age of Cairpre. Unfortunately, he noticed Merlin first and raised the mug. "Ah, the princess is back from his tour," he said theatrically. The two other goons laughed harder.
