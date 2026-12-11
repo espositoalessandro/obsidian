@@ -138,25 +138,24 @@ Merlin took a breath and opened the book. He found the part he had read the most
 "Wait, what's a metaphor?"
 Merlin looked at him, trying to find the words to explain the concept.
 
-They stayed there talking for a while. Merlin was telling him how he wanted to see the world beyond his village. "I'd rather see more of this," he said.
-Percy looked around the clearing, puzzled. "The trees?"
-"The forest. The places beyond it. Everything."
-"Well, there's plenty of that." Percy got up, brushed the needles from his trousers, and offered Merlin his hand. "But there's not much use seeing it all if ye starve on the way. We ought to get back." 
-Merlin accepted the hand and stood. He was beginning to feel hungry again himself.
-
-It was a little past noon when Merlin and Percy headed back to the village. Most of the people were inside, eating or resting, and there was an unwelcoming quiet around. They turned around a house to head for the hall, when Merlin heard a laugh he knew too well. 
-Cairpre was holding a wooden mug, telling something to two other guys, who apparently found it extremely funny. They looked to be in their twenties, about the same age as Cairpre. Unfortunately, he noticed Merlin first and raised the mug. "Ah, the princess is back from his tour," he said theatrically. The two other goons laughed harder.
-Merlin rolled his eyes and kept walking, trying to ignore him. The idiot moved in front of him, blocking his way. His cheeks were red and he reeked of alcohol. "And where's yer manners, huh? Ye should greet an auld friend."
+It was a little past noon when Merlin and Percy headed back to the village. Most of the people were inside, eating or resting, and there was an unwelcoming quiet around. The only noise came from a bigger hut a few meters in front of them, which Percy pointed out being a tavern. "Aye, that's where people go to have some fun. Fiachra makes the mead himself, when he gets his hand on enough apples."
+"How does he-"
+Before Merlin could finish, the Tavern door barged open and three figures came out laughing hard.
+With a groan, he recognized immediately Cairpre and his new friends. 
+Unfortunately, he noticed Merlin. "Ah, the princess is back from his tour," he said theatrically. The two other goons laughed harder.
+"Who's this walkin' stick?" the guy Merlin recognized as Cormac asked. They couldn't have more than eighteen years, more or less the same age as Cairpre. "Oh, look!" He continued. "Our wee lad Percy's found a boyfriend!"
+Eochaid burst in laugh.
+Merlin rolled his eyes and kept walking, trying to ignore them. The idiot moved in front of him, blocking his way. His cheeks were red and he reeked of alcohol. "And where's yer manners, huh? Ye should greet an auld friend."
 "What do you want, Cairpre?" Merlin said with a flat voice.
-"Ah, there's that smug face again. Ye know, ye always thought ye were better and smarter than all of us," he said with a sluggish voice. "Always slackin' off while we work our arse off to feed ya, ungrateful prick."
+"Ah, there's that smug face again. Ye know..." He pressed his index finger on Merlin's chest. "Ye always thought ye were better and smarter than all of us," he said with a sluggish voice. "Always slackin' off while we work our arse off to feed ya, ungrateful prick."
 Cairpre had always been a painful douchebag, but when he was drunk he was even worse. Merlin had learned to stay far away from him. He took a deep breath and looked past him, stepping forward to go past him. 
-Cairpre opened one arm and grabbed his clothes behind his neck, shoving him back. "Talkin' to ye, moron," he said angrily now. "I'm sick of yer attitude." 
+Cairpre opened one arm and grabbed his clothes behind his neck, shoving him back. "Talkin' to ye, moron," he said angrily now. "I'm *so* sick of yer attitude." 
 Merlin felt his temple starting to pulse.
 Percy tried to step in between them. "Woah, guys, why don't we chill—"
-One of the other goons shoved him forcefully, sending him into the mud. "Ye mind yer business."
+One of the goons shoved him forcefully, sending him into the mud. "Ye mind yer business."
 With his heart beating faster now, Merlin tried to keep his voice calm. "Looks like ye've found some worthy friends, Cairpre. Why don't ye go play with them elsewhere?"
-With a rasping laugh, Merlin felt the other guy grabbing his arms from behind. He tried to break free, but that guy was huge.
-"No one to save yer arse here, Merlin. Got to say, been waitin' for this for a while now." Cairpre approached, snapping his knuckles. 
+With a rasping laugh, Merlin felt the other guy grabbing his arms from behind. He tried to break free, but Eochaid was huge.
+"No one to save yer arse here, twerp. Got to say, been waitin' for this for a while now." Cairpre approached, snapping his knuckles. 
 Percy stood and tried to free Merlin. "No, wait, let him go!" he screamed while trying to pull the arm of the guy holding him. 
 The other grabbed his hair, pulling him down. "I'm so fed up with yer yapping, ye pussy."
 Percy screamed in pain. "Ye're hurting me!" he cried, trying to push Cormac away.
