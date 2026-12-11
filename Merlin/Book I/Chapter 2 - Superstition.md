@@ -52,7 +52,7 @@ Conall went pale and slowly turned towards Perceval. "That true?"
 At this point, Percy dropped on his knees, burying his face in his hands and crying harder. "N-no! I d-didn't—"
 "Then how do you explain that, freak?" Cormac barked. The blood had now dried on his face and he still kept a safe distance from the boy, who was getting more and more desperate.
 "P-Please, Conall! It wasn't me!" the poor boy insisted.
-"What's going on, Fergus? W-Why are they all pointing at him?" Merlin asked, lowering his voice and trying to mask his panic.
+"W-What's going on, Fergus? What are they gonna do?" Merlin asked, lowering his voice and trying to mask his panic.
 The old man shook his head. "Hush. 'Tis not our business."
 "What? But he was just trying to help me!"
 "Hush," he repeated harshly with his teeth clenched.
