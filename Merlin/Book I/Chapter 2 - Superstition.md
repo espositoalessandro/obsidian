@@ -16,7 +16,7 @@ With a rasping laugh, Merlin felt the other guy grabbing his arms from behind. H
 "No one to save yer arse here, Merlin. Got to say, been waitin' for this for a while now." Cairpre approached, snapping his knuckles. 
 Percy stood and tried to free Merlin. "No, wait, let him go!" he screamed while trying to pull the arm of the guy holding him. 
 The other grabbed his hair, pulling him down. "I'm so fed with yer yapping, ye pussy."
-Percy started screaming in pain, "Let me go, Cormac! Yer hurting me!"
+Percy started screaming in pain, "Yer hurting me!" he said, trying to push Cormac away.
 "'Tis 'bout time w—WOAH!"
 Before he couldn't complete his sentence, Cormac found himself mid air a couple of meters from the ground, as if something invisible was holding him by his ankle. "OH GODS, HELP ME! HELP!" He shouted.
 Percy looked at the hanging boy with terror, standing up and trying to reach for his hand. "WHAT- Cormac!" he cried, extending his arm as high as he could to grab him. 
