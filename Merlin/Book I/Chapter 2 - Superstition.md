@@ -37,8 +37,8 @@ Anger got suddenly replaced by dread. "I... don't know," he lied, feeling his le
 "Aye," another woman stepped in. "'Tis the truth! That lad cast dark magic, we've witnessed with our eyes!"
 Another man faced the woman. "What are ye talkin' about? 'Tis our boy! Are ye lost yer fuckin' mind?"
 The crowd started arguing and, as the noise grew louder, Conall appeared among the villagers. He rushed to the scene, shoving people on his path. Fergus and Domnall followed shortly after.
-"What in the name of the gods happened here?" He shouted. "Perceval? What have you done this time?"
-Percy started crying desperately. "I d-did nothing, I swear! I don't know what happened but i-it wasn't me!"
+"What in the name of the gods happened here?" He shouted. Then he noticed Percy standing terrified in the middle. "Percy? What happened?"
+He started crying desperately. "I d-did nothing, I swear! I don't know what happened but i-it wasn't me!"
 "It was them!" Merlin said, pointing at Cairpre. "They harassed us when we were just trying to walk past. That one was holding me, Percy just tried to help and they attacked him!"
 Conall glared at Cormac. "Again? I thought I was clear enough last time."
 Meanwhile, Fergus approached Cairpre with a cold gaze that Merlin had never seen from him. "What did ye do, ye moron?" He grabbed his collar and pulled him closer. "That true? Did ye attack that poor lad?"
