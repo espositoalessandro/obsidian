@@ -31,5 +31,33 @@ Godric nodded. "Yeah, I agree. Got some balls on you, boy."
 Merlin gulped. "Not on my own," he finally managed to speak. "A merchant used to come by my village from time to time."
 "And still, it's not something one would expect from a boy in a fishermen village."
 He didn't know how to answer to that. All the adults he had met so far had considered it a waste of time.
-Godric clapped his hands. "Well, shall we get started then?" When the others nodded, he raised his hand and his hat levitated across the room until it dropped onto Merlin's head, covering half of his eyes.
-He adjusted it over his forehead and looked at them in confusion,
+Godric clapped his hands once. "Well, shall we get started then?" When the others nodded, he raised a hand and his hat levitated across the room until it dropped onto Merlin's head, covering half of his eyes. He adjusted it over his forehead and looked at them in confusion.
+*Oh, what a fine and interesting mind we have here*, a voice suddenly said. Merlin jumped from the stool and frantically turned his head left and right, but he saw no one else.
+"Chill, lad," Godric said, laughing. "It's just my hat. It has the ugly habit of prying in other people's mind."
+*Don't worry, Merlin. I won't disclose your secrets,* the voice spoke again. 
+"Sit and relax, dear," Helena said, "the Hat will just help us understand what kind of person you are, and what would be the best way to teach you. It won't tell us anything personal."
+With his heart still beating fast, Merlin slowly sat down back on the stool. He felt the hat moving over his head and the same voice now echoed in the room. "Ah, I see why Salazar brought you here. You indeed have a sharp mind. Oh, yes, I can see your talent. And your burning desire to conquer the unknown."
+"Tell us, Hat," Rowena spoke. "Where does his heart reside? What is that drives him?"
+"Confusion, Rowena. His heart is yet to be set and I don't think it will be anytime soon. He needs time and a clear direction in which express his full potential. Curiosity," the Hat emphasized. "Curiosity blindly drags him into every possible shore of knowledge."
+"Heh, I see why ye like this fella, Salazar," Godric commented. "Tell me, Hat. He showed some braveness into saving his friend. I feel a strong sense of justice in him."
+"And you would be right, Godric. However, someone as cunning as him would not blindly jump into the fire." *Not always, at least,* it added in his mind. Merlin couldn't see its face, but he could have sworn someone had just blinked at him.
+"What does it mean?" Merlin asked with a hint of irritation. He didn't like being probed like that.
+Salazar was smiling. "It means, Merlin, that your path is yours to decide. Your pull to the unknown is evident. Your willingness to protect those you love also is clear. But where is that you truly want to go?"
+"I offer you a place into my House, Gryffindor," Godric declared. "I can teach you to best your fears and use your talent to protect the others."
+Rowena leaned forward. "Ravenclaw also welcomes you. Minds like yours thrive in the complexity of the world you want so much to understand. I can help you making the most of out that."
+Merlin blinked in surprise. *These people can see how bright you could shine, Merlin. Don't be hasty, you can decide which path you want to pursue.*
+He stood in silence for several seconds, overwhelmed by the possibilities. *Think about all those nights in the village, wondering how the world actually looked outside. What do you want to do with this knowledge?*
+"In Slytherin," Salazar eventually spoke, "you could pursue whatever dream you have right now. With the right tools, nothing is impossible. I can give you the power to navigate this world with your head standing upward."
+*If I had power, could I have spared Percy from his fate?* Merlin asked in his mind.
+*The answer is yes, obviously*, the Had said. *But is that really what you want to dedicate your life to?* 
+Not really, he thought. All his life, he wanted to know more. To understand everything.
+"I can see your dedication to save your friend, Merlin," Helena said. "But I believe that Hufflepuff won't provide the right tools for you."
+Godric leaned back on his chair. "You have three options then, Merlin. What will it be?"
+Merlin looked at him. "The choice is definitive?"
+"Usually, yes. Every House can help you achieve whatever you want. What changes is merely the direction you take."
+"...Usually?"
+"Under some circumstances, we can reconsider one's House," Salazar said. "But it will not be something you can ask for."
+"Means, if we see that the House you're in isn't actually helping you in the way we hoped, then we can reconsider the Sorting," Godric concluded. "But that's a rather rare occurrence."
+Merlin nodded. "I see..." 
+He took a deep breath and briefly closed his eyes.
+"Then I chose Slytherin."
