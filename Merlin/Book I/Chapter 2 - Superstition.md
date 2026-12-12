@@ -137,7 +137,7 @@ Merlin took a breath and opened the book. He found the part he had read the most
 "Perhaps it's some kind of metaphor to—"
 "Wait, what's a metaphor?"
 Merlin looked at him, trying to find the words to explain the concept.
-
+[continue the conversation and make encounter with Cairpre less staged]
 It was a little past noon when Merlin and Percy headed back to the village. Most of the people were inside, eating or resting, and there was an unwelcoming quiet around. The only noise came from a bigger hut a few meters in front of them, which Percy pointed out being a tavern. "Aye, that's where people go to have some fun. Fiachra makes the mead himself, when he gets his hand on enough apples."
 "How does he-"
 Before Merlin could finish, the Tavern door barged open and three figures came out laughing hard.
@@ -226,7 +226,7 @@ Silence followed for a while, then one of the Elders spoke. "Take the lads outsi
 "Aye," Conall answered. "Come, lads."
 Outside, the crowd had already gathered. Conall brought in the people the Elders asked about, while the boys were left to wait outside. Merlin noticed that this time, there was an uncanny silence among the people. He leaned toward Percy. "What's going to happen now?" he whispered.
 "I... don't ken. B-But, whatever the Elders decide, nobody can argue with them."
-
+[insert Percy's parents]
 Minutes passed, and villagers exited from the hut one after another, while others were told to get in. After almost an hour, the last person crossed the doorstep and joined the crowd. Merlin looked nervously around. Conall was speaking with Fergus and a few other men, while several other people were whispering to each other, occasionally stealing glances at him and Percy.
 Finally, the door opened again and the three Elders came out. They stood right outside the door and lowered their hoodies. Their faces were almost entirely covered in tattoos, and they were all very old. The woman spoke first. "We have listened to your testimony and we understand your fears. We have established that Cairpre, Eochaid and Cormac have assaulted without proper justification these lads. One of them is a guest of ours, hence they have broken the sacredness of our hospitality. For this, Eochaid and Cormac will be exiled from our glen until the next full moon. Since Cairpre didn't assault Perceval, who is a member of our community, we hold no jurisdiction over him, and he will be prosecuted according to his village's customs."
 Relief hit Merlin all of a sudden, and he smiled at Percy.
