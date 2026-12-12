@@ -2,7 +2,7 @@ The following day, the first thing Merlin heard was a horse whinnying outside, f
 For a moment he couldn't remember where he was. The roof above him was higher than the one in his hut, and the faint light entering through the open doorway fell across benches he didn't recognize. He heard footsteps beside his bedroll. "Come on, lads. Time to wake up."
 He blinked as Fergus stepped into his field of view.
 He sat up and pushed Mòr's cloak off his shoulders. His legs still ached from yesterday's journey, especially around the knees, but the warmth of the hall had kept the worst of the night cold away. Beside him, Domnall was folding his bedding. Cairpre lay on his back with one arm over his face, apparently determined to ignore the morning.
-"Up, sleephead," Domnall told him with a light kick. "You'll sleep the day away."
+"Up, sleepyhead," Domnall told him with a light kick. "Ye'll sleep the day away."
 "Aye, aye, I'm up," Cairpre muttered.
 "Aye? Then ye can help me with these."
 While they carried their belongings back to the horses, people started filling up the hall. A woman was tending the hearth, where a pot of porridge steamed over the flames, and two men stood near the doorway talking about a broken fence farther up the glen. 
