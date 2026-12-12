@@ -13,4 +13,23 @@ Silence immediately fell in the room as the door closed behind the Founders. The
 "Alright, now stay seated while I call you one by one," the stern woman said. "Áine of Inverfearn." A girl that must have no more than eleven years stood up, shaking from the head to her toes and disappeared behind the door.
 When another name got called, Áine hadn't returned. "Aonghas MacIain." Merlin began to feel his heart pounding hard as Aonghas disappeared as well.
 "Arthur of Camuseon." A tall, blonde guy stood up with a determinate look and crossed the door.
-Kid after kid, the room slowly emptied. "Merlin of Dàisge," the woman finally called. 
+Kid after kid, the room slowly emptied. "Merlin of Dàisge," the woman finally called.
+
+Merlin stood and crossed the room to open the door. There was another room, smaller, with a long table behind which the four Founders were sitting and a wooden stool standing eerily in front of them.
+"Ah, Merlin." Salazar smiled. "Come in, take a seat," he said, pointing at the stool with an open hand.
+Merlin closed the door and sat nervously, feeling the gaze of the four figures over him.
+"Try to relax, sweetheart," Helga said. "This is merely a little conversation to understand your inclinations! So, Sally, you said you found this poor lad escaping an angry mob?"
+"Yes," Salazar said. Merlin noticed a slight twitch of an eye upon hearing that nickname. "Unfortunately, Muggle communities are growing ever more violent in the north toward magic."
+"All the more reasons to keep finding as many witches and wizards we can, then" Godric stated. "And you willingly casted magic to save your friend?"
+Merlin nodded, glancing at Salazar in fear of what he had already told them.
+"Well, color me impressed, lad," Godric continued. "Not many untrained mages managed to intentionally cast magic at your age."
+"And the fact that he tried to save his friend? That's so sweet," Helena said with teary eyes.
+Godric nodded. "Yeah, I agree. Got some balls on you, boy."
+"Godric." Rowena called.
+"Aye, sorry."
+"Merlin," she continued. "Salazar also told us that you learned to read on your own."
+Merlin gulped. "Not on my own," he finally managed to speak. "A merchant used to come by my village from time to time."
+"And still, it's not something one would expect from a boy in a fishermen village."
+He didn't know how to answer to that. All the adults he had met so far had considered it a waste of time.
+Godric clapped his hands. "Well, shall we get started then?" When the others nodded, he raised his hand and his hat levitated across the room until it dropped onto Merlin's head, covering half of his eyes.
+He adjusted it over his forehead and looked at them in confusion,
