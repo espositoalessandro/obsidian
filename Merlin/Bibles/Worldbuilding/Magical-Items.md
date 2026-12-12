@@ -86,7 +86,17 @@ Rowena's enchanted diadem is associated with heightened wisdom. Its centuries-lo
 
 ### Sorting Hat
 
-The founders initially chose students themselves and enchanted Godric's hat to continue sorting after they were gone. In this story the Hat is already around while the founders still recruit students personally. [Sorting Hat](https://www.harrypotter.com/writing-by-jk-rowling/the-sorting-hat) · [The Hat's song in Book Five](https://www.cjvlang.com/Hpotter/unicode/hatsong5.html)
+**Godric's Hat, already enchanted while all four founders are active.** The early House ceremony is conducted **by the founders themselves**, not delegated to an artifact. One founder introduces a child to the other three. Each may offer a place in their own House; **a single offer suffices**, without any veto, and the **child chooses** when several Houses are offered. The Hat can assist this conversation, but **does not admit, reject, allocate, or overrule a student on its own**. The founders' original practice later helps explain why the Hat considers a student's wishes when it takes over the sorting function. See [[Hogwarts#Summer recruitment and autumn term|the original ceremony]].
+
+**Mind-reading and discretion — preferred working use.** The Hat can examine a student's mind: their inclinations, aspirations, anxieties, and possibly private memories. A founder may **ask its opinion about a specific concern**, such as whether the child needs unusual guidance or poses a serious risk. But **knowing something is not permission to reveal it**. The Hat answers at the level necessary for the decision, rather than publicly recounting memories or identifying a secret merely because it can. It can be guarded, indirect, or refuse to divulge unnecessary details. Its role is to **help the founders care for a child**, not to interrogate or shame the child in front of strangers.
+
+**Illustrative exchange, not a plot fact:** If Godric asks whether Merlin is dangerous and the Hat happens to know of a frightening incident involving uncontrolled magic, it need not disclose the incident or imply the boy deliberately harmed anyone. It might say, *“There is great potential here, and great potential can be dangerous when left without guidance.”* Godric could hear caution; Salazar could hear promise. **This does not establish that Merlin has killed anyone or dictate what the Hat will say in his actual Sorting scene.**
+
+**Consent and genuine danger.** The **preferred ethical rule** is that a prospective student agrees to wear the Hat; refusing a mind-reading examination does **not** disqualify them from Hogwarts or prevent a founder from offering a House. The Hat protects private information by default, while a **credible, immediate danger to others** could justify communicating a proportionate warning to the founders without unnecessary disclosure. Where the boundary lies, and how the Hat makes that judgment, are still worth exploring on the page. A child who needs supervision or training should not automatically be rejected.
+
+**Not a Seer.** Reading present thoughts and memories, evaluating character or risk, and understanding ambitions are different from observing destiny. The Hat **does not foretell a fixed future**, and its opinions are advisory and fallible; the student's decisions and experiences matter. The Hat's long-term magical power supply must obey ordinary enchantment rules rather than constitute a limitless reservoir.
+
+[Sorting Hat](https://www.harrypotter.com/writing-by-jk-rowling/the-sorting-hat) · [The Hat's song in Book Five](https://www.cjvlang.com/Hpotter/unicode/hatsong5.html)
 
 ### Book of Admittance
 
