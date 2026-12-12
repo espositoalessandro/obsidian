@@ -9,8 +9,8 @@
 - [[Book I/Book-1-Skeleton#^chapter-2|Chapter 2]] — The following day the caravan trades fish for pelts while Merlin and nonmagical Percival get to know each other a little. By evening Percival is **wrongly accused of witchcraft**. The incident and the resulting outburst may finish this chapter or continue into Chapter 3.
 - [[Book I/Book-1-Skeleton#^chapter-3|Chapter 3 (if needed)]] — Merlin intervenes, unexpectedly unleashes magic, and flees. Percival **survives** and is not an outstanding rescue quest; Salazar finds Merlin. No village fire or vendetta against Albion. Chapter boundary depends on pacing.
   - [[Book I/Book-1-Skeleton#Optional containment after the magical eruption|Optional containment]] — A possible seal following Merlin's uncontrolled magic, not the abandoned massacre.
-- [[Book I/Book-1-Skeleton#^chapter-4|Chapter 4]] — Merlin travels with Salazar toward Hogwarts. The chapter ends with his first sight of the castle.
-- [[Book I/Book-1-Skeleton#^chapter-5|Chapter 5]] — Merlin reaches Hogwarts and learns about the Founders' recruitment and magical education; the old month-long Salazar surveillance is no longer required.
+- [[Book I/Book-1-Skeleton#^chapter-4|Chapter 4]] — Merlin travels with Salazar toward the concealed school and may reach the lakeside gathering place; **he has not yet seen Hogwarts**. Chapter boundary remains flexible.
+- [[Book I/Book-1-Skeleton#^chapter-5|Chapter 5]] — Founder-led Sorting: a founder introduces Merlin to the other three, any House invitation suffices, the Hat may offer **private, discreet guidance**, and Merlin chooses if invited by multiple founders. After the **mutual secrecy vow**, the lake crossing reveals Hogwarts through its veil; the exact dialogue is for the draft.
 - [[Book I/Book-1-Skeleton#^chapter-6|Chapter 6]] - Merlin starts his lessons at Hogwarts and meets Arthur.
 - [[Book I/Book-1-Skeleton#^chapter-7|Chapter 7]] - Merlin and Arthur keep getting thrown together, and their dislike deepens.
 - [[Book I/Book-1-Skeleton#^chapter-8|Chapter 8]] - The rivalry continues. The chapter could end with them finding Mordred.
