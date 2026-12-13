@@ -86,4 +86,4 @@ The Founders made them board the boats in small groups. "Everyone in?" Helga sai
 As she said that, the boats started moving on their own toward the other bank, where a huge cliff watched over the lake. Around them, the only lights were the one on the piers and the whole place was barely lit by the soft moonlight. Merlin wondered if the school had been dug underground.
 They crossed a point where he felt the air was warmer for an instant, giving him the goosebumps. Suddenly, he heard people gasping all around him, pointing toward the cliff.
 As if a veil was slowly dropping, towers and spires appeared in the night. Hundreds of illuminated windows dotted every wall of what appeared to be an enormous castle standing on the cliff against the moon.
-"Dear students," Godric announced with a roaring and happy voice, "welcome to Hogwarts."
+"Dear students," Godric announced with a roaring and happy voice, "welcome to Hogwarts!"
