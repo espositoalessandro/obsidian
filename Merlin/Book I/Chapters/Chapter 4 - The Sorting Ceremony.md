@@ -39,7 +39,7 @@ Godric clapped his hands. "Well, shall we get started, then?" When the others no
 His heart still pounding, Merlin slowly sat back down on the stool. He felt the Hat shift on his head, and the same voice now rang out in the room. "Ah, I see why Salazar brought you here. You have a sharp mind indeed. Oh, yes, I can see your talent. And your burning desire to conquer the unknown."
 "Tell us, Hat," Rowena said. "Where does his heart lie? What drives him?"
 "Confusion, Rowena. His heart has yet to settle, and I don't believe it will for some time. He needs time and a clear direction in which to develop his full potential. Curiosity," the Hat emphasised. "Curiosity draws him blindly towards every shore of knowledge he can reach."
-"Heh, I can see why ye like this fellow, Salazar," Godric remarked. "Tell me, Hat. He showed real bravery in saving his friend. I sense a strong sense of justice in him."
+"Heh, I can see why ye like this fellow, Salazar," Godric remarked. "Tell me, Hat. He showed real bravery in saving his friend. I sense a strong desire for justice in him."
 "And you'd be right, Godric. Yet someone as cunning as this boy wouldn't leap blindly into the fire." *Not always, at least,* it added in Merlin's mind. Merlin couldn't see its face, but he could have sworn the Hat had just winked at him.
 "What does that mean?" Merlin asked, unable to keep the irritation out of his voice. He didn't like having his mind probed like this.
 Salazar was smiling. "It means, Merlin, that your path is yours to choose. Your attraction to the unknown is obvious. So is your willingness to protect those you love. But where do you truly wish to go?"
