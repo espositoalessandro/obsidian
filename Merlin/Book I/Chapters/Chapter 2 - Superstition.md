@@ -238,4 +238,4 @@ Percy's face had gone pale. Merlin felt a hand pressing over his shoulder and sa
 "No!" Merlin exhaled, but Fergus held him firmer.
 "Hence, while we asserted that Perceval had apparently no intention of attacking Cormac, we cannot deny that he has become a danger for our community."
 A pause followed. Merlin noticed the Elders were hesitating, until the lady spoke again.
-"And for that, we have no other choice but to sentence him to death."
+"And for that, we have no other choice but to sentence him... to death."
