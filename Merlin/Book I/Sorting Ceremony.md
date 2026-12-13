@@ -72,7 +72,7 @@ When Merlin crossed the doorstep, the door closed behind him, disappearing back 
 
 By the time the windows had gone dark, the door reappeared one last time and the four Founders stepped in.
 "Sorry if we kept you waiting, lads," Godric announced. "With everyone of you sorted in your House, we can undergo the final ceremony before admitting you into our school. Helga?"
-"Brilliant!" Helga clapped with excitement. "So, dears, as you can imagine, our community only survives because of its secrecy. While we have maximum faith in each and every one of you, unfortunately we cannot take risks that might involve the safety of the other students."
+"Brilliant!" Helga clapped with excitment. "So, dears, as you can imagine, our community only survives because of its secrecy. While we have maximum faith in each and every one of you, unfortunately we cannot take risks that might involve the safety of the other students."
 "In short..." Merlin noticed that Godric's tone had gone more serious. "as long as you are outside the borders of our school, you cannot reveal any detail about it whatsoever. Not even the name. Any violation of this one rule, and all your memories about it will be instantly erased from your mind."
 Across the room, people exchanged concerned looks. "I know it seems harsh," Helga continued, "but your safety is our highest priority. And please, don't try to trick the spell. No writing, no gestures, no secret language. Nothing."
 A hand raised. "But... what if we get distracted or and something accidentally slips our mouth?"
@@ -81,7 +81,9 @@ Salazar took a step. "If any of you disagrees with this one rule, then now it's 
 As no one said anything, Salazar smiled. "Excellent." Then he and the other Founders raised a hand. Merlin felt the air vibrating around his ears but, apart from that, nothing else.
 "A Secrecy Vow has been cast on you. From now on, please pay attention to what you say outside the school. Now, follow us."
 Godric touched the wall where they had entered and a door appeared. This was was different, though. It was definitely bigger and had two panels. He turned briefly to give a bright smile to the crowd, then he opened it. The cold air immediately filled the room, which surprised Merlin. He had expected to see the same room he had entered from, instead the door lead straight to the outside.
-The students slowly poured outside and Merlin heard a gasp after the other. He gulped and when crossed the doorstep, what he saw left him breathless.
-The door opened to a pathway on the edge of a forest, lighted by several posts. The path lead to a pier, stretching over an enormous dark lake. Several small boats were tied along it. On the other side, standing on a huge cliff, an enormous castle stood out against the moon. Towers and spires climbed high in the sky, with hundreds of windows illuminated by a faint yellow light.
-Godric let them enjoy the scenery for a minute, then he stood in front of them and widened his arms.
-"Dear students, welcome to Hogwarts."
+The students slowly poured outside and Merlin followed along. The door opened to a pathway on the edge of a forest, lighted by several posts, leading to a pier, stretching over an enormous dark lake. Several small boats were tied along it. The air around him felt different, dryer, and so was the scenery around him. There were no forests and no lakes near the lodge when he first arrived.
+The Founders made them board the boats in small groups. "Everyone in?" Helga said, checking with her head around. "Good! Let's go."
+As she said that, the boats started moving on their own toward the other bank, where a huge cliff watched over the lake. Around them, the only lights were the one on the piers and the whole place was barely lit by the soft moonlight. Merlin wondered if the school had been dug underground.
+They crossed a point where he felt the air was warmer for an instant, giving him the goosebumps. Suddenly, he heard people gasping all around him, pointing toward the cliff.
+As if a veil was slowly dropping, towers and spires appeared in the night. Hundreds of illuminated windows dotted every wall of what appeared to be an enormous castle standing on the cliff against the moon.
+"Dear students," Godric announced with a roaring and happy voice, "welcome to Hogwarts."
