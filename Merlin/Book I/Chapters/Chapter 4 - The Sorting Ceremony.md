@@ -70,7 +70,7 @@ Merlin opened the door and froze at the sight beyond it. An enormous hall, at le
 Three fireplaces were set into the walls, with velvet-covered couches and sofas arranged around them and soft rugs spread beneath them. In the centre of the room, a huge wooden chandelier bearing at least fifty burning candles hung above two long tables laden with all kinds of food.
 As Merlin crossed the threshold, the door closed behind him and vanished into the wooden wall.
 
-[...]
+[Merlin spends some time in the room, perhaps talking to someone.]
 
 By the time darkness had settled beyond the windows, the door appeared one final time, and the four Founders entered.
 "Sorry to have kept you waiting, lads," Godric announced. "Now that everyone's been Sorted into a House, there's one final ceremony before we can admit you to our school. Helga?"
