@@ -72,7 +72,7 @@ When Merlin crossed the doorstep, the door closed behind him, disappearing back 
 
 By the time the windows had gone dark, the door reappeared one last time and the four Founders stepped in.
 "Sorry if we kept you waiting, lads," Godric announced. "With everyone of you sorted in your House, we can undergo the final ceremony before admitting you into our school. Helga?"
-"Brilliant!" Helga clapped with excitment. "So, dears, as you can imagine, our community only survives because of its secrecy. While we have maximum faith in each and every one of you, unfortunately we cannot take risks that might involve the safety of the other students."
+"Brilliant!" Helga clapped with excitement. "So, dears, as you can imagine, our community only survives because of its secrecy. While we have maximum faith in each and every one of you, unfortunately we cannot take risks that might involve the safety of the other students."
 "In short..." Merlin noticed that Godric's tone had gone more serious. "as long as you are outside the borders of our school, you cannot reveal any detail about it whatsoever. Not even the name. Any violation of this one rule, and all your memories about it will be instantly erased from your mind."
 Across the room, people exchanged concerned looks. "I know it seems harsh," Helga continued, "but your safety is our highest priority. And please, don't try to trick the spell. No writing, no gestures, no secret language. Nothing."
 A hand raised. "But... what if we get distracted or and something accidentally slips our mouth?"
