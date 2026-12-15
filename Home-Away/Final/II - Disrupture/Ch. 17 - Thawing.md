@@ -13,7 +13,7 @@ Taiga glanced at his desk.
 "Fair enough."
 
 Wednesday evening, the day before Pinetree.
-The bag had been open on Taiga's bed since dinner, and he had somehow spent twenty minutes packing for three nights. His boots and training kit were already in the team equipment bags.
+The bag had been open on Taiga's bed since dinner, and he had somehow spent two hours packing for three nights. His boots and training kit were already in the team equipment bags.
 
 His phone buzzed.
 
@@ -91,7 +91,7 @@ Around them, the squad was settling. Scott sat near the front with his headphone
 
 "It needs room."
 
-"So do I."
+"So do I!"
 
 Mercer counted them, checked with the driver and sat down. The bus pulled out at seven.
 Taiga watched the Sports Zone slipping past the window.
@@ -166,16 +166,11 @@ A guy beside him stepped forward. Tall, broad through the shoulders, with green 
 
 "Hi, guys. I'm Dennis Warrington. Captain. You'll probably see me around more than you want to."
 
-Scott shifted beside Gav.
+Scott shifted beside Gav. "Uh... Scott. Stirling."
 
-"Uh... Scott. Stirling."
+"Good to meet you, Scott." Dennis said cheerfully, offering his hand.
 
-Dennis offered his hand. "Good to meet you, Scott."
-
-Scott shook it.
-Mercer handed Gav the room list.
-
-"Choose your rooms and roommates, then go register at the reception."
+Mercer handed Gav the room list. "Choose your rooms and roommates, then go register at the reception."
 
 Pairs formed. Evan grabbed Aaron before he could protest. Gav was already walking with Jordan, while Enzo took a key and nudged Leo.
 
@@ -185,9 +180,7 @@ Leo turned for half a second toward Taiga, giving him a hesitant look. Then he f
 
 "Yeah, coming."
 
-Taiga's stomach sank a little.
-
-He shook his head. Whatever.
+Taiga's stomach sank a little but he shook his head. Whatever.
 
 He looked around and found Scott holding a key and looking slightly terrified.
 
@@ -209,16 +202,13 @@ Pinetree had three lodges for male students, three for female students and one l
 
 "Not much to do outside in the evening, especially in winter. So most of us gather here."
 
-"Does it have a fireplace?" Gav asked.
+"Does it have a fireplace?" Enzo asked, blowing into his hands to warm them up.
 
-"Of course."
+"More than one, actually."
 
 "I'm sold."
 
-***
-
-Dennis took them into the nearest of the men's lodges and up to the second floor. The rooms in this wing were kept for visiting teams. Most of the doors stood open, showing beds already made and empty desks beneath the windows.
-
+Dennis took them into the nearest of the men's lodges and up to the second floor. The rooms in this wing were kept for visiting teams, he explained. Most of the doors stood open, showing beds already made and empty desks beneath the windows.
 Room 214 had two beds, two desks and a radiator that knocked when Scott turned the valve. Almost everything was made of wood, giving the room a real mountain-cabin feel. Taiga liked it immediately.
 
 "Can I take this one?" Scott asked, pointing at the bed farther from the window.
@@ -228,7 +218,6 @@ Room 214 had two beds, two desks and a radiator that knocked when Scott turned t
 Taiga put his duffel on the other bed. The window faced a bank of pines, their lower branches buried in snow.
 
 For a while, the only noise came from the corridor. Someone was trying a key in the wrong door. Enzo was explaining something about his pillow.
-
 Scott glanced toward the sound, then went back to unpacking.
 
 Taiga took his phone out. He still had the photograph from the bus open. He sent it to the Camp Buddy group, followed by another through the bedroom window.
@@ -269,13 +258,11 @@ Taiga glanced at Scott, who simply nodded.
 
 They walked back down to the main lodge and through the corridor to the dining hall. Windows ran along one side, looking over the lower campus. Two rows of tables with fixed benches filled the hall. A few Pinetree players sat at the far end with laptops and half-finished drinks.
 
-They got food and took a table near the windows. Taiga sat between Aaron and Evan, with Leo opposite him.
-
-The food was good. Hot rice, chicken, vegetables that hadn't been boiled into surrender. Enzo tried a mouthful and visibly relaxed.
+They got food and took a table near the windows. Taiga sat between Aaron and Evan, with Leo opposite him. The food was good. Hot rice, chicken, vegetables that hadn't been boiled into surrender. Enzo tried a mouthful and visibly relaxed.
 
 "Hey! You guys from Olympus?"
 
-A guy had stopped beside Leo, tray in hand. His short hair was white, with sky blue underneath, and he had a pale jacket hanging open over his shirt.
+A guy had stopped beside Leo, tray in hand. His hair was white, with sky blue underneath around the sides, and he had a pale jacket hanging open over his shirt.
 
 Leo nodded. "Yep."
 
@@ -283,9 +270,7 @@ Leo nodded. "Yep."
 
 "Yeah, sure!" Leo said, shifting toward the window.
 
-Milo put his tray down.
-
-"So, how was the drive? Did it take long to get here?"
+Milo put his tray down. "So, how was the drive? Did it take long to get here?"
 
 "Yeah, around four hours," Aaron said.
 
@@ -299,7 +284,7 @@ Milo put his tray down.
 
 Milo shrugged lightly. "Mostly hang around campus. There are some sick hiking trails. In the evening, pretty much everyone goes to the common lodge. There are buses to the city if you want something different."
 
-Leo turned to Taiga. "Sounds like your paradise."
+Leo turned to Taiga. "Sounds like your paradise," he said with a grin.
 
 Taiga kicked him under the table.
 
@@ -307,16 +292,14 @@ Taiga kicked him under the table.
 
 They talked about Olympus and showed him some photos.
 
-Milo was holding Leo's phone, looking at a photo of the stadium. Another guy walked past him with a tray. Milo glanced up.
+Milo was holding Leo's phone, looking at a photo of the stadium. When another guy walked past him with a tray, Milo glanced up.
 
 "Hey, Skip! Check this out!"
 
 Brown skin, cropped black hair, small black earrings. A yellow hood lay over the collar of his black jacket.
 When Taiga looked at him, something about his face looked familiar.
 
-He glanced at the screen.
-
-"That your campus?"
+He glanced at the screen. "That your campus?"
 
 "Yeah," Evan said. "It gets a bit extreme sometimes when it comes to sports."
 
@@ -364,7 +347,7 @@ He opened it on his phone and pointed out the training building, the library and
 
 Several trails continued beyond the buildings. One ended at an overlook.
 
-"How far's that?" Taiga asked.
+"How far's that?" Taiga asked immediately.
 
 "From here? Twenty minutes, maybe. Depends how fast you walk."
 
@@ -388,7 +371,7 @@ He checked the clock.
 
 "That'd be really nice of you, thanks," Evan said.
 
-"At the library?" Gav asked.
+"At the library?" Skylar asked.
 
 "Yeah, perfect! There's a coffee stall right inside, too," Milo answered.
 
@@ -396,9 +379,7 @@ He checked the clock.
 
 Milo took out his phone. He and Leo exchanged numbers, and a moment later the Apollo chat had a photograph of the library entrance.
 
-Skylar handed Milo the backpack he'd left on the bench.
-
-"Come on."
+Skylar handed Milo the backpack he'd left on the bench. "Come on."
 
 "Right! See you guys later!"
 
@@ -421,7 +402,7 @@ The others followed. They sat at a table near the windows, discussing whether sw
 
 Shortly after, Milo and Skylar entered.
 
-"Hey, guys! I see you've already settled in. That's great. Come on, let's go before it gets too dark."
+"Hey, guys! I see you've already settled in. That's great! Come on, let's go before it gets too dark."
 
 Outside, the light had turned pale gold on the upper roofs. The road beyond the library climbed toward another group of buildings, while a narrower path curved between two lecture halls.
 
@@ -445,7 +426,7 @@ They reached the road again. Milo pointed at the biggest building.
 
 Aaron frowned. "Hygge?"
 
-"It's a Danish word for 'cozy'," Skylar said. "This campus is pretty much inspired by Danish architecture."
+"It's a Danish word for 'cozy'," he said. "This campus is pretty much inspired by Danish architecture."
 
 "What do you usually do there?" Leo asked.
 
@@ -484,7 +465,6 @@ Evan gave him a hand.
 "Ugh, I hope so too."
 
 They reached a wide lawn beside the library, on a terrace a couple of meters above the main lodge.
-
 The lawn was circular, surrounded by a low stone wall, with benches all around.
 
 "And this is our park. We usually hold events here in summer. At Christmas, we even had a few markets."
@@ -496,11 +476,10 @@ He pulled out his phone to take a few pictures of the valley below.
 "...Oh, and you should have seen our Halloween party! Here we—SHIT!"
 
 Taiga turned and saw Skylar brushing the remaining snow off his gloves.
-Milo had one hand inside the neck of his jacket.
 
-"Dude!"
+Milo had one hand inside the neck of his jacket. "Dude!"
 
-"What?"
+"What?" Skylar said innocently.
 
 "That went down my back!"
 
@@ -533,9 +512,7 @@ Leo barely turned before the next one broke across the back of his coat.
 
 "Okay, you'll regret that," he said.
 
-Aaron pulled his gloves on.
-
-"Finally. Something interesting."
+Aaron pulled his gloves on. "Finally. Something interesting."
 
 Taiga sat on the wall, enjoying the warfare. Enzo hit Leo right in the back of the head. Leo immediately shoved both hands inside the collar of his puffer jacket.
 
@@ -543,7 +520,7 @@ Taiga sat on the wall, enjoying the warfare. Enzo hit Leo right in the back of t
 
 Taiga laughed hard. Until something hit him on the shoulder. He turned and saw Aaron grinning.
 
-"Fine."
+"Fine," Taiga said, jumping off the wall crackling his knuckles.
 
 And so it began.
 
@@ -568,14 +545,11 @@ Taiga chuckled and flipped him off as he ran back to his allies.
 Aaron hit him on his way back. Fair enough.
 
 The teams lasted less than ten minutes before everyone got separated. At that point, it became pure carnage.
-
 Skylar threw at anyone who turned away from him. Evan intercepted one meant for Scott, looked down at his sleeve and spent a few seconds making a snowball considerably larger than the others.
 
-Skylar started backing away.
+Skylar started backing away. "Don't!"
 
-"Don't."
-
-Evan advanced.
+Evan advanced with an evil smile.
 
 "That'll kill someone."
 
@@ -589,11 +563,9 @@ Taiga's next handful fell apart before he could throw it. He took more, packed i
 
 Gone.
 
-He moved around the end of the bench.
+He moved around the end of the bench and found him crouching there with a small pile of snowballs laid out beside his knee.
 
-Leo was crouching there with a small pile of snowballs laid out beside his knee.
-
-He looked up.
+Leo looked up.
 
 "No, no, don't—"
 
@@ -615,15 +587,13 @@ Then he settled.
 
 Taiga let go of his hands. They were both still smiling, catching their breath, when something hit Taiga directly beneath the collar.
 
-"HOLY FUCKING—"
+"HOLY FUCKING—" He cursed, while cold snow slipped underneath his clothes.
 
-Not far away, Aaron was brushing snow off his gloves.
+Not far away, Aaron was brushing snow off his gloves. "You were such an easy target."
 
-"You were such an easy target."
+Leo was rolling in the snow with both hands on his stomach. Taiga could hear him trying to breathe between laughs.
 
-Leo was rolling in the snow with both hands on his stomach. Taiga could hear him trying to breathe between laughs. He turned to Aaron.
-
-"You're so dead."
+He turned to Aaron. "You're so dead."
 
 "That was perfect!"
 
@@ -637,13 +607,9 @@ Then he heard Milo shouting, "Alright, guys, it's getting dark. Truce?"
 
 The sun had sunk behind the mountains and the lights had gone on around the campus.
 
-Aaron came over with his coat open.
+Aaron came over with his coat open. "Truce?"
 
-"Truce?"
-
-Taiga looked at him.
-
-"Watch your back."
+Taiga looked at him. "Watch your back."
 
 "Alright, fair enough."
 
@@ -697,21 +663,17 @@ The dining hall was busier now. Players had spread between the tables instead of
 They started comparing what they still had left to finish.
 Milo wanted to know whether there was snow where Leo came from.
 
-"Nope. Santo Domingo."
+"Nope. I'm from Santo Domingo, so snow is basically a myth."
 
 "Oh, wow! So this is still new for you?"
 
 "New enough that I keep forgetting it goes inside your clothes."
 
-Skylar reached for the bread basket.
-
-"My cousins in Cebu keep asking me for snow pictures. Should send them that."
+Skylar reached for the bread basket. "My cousins in Cebu keep asking me for snow pictures. Should send them that."
 
 "The one of you?" Milo asked.
 
-"Of him."
-
-He pointed at Taiga.
+He pointed at Taiga. "Of him."
 
 "Don't," Taiga said.
 
@@ -737,7 +699,7 @@ Skylar shrugged. "Usually once per year during summer break."
 
 "Oh, you have no idea. We barely get any sun in winter. Not that I tan much anyway." He pushed up his sleeve. "Look at this!"
 
-"That's why we call him Milk," Skylar added.
+"That's why we call him Milk," Skylar added with a smirk.
 
 "Oh, fuck off. Plus, didn't you say it was because of my hair?"
 
@@ -749,13 +711,9 @@ After dinner, they went to the common room.
 They left their boots on the rack by the entrance and hung their coats on the hooks above it.
 
 The common room was busier now. People had spread between the low couches facing the stone fireplace and the two long tables farther from the heat. Someone had taken a stack of board games off the shelf and left them on a chair.
+The fire was lit. Taiga took the right-hand end of a couch and stretched his feet toward it. The warmth reached his socks almost immediately. He hadn't realized how much he still wanted that.
 
-The fire was lit.
-Taiga took the right-hand end of a couch and stretched his feet toward it. The warmth reached his socks almost immediately. He hadn't realized how much he still wanted that.
-
-Leo sat beside him.
-
-"Okay. This is nice."
+Leo sat beside him. "Okay. This is nice."
 
 "Yeah."
 
@@ -780,9 +738,7 @@ Milo smiled. "That's the trick. You can lie and someone can call your bullshit. 
 
 They pulled cushions onto the rug and settled around the low table. Taiga slid off the couch and sat with his back against it, stretching his legs beneath the table. Leo settled beside him.
 
-Milo started dealing.
-
-"I like how that's the only rule everyone agrees on."
+Milo started dealing. "I like how that's the only rule everyone agrees on."
 
 "We haven't agreed yet," Skylar said.
 
@@ -796,7 +752,7 @@ For the first few turns, everyone behaved reasonably. Then Enzo put down three c
 
 Taiga blinked. "That's three cards."
 
-"Right. Three fours!"
+"Fuck- Right. Three fours!"
 
 "Bullshit," Evan called.
 
@@ -804,15 +760,11 @@ Enzo turned them over and started laughing. Milo leaned forward to look. Queen, 
 
 "Dude! None of those are right!"
 
-Taiga pushed the pile toward him.
-
-"Take your shit."
+Taiga pushed the pile toward him. "Take your shit."
 
 Skylar played quickly. Barely glanced at his hand, put something down and looked straight at whoever seemed most likely to challenge him.
 
-Milo called him twice.
-
-Wrong both times.
+Milo called him twice. Wrong both times.
 
 "The grin," Milo said, collecting the second pile. "I thought you were trying not to laugh!"
 
@@ -826,9 +778,7 @@ Dennis was harder to read. He kept talking to Evan through his turns, putting ca
 
 Across the table, Gav had started counting under his breath. Obviously.
 
-Scott suddenly froze on his turn.
-
-"I—uh..."
+Scott suddenly froze on his turn. "I—uh..."
 
 They waited.
 
@@ -840,7 +790,7 @@ Scott lowered his head and turned his card. A three.
 
 "I-I had no eights..."
 
-"You need to work on your bluffing skills."
+"You need to work on your bluffing skills, dude."
 
 Leo set his cards on the cushion and leaned across Taiga to reach the pretzels. Their knees touched and his left palm came down on Taiga's thigh, just above the knee.
 
@@ -849,12 +799,9 @@ Taiga went still.
 Leo took the bowl with his other hand and sat back. He shifted his hand back toward his own thigh, but half of it stayed loosely on Taiga's leg.
 
 Taiga glanced down. Then at Leo, who simply held the bowl toward him.
-
 For a second, neither said anything.
 
-Taiga took a pretzel.
-
-"Thanks."
+Taiga took a pretzel. "Thanks."
 
 Leo smiled a little and put the bowl on the table.
 
@@ -878,21 +825,17 @@ When Leo's turn came, he lifted his hand to pick up his cards.
 Taiga let out a slow breath through his nose and reached for another pretzel.
 He could still feel the warmth of Leo's hand on his leg.
 
-Milo got quieter as his hand grew smaller.
+Milo got quieter as his hand grew bigger.
 Dennis put down two cards.
 
 "Queens."
 
-Milo looked up.
-
-"Bullshit!"
+Milo looked up. "Bullshit!"
 
 Dennis paused. Milo fanned out three queens for everyone to see.
 For a second, everyone just looked at them.
 
-Dennis turned over a four and a nine.
-
-"Fair enough."
+Dennis turned over a four and a nine. "Fair enough."
 
 "Oh, I got you!" Milo pushed the pile toward him. "I finally got you!"
 
@@ -908,9 +851,7 @@ He put down one card, got called and took the pile. Taiga laughed.
 
 Leo bumped his elbow. "Don't enjoy it so much."
 
-After that round, Leo handed his cards to Aaron.
-
-"I need a break."
+After that round, Leo handed his cards to Aaron. "I need a break."
 
 "Already?" Aaron said.
 
@@ -920,9 +861,7 @@ He climbed onto the couch behind Taiga and lay on his side, tucking his feet up.
 
 The game continued.
 
-Scott looked at his hand for too long.
-
-"Uh... Three q-queens."
+Scott looked at his hand for too long. "Uh... Three q-queens."
 
 Enzo made a face. "Bullshiiiit."
 
@@ -945,4 +884,5 @@ Taiga watched him for a few seconds and smiled, shaking his head.
 He reached for a spare cushion farther along the couch and eased it beneath Leo's head. Leo stirred and muttered something, then settled again.
 
 Taiga turned back to his hand.
+
 His smile slowly faded, but he still felt warm inside.
