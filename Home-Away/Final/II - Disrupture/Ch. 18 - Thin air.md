@@ -1137,8 +1137,6 @@ Taiga watched him walk away.
 
 *I thought you wanted me around.*
 
-He did. Fuck, he did.
-
 Leo was still close enough to hear him. He could say his name. Ask him to stay.
 Taiga drew a breath, but all that came out was a small, broken sound.
 
