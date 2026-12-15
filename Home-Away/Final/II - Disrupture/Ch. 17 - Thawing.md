@@ -168,7 +168,7 @@ A guy beside him stepped forward. Tall, broad through the shoulders, with green 
 
 Scott shifted beside Gav. "Uh... Scott. Stirling."
 
-"Good to meet you, Scott." Dennis said cheerfully, offering his hand.
+"Good to meet you, Scott," Dennis said cheerfully, offering his hand.
 
 Mercer handed Gav the room list. "Choose your rooms and roommates, then go register at the reception."
 
@@ -266,7 +266,7 @@ A guy had stopped beside Leo, tray in hand. His hair was white, with sky blue un
 
 Leo nodded. "Yep."
 
-"Awesome! Mind if I join you? I'm Milo Kristensen, I play in the soccer team!"
+"Awesome! Mind if I join you? I'm Milo Kristensen. I'm on the soccer team!"
 
 "Yeah, sure!" Leo said, shifting toward the window.
 
@@ -520,7 +520,7 @@ Taiga sat on the wall, enjoying the warfare. Enzo hit Leo right in the back of t
 
 Taiga laughed hard. Until something hit him on the shoulder. He turned and saw Aaron grinning.
 
-"Fine," Taiga said, jumping off the wall crackling his knuckles.
+"Fine," Taiga said, jumping off the wall and cracking his knuckles.
 
 And so it began.
 
@@ -669,7 +669,7 @@ Milo wanted to know whether there was snow where Leo came from.
 
 "New enough that I keep forgetting it goes inside your clothes."
 
-Skylar reached for the bread basket. "My cousins in Cebu keep asking me for snow pictures. Should send them that."
+Skylar reached for the bread basket. "My cousins in Cebu keep asking me for snow pictures. Should send them one of these."
 
 "The one of you?" Milo asked.
 
@@ -752,7 +752,7 @@ For the first few turns, everyone behaved reasonably. Then Enzo put down three c
 
 Taiga blinked. "That's three cards."
 
-"Fuck- Right. Three fours!"
+"Fuck—right. Three fours!"
 
 "Bullshit," Evan called.
 
