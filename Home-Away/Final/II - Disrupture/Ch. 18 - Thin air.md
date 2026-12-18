@@ -267,7 +267,7 @@ Taiga took the picture then.
 
 "That makes it better."
 
-Leo came to check. He came out looking pretty natural, smiling and adjusting his hair without looking at the camera.
+Leo came to check. In the photo, he looked pretty natural, smiling and adjusting his hair without looking at the camera.
 
 "Woah, I look dope here! Did Keitaro teach you that?"
 
@@ -388,7 +388,7 @@ What had gotten into him?
 Now the movie was showing porcupine-like cars with steel spikes all around them attacking the convoy.
 Taiga had missed the transition.
 
-Gav stretched on the bed as the credits started. 
+Gav stretched on the bed as the credits started.
 
 "That was insane."
 
@@ -642,7 +642,7 @@ Evan and Enzo took a table, while Scott, Leo, Aaron and Taiga picked another.
 
 "Who's first?" Aaron asked.
 
-Scott glanced around. "I c-can?"
+Scott glanced around. "C-Can I go after Leo?"
 
 Leo broke. Nothing went in.
 
@@ -729,7 +729,7 @@ It caught the edge of the side pocket and rolled away.
 
 He stepped back. Scott put away two stripes before missing a longer shot near the cushion.
 
-Taiga took over from Aaron. His first solid went in, but the white kept rolling until it stopped against the far cushion. 
+Taiga took over from Aaron. His first solid went in, but the white kept rolling until it stopped against the far cushion.
 Fuck. Now he could barely reach it.
 
 He tried anyway. The next solid went nowhere near the pocket.
@@ -746,7 +746,7 @@ He pulled it up and tried again. The stripe went in. Leo looked over his shoulde
 
 Leo missed the next one, placing the white right in front of an easy solid.
 
-"Thank you," Aaron said, watching it drop.
+Aaron potted it. "Thank you."
 
 He missed the next one, which needed more of an angle.
 
@@ -787,7 +787,7 @@ Scott glanced at him. "You're coming up before you finish. If you keep your head
 
 "I fucking know."
 
-Scott stopped. 
+Scott stopped.
 
 Aaron looked down at the ball. "I know what I'm trying to do."
 
@@ -924,11 +924,11 @@ Gav stopped and lifted his hands. "Uh—no one. I was just saying."
 
 "Well, don't. Besides, half of Hale's complaints were directed at me."
 
-"Those were corrections, not complaints. That's what coaches usually do," Taiga said. 
+"Those were corrections, not complaints. That's what coaches usually do," Taiga said.
 
 "Thank you, Coach. I didn't fucking notice that."
 
-Everyone went silent for a second. Something in Taiga finally gave in.
+Everyone went silent for a second. Something in Taiga finally gave way.
 
 "Okay." He put down his cup. "What's your problem?"
 
@@ -1067,7 +1067,7 @@ Leo was there, panting heavily. His coat still in his hands. He must've run all 
 
 "Because," Taiga said, his voice rising a bit, "he says that shit in front of everyone and the very next thing you do is run after me."
 
-Leo stopped and his face changed as worry turned into disbelief.
+The worry on Leo's face gave way to disbelief.
 
 "Is that what you're worried about?"
 
@@ -1081,7 +1081,7 @@ Leo widened his eyes. "Do what, exactly?"
 
 Taiga spread his hands. "This. Follow me around every fucking time."
 
-He made a face. "Take a wild guess."
+Leo made a face. "Take a wild guess."
 
 That made Taiga's stomach drop. He could feel his lips trembling and went silent for a while.
 
