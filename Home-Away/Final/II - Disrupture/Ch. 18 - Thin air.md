@@ -648,24 +648,17 @@ Scott glanced around. "I c-can?"
 
 Leo broke. Nothing went in.
 
-Scott took his time choosing a shot. He bent over, shifted his hand a little and sent a solid into the corner pocket.
-Then another into the side.
+Scott took his time choosing a shot. He bent over, shifted his hand a little and sent a solid into the corner pocket. Then another into the side.
 
-Leo lowered the spare cue he'd been turning in his hands.
-
-"Wait. You're actually good."
+Leo lowered the spare cue he'd been turning in his hands. "Wait. You're actually good."
 
 "N-not at all. My school used to have a pool table, so I learned there."
 
 "Clearly," Taiga said, watching him pocket another one.
 
-Leo stepped next to Scott.
+Leo stepped next to Scott. "Okay, show me how you're holding that. Mine keeps going sideways."
 
-"Okay, show me how you're holding that. Mine keeps going sideways."
-
-Scott put his own cue down and spread his hand on the cloth.
-
-"Keep this flat. Then lift your thumb a little."
+Scott put his own cue down and spread his hand on the cloth. "Keep this flat. Then lift your thumb a little."
 
 Leo copied him. Scott showed him where the cue should rest, then stepped aside.
 
@@ -738,8 +731,7 @@ It caught the edge of the side pocket and rolled away.
 
 He stepped back. Scott put away two stripes before missing a longer shot near the cushion.
 
-Taiga took over from Aaron. His first solid went in, but the white kept rolling until it stopped against the far cushion.
-
+Taiga took over from Aaron. His first solid went in, but the white kept rolling until it stopped against the far cushion. 
 Fuck. Now he could barely reach it.
 
 He tried anyway. The next solid went nowhere near the pocket.
@@ -772,9 +764,7 @@ Scott missed. The stripe stopped beside the pocket instead.
 
 Taiga stepped forward for their turn. One of the solids lay almost straight in front of him. He took his time, loosened his grip the way Scott had shown him and potted it.
 
-Leo watched from the other side.
-
-"Okay, that's getting worrying."
+Leo watched from the other side. "Okay, that's getting worrying."
 
 Taiga smiled down at the table. He missed the next one, but at least he left the white in a difficult position for Leo.
 
@@ -795,15 +785,13 @@ The solid rattled between the edges of the pocket and stayed out.
 
 "Oh, for fuck's sake!"
 
-Scott glanced at him.
-
-"You're coming up before you finish. If you keep your head—"
+Scott glanced at him. "You're coming up before you finish. If you keep your head—"
 
 "I fucking know."
 
-Scott stopped. Aaron looked down at the ball.
+Scott stopped. 
 
-"I know what I'm trying to do."
+Aaron looked down at the ball. "I know what I'm trying to do."
 
 "O-okay."
 
@@ -824,7 +812,7 @@ Aaron nodded without looking at him. He put his cue back on the rack and took ou
 
 "Rematch later," Leo said as he came around the table.
 
-"Yeah, but I'm taking Scott."
+"Yeah, but I'm taking Scott," Taiga answered.
 
 "Pfff. You're a sore loser. Want a drink?"
 
@@ -898,9 +886,7 @@ From the other side of the fire, Skylar shouted, "Fuck you. Bring that chocolate
 
 "See? Pure gluttony."
 
-Aaron put his phone away and joined them shortly after.
-
-"So, who won?"
+Aaron put his phone away and joined them shortly after. "So, who won?"
 
 "Scott," Skylar said.
 
@@ -930,9 +916,7 @@ Aaron shook his head. "I think you were the only one enjoying that shit."
 
 Leo shrugged. "Well, it was hard. But it was also nice to try something different."
 
-Aaron looked at him for a second. Then he looked back at the fire.
-
-"Yeah. Great."
+Aaron looked at him for a second. Then he looked back at the fire. "Yeah. Great."
 
 Gav patted his shoulder. "Come on, you weren't that bad."
 
@@ -942,7 +926,7 @@ Gav stopped and lifted his hands. "Uh—no one. I was just saying."
 
 "Well, don't. Besides, half of Hale's complaints were directed at me."
 
-"Those were corrections, not complaints. That's what coaches usually do," Taiga said. And he regretted it immediately.
+"Those were corrections, not complaints. That's what coaches usually do," Taiga said. 
 
 "Thank you, Coach. I didn't fucking notice that."
 
@@ -964,13 +948,11 @@ Aaron's mouth twisted into an ugly grimace. "Well, apparently it is, since he's 
 
 Taiga felt his jaw tighten. "Yeah, it is. Just because you sucked at practice, now you're making everyone else pay for it."
 
-"There we go. You were shit as well, but instead of minding your fucking business, you have to tell me about my mistakes."
+"There you go. You were shit as well, but instead of minding your fucking business, you have to tell me about my mistakes."
 
 "Because you blame someone else every fucking time!"
 
-Aaron's mouth tightened.
-
-"You're unbelievable."
+Aaron's mouth tightened. "You're unbelievable."
 
 "Am I?"
 
@@ -988,7 +970,7 @@ Aaron stared at him for a couple of seconds. "You're such a fucking arrogant pri
 
 Leo stood up. "Okay, Aaron. That's enough, we all—"
 
-"Yeah, here we go. Now I can't even argue with him with you tagging along?"
+"Oh, for fuck's sake! Now I can't even argue with him with you tagging along?"
 
 Leo froze. "What? I'm just saying that this is getting ugly for no reason."
 
@@ -1017,9 +999,9 @@ The impulse passed, and he relaxed his fingers.
 Suddenly, he became aware that everyone had heard what Aaron had just said.
 Leo was right behind him, but Taiga didn't have the courage to look at him.
 
-"I'm fucking done with you."
+"I'm fucking done with you," he just said with his teeth clenched.
 
-He picked up his coat and left without looking at anyone.
+Then, he picked up his coat and left without looking at anyone.
 
 ***
 
@@ -1048,9 +1030,7 @@ Taiga closed his eyes. He could hear Leo's heavy breathing behind him.
 
 "Holy—why did you come all the way up here?" he said between breaths.
 
-Taiga still couldn't bring himself to turn.
-
-"Go back. Please."
+Taiga still couldn't bring himself to turn. "Go back. Please."
 
 "Wait a sec. C-Can we talk?"
 
@@ -1066,9 +1046,7 @@ Taiga slowly shook his head. "There's nothing to talk about."
 
 "Why did—what do you mean why? Do I even need to say the reason?"
 
-Taiga's stomach flipped.
-
-"No, don't. Just... please, go back."
+Taiga's stomach flipped. "No, don't. Just... please, go back."
 
 Leo stopped. "I'm not leaving you upset here all alone."
 
@@ -1091,7 +1069,7 @@ Leo was there, panting heavily. His coat still in his hands. He must've run all 
 
 "Because," Taiga said, his voice rising a bit, "he says that shit in front of everyone and the very next thing you do is run after me."
 
-Leo stopped. His face changed. Worry turned into disbelief.
+Leo stopped and his face changed as worry turned into disbelief.
 
 "Is that what you're worried about?"
 
@@ -1107,24 +1085,19 @@ Taiga spread his hands. "This. Follow me around every fucking time."
 
 He made a face. "Take a wild guess."
 
-That made Taiga's stomach drop. He could feel his lips trembling.
-He went silent for a while.
+That made Taiga's stomach drop. He could feel his lips trembling and went silent for a while.
 
-"Just... just go."
+"Just... just go," he said in the end.
 
-Leo took a few steps toward him.
-
-"Why? Because of what Aaron said?"
+Leo took a few steps toward him. "Why? Because of what Aaron said?"
 
 Taiga could not answer. Leo slowly shook his head. Now his voice was trembling.
 
 "You were fine with me before he said that! I thought... I thought you wanted me around."
 
-Taiga looked down, unable to hold his gaze any longer.
+Taiga looked down, unable to hold his gaze any longer. "Please, Leo. It's not—"
 
-"Please, Leo. It's not—"
-
-"Fine, I get it. I was wrong."
+"Fine, I get it. I was wrong. I..."
 
 His voice broke.
 Taiga looked at him and felt like throwing up. One tear slid slowly down Leo's cheek.
