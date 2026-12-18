@@ -388,7 +388,7 @@ What had gotten into him?
 Now the movie was showing porcupine-like cars with steel spikes all around them attacking the convoy.
 Taiga had missed the transition.
 
-Gav stretched on the bed as the credits started.
+Gav stretched on the bed as the credits started. 
 
 "That was insane."
 
@@ -428,9 +428,7 @@ Taiga helped Leo remove all the crumbs from the bed and straighten the sheets.
 
 "I was... watching the movie?"
 
-"No, I mean—well, never mind."
-
-Then he closed his laptop and put it on the desk while Taiga put on his coat.
+Leo shrugged once, then he closed his laptop and put it on the desk while Taiga put on his coat.
 He was halfway through the doorway when Leo called him.
 
 "Taiga, wait."
