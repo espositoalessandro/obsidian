@@ -643,7 +643,7 @@ There was a pause. The anger hadn't disappeared yet, but he believed him.
 
 "Why... Why did you say that thing? About me and Leo?"
 
-Aaron bit his lip. "Because... Oh, fuck. Because I felt cornered. I tried to dismiss Leo by treating him as just an appendage of yours."
+Aaron bit his lip. "Because... Oh, fuck. Because I felt cornered. Leo took your side, so I went after him too. I made him sound like some fucking sidekick who couldn't think for himself."
 
 "He is not—"
 
@@ -747,7 +747,7 @@ He immediately wanted to tell Aaron to fuck off, to mind his business. That he w
 
 What was the point, though?
 
-Aaron hadn't been jealous or whatever. He didn't want to make fun of them. Perhaps he hadn't even thought there was actually something between them when he'd called them *boyfriends*.
+Aaron didn't sound like he was making fun of them now. Maybe he hadn't even thought there was actually something between them when he'd called them *boyfriends*.
 
 So, he nodded. Slowly. "I guess."
 
