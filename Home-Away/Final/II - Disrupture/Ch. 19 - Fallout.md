@@ -5,14 +5,11 @@ Taiga stood out there for what felt like an eternity. When his fingers began to 
 The corridor was silent. Most people were probably still in the common lodge.
 
 Taiga reached the door to Leo's room. He stopped with his hand raised in midair when he heard a sniff coming from inside.
-He felt sick.
+That made him feeling sick.
 He clenched his fist hard and stood there for a while, but he couldn't bring himself to knock.
+Instead, He turned and went inside his room.
 
-He turned and went inside his room instead.
-
-Scott hadn't returned yet.
-Taiga sat on his bed in the empty room. Now the only noise was the heater clicking from a distance.
-
+Scott hadn't returned yet. Taiga sat on his bed in the empty room, with the  only noise coming from the heater clicking from a distance.
 Just an hour earlier, he'd been enjoying his hot chocolate with Leo and everyone else. Now that seemed like it was someone else's life.
 
 He unlocked his phone and opened Leo's chat. Their last messages were from that very morning, about Enzo pouring a disgraceful amount of syrup on his pancakes.
@@ -28,7 +25,7 @@ He deleted it. Sorry? Really?
 
 *you didn't do anything wrong*
 
-Of course he hadn't. But that was not the point. Leo already knew that.
+Of course he hadn't. But that was not the point and Leo already knew that.
 
 *you weren't wrong ab*
 
@@ -38,8 +35,7 @@ He deleted it and locked the phone.
 
 What would he even tell him after that? No words would ever erase what he'd said. The hurt he'd seen on Leo's face.
 
-Keitaro's face overlapped with Leo's for a moment. Nausea hit him all at once.
-
+Keitaro's face overlapped with Leo's for a moment and Nausea hit him all at once.
 He ran to the toilet and threw up.
 
 Keitaro's face when Taiga had burned his journal. Then Leo's face right before he turned.
@@ -61,7 +57,7 @@ He rested his head in his hand, his elbow on his knee.
 
 *Take a wild guess*
 
-Taiga almost laughed. It didn't take a prophet to understand what he meant. Yet he'd chosen to stay oblivious.
+Taiga almost laughed. It didn't take a genius to understand what he meant. Yet he'd chosen to stay oblivious.
 Because that was comfortable. Because he didn't have to deal with it if he didn't acknowledge what the heck was actually going on.
 
 He tilted his head backward until he hit the wall. He stayed like that, staring at the ceiling.
@@ -101,9 +97,9 @@ His tone suddenly shifted to his soccer voice. He straightened up.
 
 "I know you're upset, but can we please talk for a second?"
 
-Taiga exhaled and sat on his bed. Scott continued.
+Taiga exhaled and sat on his bed. 
 
-"Look. There's no way around this. Aaron was a dick and you pushed it further."
+Scott continued, "Look. There's no way around this. Aaron was a dick and you pushed it further."
 
 Taiga's jaw tightened, but he didn't answer.
 
@@ -124,11 +120,9 @@ He looked up. Scott was staring right into his eyes.
 Now something heavy dropped into his stomach. Suddenly he realized that his bullshit might have done more damage than he'd thought. It was not just his relationship with Leo.
 He tried very hard to suppress another retch.
 
-After a while, Taiga nodded.
+After a while, Taiga nodded. "Alright. Sorry, you're right."
 
-"Alright. Sorry, you're right."
-
-Scott smiled. "Good. I'm really sorry about what happened too. I should have stepped in sooner, but I didn't expect things to escalate that badly."
+Scott smiled. "Good. I'm really sorry about what happened too. I should have stepped in sooner, but... I didn't expect things to escalate that badly."
 
 "It's not your fault."
 
@@ -153,12 +147,11 @@ Taiga looked away, trying hard to hold back his tears. "Don't know. Probably his
 
 Scott stayed silent for a couple of seconds. "Okay."
 
-He picked up his pajamas and went to the bathroom.
+Then, he picked up his pajamas and went to the bathroom.
 
 Taiga exhaled and got changed as well. He was already in bed when Scott came out.
-Scott switched off the lights and tucked himself under his sheets.
 
-"Night."
+Scott switched off the lights and tucked himself under his sheets. "Night."
 
 "'Night," Taiga muttered.
 
@@ -166,11 +159,8 @@ When the last light was out, he finally let the tears fall.
 
 ***
 
-Next morning, Taiga seriously considered skipping breakfast.
-Not because his stomach was still upset.
-
-He still managed to drag himself downstairs with Scott. The cold morning air hit him all at once when they opened the lodge door.
-Taiga felt better. Slightly.
+Next morning, Taiga seriously considered skipping breakfast, and not just because his stomach was still upset.
+He still managed to drag himself downstairs with Scott. The cold morning air hit him all at once when they opened the lodge door and it made him feeling better. Slightly.
 
 They walked silently to the dining lodge. The corridor from the main lodge already smelled like coffee.
 Normally, he would have loved that. Now, his stomach tightened at the thought of what was waiting beyond.
@@ -179,17 +169,15 @@ Olympus was spread across three big tables near the windows. Not everyone had ar
 
 He spotted Aaron sitting next to Jordan.
 Taiga exhaled and went to pick up a tray. He took more food than he actually wanted, repeating to himself that he needed fuel for the match.
-
 He took a seat at another table, between Scott and the window, with his shoulder toward the entrance.
 
 Five minutes later, he heard Enzo's voice coming from behind him.
 He stared at his plate, stopping with the fork halfway to his mouth. His stomach suddenly refused to accept anything else.
 
 Enzo and Leo passed his table on their way to the food counter. He refused to look up.
-Enzo was complaining about something involving waking up early on Sunday. Taiga noticed that he could barely hear Leo's voice. Which was unusual.
+Enzo was complaining about something involving waking up early on Sunday. Taiga noticed that he could barely hear Leo's voice, which was unusual.
 
 He glanced up. They were in line. Enzo was still talking while Leo stood holding his tray, looking down.
-
 He couldn't even manage to look at him. How was he supposed to survive an entire match?
 
 Ten minutes later, they were coming back with their trays. Enzo stopped at their table and sat beside Evan on the bench opposite Taiga. Taiga looked up automatically and saw Leo still standing, looking hesitantly at him.
@@ -239,16 +227,11 @@ For the first time since joining Apollo, Taiga was glad he was on the bench.
 
 Outside, the sun had reached the pitch, but the benches were still in shadow. Snow lay in dirty banks beyond the fence. A few people had gathered along the opposite touchline, hands buried in their pockets.
 
-They warmed up with the ball first.
-
-Gav passed to Taiga and moved around the cone. Taiga gave it to Leo.
+They warmed up with the ball first: Gav passed to Taiga and moved around the cone. Taiga gave it to Leo.
 
 "Back," Leo said.
 
-He returned it immediately. Taiga passed to Gav.
-
-Again.
-
+He returned it immediately. Taiga passed to Gav., then again.
 On the next turn, Taiga put too much into the pass. Leo stretched a foot out, stopped it and brought it back without saying anything.
 
 "Easy, Akatora," Mercer called.
@@ -259,9 +242,7 @@ Taiga adjusted his sleeves and waited for the ball to come around.
 
 Scott was already shouting from the other end of the pitch. Carter had left somebody unmarked in the practice box, and apparently everyone in the valley needed to know.
 
-Taiga tried to listen to that instead.
-
-People began arriving. He noticed that the bleachers beside Pinetree's main pitch were enclosed by wooden walls, with heaters spaced throughout. That looked cozy. They had about a tenth of the capacity of Olympus's stadium.
+People began arriving. He noticed that the bleachers beside Pinetree's main pitch were enclosed by wooden walls, with heaters spaced throughout. They had about a tenth of the capacity of Olympus's stadium, but they looked way cozier.
 
 Hale and Mercer then whistled, and both teams started toward the locker rooms.
 
@@ -293,18 +274,15 @@ Fifteen minutes before kickoff, they were in the locker room, waiting for Mercer
 
 They were all sitting on their benches, waiting without talking much.
 
-Scott stood up.
+Scott stood up. "Alright, guys."
 
-"Alright, guys."
-
-He stepped into the middle of the room. Silence fell.
+He stepped into the middle of the room and silence immediately fell.
 
 "There's no point in pretending nothing happened."
 
-Taiga gulped. Aaron stopped tying his boot.
-Scott pointed at the door.
+Taiga gulped, he also saw Aaron stopping tying his boot.
 
-"When we go out of this locker room, we leave whatever shit we're carrying in here, along with our belongings. When we put our shirts on—"
+Scott pointed at the door. "When we go out of this locker room, we leave whatever shit we're carrying in here, along with our belongings. When we put our shirts on—"
 
 He pointed a finger at his chest.
 
@@ -328,19 +306,16 @@ For the first few minutes, Pinetree let Olympus have the ball near their own goa
 
 Then Aaron received by the left touchline.
 
-Milo came toward him from the inside, cutting off the pass to Gav. Aaron looked up. Evan had already started forward, but Pinetree's right-back was close enough to follow him.
+Milo came toward him from the inside, cutting off the pass to Gav. 
+Aaron looked up: Evan had already started forward, but Pinetree's right-back was close enough to follow him.
 
 "Back!" Carter called.
 
-Aaron took another touch.
-
-Milo got closer. One of the midfielders came across behind him.
+Aaron took another touch and Milo got closer. One of the midfielders came across behind him.
 
 Aaron finally played backward, hard enough that Carter had to turn and run after it.
 
-Mercer stepped to the edge of his area.
-
-"Earlier, Bennett!"
+Mercer stepped to the edge of his area. "Earlier, Bennett!"
 
 Aaron lifted a hand.
 
@@ -348,8 +323,7 @@ A couple of minutes later, the same thing happened on the other side. Enzo recei
 Throw-in.
 
 Taiga rubbed his hands together beneath his coat.
-
-From here, he could see where they wanted Olympus to go. Every time the ball reached the side, green shirts moved toward it.
+From there, he could see where they wanted Olympus to go. Every time the ball reached the side, green shirts moved toward it.
 The space appeared somewhere else, too far away for the player with the ball to use without help.
 
 Gav kept turning and pointing. Leo came short, then stopped when Isaac received instead. Nobody seemed sure who was supposed to move first.
@@ -364,8 +338,7 @@ Aaron followed him a few steps, then checked when Pinetree's right-back ran outs
 Evan was coming back, pointing toward the runner.
 Aaron turned. Milo went the other way.
 
-For a second, both of them moved toward him.
-Milo passed outside.
+For a second, both of them moved toward him, then Milo passed outside.
 
 "BACK POST!" Scott shouted.
 
@@ -387,60 +360,49 @@ Scott collected the ball and threw it toward halfway.
 
 At halftime, Taiga followed the others into the changing room.
 
-Mercer shut the door.
-
-"What's this?"
+Mercer shut the door. "What's this?"
 
 Nobody answered.
 
 "Zero communication. You are all hesitating. How many times did we talk about the space behind their fullbacks?"
 
-He looked at Enzo.
-
-"Yeah, it's there."
+He looked at Enzo. "Yeah, it's there," Enzo said.
 
 "Yes. It is. So why do we keep waiting until they've covered it?"
 
 Evan took a drink. Leo was looking at the floor.
 
-Mercer pointed toward the door.
-
-"They want you standing still by the line with the ball. We knew that before kickoff. Yet we keep giving them time to put us there."
+Mercer pointed toward the door. "They want you standing still by the line with the ball. We knew that before kickoff. Yet we keep giving them time to put us there."
 
 Gav nodded. "We need the next pass sooner."
 
 "And someone asking for it. Bennett, when Cole comes short, you can go past him. You don't need to wait until he's got the ball to start."
 
-Aaron straightened.
-
-"Okay."
+Aaron straightened. "Okay."
 
 "Mendez. You had Reyes running twice. Play him."
 
-"Yeah."
+"Alright."
 
 "Ellis, keep going when Reyes comes inside. Foster will cover."
 
 Gav nodded again.
 
-Mercer looked around the room.
-
-"You're all waiting for somebody else. Call. Move. If the pass is wrong, we'll deal with it. We can't do anything with a pass you never make. Also."
+Mercer looked around the room. "You're all waiting for somebody else. Call. Move. If the pass is wrong, we'll deal with it. We can't do anything with a pass you never make. Also..."
 
 He paused for a second, looking at them.
 
-"You have forty-five minutes to behave like adults."
+"You have forty-five minutes to behave like adults again."
 
-Mercer checked the time.
+Then  Mercer checked the time.
 
-"Get back out."
+"Now get back out."
 
 ***
 
 For a few minutes, Olympus moved faster.
 
 Aaron went past Evan before the ball reached him. Leo found Enzo running behind the fullback. Jordan's header went over, but at least they were getting somewhere.
-
 Taiga leaned forward, elbows on his knees.
 
 Then the passes started coming late again.
@@ -453,7 +415,8 @@ He stood when Leo broke through the middle, then watched him lose the ball while
 
 Near the hour mark, Milo won a corner.
 
-Dennis came up from defense. Walsh stayed with him, but Dennis reached the cross first and headed it down. Carter's clearance struck another player. The loose ball rolled toward a Pinetree midfielder, who drove it through the crowd.
+Dennis came up from defense. Walsh stayed with him, but Dennis reached the cross first and headed it down. 
+Carter's clearance struck another player. The loose ball rolled toward a Pinetree midfielder, who drove it through the crowd.
 
 Scott went down too late.
 
@@ -491,9 +454,9 @@ Their hands met, and the referee waved Taiga on.
 He felt Leo's gaze on him as he jogged across the field. Taiga didn't look back.
 Instead, he stared at Aaron for a second.
 
-His face looked scared for whatever sick reason. Taiga still wanted to punch it.
-He took a deep breath and nodded briefly.
+His face looked scared for whatever sick reason, yet Taiga still wanted to punch it.
 
+He took a deep breath and nodded briefly at him. 
 Aaron relaxed visibly and nodded back.
 
 That could work for now.
@@ -501,6 +464,7 @@ That could work for now.
 He turned towards Pinetree's side. Milo was smiling at him. Taiga cracked his knuckles in response, putting on a challenging smile.
 
 Two minutes later, Aaron gave him his first pass. Taiga returned it and ran forward. The next time, he turned, beat the fullback to the ball and had his cross blocked by Dennis.
+
 Corner.
 
 He jogged into the box, already breathing hard.
@@ -511,7 +475,7 @@ At seventy-nine, Aaron found Taiga again near the touchline.
 
 The fullback stepped toward him. Taiga knocked the ball inside to Leo and immediately ran behind his man.
 
-"Leo! Back!"
+"Leo! Back!" he shouted.
 
 Leo returned it first time.
 
@@ -529,9 +493,7 @@ He just stood there. The realization that he'd just provided an assist came a fe
 
 Taiga bit his lip as Leo emerged from the crowd, laughing.
 
-Their eyes finally met.
-
-Leo's smile faded slowly. Taiga's mouth curved into a brief, hesitant smile.
+When their eyes finally met, Leo's smile faded a bit. Taiga's mouth curved into a brief, hesitant smile.
 
 "Nice pass," Leo said.
 
@@ -578,7 +540,7 @@ Taiga heard Leo laughing, but he didn't look up.
 
 At lunch, he shared the table with Gav, Enzo, Leo, Skylar and Milo.
 
-They discussed the match and congratulated each other. No one mentioned Aaron or what had happened yesterday.
+They discussed the match and congratulated each other. No one mentioned Aaron or what had happened yesterday, although Taiga could still feel the awkwardness in the air.
 
 Milo and Skylar exchanged numbers with everyone before leaving.
 
@@ -605,9 +567,7 @@ Then hugs followed. Milo squeezed Taiga before he could react.
 
 "Thanks. You weren't half bad either. A real pain in the ass."
 
-Milo pulled back and grinned.
-
-"Eheh, thankies! So, see you guys at your place then!"
+Milo pulled back and grinned. "Eheh, thankies! So, see you guys at your place then!"
 
 Taiga nodded. "Yeah. Next time we will kick your asses."
 
@@ -623,7 +583,7 @@ Taiga climbed aboard behind Enzo.
 
 Halfway back, Leo was already sitting in the same row as on Thursday, in the aisle seat.
 
-Before Taiga could think of anything, Enzo approached to sit beside Leo. Leo cast a brief, hesitant glance at Taiga before standing up to let Enzo in.
+Before Taiga could even think of anything, Enzo approached to sit beside Leo. Leo cast a brief, hesitant glance at Taiga before standing up to let Enzo in.
 
 Taiga looked down and sat two rows back on the opposite side, in the window seat. Scott sat beside him shortly after.
 
@@ -646,7 +606,7 @@ Gav, behind Leo, said, "Apparently, you had very specific needs."
 
 By the time Taiga reached the door, he saw Leo had already picked up his bag and was walking toward the dorms.
 
-He picked up his duffel and started toward his room as well. Five minutes later, someone called him from behind.
+He picked up his duffel and started toward his room as well. A few minutes later, someone called him from behind.
 
 "Taiga!"
 
@@ -665,11 +625,11 @@ Somehow, sympathy crept in.
 
 Taiga exhaled and turned toward him.
 
-"Look, I'm... I'm sorry," Aaron said.
+"Look, I'm... I'm sorry," Aaron started.
 
-Wow. Good start. Taiga didn't answer yet.
+Taiga just kept looking at him.
 
-"I felt like shit, like, five minutes after you left. I got so caught up in my insecurities that I lashed out at you. And Leo."
+"I felt like shit, like... five minutes after you left. I got so caught up in my own insecurities that I lashed out at you. And Leo."
 
 "And everyone else."
 
@@ -691,24 +651,24 @@ Aaron bit his lip. "Because... Oh, fuck. Because I felt cornered. I tried to dis
 
 Yeah, except it had nothing to do with Aaron.
 
-"I still don't get what your problem was. With every one of us."
+"I still don't get what your problem was. With every one of us," Taiga asked.
 
-"I sucked. At training, the whole time. And I hate sucking in front of other people I don't know. Then I saw you guys getting better at it while I was still stuck there. I got so fucking jealous that I started hating you all. Especially you, Taiga."
+"I sucked. That's all. At training, the whole time. And I hate sucking in front of other people I don't know. Then I saw you guys getting better at it while I was still stuck there. I got so fucking jealous that I started hating all of you."
+
+"...Especially you, Taiga," he added after a deep breath.
 
 "Me?"
 
 "Yeah. Sometimes you're arrogant, sometimes it really looks like you think others are stupid. But since you arrived, you've done nothing but improve."
 
-He looked away and took a deep breath.
-
-"Every fucking day, you got better and better. I saw you running straight at Leo at tryouts like an idiot, then today I saw you set him up for a goal when none of us had managed to score for seventy fucking minutes. And you did it in less than twenty. While I—"
+He looked away and took another breath. "Every fucking day, you got better and better. I saw you running straight at Leo at tryouts like an idiot, then today I saw you set him up for a goal when none of us had managed to score for seventy fucking minutes. And you did it in less than twenty. While I—"
 
 Aaron clenched his hands around the straps of his bag.
 
 "I haven't improved much at all in all this fucking time. And I kept blaming others for my shortcomings."
 
-Taiga didn't answer for a while. His anger was still fighting to resurface, but there was nothing for it to hold on to.
-Because again, he had already been there. Looking at Keitaro making friends while he was stuck with his stupid jealousy.
+Taiga didn't answer for a while. His anger was still fighting to resurface, but there was little for it to hold on to.
+Because, again, he had already been there. Looking at Keitaro making friends while he was stuck with his stupid jealousy.
 
 And Keitaro had somehow decided to forgive him anyway.
 
@@ -726,9 +686,7 @@ Aaron's face relaxed immediately.
 
 "But... yeah, fine. We're good. Besides, I owe you an apology as well. Yesterday I crossed the line too."
 
-Aaron exhaled a laugh in relief.
-
-"Don't mention it. I got you pretty worked up."
+Aaron exhaled a laugh in relief. "Don't mention it. I got you pretty worked up."
 
 "Yeah. Still, I shouldn't have said that."
 
@@ -742,13 +700,13 @@ Another pause followed. Aaron was smiling awkwardly at the ground, hands in his 
 
 "And first official assist."
 
-"Fuck you."
+"Just die."
 
 Aaron laughed. "There you go. That was really a hell of a start, though."
 
 "Are you trying to butter me up?"
 
-"Hey. I'm trying to be nice here. For once."
+"Hey! I'm trying to be nice here. For once."
 
 "Doesn't suit you."
 
@@ -756,7 +714,7 @@ Aaron laughed. "There you go. That was really a hell of a start, though."
 
 Taiga smiled despite himself. "That's more like it."
 
-"Seriously, though. I'm still replaying Leo's finish. God, that was *so* good. One touch straight to the upper corner. Bam!"
+"Seriously, though. I'm still replaying Leo's finish. God, that was *so* good. One touch straight to the upper corner. Bam!" he said while mimicking Leo's shot.
 
 Taiga's smile slowly faded. "Yeah. He was good."
 
@@ -791,7 +749,7 @@ What was the point, though?
 
 Aaron hadn't been jealous or whatever. He didn't want to make fun of them. Perhaps he hadn't even thought there was actually something between them when he'd called them *boyfriends*.
 
-So, he nodded. Slowly.
+So, he nodded. Slowly. "I guess."
 
 Aaron's eyes widened in realization. "That's why you ran away."
 
@@ -807,7 +765,7 @@ He took another deep breath.
 
 "Wh—but Leo? Does he...?"
 
-Now he felt heat on his face. "I dunno, I-... I guess."
+Now he felt heat on his face. "Don't know," he immediately said.
 
 "I see."
 
@@ -815,7 +773,7 @@ Now he felt heat on his face. "I dunno, I-... I guess."
 
 "Damn, I didn't think someone could do worse than me with Sofia."
 
-"Okay. Now you can go fuck yourself," Taiga said as he turned and started toward the dorms.
+"Okay. Now you can really go fuck yourself," Taiga said as he turned and started toward the dorms.
 
 Aaron caught up with him, laughing. "Come on, I was joking."
 
@@ -836,15 +794,13 @@ He frowned. "What?"
 
 There was a long, uncomfortable pause.
 
-"I think I get you. I wasn't sure I had any right to say sorry to you either."
+Then Aaron nodded. "I think I get you. I wasn't sure I had any right to say sorry to you either."
 
 "It's not the same."
 
-"No, but... I believe he deserves at least an explanation. Just like you did. I didn't talk to you because I expected forgiveness. I just thought you had to know why. The rest was up to you."
+"No, but... don't you think he deserves at least an explanation? Just like you did. I didn't talk to you because I expected forgiveness. I just thought you had to know why I did that. The rest was up to you."
 
-Taiga looked at him.
-
-"Did you come up with this?"
+Taiga looked at him. "Did you come up with this?"
 
 Aaron chuckled. "Soph."
 
@@ -876,9 +832,7 @@ He found Caleb sitting at his desk in Room 317.
 
 "Hey."
 
-Caleb glanced at Taiga.
-
-"You look exhausted."
+Caleb glanced at Taiga. "You look exhausted."
 
 "Nice to see you as well."
 
@@ -910,9 +864,7 @@ Taiga took a second to answer. "We lost. But I played and managed an assist."
 
 "Yeah, pretty much."
 
-Caleb turned toward his laptop.
-
-"They already updated the portal."
+Caleb turned toward his laptop. "They already updated the portal," he said shortly after.
 
 "What?"
 
@@ -931,8 +883,6 @@ He stared at it for a while. There was an actual freaking page about him. With a
 "That's cringe as hell."
 
 "One assist in twenty-six minutes. Congratulations."
-
-"Yeah."
 
 Taiga looked at the page for another second. Images from that moment were replaying in his head. His one-two with Leo, when he called his name. The goal afterward. Leo's smile fading the moment he saw him.
 
