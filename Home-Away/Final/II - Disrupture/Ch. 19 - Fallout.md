@@ -5,11 +5,11 @@ Taiga stood out there for what felt like an eternity. When his fingers began to 
 The corridor was silent. Most people were probably still in the common lodge.
 
 Taiga reached the door to Leo's room. He stopped with his hand raised in midair when he heard a sniff coming from inside.
-That made him feeling sick.
+That made him feel sick.
 He clenched his fist hard and stood there for a while, but he couldn't bring himself to knock.
-Instead, He turned and went inside his room.
+Instead, he turned and went inside his room.
 
-Scott hadn't returned yet. Taiga sat on his bed in the empty room, with the  only noise coming from the heater clicking from a distance.
+Scott hadn't returned yet. Taiga sat on his bed in the empty room, with the only noise coming from the heater clicking from a distance.
 Just an hour earlier, he'd been enjoying his hot chocolate with Leo and everyone else. Now that seemed like it was someone else's life.
 
 He unlocked his phone and opened Leo's chat. Their last messages were from that very morning, about Enzo pouring a disgraceful amount of syrup on his pancakes.
@@ -29,13 +29,13 @@ Of course he hadn't. But that was not the point and Leo already knew that.
 
 *you weren't wrong ab*
 
-Taiga stopped mid-sentence. Was that actually true? Like, Leo was obviously wrong about Taiga not wanting him around. But... what about Taiga himself? Maybe he *was* actually wrong about him.
+Taiga stopped mid-sentence. Was that actually true? Like, Leo was obviously wrong about Taiga not wanting him around. But... what about Taiga himself? Maybe Leo *was* wrong about who Taiga really was.
 
 He deleted it and locked the phone.
 
 What would he even tell him after that? No words would ever erase what he'd said. The hurt he'd seen on Leo's face.
 
-Keitaro's face overlapped with Leo's for a moment and Nausea hit him all at once.
+Keitaro's face overlapped with Leo's for a moment and nausea hit him all at once.
 He ran to the toilet and threw up.
 
 Keitaro's face when Taiga had burned his journal. Then Leo's face right before he turned.
@@ -160,7 +160,7 @@ When the last light was out, he finally let the tears fall.
 ***
 
 Next morning, Taiga seriously considered skipping breakfast, and not just because his stomach was still upset.
-He still managed to drag himself downstairs with Scott. The cold morning air hit him all at once when they opened the lodge door and it made him feeling better. Slightly.
+He still managed to drag himself downstairs with Scott. The cold morning air hit him all at once when they opened the lodge door and it made him feel better. Slightly.
 
 They walked silently to the dining lodge. The corridor from the main lodge already smelled like coffee.
 Normally, he would have loved that. Now, his stomach tightened at the thought of what was waiting beyond.
@@ -231,7 +231,7 @@ They warmed up with the ball first: Gav passed to Taiga and moved around the con
 
 "Back," Leo said.
 
-He returned it immediately. Taiga passed to Gav., then again.
+Leo returned it immediately. Taiga passed to Gav.
 On the next turn, Taiga put too much into the pass. Leo stretched a foot out, stopped it and brought it back without saying anything.
 
 "Easy, Akatora," Mercer called.
@@ -280,7 +280,7 @@ He stepped into the middle of the room and silence immediately fell.
 
 "There's no point in pretending nothing happened."
 
-Taiga gulped, he also saw Aaron stopping tying his boot.
+Taiga gulped. Aaron stopped tying his boot.
 
 Scott pointed at the door. "When we go out of this locker room, we leave whatever shit we're carrying in here, along with our belongings. When we put our shirts on—"
 
@@ -394,7 +394,7 @@ He paused for a second, looking at them.
 
 "You have forty-five minutes to behave like adults again."
 
-Then  Mercer checked the time.
+Then Mercer checked the time.
 
 "Now get back out."
 
@@ -581,7 +581,7 @@ Milo laughed. "Bye, Taiga!"
 
 Taiga climbed aboard behind Enzo.
 
-Halfway back, Leo was already sitting in the same row as on Thursday, in the aisle seat.
+Halfway down the aisle, Leo was already sitting in the same row as on Thursday, in the aisle seat.
 
 Before Taiga could even think of anything, Enzo approached to sit beside Leo. Leo cast a brief, hesitant glance at Taiga before standing up to let Enzo in.
 
@@ -647,11 +647,11 @@ Aaron bit his lip. "Because... Oh, fuck. Because I felt cornered. Leo took your 
 
 "He is not—"
 
-"Of course he isn't, Taiga. I know that. And I knew that yesterday too. I knew you are good friends, and I know I hurt him as well. I saw him today."
+"Of course he isn't, Taiga. I know that. And I knew that yesterday too. I knew you were good friends, and I know I hurt him as well. I saw him today."
 
 Yeah, except it had nothing to do with Aaron.
 
-"I still don't get what your problem was. With every one of us," Taiga asked.
+"I still don't get what your problem was. With every one of us," Taiga said.
 
 "I sucked. That's all. At training, the whole time. And I hate sucking in front of other people I don't know. Then I saw you guys getting better at it while I was still stuck there. I got so fucking jealous that I started hating all of you."
 
