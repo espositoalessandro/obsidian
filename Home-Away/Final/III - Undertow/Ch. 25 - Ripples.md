@@ -328,13 +328,31 @@ Taiga shook his head. "Lazy ass."
 
 ***
 
-Back in the cabin, they left their dirty clothes right next to the door.
+Back in the cabin, they left the muddy boots outside and stepped in.
 
-"Brrr. Okay, now I'm freezing."
+"You have no idea how much I'm craving a hot shower right now," Leo said while pulling off his crewneck. "How much time do we have before dinner?"
 
-Taiga pulled down his pants and dropped them in the pile.
+Taiga checked the clock. "Plenty for a shower."
 
-"Yeah, let's hit the showers."
+"Oh, great!"
 
-Leo didn't ask twice and finished getting naked. 
+He dumped all his clothes on the ground beside the door, underwear included, and rushed in the bathroom.
+
+"You're not coming?" he shouted from behind the door.
+
+Taiga's eyes had followed him all the way through the room and he was replaying the scene in his mind.
+
+He shook his head, snapping out of it. "Y-Yeah, in a sec."
+
+For some reason, joining Leo in the shower, after what happened in the hot spring, made him nervous.
+Just the two of them and the stalls had no doors. Should he just act like nothing happened? Or perhaps now that they had crossed the line Leo could have expectations?
+
+He took his time preparing clean clothes on the bed before realizing that it was stupid. No point in going back to the avoidance routine.
+So, he just got undressed and entered the bathroom.
+
+A shower was running from a stall, Taiga entered the one beside it.
+
+
+
+
 
