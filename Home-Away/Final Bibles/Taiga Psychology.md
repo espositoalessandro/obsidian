@@ -1,6 +1,6 @@
 # Home/Away — Taiga Psychology Bible
 
-**Discussion consolidated:** 8 November 2026.
+**Discussion consolidated:** 8 November 2026; refined 21 December 2026.
 
 **Status:** Agreed characterization model and development reference following the Final Act II ending. Act III–IV applications remain planning directions until implemented in the manuscript.
 
@@ -197,6 +197,8 @@ He may believe that his first relationship proved he cannot provide enough. That
 
 The narrative must keep responsibility specific. Taiga can acknowledge neglect without accepting responsibility for framing, bullying, or violence committed by others.
 
+His Act II decision to let Leo in establishes willingness rather than skill. Act III explores what it means to act as a partner before Taiga is comfortable calling himself a boyfriend. He wants to give Leo the emotional place Kieran once occupied, but fears the expectations attached to that place. He will sometimes fail to live up to those expectations despite genuinely trying. His progress must be shown in how he responds to mistakes, not in making none.
+
 Ordinary romantic needs are not automatically threats. Taiga can like being wanted and enjoy Leo choosing him. The difficulty develops when he interprets disappointment as condemnation, jealousy as the start of an old sequence, or a mistake as proof that he should not be in a relationship.
 
 ## 12. Leo's position in this model
@@ -212,6 +214,8 @@ Leo can:
 - want consideration without immediately knowing how to ask;
 - make mistakes, become tired, and need support himself.
 
+Leo may manifest anxious-attachment tendencies without assigning him a fixed attachment style or inventing a clinical history: questioning his own reading of reciprocated affection, seeking reassurance indirectly, overaccommodating to avoid appearing demanding, suppressing jealousy or disappointment, and eventually expressing it through a pointed or petty remark. Final Chapter 20 already shows him wondering if he misread their relationship. In camp, his disappointment has a concrete basis: Taiga invited him to share his own place and people, they have grown closer there, and Leo sees that momentum stall as Taiga becomes preoccupied with Kieran. He is allowed to be jealous, hurt and imperfect without becoming controlling or merely childish.
+
 He is not Taiga's therapist, diagnostic narrator, or endlessly patient proof that love is safe. Taiga's progress cannot depend on Leo always responding perfectly.
 
 Leo's proposed progression is complementary: in Act III he becomes able to admit hurt and ask for consideration; in Act IV he can increasingly express wants before suppressing them creates resentment. Exact scenes remain open.
@@ -220,7 +224,7 @@ Leo's proposed progression is complementary: in Act III he becomes able to admit
 
 Kieran is an encounter with an unresolved relationship and with the beginning of Taiga's damaged understanding of himself. He should have his own reasons to return, work, and reconnect with camp.
 
-Taiga's response may include anger, resentment, residual affection, familiarity, curiosity, relief, or discomfort. The combination and timing remain choices for the rewrite. Intellectual forgiveness does not automatically determine comfort in Kieran's actual presence.
+Taiga's response may include anger, resentment, residual affection, familiarity, curiosity, relief, or discomfort. In Final Chapter 25, Wednesday is dominated by surprise and anger; he needs time to accept that Kieran has a legitimate reason to be there. Thursday should move through necessary cooperation, spontaneous familiarity and curiosity, not an immediate return to old intimacy. By Friday he can begin actively seeking Kieran's company; the specific activities remain open. Intellectual forgiveness does not automatically determine comfort in Kieran's actual presence.
 
 Old habits and ease can be real without indicating renewed romantic desire. Do not use every familiar interaction as evidence of a triangle Taiga secretly wants.
 
@@ -232,7 +236,7 @@ The underlying temptation is to prove that he has escaped the person he fears he
 
 A possible mechanism—not yet a fixed scene—is overinvestment in Kieran's discomfort. Reassuring or helping gives Taiga something concrete to do. Leo seems capable and understanding, so Taiga assumes that he needs less consideration. Generosity becomes something Taiga takes for granted.
 
-This would allow actual neglect to emerge without Taiga wanting Kieran back.
+This allows actual neglect to emerge without Taiga wanting Kieran back. The irony is that trying to handle his relationship with Kieran better than before can lead him to repeat the very pattern that hurt Kieran: becoming absorbed in something meaningful while assuming the person beside him is fine. He neglects a good relationship while trying to repair a damaged one.
 
 ### Separate debts and choices
 
@@ -243,7 +247,7 @@ This would allow actual neglect to emerge without Taiga wanting Kieran back.
 - Kieran may be disappointed by Taiga's decision. Taiga must be allowed to let that disappointment exist.
 - Kieran should not become a villain solely to simplify the choice, or a matchmaker who explains Leo's feelings for Taiga.
 
-The old draft has Taiga say that he forgave Kieran earlier. Whether that remains the precise timing in the rewrite is not settled by this bible. The agreed principle is that forgiveness does not require restoring the relationship.
+The old draft has Taiga say that he forgave Kieran earlier. Whether that remains the precise timing in the rewrite is not settled by this bible. The agreed principle is that forgiveness does not require restoring the relationship. Kieran can have his own remorse, nostalgia or lingering romantic feelings, which become explicit in the Saturday conversation. Taiga can acknowledge these feelings without reciprocating or taking responsibility for eliminating Kieran's disappointment. Kieran need not leave camp early afterward: being able to coexist after closure is stronger evidence of change than simply removing the source of discomfort.
 
 ## 14. Leo's jealousy and the repeated pattern
 
@@ -251,7 +255,7 @@ The proposed Act III conflict echoes the first camp term: Taiga becomes absorbed
 
 For the new version, Leo should have some concrete reason to feel neglected. Possible forms discussed include a missed shared plan, Taiga staying in a conversation longer than intended, or repeatedly checking Kieran's comfort while assuming Leo is fine. No specific incident has been selected.
 
-Leo may initially encourage the reconciliation. His later hurt can therefore coexist with sincere support. He does not have to understand that contradiction immediately.
+Leo may initially encourage the reconciliation. His later hurt can therefore coexist with sincere support. He does not have to understand that contradiction immediately. Make the exclusion visible before Friday's disclosure that Kieran is the ex Taiga described in Chapter 20. This knowledge changes how Leo understands the earlier behavior; immediate anger is not the only credible response. He may be shocked, try to minimize his hurt, and later make an apparently casual dig about knowing they dated. Preserve his independent enjoyment of camp and avoid a prolonged silent treatment. Friday's tension develops into the actual argument on Saturday morning, when both may contribute to escalation.
 
 Taiga may initially feel pleased by evidence that Leo wants a special place beside him. The difficult moment comes when that desire reaches him as disappointment or accusation. He may respond to the feared old pattern instead of the particular need Leo is expressing.
 
@@ -273,13 +277,13 @@ Chapter 20 leaves them with meaningful gains:
 - Leo has also asked that other people's presence not make them retreat from how they treat each other.
 - Taiga accepts deliberate affection and continues toward Leo despite discomfort.
 
-These gains must survive the transition into Act III. They do not automatically create ease, a label, or readiness for every next step.
+These gains must survive the transition into Act III. They do not automatically create ease, a label, or readiness for every next step. Final Chapter 25's shower conversation shows this distinction: Taiga admits he needs time to process Kieran's arrival, feels guilty about holding back, and actively seeks Leo's comfort through a grateful hug. His affection is sincere, and seeking comfort rather than driving Leo away is growth. Yet increasingly relevant information remains withheld. Wednesday's difficulty disclosing is understandable; continuing not to tell Leo as Kieran becomes part of their shared present has consequences.
 
 The immediate awkwardness belongs to having been exposed, hurt, forgiven, and seen differently. It must not become a new round of wondering whether either boy likes the other.
 
 ## 16. Act III: resolve the relationship with the past
 
-**Agreed direction:** Act III becomes Taiga's past-resolution arc, with romantic progress emerging through his choices.
+**Agreed direction:** Act III explores learning to participate in a romantic relationship through Taiga's confrontation with unresolved history. Act II established willingness to let Leo in; Act III tests what it means to give him a meaningful place and to navigate expectations before committing to a label.
 
 The central movement is away from believing that he must repair the past perfectly before he is allowed to move forward.
 
@@ -344,7 +348,7 @@ Distribute change through separate actions:
 - a Kieran decision that has its own momentum;
 - an affirmative choice toward Leo arising from desire, not merely compensation.
 
-Placing the fight early enough in the camp section to show substantial life afterward is a strong working proposal. Exact placement remains open.
+The revised sequence places disclosure and indirect hurt on Friday, the actual argument Saturday morning, Taiga's separate confrontation with Kieran afterward, and repair with Leo in the afternoon. Retain processing time and the bonfire; Kieran need not leave beforehand. These are distinct conversations with distinct purposes, not one enormous confrontation. Saturday shows that a mistake can prompt a specific repair rather than a verdict that Leo would be better off without Taiga.
 
 Repair can precede full understanding. Taiga may acknowledge leaving Leo waiting before he understands why he became absorbed in Kieran. Leo may admit jealousy before he can explain every expectation. Neither needs a definitive interpretation of the relationship before they regain some ease.
 
@@ -399,7 +403,7 @@ The draft assessment found these structural facts:
 - **Chapters 25–26:** Camp as a living community, Leo's independent rapport with Yoichi, shared work, enjoyment, and Taiga's pleasure in including him are useful foundations.
 - **Chapter 27:** Taiga explicitly protects Leo's place after Kieran arrives. The existing jealousy therefore cannot automatically be described as a response to actual neglect.
 - **Chapter 28:** The draft mainly builds jealousy through Kieran's older knowledge and familiarity. The proposed new arc needs assessment of what concrete failure of consideration, if any, changes that mechanism.
-- **Chapter 29:** The existing argument is driven by withholding Kieran's former-boyfriend status. Earlier disclosure was proposed as a way to explore difficulty despite honesty; that change remains open.
+- **Chapter 29:** The original draft's argument is driven by withholding Kieran's former-boyfriend status. In the revised ladder, disclosure stays on Friday in Final Chapter 27 but the full argument moves to Saturday morning in Final Chapter 28; Leo's hurt must already have a basis beyond withheld history.
 - **Chapter 30:** Kieran's romantic answer, his departure, Taiga's recognition of Leo's jealousy, their repair, and mutual acknowledgment are concentrated in one day. This is the structural concentration the new arc should loosen. Mutual romantic acknowledgment cannot be rediscovered here.
 - **Chapters 31–32:** Ordinary enjoyment, chosen intimacy, daylight confirmation, departures, future invitations, and returning to ordinary life can consolidate change without another crisis. Their exact milestones are not locked by the old placement.
 
@@ -441,13 +445,13 @@ Do not put these questions into dialogue. Preserve Taiga's close POV and incompl
 
 This discussion has not yet fixed:
 
-- the final chapter ladder or exact calendar dates;
-- the mixture of feelings Taiga experiences on meeting Kieran again;
+- the exact scenes within the agreed Wednesday–Sunday chapter ladder;
+- the precise mixture of feelings Taiga experiences as initial shock gives way to familiarity;
 - whether forgiveness predates the return or develops during the visit;
-- when Leo learns Kieran's identity as the ex;
+- the exact circumstances of Friday's disclosure and Leo's subsequent pointed remark;
 - the concrete neglect, misunderstanding, or broken expectation behind their argument;
-- the fight's exact placement and intensity;
-- which Kieran decisions occur before or after it;
+- the wording and intensity of Saturday morning's fight;
+- the details of Saturday's Kieran confession, boundaries, and subsequent contact or departure;
 - the exact romantic agreement at Act III's end;
 - the placement of dates, kissing, sexual intimacy, labels, or exclusivity;
 - whether people pleasing is a useful description of any specific Taiga behavior.
