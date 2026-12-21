@@ -312,7 +312,7 @@ The pool was still draining, and a brown line showed on the tiles above the wate
 
 Leo brushed the sweat off his forehead with his hand. "Whew, I believe that's it."
 
-Taiga rested his hands over his hips. "Yeah, I think that's it."
+Taiga rested his hands over his hips. "Yeah, I think we're done."
 
 "Great job, sweethearts," Yuri said while passing by. "Why don't you go freshen up a bit before dinner?"
 
@@ -344,14 +344,63 @@ Taiga's eyes had followed him all the way through the room and he was replaying 
 
 He shook his head, snapping out of it. "Y-Yeah, in a sec."
 
-For some reason, joining Leo in the shower, after what happened in the hot spring, made him nervous.
-Just the two of them and the stalls had no doors. Should he just act like nothing happened? Or perhaps now that they had crossed the line Leo could have expectations?
+A shower was already running from a stall, Taiga entered the one beside it. For a few minutes, the only noise was the water coming out of the showers.
 
-He took his time preparing clean clothes on the bed before realizing that it was stupid. No point in going back to the avoidance routine.
-So, he just got undressed and entered the bathroom.
+Then Leo asked "Sorry if I ask again, Taiga, but... are you feeling alright?"
 
-A shower was running from a stall, Taiga entered the one beside it.
+Taiga let the water fall over his head for a while before answering. 
 
+"I... honestly, I don't know."
+
+"Wanna talk about it?"
+
+That, Taiga didn't know either. Should he just tell him?
+
+"I don't know... Seeing Kieran coming to camp this morning was the last thing I expected. I guess... I still need some time to process it."
+
+"Right, I see. Well, you know that if you need anything, I'll be on the bunk next to yours."
+
+Taiga hated himself straight away after that answer.
+
+"Can... can you come here a sec?" he said shortly after.
+
+"Uh- okay?"
+
+The shower beside his stopped and Leo's head popped in. "You good?" he asked.
+
+Taiga didn't answer and grabbed his hand, pulling him close and hugging him tight under the hot water.
+
+"Thanks", he just said.
+
+Leo had stiffened at first, but he could feel him relax and returning the hug, whit his heart beating fast against Taiga's.
+
+"Right-uh... I didn't do anything?" Leo said with a small giggle.
+
+"This would have been a whole lot worse if you hadn't been here." 
+
+And that much was entirely true.
+Leo didn't answer, although he tighten his grip on Taiga's back. 
+
+
+
+
+
+
+"How's the wilderness treating you over there?" Leo asked shortly after.
+
+"It's going down the drain."
+
+"Lucky you. I've still got half the obstacle course in my hair."
+
+Taiga laughed. "You took your shirt off and ran in here like the water was going to run out."
+
+"Well, you said you'd be a sec. I had to do *something* while I waited."
+
+Taiga opened his mouth to answer, then shut it. Leo had noticed him taking his time.
+
+The shower next door stopped. Taiga waited for the rustle of Leo reaching for his towel. Then a hand appeared on the edge of the partition.
+
+"Can I come over?"
 
 
 

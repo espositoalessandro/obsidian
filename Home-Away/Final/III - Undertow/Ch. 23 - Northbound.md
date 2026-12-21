@@ -849,7 +849,7 @@ They sat in silence for a minute until Taiga said, "So... was that your first...
 
 Leo opened his eyes. "Uh? O-Oh, no. Well, I mean..." He scratched the back of his head. "Like I said, I fooled around a bit in my teens. But... this was as far as I had gotten. Although—"
 
-He let out a laugh from his nose. "I've never... you know, made anyone cum."
+He let out a nervous laugh from his nose. "I've never... you know, made anyone cum."
 
 For some reason, Taiga found that absurdly hot. "I see..."
 
