@@ -324,7 +324,7 @@ Roommates and other logistics follow the frozen Final manuscript. There is no Fr
 
 # 6. Spring break and the Camp Buddy trip
 
-Olympus spring break runs **Friday, April 10 through Sunday, April 19, 2026**. The Camp Buddy trip runs **Saturday, April 11 through Sunday, April 19**. Chapters 22–23 are Final. Chapters 24–29 follow the current plan in [[Act III - Progression]].
+Olympus spring break runs **Friday, April 10 through Sunday, April 19, 2026**. The Camp Buddy trip runs **Saturday, April 11 through Sunday, April 19**. Chapters 22–24 are Final; Chapter 25 is in progress through Wednesday's pre-dinner shower. Chapters 26–29 follow the current plan in [[Act III - Progression]].
 
 | Date | Chapter | Main events |
 | --- | --- | --- |
@@ -333,13 +333,13 @@ Olympus spring break runs **Friday, April 10 through Sunday, April 19, 2026**. T
 | **Sun Apr 12** | 23 | Day off. They hike to Buddy Falls, eat lunch at the overlook, and have their first sexual encounter in the hot spring behind the falls. |
 | **Mon Apr 13** | 24 | Preseason work begins. |
 | **Tue Apr 14** | 24–25 | Second workday. Kieran spots Taiga at the supermarket that evening, ending Chapter 24. Their conversation opens Chapter 25. |
-| **Wed Apr 15** | 25 | Kieran returns to volunteer. He and Taiga work separately. |
-| **Thu Apr 16** | 26 | Taiga and Kieran begin getting along again. |
-| **Fri Apr 17** | 27 | Leo feels sidelined. Kieran tells Leo he used to date Taiga. Leo confronts Taiga. |
-| **Sat Apr 18** | 28 | Day off. Taiga initially declines to talk with Kieran, then goes back to speak with him. Kieran leaves. Taiga and Leo decide what they want to pursue together. The farewell bonfire and further intimacy follow. |
-| **Sun Apr 19** | 29 | Packing, goodbyes, and return to Olympus. |
+| **Wed Apr 15** | 25 | Kieran returns to volunteer. He and Taiga work separately. Taiga seeks Leo's comfort in the pre-dinner shower while still processing Kieran's arrival. |
+| **Thu Apr 16** | 26 | Taiga and Kieran gradually rediscover familiarity through cooperation, humor and curiosity. Small instances of overlooking Leo begin. |
+| **Fri Apr 17** | 27 | Leo feels increasingly sidelined before Kieran tells him they used to date. Leo later reveals that he knows, potentially through a pointed remark. Tension remains unresolved without a full argument that night. |
+| **Sat Apr 18** | 28 | Day off. Morning argument between Taiga and Leo, followed by Taiga confronting Kieran and their separate resolution. After time to process, Taiga and Leo establish the foundations of "us" in the afternoon. Evening bonfire and further intimacy. Kieran need not leave early and may attend the bonfire. |
+| **Sun Apr 19** | 29 | Packing, natural goodbyes, and Taiga and Leo's return to Olympus. Kieran's departure or continued volunteering remains open. |
 
-The interrupted shower scene can fall on Wednesday or Thursday. The current preference is the end of Chapter 25 on Wednesday.
+The interrupted shower scene is planned for Wednesday at the end of Chapter 25; the current manuscript has reached Taiga and Leo's hug before dinner.
 
 The trip lasts **8 nights across 9 calendar days**. Update the return-trip callback from Original Draft Chapter 32 to refer to Saturday's departure, eight days before the Sunday return.
 
