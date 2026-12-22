@@ -1,6 +1,6 @@
 # Home/Away — Taiga Psychology Bible
 
-**Discussion consolidated:** 8 November 2026; refined 21 December 2026.
+**Discussion consolidated:** 8 November 2026; refined 21–22 December 2026.
 
 **Status:** Agreed characterization model and development reference following the Final Act II ending. Act III–IV applications remain planning directions until implemented in the manuscript.
 
@@ -295,7 +295,9 @@ By the end of the act, the intended gains are:
 4. He has practiced letting another person be disappointed without treating that disappointment as something he must eliminate at any cost.
 5. He makes an active romantic choice toward Leo. Reciprocated feelings alone cannot be the act's new discovery.
 
-Leo should leave the act with a clearer understanding of what Taiga is choosing to pursue with him. The precise agreement, use of a dating label, and placement of physical milestones remain to be decided organically.
+Leo should leave the act with a clearer understanding of what Taiga is choosing to pursue with him. He is more ready to take the next romantic step, not necessarily more deeply in love. His need for confirmation concerns whether they are building something together, not a guarantee that Taiga will never hurt him. He can question whether he is even allowed to be jealous because their relationship is emotionally real but still undefined. The Chapter 20 request not to be left out gains practical meaning here.
+
+Taiga's progress is to recognize that indefinitely postponing clarity has consequences for Leo, and that figuring out how to be together is not a task he must complete alone. The Saturday resolution should be an active mutual choice to pursue the relationship, not a passive arrangement in which Leo waits for Taiga to become ready. Neither has to demand or accept a formal label. The precise agreement and wording remain open; see the Act III Progression Bible for candidate lines and milestone boundaries.
 
 Act III need not cure Taiga's inner critic, erase memories, eliminate defensiveness, or make him fully secure.
 
