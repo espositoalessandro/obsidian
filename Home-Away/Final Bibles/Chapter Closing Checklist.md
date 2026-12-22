@@ -138,7 +138,27 @@ Ask:
 
 ---
 
-# 8. Character Voices
+# 8. Taiga Psychology
+
+Consult `Taiga Psychology.md` and the relevant act progression bible. Read the chapter against Taiga's established psychological development and actual behavior in the surrounding Final chapters, not against an isolated list of symptoms.
+
+Ask:
+
+- Which psychological pressures, if any, are relevant to this chapter, and does the chapter deliver them through organic action, perception, choice and consequence?
+- Are his reactions consistent with his personality, current knowledge, emotional circumstances and stage of development?
+- Does the chapter show growth, regression, consolidation or a credible period of stability? What concrete evidence supports that assessment?
+- If he regresses, is the trigger believable, is the scale of the setback proportionate, and does the chapter preserve evidence of progress where appropriate? Regression is allowed and can be meaningful; it must not arbitrarily reset him.
+- Does he retain agency when reacting defensively, feeling shame or trying to repair a mistake? Distinguish a mistake from his judgment of himself and an accusation from an objective account of what happened.
+- Are his fears, inner critic, persistent attachments, desire to resolve the past or need to be useful relevant here, and have they been used only when the situation warrants them?
+- Does the chapter fit the act's intended psychological movement without artificially accelerating, delaying or repeating milestones?
+- Does Taiga still behave like himself outside difficult moments, with ordinary humor, competence, affection, irritation and enjoyment?
+- Are the psychological dynamics legible without narrator diagnosis, authorial dialogue or explanatory repetition? Do the other characters retain their own agency rather than existing to demonstrate his psychology?
+
+State the chapter's psychological movement and any genuine inconsistency. If no psychological change is warranted, say so. Do not invent a psychological beat, force improvement in every chapter, or penalize a believable regression merely to satisfy the checklist.
+
+---
+
+# 9. Character Voices
 
 Check recurring characters against their Final Bible voices.
 
@@ -155,7 +175,7 @@ Ask:
 
 ---
 
-# 9. Dialogue
+# 10. Dialogue
 
 Read dialogue as speech rather than information delivery.
 
@@ -172,7 +192,7 @@ Check:
 
 ---
 
-# 10. Emotional Causality
+# 11. Emotional Causality
 
 The reader should understand emotional movement without being over-explained.
 
@@ -186,7 +206,7 @@ Check:
 
 ---
 
-# 11. Physical Staging
+# 12. Physical Staging
 
 Make the scene physically legible.
 
@@ -203,7 +223,7 @@ Check:
 
 ---
 
-# 12. Football Check
+# 13. Football Check
 
 Use this whenever football appears.
 
@@ -233,7 +253,7 @@ Do not substantially increase tactical density unless the tactics themselves cre
 
 ---
 
-# 13. Exposition
+# 14. Exposition
 
 Check when and why information appears.
 
@@ -248,7 +268,7 @@ Ask:
 
 ---
 
-# 14. Pacing
+# 15. Pacing
 
 Check scene weight rather than word count.
 
@@ -265,7 +285,7 @@ Word count is not the target.
 
 ---
 
-# 15. Cognitive Load
+# 16. Cognitive Load
 
 Check how much active attention and working memory the reader needs from scene to scene.
 
@@ -288,7 +308,7 @@ Breathing room should arise naturally from the characters' schedules, actions, e
 
 ---
 
-# 16. Sentence Rhythm
+# 17. Sentence Rhythm
 
 Read paragraphs aloud when useful.
 
@@ -308,7 +328,7 @@ They are not the entire narrative voice.
 
 ---
 
-# 17. LLM-Style Pass
+# 18. LLM-Style Pass
 
 Look specifically for prose that feels mechanically constructed.
 
@@ -331,7 +351,7 @@ Do not deliberately make good prose worse in order to avoid an imagined AI detec
 
 ---
 
-# 18. Over-Explanation Pass
+# 19. Over-Explanation Pass
 
 Check whether the prose trusts what it already showed.
 
@@ -345,7 +365,7 @@ Ask:
 
 ---
 
-# 19. Specificity and Abstraction
+# 20. Specificity and Abstraction
 
 Prefer precise ordinary language.
 
@@ -364,7 +384,7 @@ Do not replace simple language merely to sound literary.
 
 ---
 
-# 20. Repetition
+# 21. Repetition
 
 Audit repetition at multiple levels:
 
@@ -382,7 +402,7 @@ Accidental redundancy is not.
 
 ---
 
-# 21. Dialogue / Reaction Beat Diversity
+# 22. Dialogue / Reaction Beat Diversity
 
 Audit the beats surrounding dialogue, especially recurring facial and attention verbs.
 
@@ -422,7 +442,7 @@ Prefer, where appropriate:
 
 ---
 
-# 22. Chapter Opening
+# 23. Chapter Opening
 
 Check the first page as an entry point.
 
@@ -436,7 +456,7 @@ Ask:
 
 ---
 
-# 23. Chapter Ending
+# 24. Chapter Ending
 
 Check whether the chapter stops at the right moment.
 
@@ -451,7 +471,7 @@ Ask:
 
 ---
 
-# 24. Title
+# 25. Title
 
 The title should belong to the whole chapter.
 
@@ -465,7 +485,7 @@ Check:
 
 ---
 
-# 25. Grammar and Natural English
+# 26. Grammar and Natural English
 
 Perform this after content and craft decisions are stable.
 
@@ -489,7 +509,7 @@ Small grammar and natural-English fixes may be corrected directly at this stage.
 
 ---
 
-# 26. Formatting
+# 27. Formatting
 
 Check final Markdown and eventual publication rendering.
 
@@ -512,7 +532,7 @@ When unusual formatting appears, consider eventual AO3 rendering.
 
 ---
 
-# 27. Normal-Reader Pass
+# 28. Normal-Reader Pass
 
 Stop editing sentence by sentence.
 
@@ -529,7 +549,7 @@ Notice:
 
 ---
 
-# 28. Story / Romance Reader Test
+# 29. Story / Romance Reader Test
 
 Use the likely audience as another check.
 
@@ -546,7 +566,7 @@ It does need continuing human interest.
 
 ---
 
-# 29. Must-Fix vs Taste
+# 30. Must-Fix vs Taste
 
 Before another polishing pass, classify remaining issues.
 
@@ -571,7 +591,7 @@ Be suspicious of continuing to polish the second.
 
 ---
 
-# 30. Freeze Decision
+# 31. Freeze Decision
 
 Ask:
 
@@ -589,7 +609,7 @@ Do not repeatedly reread a frozen chapter looking for sentences that could theor
 
 ---
 
-# 31. Before Moving On
+# 32. Before Moving On
 
 After freezing:
 
