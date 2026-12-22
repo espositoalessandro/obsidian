@@ -335,8 +335,8 @@ Olympus spring break runs **Friday, April 10 through Sunday, April 19, 2026**. T
 | **Tue Apr 14** | 24–25 | Second workday. Kieran spots Taiga at the supermarket that evening, ending Chapter 24. Their conversation opens Chapter 25. |
 | **Wed Apr 15** | 25 | Kieran returns to volunteer. He and Taiga work separately. Taiga seeks Leo's comfort in the pre-dinner shower while still processing Kieran's arrival. |
 | **Thu Apr 16** | 26 | Taiga and Kieran gradually rediscover familiarity through cooperation, humor and curiosity. Small instances of overlooking Leo begin. |
-| **Fri Apr 17** | 27 | Leo feels increasingly sidelined before Kieran tells him they used to date. Leo later reveals that he knows, potentially through a pointed remark. Tension remains unresolved without a full argument that night. |
-| **Sat Apr 18** | 28 | Day off. Morning argument between Taiga and Leo, followed by Taiga confronting Kieran and their separate resolution. After time to process, Taiga and Leo establish the foundations of "us" in the afternoon. Evening bonfire and further intimacy. Kieran need not leave early and may attend the bonfire. |
+| **Fri Apr 17** | 27 | Mostly Taiga and Kieran: returning familiarity, Kieran's remorse and apology, and their evening reconciliation. Leo feels increasingly sidelined before Kieran tells him they used to date. Taiga returns to the cabin relieved and discovers Leo's hurt; Leo may reveal that he knows through a pointed remark. No full argument that night. |
+| **Sat Apr 18** | 28 | Day off, focused on Taiga and Leo. Morning argument; after time apart and processing, they establish the foundations of "us" in the afternoon. Evening bonfire and further intimacy. Kieran's reconciliation took place Friday; he need not leave early and may attend the bonfire. |
 | **Sun Apr 19** | 29 | Packing, natural goodbyes, and Taiga and Leo's return to Olympus. Kieran's departure or continued volunteering remains open. |
 
 The interrupted shower scene is planned for Wednesday at the end of Chapter 25; the current manuscript has reached Taiga and Leo's hug before dinner.
