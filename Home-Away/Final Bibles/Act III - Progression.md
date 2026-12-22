@@ -1,6 +1,6 @@
 # Home/Away - Act III: Undertow - Progression Bible
 
-**Discussion consolidated:** 21 November 2026; refined 21 December 2026.
+**Discussion consolidated:** 21 November 2026; refined 21–22 December 2026.
 
 **Chosen act title:** *Undertow*. The older draft title, *Moving On*, is retained only in legacy paths and references.
 
@@ -366,6 +366,20 @@ By the time Taiga and Leo get to camp, mutual desire is established. In Final Ch
 A smaller escalation in the shower is planned for Wednesday at the end of Chapter 25. The current manuscript has reached their grateful hug in the shower; the rest remains to be written. It gives them a moment of ease together after Kieran's arrival, before Thursday gives Taiga and Kieran space to reconnect. Yoichi barges into the cabin and interrupts them. Exact timing, his reason for dropping by, and the response remain open.
 
 On the final Saturday afternoon, Taiga and Leo talk after the morning argument, the Kieran conversation, and time to process. This is the **birth of "us."** They already know what they feel. Now they begin to decide what they want from each other and how they intend to be together. Give the three distinct conversations space within the chapter: Leo's morning argument, Kieran's resolution, then the afternoon birth of us. Taiga's repair with Leo should come from genuine desire to participate in the relationship, not merely to compensate for a mistake. Kieran's physical departure is unnecessary. The bonfire lets them spend time together with the camp crew, and the later escalation follows from the new ease between them. Its exact physical threshold is open.
+
+### Direction, not a deadline
+
+Leo is further along in readiness for a defined relationship, not necessarily in depth of feeling. He needs confirmation that they are actively building something together, rather than a guarantee against hurt or a deadline for Taiga to become his boyfriend. At Act II's end Leo asked not to be left out; in Act III he can demonstrate what that request means through the effects of Taiga's choices. The ambiguity makes him unsure what he is allowed to expect, even when his feelings are legitimate.
+
+Candidate lines for the confrontation (not locked dialogue):
+
+- Leo: "I don't even know if I'm allowed to be jealous."
+- A natural callback to Chapter 20's "Then don't leave me out of it. Because that's exactly what would hurt." Leo could remind Taiga this is what he meant, without explaining the theme.
+- Leo might question why Taiga needs to figure everything out on his own.
+
+The birth of "us" should be an affirmative mutual decision to pursue their connection, not simply Taiga asking for more time and Leo agreeing to wait. Both can take initiative, ask for consideration, disappoint each other and make repairs. Do not corner Taiga into a formal definition, make Leo perfectly patient or have either deliver a polished speech about relationship psychology. The precise conversation and degree of explicit agreement remain open.
+
+Act IV can then explore actually living the relationship at Olympus, with ordinary romantic initiative, their first kiss, possible dates and increasing ease before a boyfriend label becomes a natural description of what they have. Do not equate different pacing with unequal love; do not artificially defer natural progress merely to fill the next act.
 
 Taiga and Leo's first kiss on the lips belongs to Act IV. Labels and exclusivity are open.
 
