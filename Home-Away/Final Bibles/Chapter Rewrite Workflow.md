@@ -330,11 +330,14 @@ When the chapter is structurally complete, use:
 
 `Final Bibles/Chapter Closing Checklist.md`
 
-Run all **30 points in three batches**:
+Run all **31 closing-audit points in batches of up to ten**:
 
 - **1–10**
 - **11–20**
 - **21–30**
+- **31** (freeze decision)
+
+After freezing, carry out point 32 (Before Moving On).
 
 Do not collapse the checklist into a vague "looks good" review.
 
@@ -472,7 +475,7 @@ For a normal chapter rewrite:
 8. Draft new material in `Home-Away/Draft.md` only.
 9. Review and iterate there.
 10. Apply anything to Final only after explicit approval.
-11. Once the Final chapter is structurally complete, run the 30-point closing checklist in batches of 10.
+11. Once the Final chapter is structurally complete, run all 31 closing-audit points in batches of up to 10, followed by checklist point 32 after freezing.
 12. Apply approved must-fixes.
 13. Verify formatting / continuity.
 14. Freeze the chapter.
