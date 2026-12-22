@@ -376,31 +376,91 @@ Leo had stiffened at first, but he could feel him relax and returning the hug, w
 
 "Right-uh... I didn't do anything?" Leo said with a small giggle.
 
-"This would have been a whole lot worse if you hadn't been here." 
+"...This would have been a whole lot worse if you hadn't been here." 
 
 And that much was entirely true.
 Leo didn't answer, although he tighten his grip on Taiga's back. 
 
+A minute passed. Once the emotional rush had passed, Taiga started paying attention to the feeling of having Leo's skin pressed again his. His warmth, his heartbeat, his—
 
+"You really are insatiable, aren't you?" he said, chuckling.
 
+Leo panicked. "WHA— T-THAT'S NOT—"
 
+He tried to back up, but Taiga held him firmly close, clenching his arms around his waist. Leo had his hands over Taiga's chest in the effortless attempt of pushing back, with his face burning up. 
 
+"That's not what?" Taiga mocked him with a grin.
 
-"How's the wilderness treating you over there?" Leo asked shortly after.
+"Y-You started hugging me and w-we're naked! What did you expect?"
 
-"It's going down the drain."
+"Yeah, right."
 
-"Lucky you. I've still got half the obstacle course in my hair."
+He moved one hand while still holding Leo with the other and grabbed his hard dick.
 
-Taiga laughed. "You took your shirt off and ran in here like the water was going to run out."
+"He hasn't got much attention from the falls, hasn't he?"
 
-"Well, you said you'd be a sec. I had to do *something* while I waited."
+Leo's was now approaching Taiga's hair color territory. "What? How could I—ahh..."
 
-Taiga opened his mouth to answer, then shut it. Leo had noticed him taking his time.
+Taiga started moving his hand slowly and he felt Leo's fingers clenching his shoulders with a moan. 
+Leo was trying so hard to keep his composure, but his face eventually conceded an expression of pure pleasure. 
+God, seeing that struggle was priceless. Taiga could feel his own dick starting to wake up as arousal took over.
 
-The shower next door stopped. Taiga waited for the rustle of Leo reaching for his towel. Then a hand appeared on the edge of the partition.
+His hand moved a bit faster. "Right, you worked hard. I guess you earned your paycheck, afterall."
 
-"Can I come over?"
+Leo dropped his head against Taiga's chest, already breathing hard, while keeping a firm hold over his shoulders.
+
+"Oh, s-shit—" he groaned when Taiga increased his pace even further.
+
+"Now, how about I—"
+
+Taiga stopped when he heard a loud bang coming from the cabin door, followed by a familiar voice shouting from outside.
+
+"YOU DEAD IN THERE OR WHAT? DINNER IS READY."
+
+He took a deep breath. "Sooner or later I'm gonna murder him."
+
+"YEAH, COMING," he then shouted at Yoichi.
+
+Leo tried to get back his composure. "Come on, we should—oh!"
+
+Taiga had pushed him with his shoulders against the wooden wall. His hand had already started moving again.
+
+"Ugh—Come one T-Taiga, they're waiting for us..."
+
+"Then shut up."
+
+Without adding anything, he knelt in front of him while keeping stroking Leo's dick faster and faster.
+
+"What the hell are you—OH, FUCK."
+
+Leo put a hand over his mouth as Taiga shoved the whole thing in his mouth. His hand went downward to jerk off his own shaft while he sucked Leo's dick.
+
+Despite the hand over his mouth, Taiga could hear Leo's moans loud and clear. His dick throbbed hard in his mouth as he moved his head faster. His free hand climbed Leo's stomach, reaching for his nipple. As soon as he squeezed it, he felt another twitch followed by a louder cry.
+He had probably found Leo's soft spot.
+
+"T-Taiga, wait—I'm c-close!"
+
+Taiga didn't slow down. If anything, he played harder with Leo's nipple.
+It didn't take long.
+
+Leo let out a grunt, still trying to cover his mouth and Taiga felt his dick throbbing hard. He stopped moving his head with Leo's dick all the way in his mouth as he felt hot cum going down his throat.
+
+His hand also increased the pace with his own dick, reaching the climax shortly after and shooting his load straight into the ground.
+
+When Leo's shaft finally stopped twitching in his mouth, he pulled out his head and gulped the rest, looking up: Leo's expression was distorted in a mask of pleasure. 
+He smiled and blew a quick kiss over the tip of his dick before standing up.
+
+Leo looked at him in disbelief. "Did... did you really...?"
+
+Taiga wiped his mouth with the back of his hand. "Yep."
+
+Leo blinked, still breathing hard, but couldn't answer.
+
+"Come on, let's get cleaned up now," Taiga said.
+
+Still in shock, Leo just nodded and grabbed the soap.
+
+***
 
 
 
