@@ -132,7 +132,7 @@ Darius moved his glass onto a corner of the sheet. "Tell them about the blocks f
 
 "It was." Lloyd slid the drawing toward him, and Darius lifted his glass out of the way. "I wouldn't risk making campers run and jump over rotten boards. Someone could get hurt pretty seriously."
 
-Taiga leaned forward. Lloyd had marked most of the blocks on the plan with an X. When he'd taken Leo past the course on Sunday, the worst he'd noticed was the chipped paint.
+Taiga leaned forward. Lloyd had marked most of the blocks on the plan with an X. When he'd taken Leo past the course on Saturday, the worst he'd noticed was the chipped paint.
 
 "How many can we keep?" Goro asked.
 
