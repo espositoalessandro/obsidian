@@ -226,7 +226,8 @@ In particular:
 - preserve Taiga's accumulated social and emotional development;
 - do not reset his defenses merely to recreate Draft-era tension;
 - distinguish sexual attraction, romantic awareness, friendship, jealousy and acknowledged love according to the current stage;
-- do not make Leo more emotionally diagnostic or therapist-like than his established voice;
+- consult `Taiga Psychology.md` and `Leo Psychology.md` independently when their psychological development is relevant;
+- do not make Leo more emotionally diagnostic or therapist-like than his established voice, and preserve his own needs, limits, agency and imperfect behavior;
 - let relationship progression happen through behavior whenever possible;
 - do not insert romantic beats merely because a chapter otherwise has little romance.
 
@@ -330,14 +331,14 @@ When the chapter is structurally complete, use:
 
 `Final Bibles/Chapter Closing Checklist.md`
 
-Run all **31 closing-audit points in batches of up to ten**:
+Run all **32 closing-audit points in batches of up to ten**:
 
 - **1–10**
 - **11–20**
 - **21–30**
-- **31** (freeze decision)
+- **31–32** (must-fix vs taste; freeze decision)
 
-After freezing, carry out point 32 (Before Moving On).
+After freezing, carry out point 33 (Before Moving On).
 
 Do not collapse the checklist into a vague "looks good" review.
 
@@ -475,7 +476,7 @@ For a normal chapter rewrite:
 8. Draft new material in `Home-Away/Draft.md` only.
 9. Review and iterate there.
 10. Apply anything to Final only after explicit approval.
-11. Once the Final chapter is structurally complete, run all 31 closing-audit points in batches of up to 10, followed by checklist point 32 after freezing.
+11. Once the Final chapter is structurally complete, run all 32 closing-audit points in batches of up to 10, followed by checklist point 33 after freezing.
 12. Apply approved must-fixes.
 13. Verify formatting / continuity.
 14. Freeze the chapter.

@@ -158,7 +158,25 @@ State the chapter's psychological movement and any genuine inconsistency. If no 
 
 ---
 
-# 9. Character Voices
+# 9. Leo Psychology
+
+Consult `Leo Psychology.md`, `Character Voices.md` and the relevant act progression bible. Read Leo against his accumulated behavior in the surrounding Final chapters, his own knowledge and priorities, and the degree of intimacy Taiga currently has with him.
+
+Ask:
+
+- Does Leo have his own credible wants, preferences, limits, motivations and relationships rather than existing to assist Taiga's development?
+- Is his behavior consistent with his established sociability, generosity, spontaneity, ordinary imperfections and current psychological awareness? Does closeness reveal more of an existing person rather than abruptly replace his personality?
+- Where relevant, can he genuinely want to help while also wanting something different for himself? Is the tension between automatic availability, wanting to be chosen and articulating his own needs believable in context?
+- Are disappointment, jealousy, overaccommodation, overcommitment, exhaustion, mistakes or sharper reactions proportionate to their actual triggers? Can both good intentions and imperfect conduct coexist without excusing unfairness or manufacturing villainy?
+- Does he retain agency when giving or receiving support? Avoid an endlessly accommodating ideal boyfriend, a therapist-like Leo, and Taiga becoming his therapist in return.
+- Are his growth, regression, consolidation or periods of stability earned and appropriate for the current stage of the novel? Preserve unresolved development for later acts without telegraphing it or forcing a new vulnerability into every chapter.
+- Are his behavior and its consequences legible through Taiga's POV, without treating another character's internal state as fact, diagnosing him in narration or immediately explaining what the reader already experienced?
+
+State the chapter's relevant psychological movement or stability, the concrete evidence supporting it, and any genuine inconsistency. If Leo is absent or his psychology is not materially engaged, say so. Do not manufacture a flaw, conflict or growth beat to satisfy this criterion.
+
+---
+
+# 10. Character Voices
 
 Check recurring characters against their Final Bible voices.
 
@@ -175,7 +193,7 @@ Ask:
 
 ---
 
-# 10. Dialogue
+# 11. Dialogue
 
 Read dialogue as speech rather than information delivery.
 
@@ -192,7 +210,7 @@ Check:
 
 ---
 
-# 11. Emotional Causality
+# 12. Emotional Causality
 
 The reader should understand emotional movement without being over-explained.
 
@@ -206,7 +224,7 @@ Check:
 
 ---
 
-# 12. Physical Staging
+# 13. Physical Staging
 
 Make the scene physically legible.
 
@@ -223,7 +241,7 @@ Check:
 
 ---
 
-# 13. Football Check
+# 14. Football Check
 
 Use this whenever football appears.
 
@@ -253,7 +271,7 @@ Do not substantially increase tactical density unless the tactics themselves cre
 
 ---
 
-# 14. Exposition
+# 15. Exposition
 
 Check when and why information appears.
 
@@ -268,7 +286,7 @@ Ask:
 
 ---
 
-# 15. Pacing
+# 16. Pacing
 
 Check scene weight rather than word count.
 
@@ -285,7 +303,7 @@ Word count is not the target.
 
 ---
 
-# 16. Cognitive Load
+# 17. Cognitive Load
 
 Check how much active attention and working memory the reader needs from scene to scene.
 
@@ -308,7 +326,7 @@ Breathing room should arise naturally from the characters' schedules, actions, e
 
 ---
 
-# 17. Sentence Rhythm
+# 18. Sentence Rhythm
 
 Read paragraphs aloud when useful.
 
@@ -328,7 +346,7 @@ They are not the entire narrative voice.
 
 ---
 
-# 18. LLM-Style Pass
+# 19. LLM-Style Pass
 
 Look specifically for prose that feels mechanically constructed.
 
@@ -351,7 +369,7 @@ Do not deliberately make good prose worse in order to avoid an imagined AI detec
 
 ---
 
-# 19. Over-Explanation Pass
+# 20. Over-Explanation Pass
 
 Check whether the prose trusts what it already showed.
 
@@ -365,7 +383,7 @@ Ask:
 
 ---
 
-# 20. Specificity and Abstraction
+# 21. Specificity and Abstraction
 
 Prefer precise ordinary language.
 
@@ -384,7 +402,7 @@ Do not replace simple language merely to sound literary.
 
 ---
 
-# 21. Repetition
+# 22. Repetition
 
 Audit repetition at multiple levels:
 
@@ -402,7 +420,7 @@ Accidental redundancy is not.
 
 ---
 
-# 22. Dialogue / Reaction Beat Diversity
+# 23. Dialogue / Reaction Beat Diversity
 
 Audit the beats surrounding dialogue, especially recurring facial and attention verbs.
 
@@ -442,7 +460,7 @@ Prefer, where appropriate:
 
 ---
 
-# 23. Chapter Opening
+# 24. Chapter Opening
 
 Check the first page as an entry point.
 
@@ -456,7 +474,7 @@ Ask:
 
 ---
 
-# 24. Chapter Ending
+# 25. Chapter Ending
 
 Check whether the chapter stops at the right moment.
 
@@ -471,7 +489,7 @@ Ask:
 
 ---
 
-# 25. Title
+# 26. Title
 
 The title should belong to the whole chapter.
 
@@ -485,7 +503,7 @@ Check:
 
 ---
 
-# 26. Grammar and Natural English
+# 27. Grammar and Natural English
 
 Perform this after content and craft decisions are stable.
 
@@ -509,7 +527,7 @@ Small grammar and natural-English fixes may be corrected directly at this stage.
 
 ---
 
-# 27. Formatting
+# 28. Formatting
 
 Check final Markdown and eventual publication rendering.
 
@@ -532,7 +550,7 @@ When unusual formatting appears, consider eventual AO3 rendering.
 
 ---
 
-# 28. Normal-Reader Pass
+# 29. Normal-Reader Pass
 
 Stop editing sentence by sentence.
 
@@ -549,7 +567,7 @@ Notice:
 
 ---
 
-# 29. Story / Romance Reader Test
+# 30. Story / Romance Reader Test
 
 Use the likely audience as another check.
 
@@ -566,7 +584,7 @@ It does need continuing human interest.
 
 ---
 
-# 30. Must-Fix vs Taste
+# 31. Must-Fix vs Taste
 
 Before another polishing pass, classify remaining issues.
 
@@ -591,7 +609,7 @@ Be suspicious of continuing to polish the second.
 
 ---
 
-# 31. Freeze Decision
+# 32. Freeze Decision
 
 Ask:
 
@@ -609,7 +627,7 @@ Do not repeatedly reread a frozen chapter looking for sentences that could theor
 
 ---
 
-# 32. Before Moving On
+# 33. Before Moving On
 
 After freezing:
 
