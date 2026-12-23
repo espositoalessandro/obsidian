@@ -204,7 +204,7 @@ Kieran put his hands forward. "N-No, it's alright. He's right to be upset, we me
 
 "You met yesterday?"
 
-"Y-Yeah, he told me that you guys were doing work here and that Taiga and Leo volunteered, so I figured that you might appreciate another pair of hands?"
+"Y-Yeah, Taiga told me you guys were doing maintenance here, so I figured you might appreciate another pair of hands."
 
 Taiga wasn't buying this. "Why?"
 
@@ -571,7 +571,7 @@ Taiga caught it between the laughs. Then, his smile slowly faced as he stared at
 
 "Uh? Where did that come from?"
 
-He dropped the pillow back on Leo's bed. "You were right. Today I was pissed and I didn't even tell you why."
+He dropped the pillow back on Leo's bed. "I know I was pissed all day, and I didn't even tell you why."
 
 "Well, it's not like you have to tell me everything, now."
 
@@ -579,7 +579,7 @@ He dropped the pillow back on Leo's bed. "You were right. Today I was pissed and
 
 He bit his lip, pondering whether Leo actually needed to hear the whole story.
 
-"...he was one of those who turned against me at the sports event, here at camp. He left camp before me, and I haven't seen or heard of him ever since."
+"...he was one of those who turned against me at the sports event, here at camp."
 
 Leo went still for a second. "What? But... he doesn't really seem the type."
 
