@@ -448,20 +448,155 @@ Leo let out a grunt, still trying to cover his mouth and Taiga felt his dick thr
 His hand also increased the pace with his own dick, reaching the climax shortly after and shooting his load straight into the ground.
 
 When Leo's shaft finally stopped twitching in his mouth, he pulled out his head and gulped the rest, looking up: Leo's expression was distorted in a mask of pleasure. 
-He smiled and blew a quick kiss over the tip of his dick before standing up.
 
-Leo looked at him in disbelief. "Did... did you really...?"
+He just managed to say "Did... did you really...?"
 
 Taiga wiped his mouth with the back of his hand. "Yep."
 
 Leo blinked, still breathing hard, but couldn't answer.
 
-"Come on, let's get cleaned up now," Taiga said.
+"Come on, let's get cleaned up now," Taiga said, while standing up.
 
 Still in shock, Leo just nodded and grabbed the soap.
 
 ***
 
+At dinner, Taiga kept stealing glances at Leo, who looked more distracted than usual. He had this weird dreamy expression whenever someone wasn't talking to him.
+Taiga couldn't help but smile, until he caught Yoichi unamused, knowing gaze. He hated how that freaking dog managed to look so perceptive, sometimes. 
 
+"What?" he asked with a challenging tone.
 
+Yoichi just rolled his eyes, muttering a "tch", and returned to his plate. God, was he annoying.
 
+Taiga realized his mistake when he saw Yuri perking up slightly, her eyes going from Yoichi to Taiga. Then to Leo. Then they narrowed a bit.
+
+Mercifully, Yoshinori broke the temporary silence by asking Kieran "So, Kieran, how have you been in these years?"
+
+Kieran looked up from his plate. "Mh? Oh, w-well... I basically jumped from job to job, but you know that here there's very little offering. So, I spent the last couple of years in the city, working in a warehouse..."
+
+Taiga kept focusing on the food, but he was listening to every word. So, apparently, Kieran too had moved on.
+
+"Didn't you want to work in a bar?" he asked without thinking.
+
+Kieran turned toward him in surprise. "Ah—eheh, yeah, but... let's just say it's still a work in progress," he said nervously.
+
+"And how come you're back here, if I may?" Yoshinori asked.
+
+"Well, my aunt is moving in another neighborhood. I left her alone when I went to the city, so I've come back for a while to help her. And also..."
+
+He scratched the back of his head and exhaled. "...because I kinda missed here. City is great, but..."
+
+"There's no place like home?" Leo completed.
+
+Kieran chuckled. "Yeah, pretty much."
+
+Leo nodded. "Yep, I get you.
+
+"If your auntie needs help, then what the hell are you doing here?" Yoichi grunted.
+
+"Yoichi," Goro warned.
+
+"N-No, it's alright sir Goro. She moved out last week, so most of the heavy lifting is already done. Actually, she was the one who suggested me to come here."
+
+"Then, you can tell her that we are very glad for your help," Yoshinori cheerfully said .
+
+They kept talking about how camp had transformed since Kieran's last visit and how it got saved by the scouts from bankrupt a year ago. 
+Leo looked really interested, he listened carefully and asked lots of question. Taiga was glad that none of them mentioned anything about his shortcomings of that year or the turmoil of the year before. And he was also glad that Kieran didn't ask anything either.
+
+He didn't speak much. As the shock from the morning had gradually been absorbed, Taiga focused on the absurdity of having both Leo and Kieran back at Camp Buddy. If Lloyd knew anything about them, he would surely say that the universe was trying to tell him something. And, perhaps, this time Taiga could agree.
+
+Taiga took a breath and smiled softly. He wouldn't admit it, but he was actually glad to see him after all this time.
+
+***
+
+The walk back to the cabin was mostly silent. Leo walked beside Taiga with his hands in the pockets of his jacket with an unreadable expression.
+
+When they closed the door behind them, Taiga carefully asked "You good?"
+
+Leo turned while hanging his jacket. "Me? Yeah, why?"
+
+Taiga hung his as well. "You're silent. That's unusual."
+
+"I know, right?" Leo said, chuckling. "It's... today has been pretty intense, not gonna lie."
+
+"Yeah, you can say it..."
+
+Leo's smile softened a bit, but his expression stayed warm. "You look less tense, though."
+
+"Heh, the shower helped."
+
+"Oh my freaking GOD," Leo said, burying his face in his pillow as he collapsed on his bed. "Don't even say it."
+
+Taiga smiled. Leo was so adorably easy to fluster.
+
+"Pfff you say that, but I bet you've been thinking about it all evening."
+
+"WHAT? NO!"
+
+Then,
+
+"...perhaps a bit."
+
+"Knew it."
+
+Leo's face emerged from the pillow. "Well, sorry if I had my first blowjob without even having the time to realize it!"
+
+"That a bad thing?"
+
+"Absolutely fucking no! I just... needed to process, alright?"
+
+Taiga chuckled again. "Yeah, fair." 
+
+He sat on his bed and started changing into his pajama.
+
+"...did it taste alright?" Leo asked after a while.
+
+Taiga looked up. "Is that what you were worried about?"
+
+"JUST ANSWER."
+
+"Yeah."
+
+Leo's face was as red as it gets. "G-Good."
+
+He got changed as well, then he turned. "...I really liked it, by the way."
+
+"Yeah, I could tell."
+
+Leo threw his pillow at him. "I hate you."
+
+Taiga caught it between the laughs. Then, his smile slowly faced as he stared at the pillow in his hands.
+
+"I'm... sorry about the whole Kieran thing."
+
+"Uh? Where did that come from?"
+
+He dropped the pillow back on Leo's bed. "You were right. Today I was pissed and I didn't even tell you why."
+
+"Well, it's not like you have to tell me everything, now."
+
+"I know, but still... thing is, Kieran brought lots of bad memories. He was..."
+
+He bit his lip, pondering whether Leo actually needed to hear the whole story.
+
+"...he was one of those who turned against me at the sports event, here at camp. He left camp before me, and I haven't seen or heard of him ever since."
+
+Leo went still for a second. "What? But... he doesn't really seem the type."
+
+"Yeah, I know."
+
+"Well, no shit you got pissed that he turned up out of nowhere."
+
+Taiga nodded. "But I gotta be honest, I'm... actually glad to see he got over it. Or, at least, that's what it looks like. Perhaps... he's just looking for a new start as well, here at camp."
+
+Leo sat beside him on his bed. "So... you've forgiven him?"
+
+"There's no point in holding grudges, I guess. It's been almost three years. And..." Taiga looked down at his knees. "I stand with what I said before... this would have been a lot worse without you."
+
+He wiped the sweat off his palms over his legs.
+
+"I'm really glad you came."
+
+Leo smiled and dropped his head onto Taiga's shoulder.
+
+"I'm really glad as well."
