@@ -587,7 +587,7 @@ Leo went still for a second. "What? But... he doesn't really seem the type."
 
 "Well, no shit you got pissed that he turned up out of nowhere."
 
-Taiga nodded. "But I gotta be honest, I'm... actually glad to see he got over it. Or, at least, that's what it looks like. Perhaps... he's just looking for a new start as well, here at camp."
+Taiga nodded. "But I gotta be honest, I'm... actually glad to see he's doing alright. Or, at least, that's what it looks like. Perhaps... he's just looking for a new start as well, here at camp."
 
 Leo sat beside him on his bed. "So... you've forgiven him?"
 
