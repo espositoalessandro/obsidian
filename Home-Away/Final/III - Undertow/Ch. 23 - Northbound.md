@@ -197,7 +197,7 @@ Yoshinori stepped beside them. "Then you can drop your things in Cabin Two. Aide
 
 As they approached the cabins, Leo's smile became more and more stupid. Outside the cabin, Taiga was about to say something about it, but he let it be. They left their boots outside and stepped in.
 
-Cabin Two smelled of cold wood and floor cleaner. Two lower bunks had been made up across from each other.
+Cabin Two smelled of cold wood and floor cleaner. Two lower bunks had been made up next to each other.
 
 Leo looked around. "This is much bigger than I expected! Did you sleep here?"
 
