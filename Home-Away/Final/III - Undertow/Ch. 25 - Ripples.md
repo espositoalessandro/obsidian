@@ -22,9 +22,9 @@ Kieran looked surprised by Taiga's words. He scratched the back of his head. "I 
 
 "It didn't."
 
-It came out faster and sharper than Taiga would have liked, but something in Kieran's answer sat uncomfortably. 
+It came out faster and sharper than Taiga would have liked. Kieran was taken aback, but Taiga held his gaze firmly.
 
-"Okay, these should be good enou- Oh, hi!"
+"Okay, these should be good enou—Oh, hi!"
 
 A cart rattled around the end of the produce display. Leo had a bag of tomatoes in one hand. He set it in the cart.
 
@@ -216,7 +216,7 @@ Yoichi burst out of the mess hall, still munching on a piece of toast. "What the
 
 Kieran looked up. "Hey, Yoichi."
 
-He stared at him for a couple of seconds. "Been a while."
+Yoichi stared at him for a couple of seconds. "Been a while."
 
 "Eheh, yeah..."
 
@@ -262,7 +262,7 @@ Taiga got his hands under his end of the board. "I've got it."
 
 ***
 
-When Aiden came calling them for lunch, they had spent the morning pulling out the wooden panels without talking much. Taiga had tried focusing on working, but his eyes kept going towards Kieran working in the pool. 
+When Aiden came calling them for lunch, they had spent the morning pulling out the wooden panels without talking much. Taiga had tried focusing on working, but his eyes kept going towards Kieran working at the pool. 
 
 "Oh finally," Leo said, dropping his end of a panel. "I am starving."
 
@@ -378,7 +378,6 @@ Leo had stiffened at first, but he could feel him relax and returning the hug, w
 
 "...This would have been a whole lot worse if you hadn't been here." 
 
-And that much was entirely true.
 Leo didn't answer, although he tighten his grip on Taiga's back. 
 
 A minute passed. Once the emotional rush had passed, Taiga started paying attention to the feeling of having Leo's skin pressed again his. His warmth, his heartbeat, his—
@@ -474,7 +473,7 @@ Mercifully, Yoshinori broke the temporary silence by asking Kieran "So, Kieran, 
 
 Kieran looked up from his plate. "Mh? Oh, w-well... I basically jumped from job to job, but you know that here there's very little offering. So, I spent the last couple of years in the city, working in a warehouse..."
 
-Taiga kept focusing on the food, but he was listening to every word. So, apparently, Kieran too had moved on.
+Taiga kept focusing on the food. So, apparently, Kieran too had moved on.
 
 "Didn't you want to work in a bar?" he asked without thinking.
 
@@ -503,7 +502,7 @@ Leo nodded. "Yep, I get you.
 They kept talking about how camp had transformed since Kieran's last visit and how it got saved by the scouts from bankrupt a year ago. 
 Leo looked really interested, he listened carefully and asked lots of question. Taiga was glad that none of them mentioned anything about his shortcomings of that year or the turmoil of the year before. And he was also glad that Kieran didn't ask anything either.
 
-He didn't speak much. As the shock from the morning had gradually been absorbed, Taiga focused on the absurdity of having both Leo and Kieran back at Camp Buddy. If Lloyd knew anything about them, he would surely say that the universe was trying to tell him something. And, perhaps, this time Taiga could agree.
+He didn't speak much. Having Leo and Kieran at the same table at Camp Buddy felt absurd. If Lloyd knew anything about them, he would surely say that the universe was trying to tell him something. And, perhaps, this time Taiga could agree.
 
 Taiga took a breath and smiled softly. He wouldn't admit it, but he was actually glad to see him after all this time.
 
