@@ -262,7 +262,7 @@ Taiga got his hands under his end of the board. "I've got it."
 
 ***
 
-When Aiden came calling them for lunch, they had spent the morning pulling out the wooden panels without talking much. Taiga had tried focusing on working, but his eyes kept going towards Kieran working at the pool. 
+When Aiden came calling them for lunch, they had spent the morning pulling out the wooden panels without talking much. Taiga had tried to focus on the work, but his gaze kept drifting toward Kieran at the pool.
 
 "Oh finally," Leo said, dropping his end of a panel. "I am starving."
 
@@ -380,7 +380,7 @@ Leo had stiffened at first, but he could feel him relax and returning the hug, w
 
 Leo didn't answer, although he tighten his grip on Taiga's back. 
 
-A minute passed. Once the emotional rush had passed, Taiga started paying attention to the feeling of having Leo's skin pressed again his. His warmth, his heartbeat, his—
+A minute later, once the emotional rush had subsided, Taiga started paying attention to the feeling of having Leo's skin pressed again his. His warmth, his heartbeat, his—
 
 "You really are insatiable, aren't you?" he said, chuckling.
 
@@ -508,7 +508,7 @@ Taiga took a breath and smiled softly. He wouldn't admit it, but he was actually
 
 ***
 
-The walk back to the cabin was mostly silent. Leo walked beside Taiga with his hands in the pockets of his jacket with an unreadable expression.
+The walk back to the cabin was mostly silent. Leo walked beside Taiga, hands in his jacket pockets, his expression unreadable.
 
 When they closed the door behind them, Taiga carefully asked "You good?"
 
