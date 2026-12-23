@@ -1,6 +1,6 @@
 ### Chapter 25 - Ripples
 
-"I didn't expect to see you here," Kieran said, adjusting the basket against his hip. 
+"I didn't expect to see you here," Kieran said, adjusting the basket against his hip.
 
 There were eggs in it and a bag of apples. Taiga looked at those for a second while he got his voice to work.
 
@@ -28,7 +28,7 @@ It came out faster and sharper than Taiga would have liked. Kieran was taken aba
 
 A cart rattled around the end of the produce display. Leo had a bag of tomatoes in one hand. He set it in the cart.
 
-Kieran glanced at him in surprise. 
+Kieran glanced at him in surprise.
 
 "This is Leo," Taiga said.
 
@@ -36,7 +36,7 @@ Kieran glanced at him in surprise.
 
 "Oh, no. I'm just here with Taiga to help. We go to college together."
 
-Kieran looked at Taiga with his eyebrows raised. "Wha- You went to college?"
+Kieran looked at Taiga with his eyebrows raised. "Wha—You went to college?"
 
 "Yeah."
 
@@ -44,11 +44,11 @@ Kieran looked at Taiga with his eyebrows raised. "Wha- You went to college?"
 
 "You're a scout as well?" Leo asked.
 
-"Well, I used to-"
+"Well, I used to—"
 
 Taiga felt the conversation was heading into dangerous territory. "Sorry to cut you short, Kieran, but we still have things to do and Yoshi asked us to be back as soon as possible."
 
-He caught Leo glancing at him in confusion, but he said nothing. Bless him. 
+He caught Leo glancing at him in confusion, but he said nothing. Bless him.
 
 Kieran froze for half a second, before smiling awkwardly. "Oh! R-Right, well I don't want to hold you two up. It was good seeing you."
 
@@ -70,7 +70,7 @@ They turned into the next aisle.
 
 "I see."
 
-Taiga noticed he didn’t ask anything else. Normally, Leo would have wanted to know more about an old friend of Taiga's, especially if it was another scout.
+Taiga noticed he didn't ask anything else. Normally, Leo would have wanted to know more about an old friend of Taiga's, especially if it was another scout.
 
 He was glad he didn't.
 
@@ -144,7 +144,7 @@ Taiga leaned forward. Lloyd had marked most of the blocks on the plan with an X.
 
 "I can help with that after I finish in the equipment room," Yuri said. "Did anybody take the long-handled brushes out of the shed?"
 
-"I saw them when we did inventory," Leo said. 
+"I saw them when we did inventory," Leo said.
 
 Yoshinori turned his clipboard over. "All right. Tomorrow we start on the blocks and get the pool draining. Goro, can we put off the rest of the cabin checks?"
 
@@ -172,13 +172,13 @@ Taiga shrugged. "No idea."
 
 From the window, he could just see the driver's door open. A boot came down onto the gravel, then the rest of Kieran. He had a duffel over one shoulder and a pair of work gloves tucked into one hand.
 
-Taiga slowly set his mug down. 
+Taiga slowly set his mug down.
 
 Leo leaned toward the window. "Wait, isn't that...?"
 
 Yoshinori waited in the campgrounds. Taiga noticed a smile on his face. He... wasn't surprised. At all.
 
-Kieran approached and shook his hand. Taiga could make out a *good morning* and a *welcome back*. 
+Kieran approached and shook his hand. Taiga could make out a *good morning* and a *welcome back*.
 
 Taiga couldn't believe what he was actually looking at, so he stood and went outside, with Leo following behind.
 
@@ -194,7 +194,7 @@ Kieran looked down at the gloves. "I called Scoutmaster Yoshi last night."
 
 Yoshinori kept his unnerving calm. "Yes, he called me when you were already in the cabin."
 
-"I-I said I would consider it, though," Kieran said, "So perhaps that's why-"
+"I-I said I would consider it, though," Kieran said. "So perhaps that's why—"
 
 "I don't care. What are you doing here, Kieran?" Taiga repeated.
 
@@ -222,7 +222,7 @@ Yoichi stared at him for a couple of seconds. "Been a while."
 
 Yoichi nodded toward Kieran's hand. "Those gloves better not be decorative."
 
-"Oh- No, I promise to work hard."
+"Oh—no, I promise to work hard."
 
 "You can leave your things in Cabin Three," Yoshinori told Kieran. "Yoichi, take him down to the pool after that. Yuri will join you when she's done."
 
@@ -232,7 +232,7 @@ Yoichi nodded toward Kieran's hand. "Those gloves better not be decorative."
 
 Leo backed up a step to let Yoichi pass. "Alright."
 
-Taiga bit his lip. "Let's go", He eventually said to him.
+Taiga bit his lip. "Let's go," he eventually said to him.
 
 ***
 
@@ -299,7 +299,7 @@ Taiga checked the tape. "Forty-eight."
 
 "We can start putting this one back together tomorrow. I'm gonna need more lumber, though. The scraps won't be enough."
 
-"We can go now," Darius said. 
+"We can go now," Darius said.
 
 Lloyd considered. "Mh. You're right, we wouldn't be able to do much more now anyway."
 
@@ -346,9 +346,9 @@ He shook his head, snapping out of it. "Y-Yeah, in a sec."
 
 Water was already running in one of the stalls. Taiga entered the one beside it. For a few minutes, the only noise was the water coming out of the showers.
 
-Then Leo asked "Sorry to ask again, Taiga, but... are you feeling alright?"
+Then Leo asked, "Sorry to ask again, Taiga, but... are you feeling alright?"
 
-Taiga let the water fall over his head for a while before answering. 
+Taiga let the water fall over his head for a while before answering.
 
 "I... honestly, I don't know."
 
@@ -364,21 +364,21 @@ Taiga hated himself straight away after that answer.
 
 "Can... can you come here a sec?" he said shortly after.
 
-"Uh- okay?"
+"Uh... okay?"
 
 The shower beside his stopped and Leo's head popped in. "You good?" he asked.
 
 Taiga didn't answer and grabbed his hand, pulling him close and hugging him tight under the hot water.
 
-"Thanks", he just said.
+"Thanks," he just said.
 
 Leo had stiffened at first, but he could feel him relax and return the hug, with his heart beating fast against Taiga's.
 
-"Right-uh... I didn't do anything?" Leo said with a small giggle.
+"Right, uh... I didn't do anything?" Leo said with a small giggle.
 
-"...This would have been a whole lot worse if you hadn't been here." 
+"...This would have been a whole lot worse if you hadn't been here."
 
-Leo didn't answer, although he tightened his grip on Taiga's back. 
+Leo didn't answer, although he tightened his grip on Taiga's back.
 
 A minute later, once the emotional rush had subsided, Taiga started paying attention to the feeling of having Leo's skin pressed against his. His warmth, his heartbeat, his—
 
@@ -386,7 +386,7 @@ A minute later, once the emotional rush had subsided, Taiga started paying atten
 
 Leo panicked. "WHA— T-THAT'S NOT—"
 
-He tried to back up, but Taiga held him firmly close, clenching his arms around his waist. Leo had his hands over Taiga's chest in the effortless attempt of pushing back, with his face burning up. 
+He tried to back up, but Taiga held him firmly close, clenching his arms around his waist. Leo had his hands over Taiga's chest in the effortless attempt of pushing back, with his face burning up.
 
 "That's not what?" Taiga mocked him with a grin.
 
@@ -400,8 +400,8 @@ He moved one hand while still holding Leo with the other and grabbed his hard di
 
 Leo's face was now approaching Taiga's hair color territory. "What? How could I—ahh..."
 
-Taiga started moving his hand slowly and he felt Leo's fingers clenching his shoulders with a moan. 
-Leo was trying so hard to keep his composure, but the pleasure eventually showed on his face. 
+Taiga started moving his hand slowly and he felt Leo's fingers clenching his shoulders with a moan.
+Leo was trying so hard to keep his composure, but the pleasure eventually showed on his face.
 God, seeing that struggle was priceless. Taiga could feel his own dick starting to wake up as arousal took over.
 
 His hand moved a bit faster. "Right, you worked hard. I guess you earned your paycheck, after all."
@@ -446,9 +446,9 @@ Leo let out a grunt, still trying to cover his mouth and Taiga felt his dick thr
 
 His hand also increased the pace with his own dick, reaching the climax shortly after and shooting his load straight into the ground.
 
-When Leo's shaft finally stopped twitching in his mouth, he pulled out his head and gulped the rest, looking up: Leo's expression was distorted in a mask of pleasure. 
+When Leo's shaft finally stopped twitching in his mouth, he pulled out his head and gulped the rest, looking up: Leo's expression was distorted in a mask of pleasure.
 
-He just managed to say "Did... did you really...?"
+He just managed to say, "Did... did you really...?"
 
 Taiga wiped his mouth with the back of his hand. "Yep."
 
@@ -461,7 +461,7 @@ Still in shock, Leo just nodded and grabbed the soap.
 ***
 
 At dinner, Taiga kept stealing glances at Leo, who looked more distracted than usual. He had this weird dreamy expression whenever someone wasn't talking to him.
-Taiga couldn't help but smile, until he caught Yoichi's unamused, knowing gaze. He hated how that freaking dog managed to look so perceptive, sometimes. 
+Taiga couldn't help but smile, until he caught Yoichi's unamused, knowing gaze. He hated how that freaking dog managed to look so perceptive, sometimes.
 
 "What?" he asked with a challenging tone.
 
@@ -469,7 +469,7 @@ Yoichi just rolled his eyes, muttering a "tch", and returned to his plate. God, 
 
 Taiga realized his mistake when he saw Yuri perking up slightly, her eyes going from Yoichi to Taiga. Then to Leo. Then they narrowed a bit.
 
-Mercifully, Yoshinori broke the temporary silence by asking Kieran "So, Kieran, how have you been these past few years?"
+Mercifully, Yoshinori broke the temporary silence by asking Kieran, "So, Kieran, how have you been these past few years?"
 
 Kieran looked up from his plate. "Mh? Oh, w-well... I basically jumped from job to job, but you know there aren't many jobs around here. So, I spent the last couple of years in the city, working in a warehouse..."
 
@@ -489,17 +489,17 @@ He scratched the back of his head and exhaled. "...because I kinda missed this p
 
 Kieran chuckled. "Yeah, pretty much."
 
-Leo nodded. "Yep, I get you.
+Leo nodded. "Yep, I get you."
 
 "If your auntie needs help, then what the hell are you doing here?" Yoichi grunted.
 
 "Yoichi," Goro warned.
 
-"N-No, it's alright sir Goro. She moved out last week, so most of the heavy lifting is already done. Actually, she was the one who suggested I come here."
+"N-No, it's alright, Sir Goro. She moved out last week, so most of the heavy lifting is already done. Actually, she was the one who suggested I come here."
 
-"Then, you can tell her that we are very glad for your help," Yoshinori cheerfully said .
+"Then, you can tell her that we are very glad for your help," Yoshinori cheerfully said.
 
-They kept talking about how camp had transformed since Kieran's last visit and how the scouts had saved it from bankruptcy a year ago. 
+They kept talking about how camp had transformed since Kieran's last visit and how the scouts had saved it from bankruptcy a year ago.
 Leo looked really interested. He listened carefully and asked lots of questions. Taiga was glad that none of them mentioned anything about his shortcomings of that year or the turmoil of the year before. And he was also glad that Kieran didn't ask anything either.
 
 He didn't speak much. Having Leo and Kieran at the same table at Camp Buddy felt absurd. If Lloyd knew anything about them, he would surely say that the universe was trying to tell him something. And, perhaps, this time Taiga could agree.
@@ -510,7 +510,7 @@ Taiga took a breath and smiled softly. He wouldn't admit it, but he was actually
 
 The walk back to the cabin was mostly silent. Leo walked beside Taiga, hands in his jacket pockets, his expression unreadable.
 
-When they closed the door behind them, Taiga carefully asked "You good?"
+When they closed the door behind them, Taiga carefully asked, "You good?"
 
 Leo turned while hanging his jacket. "Me? Yeah, why?"
 
@@ -528,7 +528,7 @@ Leo's smile softened a bit, but his expression stayed warm. "You look less tense
 
 Taiga smiled. Leo was so adorably easy to fluster.
 
-"Pfff you say that, but I bet you've been thinking about it all evening."
+"Pfff, you say that, but I bet you've been thinking about it all evening."
 
 "WHAT? NO!"
 
@@ -544,7 +544,7 @@ Leo's face emerged from the pillow. "Well, sorry if I had my first blowjob witho
 
 "Absolutely fucking no! I just... needed to process, alright?"
 
-Taiga chuckled again. "Yeah, fair." 
+Taiga chuckled again. "Yeah, fair."
 
 He sat on his bed and started changing into his pajamas.
 
