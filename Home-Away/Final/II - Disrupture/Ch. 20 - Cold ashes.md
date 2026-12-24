@@ -196,11 +196,9 @@ He nodded. "Well, beside saying sorry? Pretty much, yeah."
 
 Zoe took a sip from her cup. "Well, what you say mostly depends on what you want from him."
 
-"But I think you should give him an explanation. He deserves that, at the very least," Nora said.
+Taiga stared at his hands for a while. "...I liked what we had and I don't want to lose that."
 
-"Yeah, that much I figured. About what I want... I liked what we had and I don't want to lose that."
-
-Zoe spread her hands. "Then tell him! If that's the truth, what's wrong with that?"
+She spread her hands. "Then tell him! If that's the truth, what's wrong with that?"
 
 "Because... what if that's not what he wants?"
 
