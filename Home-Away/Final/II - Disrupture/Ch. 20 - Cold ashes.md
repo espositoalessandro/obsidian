@@ -192,7 +192,7 @@ Taiga took a deep breath.
 
 "You don't know what to say," Nora finished for him.
 
-He nodded. "Well, beside saying sorry? Pretty much, yeah."
+He nodded. "Well, besides saying sorry? Pretty much, yeah."
 
 Zoe took a sip from her cup. "Well, what you say mostly depends on what you want from him."
 
@@ -224,7 +224,7 @@ Zoe smiled. "You think we're stupid? Gosh, I was expecting you two to kiss at an
 
 Now Taiga's face was on fire. "I didn't call you to team up against me."
 
-Zoe chuckled, then the leaned forward and spoke more gently. "I just want you two idiots to be happy. But, Taiga, as much as I love you, sometimes you need to be slapped back to reality."
+Zoe chuckled, then leaned forward and spoke more gently. "I just want you two idiots to be happy. But, Taiga, as much as I love you, sometimes you need to be slapped back to reality."
 
 "Yeah," Nora continued, "you're incredibly talented at making a fool of yourself."
 
@@ -342,11 +342,11 @@ He stopped, biting on his lips.
 
 Taiga glanced at him and attempted an uncertain smile. "Y-Yeah. That too."
 
-Leo didn't smile back and did add anything else.
+Leo didn't smile back or add anything else.
 
-Taiga gulped even if his mouth was dry and continued, "I wanted to come back to you. The same night, I was standing like an idiot right outside your room. And I couldn't—"
+Taiga swallowed hard and continued, "I wanted to come back to you. The same night, I was standing like an idiot right outside your room. And I couldn't—"
 
-His throat closed up at the memory of hearing a sniff coming from his door.
+His throat closed up at the memory of hearing a sniff from inside Leo's room.
 
 "Fuck. I-I thought you were better off without me. I hurt you so fucking bad when you did nothing to deserve it."
 
@@ -354,7 +354,7 @@ His eyes were watering. God, he wasn't going to cry.
 
 Taiga looked away. He must be looking so pathetic right now.
 
-He took a couple of deep breaths, trying to calm himself down. "I understand if you don't want to see me anymore," he continued with a shaky voice, "I j-just... wanted you to know. That I'm so fucking s-sorry—"
+He took a couple of deep breaths, trying to calm himself down. "I understand if you don't want to see me anymore," he continued with a shaky voice. "I j-just... wanted you to know. That I'm so fucking s-sorry—"
 
 His voice broke and Taiga couldn't say anything else.
 
@@ -389,7 +389,7 @@ There was a pause.
 Taiga tried to take in the request. He knew Leo had every right to ask that. Yet, he still couldn't bring himself to answer properly.
 Taiga wiped another tear from his face and simply nodded.
 
-Leo's face softened. Slightly. 
+Leo's face softened. Slightly.
 
 "I was... really confused, Taiga. I spent all Sunday thinking I said something I shouldn't have. Then I started wondering whether I'd been reading it wrong all along."
 
@@ -397,7 +397,7 @@ He took a breath.
 
 "Like, I really believed that you pushed me away because... you know... the others might think you were... I-I dunno, into me or something and..." He paused a second. "...That it wasn't true."
 
-Guilt clawed Taiga's chest even harder than before.
+Guilt clawed at Taiga's chest even harder than before.
 
 "...It was actually the other way around," he finally said. "I ran off and pushed you away because I didn't want to see it. What I really..."
 
@@ -447,7 +447,7 @@ Taiga took another breath.
 
 "I thought he was being selfish. That he wanted me all to himself, while he accused me of simply forgetting we were even boyfriends in the first place. We were both so stupid and kept pointing fingers at each other instead of trying to work things out."
 
-"Then... the scoutmaster organized a sports event, and I decided not to team up with him. At some point, a guy from another team showed up covered in bruises and blood, and... said I did it. That I'd been threatening him not to participate, so we could win."
+"Then... the scoutmaster organized a sports event, and I decided not to team up with him. At some point, a guy from another team showed up covered in bruises and blood, and... said I did it. That I'd been threatening him to keep him from competing so we could win."
 
 Leo's expression now changed. "The fuck...?"
 
@@ -455,7 +455,7 @@ Leo's expression now changed. "The fuck...?"
 
 He kicked a stone on the pavement.
 
-"Things escalated into a brawl. The scoutmasters did their best, but the situation got quickly out of hand."
+"Things escalated into a brawl. The scoutmasters did their best, but the situation quickly got out of hand."
 
 The vivid image of that day was still incredibly clear in his mind. The worst day of his life.
 
@@ -491,7 +491,7 @@ He hesitated.
 
 "...Yeah."
 
-A minute passed, then Leo said "So, when you told me to go away because of what Aaron said..."
+A minute passed. Then Leo said, "So, when you told me to go away because of what Aaron said..."
 
 "It felt like the same shape. I managed to make friends here, despite my shitty temper. And seeing Aaron using that against me... against us... I feared that the same thing might happen again."
 
@@ -519,7 +519,7 @@ Leo was taken aback. "What? Why?"
 
 He let out a humorless laugh.
 
-"After that, The only ones who still called me friend literally slapped some sense into me and I had no other choice but to face the truth. And when I told Keitaro everything... he fucking forgave me again."
+"After that, the only ones who still called me a friend literally slapped some sense into me and I had no other choice but to face the truth. And when I told Keitaro everything... he fucking forgave me again."
 
 Taiga shook his head. He leaned back, resting his hands on the bench, looking up at the sky.
 
@@ -550,7 +550,7 @@ As if Leo could read his mind, he squeezed tighter, brushing his thumb against T
 
 "That's not up to you to decide, Taiga," he said.
 
-Taiga didn't say anything. 
+Taiga didn't say anything.
 
 Leo continued. "Whatever mistake you think you might make, I don't want you to choose whether it's too much for me."
 
@@ -585,7 +585,7 @@ They both chuckled for a moment.
 
 "Thanks. For telling me," Leo said.
 
-Taiga looked down at Leo's hand, still resting over Taiga's. He moved it a bit to gently squeeze his hand as well as he felt the same weird warmth inside he had felt at Pinetree. His thumb brushed the side of Leo's finger.
+Taiga looked down, then turned his palm up and squeezed Leo's hand gently. The same weird warmth he'd felt at Pinetree came back. His thumb brushed the side of Leo's finger.
 
 After a while, Leo shivered. "Welp. I don't know about you, but I'm freezing my ass off over here and I'm kinda starving. Food?"
 
