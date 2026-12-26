@@ -32,11 +32,11 @@ Taiga leaned back in his chair. The golden light of sunset shone through the win
 
 "Tch. Lazy dog."
 
-"Anyway, how are things on your end?"
+"Ahah! Anyway, how are things on your end?"
 
 "Not bad. The new classes are a bit more interesting than last semester's. Soccer is going well. Coach has been letting me play in official matches sometimes."
 
-"I know. Keitaro sent me some footage of your matches. I'm really impressed, Taiga. I understand nothing about soccer, but seeing you go from zero to playing official matches... I cannot help but feel really proud of you."
+"I know. Keitaro sent me some footage of your matches. I'm really impressed, Taiga! I understand nothing about soccer, but seeing you go from zero to playing official matches... I cannot help but feel really proud of you."
 
 Taiga smiled, despite himself. "Yeah, thanks."
 
@@ -44,7 +44,7 @@ Taiga smiled, despite himself. "Yeah, thanks."
 
 "It's... alright. I mean, it's nothing like the stuff Jin showed me last summer. But I don't hate it."
 
-"Ahah, I can imagine. University has a way of making things more... interesting than they look initially."
+"Heh, I can imagine. University has a way of making things more... interesting than they look initially."
 
 "Yeah, you could say that."
 
@@ -52,7 +52,7 @@ Taiga smiled, despite himself. "Yeah, thanks."
 
 "Pfft. Hiro complained even in the camp kitchen."
 
-"Well, who knows, maybe next time he'll complain less. By the way, I'm assuming you'll be coming on your own since I haven't heard from the rest."
+"Well, who knows, maybe next time he'll complain less! By the way, I'm assuming you'll be coming on your own since I haven't heard from the rest."
 
 "Yeah, our spring breaks are scheduled differently. Keitaro told me he was considering coming, but his break is in three weeks or something."
 
@@ -64,7 +64,7 @@ Yoshinori laughed. "Looks like you've made lots of friends there."
 
 He glanced at Caleb's empty chair. "...Yeah, a few."
 
-"I'm so glad to hear that. Well, if you want to bring someone with you, just tell me."
+"I'm so glad to hear that. Well, if you want to bring someone with you, just tell me!"
 
 "W-what?"
 
@@ -146,7 +146,7 @@ When the game ended, Taiga dropped his joycon on the couch and looked at Leo in 
 
 "Later, now I'm hungry."
 
-"Alrighty. A pizza would be nice right now, wouldn't it?"
+Leo grinned. "Alrighty. A pizza would be nice right now, wouldn't it?"
 
 Taiga squinted his eyes. "Just you wait for it."
 
@@ -242,7 +242,7 @@ Taiga closed his laptop and put it in his bag. "That's professors specialty."
 
 "Why don't you just go home?"
 
-Leo grabbed his bag and they started toward the exit. "I thought about it, but... would that really make sense? I mean, I'd spend three to four days traveling and spend a ton of money for what? Six or seven days at home?"
+Leo grabbed his bag and they started toward the exit. "I thought about it, but... would that really make sense? I mean, I'd spend three to four days traveling and a ton of money for what? Six or seven days at home?"
 
 "Right."
 
@@ -284,17 +284,17 @@ Leo stared at his empty cup for a couple of seconds. "I wonder why people cannot
 
 He leaned with his back to the chair. "Well, send me photos. It's gonna be pretty boring around here."
 
-Taiga fiddled with his cup for a second. His heart was now doing something stupid enough that he almost got angry at it
+Taiga fiddled with his cup for a second. His heart was now doing something stupid enough that he almost got angry at it.
 
-"W-Well, you could... uh..."
+"Well, you could... uh..."
 
-Leo looked up. "...What?"
+Leo looked up. "What?"
 
 Come on, stupid brain. He cleared his voice and tried again.
 
 "You could come... if you want."
 
-"Where- wait, you mean... with you? At Camp Buddy?"
+"Where—wait, you mean... with you? At Camp Buddy?"
 
 Taiga gulped and nodded.
 
@@ -320,7 +320,7 @@ For a moment, the instinct of softening it almost took over. Camp always needed 
 
 “...Yeah.”
 
-Leo went quiet, not long, just enough that Taiga felt it. Then:
+Leo went quiet, not long, just enough that Taiga felt it.
 
 “Yeah. Okay.”
 
@@ -364,7 +364,7 @@ He found Yoshi's contact and called him.
 
 "But of course! I'm glad. Will you share the cabin?"
 
-"Uh... I-I suppose?"
+"Uh... I suppose?"
 
 "Good, will they help as well?"
 
@@ -429,7 +429,7 @@ Taiga lightly kicked him under the table and smiled.
 **Leo:** you ready?
 
 **Taiga:** no
-**Taiga:** how tf did you tie these fkin sandals
+**Taiga:** how tf did you tie these fuckin sandals
 
 **Leo:** badly probably
 **Leo:** laces should go all the way up to your shin
@@ -495,7 +495,7 @@ Another big guy appeared beside him. Even bigger than Bryce, if possible, with r
 
 "Tch. I hate wasting time," Bryce spurted.
 
-The bigegr guy ignored him. "Hello, I'm Derek. Don't mind this hothead here, I apologize for his rudeness. I assume you guys are from the Apollo Soccer Team?"
+The guy ignored him. "Hello, I'm Derek. Don't mind this hothead here, I apologize for his rudeness. I assume you guys are from the Apollo Soccer Team?"
 
 "That's us!" Evan said.
 
@@ -509,9 +509,9 @@ A tall guy with brown skin, sharp eyes and purple hair put a hand over Yuuto sho
 
 "Oh, my. Yuuto, why didn't you mention you were hiding such a group of cuties?"
 
-"C-Cuties?" Leo said.
+The group went silent for an embarrassing second. "C-Cuties?" Leo said.
 
-The guy stared at him for a second in a way that Taiga didn't like.
+The guy stared at him in a way that Taiga didn't like.
 
 "Yeah, definitely. And a little sunshine as you fits almost perfectly in the description, I'd say~"
 
@@ -590,7 +590,7 @@ They squeezed their way out to join them. By the time they got there, Zoe had fo
 
 Zoe raised her cup. "Cheers!" 
 
-Taiga took a sip. Why does anyone put so much sugar in drinks? It was more enjoyable than whatever shit Enzo tried to make at Apollo, anyway.
+Taiga took a sip. Why do everyone put so much sugar in drinks? It was more enjoyable than whatever shit Enzo tried to make at Apollo, anyway.
 They chatted a bit while resting on a low wall at the edge of the entrance area, far enough from the speakers to be able to talk without shouting.
 
 "...and when he saw me, he asked me for a dance. I was, like, alright? I mean, it sounded normal. Then two minutes later he suddenly tried to kiss me! Me!"
@@ -630,9 +630,9 @@ He lost track of time. His eyes kept bouncing from Leo's face and his exposed ch
 Eventually the group separated. Zoe wanted another drink and Nora went with her. Taiga and Leo stayed there, dancing together. At some point, Leo grabbed Taiga's hands and shouted something that resembled a "follow me". He tried, but Leo didn't seem to know what he was doing, and they ended up doing something goofy enough to make them burst in laughing.
 
 When they recovered, their hands didn't leave. Leo raised his head, looking at him. He was close, really close. His laugh had settled into a warm smile.
-For a while, Taiga just lost himself into his eyes. Taiga let go of Leo's hands and rested his own on Leo's waist, his fingers brushing warm, bare skin. Leo looped his arms around Taiga's neck. They swayed like that for a while.
+For a while, Taiga just lost himself into his eyes. He let go of Leo's hands and rested his own on Leo's waist, his fingers brushing warm, bare skin. Leo looped his arms around Taiga's neck. They swayed like that for a while.
 
-He could feel Leo's hand over his bare shoulder, caressing his skin. His face was even closer now. Taiga's glanced at his mouth, which was the most compelling thing in the universe while also being the scariest right now.
+He could feel Leo's hand over his bare shoulder, caressing his skin. His face was even closer now. Taiga's glanced at his mouth, which was the most compelling thing in the universe... while also being the scariest right now.
 His heart rushed hard and his breath started to become irregular. He instinctively retracted by a tiny bit and froze.
 Leo blinked for a second, then his smile came back. He leaned over his ear. 
 
@@ -646,7 +646,7 @@ God. He could finally hear his voice again. He could also hear his ears whistlin
 
 They sat in silence for a moment.
 
-Leo was fiddling with the cup in his hand. "Anyway."
+Leo was fiddling with the cup in his hand. "So..."
 
 "Mh?"
 
@@ -680,7 +680,7 @@ Leo laughed hard. "NO! I ACCEPT THE WILDERNESS!"
 
 "You'll be found dead in the woods on the second day."
 
-"Wh- Are there, like, wolves or bears?"
+"Wh—Are there, like, wolves or bears?"
 
 Taiga blinked. "What if I say yes?"
 
@@ -698,7 +698,7 @@ Taiga said nothing. A second later, Leo's eyes widened.
 
 "GAH! I didn't mean—I d-don't know why I even said that. Forget it."
 
-"Y-you mean you never...?"
+"You never...?"
 
 It was dark, but Leo's face had become red enough for Taiga to notice anyway.
 
@@ -710,13 +710,13 @@ Taiga looked down. He had never thought about it. About Leo's previous private l
 
 He took a breath and forced a normal voice. "I see."
 
-They sat quietly for a while. Taiga finished his water.
+They sat quietly for a while.
 
 Leo drained his cup. "Well, I hope Nora was able to cheer Zoe up a bit."
 
 Taiga looked up at the dance floor and his eyes widened. "I think... she did."
 
-"What- OH."
+"What—OH."
 
 The girls were standing at the edge of the crowded floor, not far from them, passionately making out.
 Like, really passionately. With hands going everywhere. Heck, they were almost eating each other.
