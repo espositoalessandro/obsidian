@@ -376,25 +376,23 @@ Lloyd laid the drawings out and showed them how he'd divided the section of the 
 
 Darius pointed at the stack of wood.
 
-Yoichi followed his finger. "Fuck."
+Yoichi followed his finger. "Ugh."
 
-"Come on. I'll take Taiga with me to cut the pieces. The rest of you can start on the bases with Lloyd."
+"I'll take Taiga with me to cut the pieces. The rest of you can start on the bases with Lloyd."
 
-"Finally, lumber!" Leo exclaimed, grabbing his gloves.
+"Finally, the promised lumber!" Leo exclaimed, grabbing his gloves.
 
 Taiga shook his head at him and followed Darius to the workbench.
 
 They spent the first few minutes going over the cut list. There were quite a few pieces of the same length, so once Darius had checked the first couple of measurements, Taiga could mark out the rest while he cut them.
 
-"You're in practice," Darius remarked after a while.
+"You're still in practice," Darius remarked after a while.
 
 "Hm?"
 
-"Your marks are good. You haven't been doing this at college, have you?"
+"Your marks are good. Keep it up."
 
-"Nope. Just the odd thing that needed fixing in my room."
-
-"Well, keep it up."
+"Thanks, Dar."
 
 Taiga smiled to himself and reached for the next board.
 
@@ -416,8 +414,7 @@ Taiga chuckled. "Tell me about it."
 
 He handed Darius the board and picked up the next one.
 
-Kieran hadn't acted like that when he'd arrived yesterday. Taiga could barely remember seeing him laugh without looking around afterward to see whether it was alright.
-
+Yesterday, Taiga could barely remember seeing Kieran laugh without looking around afterward to see whether it was alright.
 He looked again. Kieran had got hold of the tape measure and Leo was helping him check the frame while Lloyd talked them through something on the plan. Yoichi was still grumbling, although he was holding his side perfectly steady.
 
 Taiga smiled and turned his attention back to the workbench.
@@ -430,7 +427,7 @@ Leo came over as Taiga was brushing sawdust off his jacket.
 
 "I cut the wood."
 
-"WE made those!"
+"Yeah, but *we* made those!"
 
 Taiga laughed. Fine, he could have that one.
 
@@ -458,9 +455,9 @@ Taiga put his hands in his pockets. "I didn't say anything."
 
 They had just returned the tools to the maintenance shed when Leo came out carrying a soccer ball.
 
-"Yoichi!"
+"Guys!"
 
-"No."
+Yoichi groaned. "No."
 
 "You don't even know what I'm going to say!"
 
@@ -502,23 +499,21 @@ Kieran chuckled. "Alright, I think I got it."
 
 Leo walked over to his side and held out a hand for a high five. "You're with me, then. Taiga, don't cheat."
 
-"Why would I cheat?"
+"How would I cheat?"
 
-"You know why."
+"Dunno. Just don't."
 
 Taiga turned to Yoichi. "Don't use your hands."
 
-"Fuck off."
+"Yeah, I got that."
 
 It took them a while to get an actual rally going. Yoichi's first attempt went straight into the net, and his second went so far over it that Kieran had to run outside their makeshift court to get the ball.
-
-It came back rolling along the grass.
 
 "Guys," Leo said, trying not to laugh, "we're going to have to start a bit further apart, or somebody's going to leave with a broken nose."
 
 "Tell that to him." Taiga pointed at Yoichi.
 
-"Hey, I'm learning!"
+"I never played, the fuck did you expect, Dynamite?"
 
 "Try learning faster."
 
@@ -552,15 +547,13 @@ Taiga sent it in Kieran's direction again. Kieran stumbled backward and missed i
 
 "Jesus Christ!" Kieran laughed, getting to his feet.
 
-"Bro, give him a second!" Leo exclaimed, still laughing.
+"Come on, give him a second!" Leo exclaimed, still laughing.
 
 "I'm not playing in slow motion for him!"
 
 "Oh, I'm so gonna get you for that, Taiga," Kieran said.
 
-Taiga looked up.
-
-"Come on, then."
+Taiga looked up. "Come on, then."
 
 Kieran took up a position a little further back this time. Leo served and Yoichi sent the ball back in a rather unorthodox fashion with the outside of his boot. Kieran let it bounce, then flicked it over to Leo, who returned it to him instead of immediately going for the other side.
 
@@ -580,15 +573,13 @@ Kieran was laughing so hard that he nearly fell over when Leo shook him. Yoichi 
 
 "Tch. Sunball, serve that shit again!"
 
-Taiga caught Kieran grinning at him from across the net and raised a finger at him.
+Taiga caught Kieran grinning at him from across the net.
 
-"You lucky bastard."
+"That was luck, you bastard."
 
 "Hey, it still counts!"
 
 "Yeah, yeah."
-
-He couldn't help but laugh as well.
 
 Their first game ended eleven-nine in Taiga and Yoichi's favor. Yoichi celebrated by calling the other two a collection of insults, which Leo responded to by immediately demanding a rematch.
 
@@ -606,21 +597,15 @@ Kieran was lying flat on the grass with his eyes closed.
 
 He held up a thumb.
 
-Taiga laughed and offered him a hand. Kieran took it and Taiga pulled him to his feet.
+Taiga offered him a hand. Kieran took it and Taiga pulled him to his feet.
 
 "Not too bad for your first time."
 
 "Yeah, well, you could've gone a bit easier on me, you know?"
 
-"Don't count on it."
+"You wish."
 
 Kieran chuckled. "Right. Stupid of me to hope."
-
-Leo came over carrying the ball under his arm. "Hey, Taiga. You know we're gonna lose to these two if they practice, right?"
-
-"Then don't teach them any more."
-
-"Deal."
 
 ***
 
