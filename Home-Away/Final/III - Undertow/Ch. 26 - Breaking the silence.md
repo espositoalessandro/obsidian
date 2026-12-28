@@ -241,11 +241,9 @@ Leo came over as Taiga was brushing sawdust off his jacket.
 
 "Look, look! We made those!"
 
-"I cut the wood."
+Taiga chuckled at how proud and excited he sounded.
 
-"Yeah, but *we* made those!"
-
-Taiga laughed. Fine, he could have that one.
+"Yeah, I can see."
 
 Darius went to check the frames with Lloyd and Taiga followed with the last pieces they'd cut. One of the bases needed moving a little, so he took one corner while Kieran lifted the other.
 
