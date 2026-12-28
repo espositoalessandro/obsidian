@@ -1,441 +1,667 @@
-### Chapter 25 - Old ground
+### Chapter 26 - Breaking the silence
 
-"I didn't expect to see you here."
+Taiga woke up to the sound of something hitting the floor.
 
-Kieran adjusted the basket against his hip. There were eggs in it and a bag of apples. Taiga looked at those for a second while he got his voice to work.
+"Coño."
 
-"I could say the same."
+He opened his eyes. Leo was sitting on the edge of his bed with one sock on, reaching underneath it for his phone.
 
-"My aunt moved out here last year. I'm staying with her for a few days."
+"What are you doing?"
 
-"I see."
+"Trying to turn off my alarm."
 
-Kieran ran his thumb along the basket handle. "H-How about you?"
+"It's off."
 
-"I'm at the camp."
+"Yeah, I turned it off and then I dropped the whole damn thing."
 
-"Oh. I thought it was closed outside of summer."
+Taiga chuckled and sat up. Leo eventually emerged from under the bed holding the phone, along with a sock that apparently belonged to him.
 
-"It is, technically." Taiga shifted his grip on the onions. "Preseason work."
+"Oh, there it is!"
 
-"So they put you to work."
+"You're disgusting."
 
-"Obviously they did."
+"It's clean!"
 
-Something small moved across Kieran's face. Almost a smile. "That sounds about right."
+Leo went to put it on, stopped to inspect it again, and then put it on anyway.
 
-Taiga had forgotten how easily he said things like that. Like he knew exactly how Taiga had ended up in a supermarket on a Tuesday with a bag of onions cutting into his fingers.
+By the time Taiga had finished getting dressed, Leo had found the movie he'd downloaded before they left Olympus.
 
-A cart rattled around the end of the produce display. Leo had the tomatoes in one hand. He slowed when he saw Taiga's face, then pulled the cart in close to the onions to let someone past.
+"We still haven't watched this, by the way." He turned the phone toward him. "Wanna watch it tonight? I mean, assuming we don't have to cut down any more trees."
 
-"This is Leo," Taiga said.
+"On that thing?"
 
-"Hey."
+Leo looked offended. "It's a perfectly decent screen!"
 
-"I'm Kieran." He shifted the basket to shake Leo's hand. "You're a scout too?"
+"Yeah, for one person."
 
-"No, we go to college together," Taiga said. "Same football team."
+"We'll survive." Leo slipped the phone into his pocket. "Come on, I'm hungry."
 
-"Oh, you went to college? That's cool."
+Taiga smiled and followed him outside.
 
-"Yeah. We study computer science together at Olympus."
+The sun was already shining through the trees, although the morning air was still cold enough to make Taiga zip up his jacket. They reached the mess hall to find Lloyd and Darius sitting at the end of the table with the plans for the sports ground spread out between them. Lloyd had put an empty mug on each corner of the largest sheet to keep it flat.
 
-Why had he added that? Nobody had asked. Leo put the tomatoes down next to the eggs.
+"Morning, guys! Come here for a second," he called.
 
-"How long are you staying?" Kieran asked.
+"I haven't even got my coffee yet," Taiga complained.
 
-"Until Sunday."
+"Oh, this will only take a minute."
 
-"Oh. The whole week, then?"
+Darius moved a chair out of the way. "Get your coffee."
 
-"That's usually what spring break means."
+"Thank you, Dar."
 
-Kieran looked up. For half a second Taiga could almost hear the answer Kieran would've given him three summers ago.
+"That was for Taiga."
 
-"Right," Kieran said. "Fair enough."
+Leo laughed and went to get two mugs from Aiden. Taiga leaned over the table. Lloyd had drawn a series of rectangular blocks, with a couple of dotted lines in between them.
 
-Taiga rearranged the onions in the bag. The one at the top had a soft patch he'd missed. He put it back on the pile and picked another.
+"Okay. We don't necessarily have to put the same things back where they were," Lloyd explained. "We've got to rebuild half of these anyway, so I was thinking we could change the layout a little."
 
-"Anyway, you're probably in the middle of something," Kieran said.
+"You mean the whole course?"
 
-"We still have half the store."
+"Nah, just this section." He ran his finger along the drawing. "I want to keep the climbing rope where it is. The blocks leading to it are all pretty similar, though."
 
-Leo looked down at the cart. "We have most of it."
+Taiga studied the space on the plan. He remembered having to slow down halfway through that stretch because the blocks were so close together. "Why don't we offset some of them? You could have one on this side and one over here, so you actually have to change direction."
 
-Taiga glanced at him.
+Leo put Taiga's mug beside his hand. "Ooh, could we make it so you have to choose which way to go? Like, two different ways of getting across the same section?"
 
-"But we do still need coffee," Leo added.
+Lloyd immediately reached for his pencil. "Now that's interesting."
 
-"Right. I won't keep you." Kieran shifted his basket. His eyes went to the bridge of Taiga's nose. "It was good to see you."
+"Guys, remember some of the scouts are small," Darius said.
 
-Taiga tightened his grip on the bag.
+"Well, yeah. We could have some shorter steps or something on one side, then bigger ones on the other."
 
-"...Yeah. You too."
+"Why would anyone take the longer route?" Taiga asked.
 
-Kieran nodded. Then he turned to Leo. "Nice meeting you."
+"Because they have shorter legs, Taiga."
 
-"You too."
+He looked at Leo. "Then make the harder one faster."
 
-Kieran stepped around the cart and continued toward the next aisle. Taiga watched him go until the shelves blocked him from view. Then he put the onions in the cart.
+"Exactly!" Leo tapped the drawing. "Look, we're designing games already."
 
-"Did you find the tomatoes?"
+"You're building things for me to clean," Yoichi grunted as he walked past them with his plate.
 
-Leo picked up the bag again. "I found some that meet Aiden's impossible standards."
+"Yoichi! Good morning, too!" Lloyd waved him over. "Hey, what did you think of the old course? Anything you'd change?"
 
-"Good. Coffee's on the other side of the store."
+"That shitty rope burns your hands."
 
-"Lead the way."
+"It's a climbing rope."
 
-They saw Kieran again at the checkout, two lanes over. Kieran lifted his hand. Taiga nodded back and held the milk upright while Leo made room for it in one of the bags.
+"Then why'd you fucking ask?"
 
-Outside, the air had cooled. Taiga took two bags and Leo took the other two. They made it as far as the pharmacy before Leo brought up the groceries again.
+Darius covered his mouth with his mug. Taiga and Leo exchanged an amused glance.
 
-"Aiden is absolutely going to tell us we bought the wrong onions."
+Kieran came up to the table a moment later, carrying his breakfast. Lloyd moved one of the plans so he could see what they were discussing.
 
-"He'll use them anyway."
+"Oh, you're changing the course?"
 
-"That isn't the point. He wrote *good onions* like we were entering a competition."
+"That's the idea. Come, you've used it too. You got any suggestions?"
 
-"You picked the tomatoes. You can still win on those."
+"Uh..." He looked at the drawing for a while. "Well, if there are two different routes, shouldn't they have somewhere to meet at the end? Otherwise you'd have to wait for one scout to finish before sending the next one."
 
-"That's true." Leo considered it for a few steps. "Do you think he'll formally acknowledge it if they're good?"
+"Good point. We can make that last platform a little wider." Lloyd started sketching again. "Dar, can we do that with the wood we got yesterday?"
 
-"No."
+Darius took the pencil from him and wrote something along the edge of the platform.
 
-"I'm gonna ask him to."
+"Yes, if you stop increasing the size of everything."
 
-They crossed the road. Leo shifted a grocery bag higher against his hip. Taiga had expected a question about Kieran by now. He'd tried out two answers in his head since the checkout and got stuck halfway through the first sentence both times.
+By the time Aiden brought the toast out, there were more scribbles around the new blocks than there were actual blocks on the drawing.
 
-By the time they reached the camp arch, Leo had moved on to whether Aiden would let him make garlic bread.
+Lloyd leaned back and surveyed his work with a satisfied expression. "Alright, we'll take care of the drawings this morning. The four of you can go and finish up at the pool after breakfast. That should give us enough time to get something ready for you after lunch."
+
+"Wait, I thought I was gonna build something today," Leo said.
+
+"You will."
+
+"I've already cleaned lanterns, windows, trees..."
+
+"Trees?" Kieran repeated, confused.
+
+"Don't ask," Taiga told him.
 
 ***
 
-Aiden accepted the groceries with the severity of a customs officer. He checked the onions first. Leo stood at the kitchen counter waiting his turn with the tomatoes, as if he hadn't been the one making fun of the whole system on the way back.
+The last of the water was gone by the time they reached the pool. Yoichi unlocked the gate and went in to get the brushes that he and Kieran had left by the changing rooms.
 
-"And those?" Leo asked at last.
+There was dirt all over the bottom, most of it concentrated near the drain. Apparently they'd got rid of the leaves the previous day, so at least they wouldn't spend the morning fishing those out.
 
-Aiden took out a tomato and turned it over in his hand. "Good tomatoes."
+"Right. We did this side yesterday," Kieran said, pointing at the shallow end. "Yuri went over the tiles, but we didn't manage to get all the dirt off the bottom."
 
-"I knew it." Leo turned to Taiga. "I want that formally recorded."
+Taiga took a brush from Yoichi. "Let's do the sides first and then rinse everything down."
 
-Taiga laughed. Fine. That one was deserved.
+"Got it!" Leo said, taking another one.
 
-"You two take a fucking vacation in there?" Yoichi asked from the kitchen doorway. He had sawdust in his hair.
+Getting all four of them down there turned out to be rather inconvenient. The long handles kept getting in each other's way, and Yoichi got increasingly pissed off every time someone came within reach of his brush.
 
-"We made it back before six."
+"Fucking hell, Sunball. That bit's done."
 
-"Felt longer."
+"There's still stuff here."
 
-Leo handed him the dish soap. "Missed me?"
+"That's a stain on the tile, dumbass."
 
-"You wish."
+"Oh."
 
-"I'll take it."
+Taiga grinned and continued scrubbing his section.
 
-At dinner, Aiden set a bowl of pasta in the middle of the table. "Your friend has good priorities," he told Taiga.
+He'd been working along the same wall as Kieran for a while, although neither of them had said much beyond asking the other to move or pass something. Every time their sections met, Kieran moved further along the wall to let Taiga finish first.
 
-"I asked one question," Leo said.
+At some point Leo came over, trying to get a particularly stubborn patch of dirt out from between two tiles.
 
-"And it was the right question."
+"Taiga, how do you get this off?"
 
-Yoichi pulled his chair in. "You sighed about pasta."
+Taiga took his brush and went over the patch a few times at an angle.
 
-"That was private."
+"There."
 
-"You did it next to me."
+Leo stared at the clean spot. "...Fuck. I was doing that for a whole minute."
 
-"That doesn't make it public."
+"Yeah, because you're brushing the damn tile, not what's between them."
 
-Aiden put a little more in Yoichi's bowl on his way around the table. Yoichi ate it without another word.
+"Well, excuse me, Mr. Three Years of Experience."
 
-Lloyd came in with a roll of drawings under his arm and sat across from Goro. He managed about three bites before he cleared the bread basket out of the way and spread a sheet across his end of the table.
+"Experience my ass."
 
-"Well," he said. "I finished the assessment of the sports ground. It needs an overhaul."
+Leo turned to Kieran. "Was he always this patient when he taught people stuff?"
 
-Darius moved his glass onto a corner of the sheet. "Tell them about the blocks first."
+Kieran opened his mouth to answer, glanced at Taiga and hesitated.
 
-"I was going to ease into it."
+"Oh, God, no."
 
-"How bad is it?" Yoshinori asked.
+Taiga raised his eyebrows.
 
-"Most of the blocks on the obstacle course need rebuilding," Lloyd said. "We kept putting them off while we were doing the renovations. Now some of the boards are rotten and the frames are coming loose."
+Leo immediately started laughing. "Really? Tell me more."
 
-"That was supposed to be on the list for cleaning," Goro said.
+"Well, there was this thing we used to do where we'd have to practice setting up a tent in groups. He'd get really pissed off if somebody didn't get the poles out fast enough."
 
-"It was." Lloyd slid the drawing toward him, and Darius lifted his glass out of the way.
+"Someone has to hold the tent up!" Taiga argued.
 
-Taiga leaned forward. Lloyd had marked most of the blocks on the plan with an X. When he'd taken Leo past the course on Sunday, the worst he'd noticed was the chipped paint.
+"Yeah, well, he was usually the one holding it, so he'd just stand there yelling instructions at everybody."
 
-"How many can we keep?" he asked.
+"I remember that shit," Yoichi said. "Wouldn't let anybody else touch the damn thing."
 
-"A few," Darius said. "We'll start with the worst ones tomorrow and see what we can save."
+"Because you were trying to put the shorter poles through the roof!"
 
-"There's the pool, too," Darius said.
+"Psh. They looked the same."
 
-Yoichi laid down his fork. "Why the fuck did you say that looking at me?"
+"They were color-coded!"
 
-"Because you have the keys."
+Kieran snorted. He was about to say something, but he started laughing again instead.
 
-"The pool needs draining and scrubbing," Lloyd said. "The filter's clogged with leaves and dirt. We'll have to clear that out too."
-
-"I can help with that after I finish in the equipment room," Yuri said. "Did anybody take the long-handled brushes out of the shed?"
-
-"I saw them when we did inventory," Leo said. "Behind the paddles."
-
-Yoshinori turned his clipboard over. "All right. Tomorrow we start on the blocks and get the pool draining. Goro, can we put off the rest of the cabin checks?"
-
-"Until next week, as long as the ones we are using have been checked."
-
-"They have." Yoshinori made a note. His pencil hovered above the next line. "We'll still need another pair of hands. Yoichi could use someone at the pool while Yuri finishes in the equipment room."
-
-Yoichi looked around the table. "Anybody who volunteers right now gets my dessert."
-
-"You ate yours while I was making dinner," Aiden said.
-
-"Then you'd better get me another one."
-
-Lloyd turned the drawing so Leo could get a proper look at it. Taiga held down the corner while Leo found the path they'd taken on Sunday.
-
-After dinner, Leo dried dishes beside Taiga. Their elbows knocked while Taiga was rinsing the last bowl. He almost said Kieran's name then. Leo reached for the bowl, and Taiga handed it over.
-
-***
-
-On Wednesday morning, Taiga and Leo were finishing their coffee in the mess hall while Yoshinori went over the assignments with Yoichi. Taiga heard a car coming up the gravel drive and looked out. He didn't recognize it.
-
-"Are we waiting for someone?"
-
-"One more volunteer," Yoshinori said. He put down his pencil and went outside.
-
-From the window Taiga could just see the driver's door open. A boot came down onto the gravel, then the rest of Kieran. He had a duffel over one shoulder and a pair of work gloves tucked into one hand.
-
-Taiga set his mug down and went out. Leo followed him as far as the steps.
-
-Yoshinori went straight up to the car. "Good morning, Kieran. Thanks for coming."
-
-Lloyd and Darius came out of the maintenance shed. Lloyd was sharpening a pencil with his pocketknife.
-
-Kieran closed the car door. When he saw Taiga coming down the path, he lifted the hand with the gloves in it a little.
-
-"Morning, Taiga."
-
-"What are you doing here?"
-
-Kieran looked down at the gloves. "I called Scoutmaster Yoshi last night."
-
-"He asked if we still needed volunteers," Yoshinori said. "Yoichi needed someone with him at the pool."
-
-"You could've told me." Taiga kept his voice down. Lloyd stopped sharpening his pencil.
-
-"You'd already gone back to the cabin when he called," Yoshinori said. "I should have caught you before breakfast."
-
-Kieran adjusted the strap of his duffel. "Seeing you yesterday was a surprise for me too. I kept thinking about it after I got home. You said preseason had started, so I thought maybe I could help."
-
-"You drove out here because you saw me buying onions."
-
-Kieran's mouth twitched. "When you say it like that, it sounds stupid."
-
-"It sounds stupid either way."
-
-Kieran had started to smile. He stopped and pinched the edge of one glove between his fingers.
-
-"I thought about messaging you first," he said. "I didn't know if that would make it worse."
-
-"It probably would've."
-
-"Yeah. That's what I figured."
-
-Yoichi came out and stood beside Leo. "Tch. You gonna stand in the road all morning, or did you actually come here to work?"
-
-Kieran looked up. "Hey, Yoichi."
-
-"Been a while."
-
-"Yeah."
-
-Yoichi nodded toward Kieran's hand. "Those gloves better not be decorative."
-
-"They're not."
-
-"Good."
-
-Yuri came around the side of the mess hall with an armful of towels. She slowed when she saw Kieran.
-
-"Hey, Kieran."
-
-"Oh. Hi, Yuri."
-
-She shifted the towels to one arm so she could wave properly. "Welcome back to Camp Buddy."
-
-"Thank you."
-
-Yuri glanced at Taiga and continued down the path. He was glad she'd kept walking.
-
-"You can leave your things in Cabin Three," Yoshinori told Kieran. "Yoichi, take him down to the pool after that. Yuri will join you when she's done."
-
-"Fine." Yoichi started down the steps. "If he can keep up."
-
-"Taiga, Leo, you're with Darius at the course," Yoshinori continued. "Lloyd will bring you his drawings."
-
-Leo backed up a step to let Yoichi pass. "Got it."
-
-Taiga had been bracing himself for the moment Yoshinori asked him if this was all right. Yoshinori went back inside for his clipboard. Across the yard, Yoichi was asking Kieran if he remembered which way Cabin Three was.
-
-***
-
-Darius led them across the running track to the obstacle course. The climbing rope hung at the far end, and Taiga could see the pool through the fence. The painted blocks still looked the way they had on Sunday. Then Darius pushed down on the nearest one and the top shifted under his hand.
-
-"Start with this one," Darius said. He pointed out the boards he'd already loosened. "Stack anything we can reuse by the fence. I'll check the frame."
-
-Leo picked up a pry bar from the grass. "This one?"
+Leo pointed his brush at Taiga. "Oh my God. That's literally how you are when we're doing labs."
 
 "What?"
 
-"The pry bar."
+"You do it yourself and then you complain that nobody's helping."
 
-"Yeah."
+"That's not true."
 
-Leo handed it over. Taiga grabbed it too quickly and bumped Leo's knuckles.
+"Uh-huh."
 
-"Sorry," he said.
+Taiga took the brush back from Leo and shoved it into his hands. "Clean the fucking tile."
 
-He wedged the bar under the first board. The soft end split with a crack.
+Leo grinned. "Yes, sir!"
 
-"Easy," Darius said. "We can still use the other end of that one."
+Kieran was still chuckling when he went back to his section of the wall. Taiga glanced at him, then went back to his own.
 
-"It's rotten."
+Well, shit. It *had* taken a lot of effort to get that stupid tent up.
 
-"At one end."
+Once they'd finished the sides, Yoichi went to look for Yuri to ask where they could hook up the hose. Taiga stayed in the pool with Kieran and Leo, sweeping the dirt they'd loosened toward the middle.
 
-Taiga moved the bar farther up. Leo crouched at the other end to hold the board steady. The rest came up in one piece, with the wood torn around the old nail holes.
+"There's a bit behind you," Kieran said.
 
-The pool gate banged while Taiga and Leo were getting the next board ready to carry. Beyond the fence, Yoichi went past with two long-handled brushes. Kieran followed with a bucket in each hand. He swung one out of the way of the gatepost as he passed. He and Taiga used to try to squeeze through that gate at the same time and bang their buckets together. When Taiga looked down, Leo had his end of the board up and was waiting.
+Taiga turned. "Where?"
 
-"You know you look really pissed, right?" Leo said.
+"Under the step."
 
-"Yeah, I know."
+"Oh. Can you get it from there?"
 
-"Okay. I can put this down if you need a minute."
+"Yep."
 
-Taiga got his hands under his end of the board. "I've got it."
+Kieran reached around with his brush and Taiga dragged the pile toward himself as it came loose.
 
-They carried it over to the fence. Taiga kept his fingers under his end until Leo nodded, then lowered it with him. The split ran farther up the board than he'd thought. Darius came over and drew a line across it in pencil.
+They were halfway through the bottom when Yoichi came back with Yuri and a long green hose that looked like it had been through several wars.
 
-"We can cut it here."
+"Found it!" Yuri called.
 
-Taiga went back for the next one. It took another three trips to clear the top of the block. When he came back with the last board, Leo had sorted the pile so the ones Darius wanted to cut were all on one side.
+"About time," Taiga said.
 
-"What about this?" Taiga asked.
+"Hey! It was stuck under a whole stack of boxes!"
 
-Leo pointed to the smaller stack. "That one's good."
+Yuri handed the end of the hose to Leo, who happily climbed up to the edge of the pool. He held it in place while Yoichi went to turn on the water.
 
-Taiga put it down. "Thanks."
+There was a kink somewhere along the hose, though, and by the time Leo realized it, he was holding the end right in front of his face to see if anything was coming out.
 
-Near noon, Yoichi's voice carried over from the pool path.
+"Leo, watch—"
 
-"MIND THE FUCKING HOSE!"
+Too late.
 
-"A LITTLE LATE FOR THAT!"
+"AH! FUCK!"
 
-Yoichi came around the fence first, carrying an empty bucket. Kieran followed with one pant leg soaked nearly to the knee.
+Taiga burst out laughing. Leo turned away, rubbing the water out of his eyes. Kieran was trying to hide his face behind his sleeve and failing miserably.
 
-"Dumbass tripped over the hose," Yoichi said. "Half a bucket down his boot."
+"YOU DID THAT ON PURPOSE!" Leo shouted up at Yoichi.
 
-"It's fine." Kieran pulled the wet fabric away from his ankle. "Filter's clear."
+"HA! I didn't tell you to stick your face in it!"
 
-"Great. Go change before Aiden sees you."
+Yuri was still laughing when she helped Leo get the hose back under control.
 
-The two of them went up the path. Taiga watched until they were past the fence, then picked up the pry bar again. Darius was already at the next block.
+When they resumed cleaning, Taiga made sure to stay well clear of him. Leo had a very determined expression and was watching him every time the end of the hose came anywhere near where he was standing.
 
-***
+By the time Lloyd called them in for lunch, the tiles were actually white again. There was still work to be done on the filter before they could refill the pool, but at least it looked like one.
 
-At lunch, Kieran sat at the far end of the table next to Yuri. He'd changed his jeans, but there was still a muddy line around the side of one boot. Leo took the seat beside Taiga and tore his sandwich in half.
+Taiga climbed out and stretched his back.
 
-Aiden came out with another tray. "Kieran, you getting enough?"
+"God. I forgot what a pain in the ass this is."
 
-"Yes, sir. Thank you."
+Kieran put his brush beside the others. "Yeah, but it looks so much better now."
 
-Aiden looked at the half-finished sandwich. "Eat another one."
-
-"I can finish this first."
-
-"That's a better answer."
-
-Aiden moved on. Leo leaned toward Taiga. "Does everybody here monitor food intake?"
-
-"Aiden is basically a grandma."
-
-"I HEARD THAT," Aiden called from the kitchen.
-
-Leo dropped his head over his plate to laugh. Taiga finished his sandwich and took another one off the tray. By the time they got up, Kieran was helping Yuri carry the empty plates back to the kitchen.
+Taiga stopped at the gate to look back. "It does."
 
 ***
 
-After lunch, Darius took them down the rest of the row with Lloyd. One of the lower blocks had a split board at the edge, but the frame held when Darius leaned his weight into it.
+As promised, there were sandwiches waiting for them in the mess hall. Aiden had also made a big bowl of potato salad, which Yoichi immediately took possession of.
 
-"Keep this one," he told Lloyd.
+"Hey!" Leo protested.
 
-"With a new board?"
+"What?"
 
-"One board." Darius showed Leo how to mark it on the drawing. "Leave the rest."
+"Other people exist!"
 
-Taiga took a step back to let them both see. "That means we're basically certified."
+"Get here faster, then."
+
+Taiga sat down beside Leo while he tried to negotiate for the potatoes. Yoichi eventually relented, although only after taking an obscenely large spoonful for himself.
+
+"Dumb dog," Taiga muttered.
+
+Leo began telling Yoichi about some potatoes his mother made back home, which apparently involved so much garlic that neither of them could agree on whether it was a good idea.
+
+Kieran came over carrying his plate.
+
+"Is it alright if I sit here?"
+
+Taiga looked at the empty chair across from him. "Sure."
+
+He ate for a bit, listening to Leo explain why Yoichi had no idea what constituted *a lot* of garlic, until Kieran spoke again.
+
+"So, uh, what are you studying at college?"
+
+"Computer science."
+
+"Oh! So, like... learning how to program things?"
+
+"Among other things, yeah."
+
+"That's cool! How's it going?"
+
+"Pretty well, actually. Although there are a couple of classes I would've been happy to skip."
+
+"Math?"
+
+Taiga chuckled. "Chemistry."
+
+"Chemistry? Why?"
+
+"Good fucking question."
+
+That made Kieran laugh. "I thought you liked science, though."
+
+"I like knowing how things work. I've just seen enough of test tubes for one year."
+
+"Unless it's coffee, perhaps?"
+
+"Depends what you're mixing into it."
+
+Kieran smiled and took another bite of his sandwich.
+
+Taiga finished his sandwich and took a sip of water.
+
+"Hey," he said. "What happened with the whole bar thing, anyway?"
+
+"Hm?"
+
+"You said yesterday it was still a work in progress."
+
+"Oh, right." Kieran swallowed. "Well, the rent in the city eats up most of what I make, so... I was thinking of finding work at a coffee shop once I've saved up a bit more. I don't suppose they'll pay me as much as the warehouse does, at least at first."
+
+"You could start looking around here."
+
+"Yeah, actually, I've been thinking about it. I'd get to see my aunt more often as well. She'd definitely appreciate that." He paused. "Although I'm not sure she'd appreciate having another coffee machine in her kitchen."
+
+"Another?"
+
+"Eheh, yeah... I've kind of bought a few things in the last couple of years."
+
+"Like what?"
+
+"Well, there was a grinder I got off a friend, and a little secondhand espresso machine. Which took me, like, a whole month to get working properly."
+
+Taiga smiled. "And does it make good coffee now?"
+
+"Yeah! My aunt even asks me to make her coffee now. She used to tell me it all tasted the same."
+
+"Well, that's something."
+
+Kieran grinned at his plate.
+
+Leo nudged Taiga's elbow. "Tell Yoichi garlic is good on potatoes."
+
+"It is."
+
+"THANK YOU."
+
+Yoichi turned to Kieran. "What about you?"
+
+Kieran looked between the three of them, a little alarmed by the sudden question. "Wha—Yeah, I think so?"
+
+"Fucking hell."
+
+Taiga and Leo started laughing.
+
+Lloyd came in shortly after with a new set of plans. He looked rather pleased with himself.
+
+"Oh, good, everybody's still here. I think we're ready to get going this afternoon!"
+
+Aiden stuck his head out of the kitchen. "After lunch, Lloyd."
+
+"Yep, yep. Eating first."
+
+He sat down with the drawings on his lap and reached for a sandwich.
+
+***
+
+Darius had set up the workbench on the far side of the running track, well away from the blocks they'd taken apart the day before. The new lumber was stacked beside it, with a tarp folded back over one end.
+
+Lloyd laid the drawings out and showed them how he'd divided the section of the course into two short routes. Some of the lower platforms from the old course could be reused on one side, while they'd build new blocks of different heights for the other. He'd even kept the staggered arrangement Taiga had suggested in the morning.
+
+"Oh, that looks cool!" Leo said, bending down to get a better look. "So you go up here and then you can choose where to go from there?"
+
+"Exactly. They both end on the same platform." Lloyd pointed to the wider rectangle at the end. "We're starting with these two new ones, though. Tomorrow we should be able to get started on the next section."
+
+"Tomorrow?" Yoichi repeated. "You mean there's more?"
+
+Darius pointed at the stack of wood.
+
+Yoichi followed his finger. "Fuck."
+
+"Come on. I'll take Taiga with me to cut the pieces. The rest of you can start on the bases with Lloyd."
+
+"Finally, lumber!" Leo exclaimed, grabbing his gloves.
+
+Taiga shook his head at him and followed Darius to the workbench.
+
+They spent the first few minutes going over the cut list. There were quite a few pieces of the same length, so once Darius had checked the first couple of measurements, Taiga could mark out the rest while he cut them.
+
+"You're in practice," Darius remarked after a while.
+
+"Hm?"
+
+"Your marks are good. You haven't been doing this at college, have you?"
+
+"Nope. Just the odd thing that needed fixing in my room."
+
+"Well, keep it up."
+
+Taiga smiled to himself and reached for the next board.
+
+Across the track, Lloyd had the other three laying out the first frame on the ground. Leo crouched at one end with the tape measure while Kieran held the other.
+
+"Wait, wait, wait!" Lloyd called, pointing at something. "You've put that piece on the wrong side!"
+
+"It's literally the same piece of wood," Yoichi shot back.
+
+"Yes, but look at where the joint goes!"
+
+Leo apparently decided to explain it to Yoichi by demonstrating it with his hands. Yoichi watched for a second, then lifted the piece of wood and threatened him with it.
+
+Kieran burst out laughing.
+
+Taiga glanced up from the piece he was marking. Leo had already backed out of Yoichi's reach and was now using Kieran as a shield. Whatever he said next made Kieran bend forward with his hands on his knees. Even Lloyd had stopped fighting for his drawing.
+
+"Boy, can those two cause a lot of noise when they're together," Darius remarked.
+
+Taiga chuckled. "Tell me about it."
+
+He handed Darius the board and picked up the next one.
+
+Kieran hadn't acted like that when he'd arrived yesterday. Taiga could barely remember seeing him laugh without looking around afterward to see whether it was alright.
+
+He looked again. Kieran had got hold of the tape measure and Leo was helping him check the frame while Lloyd talked them through something on the plan. Yoichi was still grumbling, although he was holding his side perfectly steady.
+
+Taiga smiled and turned his attention back to the workbench.
+
+By late afternoon, the first two frames were standing in their places on the course. There were no boards on top yet, but it was already possible to get an idea of how the new section would look.
+
+Leo came over as Taiga was brushing sawdust off his jacket.
+
+"Look, look! We made those!"
+
+"I cut the wood."
+
+"WE made those!"
+
+Taiga laughed. Fine, he could have that one.
+
+Darius went to check the frames with Lloyd and Taiga followed with the last pieces they'd cut. One of the bases needed moving a little, so he took one corner while Kieran lifted the other.
+
+"Further toward me?" Kieran asked.
+
+"Just a little. There, stop."
+
+They put it down and Lloyd checked it against the marks on the ground.
+
+"Perfect! I think we can call it a day, guys."
+
+Leo looked at the two frames for a while longer. "Kinda sucks that we can't try them out before we leave, huh?"
+
+"You might get to try the first part tomorrow if we're done," Darius said. "When I say you can."
+
+"Right. No jumping on things without permission."
+
+"That includes you," Darius said, pointing at Taiga.
+
+Taiga put his hands in his pockets. "I didn't say anything."
+
+***
+
+They had just returned the tools to the maintenance shed when Leo came out carrying a soccer ball.
+
+"Yoichi!"
 
 "No."
 
-Lloyd looked up from the plan. "I can print certificates!"
+"You don't even know what I'm going to say!"
 
-"No," Darius said again. He took them on to the next block.
+"You got a fucking ball in your hands."
 
-By midafternoon they'd taken apart the worst two blocks. The old boards worth keeping went into a short stack by the fence. The discard pile was twice as high. Lloyd turned the drawing over to write down the measurements while Taiga held the tape along the base of one of the blocks.
+"Yeah, but we're not playing soccer." Leo turned to Taiga. "Hey, you think that old volleyball net's still in there? We could play soccer tennis."
 
-The pool gate banged again.
+Taiga considered it. They'd played that a couple of times at Olympus when they were messing around after training. He was pretty sure camp had everything they'd need.
 
-"What was that last one?" Lloyd asked.
+"There's a net in the equipment room. We can put it a bit lower."
 
-Taiga checked the tape. "Forty-eight."
+"What the hell's soccer tennis?" Yoichi asked.
 
-"We can start putting this one back together tomorrow."
+"Come, we'll show you!"
 
-They carried the boards they'd saved to the shed. The pool was still draining, and a brown line showed on the tiles above the water. By the time Taiga and Leo took the last board in, Yuri was gathering up the empty buckets and Yoichi was folding the pool cover.
+"I just spent the whole day doing shit with my arms and legs, Sunball."
 
-"Against the back wall," Leo said, holding the board on edge. "I already checked."
+"And now you can do shit with your legs for fun!"
 
-"Good. Mind the door."
+Kieran looked rather amused by them. "I've never played it either."
 
-"I know. I hit it twice."
+"Perfect. Don't worry, it's easy!" Leo caught the ball against his hip. "You two will have to join us. We need four people."
 
-Taiga laughed. They got the board through on edge and laid it flat on the stack. On the way out, Taiga saw Kieran coming up the path with the brushes and caught the door before it swung shut.
+"Easy MY ASS," Yoichi said a few minutes later, after watching Leo send the ball over the net with the side of his foot.
 
-"Thanks," Kieran said.
+They'd set up on a patch of level grass away from the unfinished course, with their jackets marking the corners of the playing area. The net was low enough that Taiga could easily see over it without having to move.
 
-"Sure."
+"Okay, so!" Leo began again. "It's like tennis, except you're not holding a racket. You use your feet, head, whatever, just not your arms. We'll allow one bounce on your side, and you and your teammate can pass it to each other before sending it over the net."
 
-Taiga let go once Kieran had it and went to catch up with Leo.
+Yoichi stared at him.
+
+"Just kick it over the fucking net," Taiga said.
+
+"That's literally what I said!"
+
+"With about a hundred more words."
+
+Kieran chuckled. "Alright, I think I got it."
+
+Leo walked over to his side and held out a hand for a high five. "You're with me, then. Taiga, don't cheat."
+
+"Why would I cheat?"
+
+"You know why."
+
+Taiga turned to Yoichi. "Don't use your hands."
+
+"Fuck off."
+
+It took them a while to get an actual rally going. Yoichi's first attempt went straight into the net, and his second went so far over it that Kieran had to run outside their makeshift court to get the ball.
+
+It came back rolling along the grass.
+
+"Guys," Leo said, trying not to laugh, "we're going to have to start a bit further apart, or somebody's going to leave with a broken nose."
+
+"Tell that to him." Taiga pointed at Yoichi.
+
+"Hey, I'm learning!"
+
+"Try learning faster."
+
+They finally managed to exchange a few passes. Kieran was pretty good at keeping the ball in front of him once Leo showed him how to cushion it, although he stood so close to Leo half the time that they nearly collided.
+
+Taiga intercepted a short return and flicked it toward the empty space behind Kieran. It bounced just inside the line.
+
+"Nice!" Yoichi shouted. "Ha! One-nothing!"
+
+"Wait, we're counting already?" Leo asked, retrieving the ball.
+
+"Of course we are," Taiga replied.
+
+"Fine. We're playing to eleven, then."
+
+That was all Yoichi needed to hear. Within a few points he was instructing Taiga to aim for the corners, calling out whether the ball was in or out, and generally behaving like the bastard had been playing the game his entire life.
+
+Leo sent the next serve toward Taiga, who passed it up to Yoichi.
+
+"There!"
+
+Yoichi swung his foot too late. The ball hit his shin and shot straight up. He looked at it in confusion as it came down on the other side of the net.
+
+Kieran lunged forward and somehow managed to get a foot underneath it. Leo sent it back, Taiga headed it over and Yoichi was already shouting.
+
+"YEAH! OVER THERE!"
+
+Taiga sent it in Kieran's direction again. Kieran stumbled backward and missed it by a few inches, falling onto his ass in the process.
+
+"Nine-six," Taiga said, grinning.
+
+"Jesus Christ!" Kieran laughed, getting to his feet.
+
+"Bro, give him a second!" Leo exclaimed, still laughing.
+
+"I'm not playing in slow motion for him!"
+
+"Oh, I'm so gonna get you for that, Taiga," Kieran said.
+
+Taiga looked up.
+
+"Come on, then."
+
+Kieran took up a position a little further back this time. Leo served and Yoichi sent the ball back in a rather unorthodox fashion with the outside of his boot. Kieran let it bounce, then flicked it over to Leo, who returned it to him instead of immediately going for the other side.
+
+Taiga expected Kieran to send it deep toward his corner and took a few steps back.
+
+The ball barely cleared the net. It dropped at Yoichi's feet while Taiga was still halfway across their half of the court.
+
+"YES!" Kieran shouted.
+
+Leo jumped up and grabbed him by the shoulders. "THAT'S IT!"
+
+Kieran was laughing so hard that he nearly fell over when Leo shook him. Yoichi glared at Taiga.
+
+"What the fuck were you doing over there?"
+
+"I thought he was going to send it across!"
+
+"Tch. Sunball, serve that shit again!"
+
+Taiga caught Kieran grinning at him from across the net and raised a finger at him.
+
+"You lucky bastard."
+
+"Hey, it still counts!"
+
+"Yeah, yeah."
+
+He couldn't help but laugh as well.
+
+Their first game ended eleven-nine in Taiga and Yoichi's favor. Yoichi celebrated by calling the other two a collection of insults, which Leo responded to by immediately demanding a rematch.
+
+By the second game, Kieran was diving after balls he would've apologized for missing twenty minutes earlier, and even Yoichi had got the hang of making decent passes to Taiga. The only thing that stopped them from playing a third was a certain scoutmaster shouting that dinner would be ready soon.
+
+"FINALLY," Yoichi groaned, pulling his jacket back on.
+
+"Aw, come on!" Leo called. "We just tied!"
+
+"Another time, Sunball."
+
+Kieran was lying flat on the grass with his eyes closed.
+
+"You alive?" Taiga asked him.
+
+He held up a thumb.
+
+Taiga laughed and offered him a hand. Kieran took it and Taiga pulled him to his feet.
+
+"Not too bad for your first time."
+
+"Yeah, well, you could've gone a bit easier on me, you know?"
+
+"Don't count on it."
+
+Kieran chuckled. "Right. Stupid of me to hope."
+
+Leo came over carrying the ball under his arm. "Hey, Taiga. You know we're gonna lose to these two if they practice, right?"
+
+"Then don't teach them any more."
+
+"Deal."
 
 ***
 
-By ten, the cabin had gone quiet. Leo sat cross-legged on his bunk with his phone balanced against one knee. Taiga lay on top of his blanket, trying to decide if he could be bothered to get up and turn the light off.
+They had enough time to put the equipment away and get cleaned up before dinner. By then the temperature had dropped quite a bit, and everybody seemed glad to be back inside the mess hall.
 
-Leo tapped something on his phone. "Enzo says Yoichi sounds like he'd bite somebody."
+Aiden had made a big pot of beef stew, which Yoichi declared he deserved two servings of after having cleaned an entire swimming pool.
 
-"Tell him that's accurate."
+"If I remember correctly, there were four of you," Goro said.
 
-"Already did."
+"I had to look after the other three."
 
-Taiga let out a breath that was almost a laugh. Leo tapped the screen a couple more times, then stopped.
+Leo nearly choked on his water.
 
-"Hey. You all right?"
+"Well, you certainly kept them busy," Yuri told him. "I heard quite a bit of shouting from the lodge."
 
-"Yeah. Why?"
+"That was Taiga," Yoichi said.
 
-"Just checking."
+"WHAT?"
 
-Taiga flattened a wrinkle in the blanket with the heel of his hand. The fabric bunched up again when he pulled his hand back.
+Yuri giggled. "Yes, I thought it was you, sweetheart."
 
-"Just bad memories," Taiga said.
+Taiga glared at Leo, who was making absolutely no effort to contain his laughter.
 
-Leo put the phone down on the blanket. "Okay. You can leave it there if you want."
+Lloyd had brought his plans with him again and was going through the day's progress with Yoshinori. There was evidently still a lot to do on Friday, but the idea of finishing even the first section of the new obstacle course was looking a little less ambitious than it had that morning.
 
-Taiga got up and sat on the edge of Leo's bunk. Leo shifted his knee out of the way, and Taiga held out his hand. Leo took it.
+Taiga was halfway through his stew when he noticed that Kieran hadn't said much since they'd sat down.
 
-"Thanks for not asking more," Taiga said.
+He was staring into his bowl, absently moving a piece of potato around with his spoon.
+
+"You alright?" Yuri asked him.
+
+Kieran looked up. "Oh! Y-Yeah, I'm just a bit tired, I guess. It's been a long day."
+
+"Well, you boys certainly earned a good night's sleep." Yuri gave his shoulder a squeeze before going to help Aiden with the plates.
+
+Kieran smiled and went back to his stew.
+
+The rest of the table was soon occupied with what needed to be done before the end of the week. Taiga finished his dinner and helped Leo carry their plates back to the kitchen.
