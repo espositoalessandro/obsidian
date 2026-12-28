@@ -659,8 +659,7 @@ Taiga glanced at Leo again.
 He wanted to wake him up, thank him again, hold him tight into his arms, whatever. The feeling was so strong that it almost hurt, making him cry even more.
 
 Taiga got up and crossed to Leo's bed. He stood there for a while, until he noticed his tears dripping onto the mattress. 
-He wiped his eyes with his sleeves, then he picked up Leo's phone and put it on the bedside table.
-Then he properly tucked the blanket upon him. 
+He wiped his eyes with his sleeves, then he picked up Leo's phone and put it on the bedside table. Then he properly tucked the blanket upon him. 
 Leo moaned softly and turned on his side, before going still again.
 
 Taiga took a breath to calm himself down. He went to the bathroom, changed into his pajama and turned off the lights, before heading to bed.
