@@ -546,7 +546,7 @@ Then,
 
 "Knew it."
 
-Leo's face emerged from the pillow. "Well, sorry if I just got my first blowjob without even having the time to realize it!"
+Leo's red face emerged from the pillow. "Well, excuse me if I just got my first blowjob without even having the time to realize it!"
 
 "That a bad thing?"
 
@@ -566,9 +566,9 @@ Taiga looked up. "Is that what you were worried about?"
 
 Leo's face was as red as it could get. "G-Good."
 
-He got changed as well, then he turned. "...I really liked it, by the way."
+He got changed as well, then he continued "...I really liked it, by the way."
 
-"Yeah, I could tell."
+"Heh, I could tell."
 
 Leo threw his pillow at him. "I hate you."
 
