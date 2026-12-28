@@ -331,14 +331,13 @@ When the chapter is structurally complete, use:
 
 `Final Bibles/Chapter Closing Checklist.md`
 
-Run all **32 closing-audit points in batches of up to ten**:
+Run the **30 closing-audit points in batches of up to ten**:
 
 - **1–10**
 - **11–20**
-- **21–30**
-- **31–32** (must-fix vs taste; freeze decision)
+- **21–30** (ending with must-fix vs taste)
 
-After freezing, carry out point 33 (Before Moving On).
+After the final verification and approved corrections, carry out point 31 (Before Moving On).
 
 Do not collapse the checklist into a vague "looks good" review.
 
@@ -387,7 +386,7 @@ Be suspicious of continuing to polish the second.
 
 ---
 
-# 15. Final Verification and Freeze
+# 15. Final Verification and Chapter Completion
 
 After approved closing fixes:
 
@@ -396,11 +395,7 @@ After approved closing fixes:
 - verify dates / continuity touched by the edits;
 - make sure a fix did not create a new problem nearby.
 
-Then ask the actual freeze question:
-
-> **Would we be comfortable publishing this chapter and forcing later chapters to live with its choices?**
-
-If yes, freeze it.
+Once the closing audit has passed and approved corrections have been verified, consider the chapter finished. No separate freeze-decision review is needed.
 
 A frozen chapter should only be reopened for:
 
@@ -476,11 +471,11 @@ For a normal chapter rewrite:
 8. Draft new material in `Home-Away/Draft.md` only.
 9. Review and iterate there.
 10. Apply anything to Final only after explicit approval.
-11. Once the Final chapter is structurally complete, run all 32 closing-audit points in batches of up to 10, followed by checklist point 33 after freezing.
+11. Once the Final chapter is structurally complete, run closing-audit points 1–30 in batches of up to 10.
 12. Apply approved must-fixes.
 13. Verify formatting / continuity.
-14. Freeze the chapter.
-15. Update Bibles or Revision Ledger only when genuinely necessary and explicitly approved.
+14. Consider the chapter finished once the closing audit and verification pass.
+15. Carry out checklist point 31 (Before Moving On); update Bibles or Revision Ledger only when genuinely necessary and explicitly approved.
 16. Move on.
 
 ---
