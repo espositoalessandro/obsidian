@@ -172,7 +172,7 @@ Kieran exhaled and stared at the sky for a second.
 
 Taiga let out a chuckle. "Yeah, I remember how persuasive she can get."
 
-Kieran laughed. "I know, right? But somehow she always ends up being right. Ah, the wisdom."
+Kieran laughed from his nose. "I know, right? But somehow she always ends up being right. Ah, the wisdom."
 
 "Then perhaps you should listen to her more often."
 
@@ -213,11 +213,9 @@ He sat on his bed and felt the tears run down. All the weight he had been carryi
 
 He wanted to wake him up, thank him again, hold him tight into his arms, whatever. The feeling was so strong that it almost hurt, making him cry even more.
 
-Taiga stood and approached his bed. He stood beside him for a while, until he noticed his tears were dripping down onto his mattress. 
+Taiga stood up and approached his bed. He stood beside him for a while, until he noticed his tears were dripping down onto his mattress. 
 He wiped his eyes with his sleeves, then he picked up Leo's phone and put it on the bedside table.
 Then he properly tucked the blanket upon him. 
-Leo moaned gently and turned on his side, before going still again.
+Leo moaned softly and turned on his side, before going still again.
 
 Taiga took a breath to calm himself down. He went to the bathroom, changed into his pajama and turned off the lights, before heading to bed.
-
-
