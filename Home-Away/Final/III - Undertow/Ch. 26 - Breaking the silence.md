@@ -476,7 +476,7 @@ Leo rested his hands behind his head. "I gave you plenty of time to catch up," h
 
 Leo grinned. "That remains to be seen, and you—wait, isn't that Kieran?" he said, glancing at somewhere behind Taiga.
 
-Taiga looked back. Kieran was alone on the barely illuminated path that lead to the sports ground. He looked lost in his thoughts as he stared to the obstacle course they had started building in the morning.
+Taiga looked back. Kieran was alone on the barely illuminated path that lead to the sports ground. He looked lost in his thoughts as he stared to the obstacle course they had started building in the afternoon.
 
 "...Yeah, let's leave him be," Taiga said after a while.
 
