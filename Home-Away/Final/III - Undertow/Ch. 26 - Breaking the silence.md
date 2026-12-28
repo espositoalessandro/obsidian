@@ -642,7 +642,7 @@ He thought about that, looking at Leo sleeping peacefully.
 
 Yeah, he must've waited for him as long as he could.
 
-For some reason, something lurched in his stomach really badly. Suddenly, he felt everything collapsing upon him. 
+For some reason, that thought made his stomach lurch. Suddenly, he felt everything collapsing upon him. 
 He sat on his bed and felt the tears run down. All the weight he had been carrying since he first saw Kieran had become unbearable. He clenched his fingers against his jeans as he cried harder, but silently.
 
 He wanted to wake him up, thank him again, hold him tight into his arms, whatever. The feeling was so strong that it almost hurt, making him cry even more.
