@@ -642,8 +642,19 @@ He thought about that, looking at Leo sleeping peacefully.
 
 Yeah, he must've waited for him as long as he could.
 
-For some reason, that thought made his stomach lurch. Suddenly, he felt everything collapsing upon him. 
-He sat on his bed and felt the tears run down. All the weight he had been carrying since he first saw Kieran had become unbearable. He clenched his fingers against his jeans as he cried harder, but silently.
+For some reason, his stomach lurched. He took a deep breath, expecting the feeling to pass, but it only grew stronger. His throat tightened, and before he knew it, his vision was blurring.
+
+He sat on his bed and rubbed his eyes, but the tears kept coming. He clenched his fingers against his jeans as he cried harder, trying to keep quiet.
+
+Taiga was confused. It was as if something inside him had burst, but he couldn't quite understand why. All he could feel was pain and sadness. He felt the urge to run out into the dark, as fast as he could, and scream until his throat hurt. Instead, he buried his fingers in his hair and pulled hard, opening his mouth in a silent scream.
+Somehow, the physical pain helped. It was a much clearer, more familiar sensation, as though it had given all that pain a reason to exist. 
+His thoughts were beginning to take shape again.
+
+Kieran had come back. After almost three years, the very person who had been in the eye of the storm of his past. And somehow, they had managed to find some kind of closure.
+Things wouldn't be the way they used to be, surely, but... perhaps they could finally turn the page. 
+Perhaps for the very first time.
+
+Taiga glanced at Leo again.
 
 He wanted to wake him up, thank him again, hold him tight into his arms, whatever. The feeling was so strong that it almost hurt, making him cry even more.
 
