@@ -230,17 +230,13 @@ Yuri handed the end of the hose to Leo, who happily climbed up to the edge of th
 
 There was a kink somewhere along the hose, though, and by the time Leo realized it, he was holding the end right in front of his face to see if anything was coming out.
 
-"Leo, watch—"
-
-Too late.
-
-"AH! FUCK!"
+"Uh? What's wrong with—AH! FUCK!"
 
 Taiga burst out laughing. Leo turned away, rubbing the water out of his eyes. Kieran was trying to hide his face behind his sleeve and failing miserably.
 
 "YOU DID THAT ON PURPOSE!" Leo shouted up at Yoichi.
 
-"HA! I didn't tell you to stick your face in it!"
+"I didn't tell you to stick your face in it!"
 
 Yuri was still laughing when she helped Leo get the hose back under control.
 
@@ -250,7 +246,7 @@ By the time Lloyd called them in for lunch, the tiles were actually white again.
 
 Taiga climbed out and stretched his back.
 
-"God. I forgot what a pain in the ass this is."
+"God. What a pain in the ass this is."
 
 Kieran put his brush beside the others. "Yeah, but it looks so much better now."
 
@@ -314,7 +310,7 @@ Kieran smiled and took another bite of his sandwich.
 
 Taiga finished his sandwich and took a sip of water.
 
-"Hey," he said. "What happened with the whole bar thing, anyway?"
+"What happened with the whole bar thing, anyway?"
 
 "Hm?"
 
@@ -410,9 +406,7 @@ Across the track, Lloyd had the other three laying out the first frame on the gr
 
 "Yes, but look at where the joint goes!"
 
-Leo apparently decided to explain it to Yoichi by demonstrating it with his hands. Yoichi watched for a second, then lifted the piece of wood and threatened him with it.
-
-Kieran burst out laughing.
+Leo apparently decided to explain it to Yoichi by demonstrating it with his hands. Yoichi watched for a second, then lifted the piece of wood and threatened him with it, while Kieran burst out laughing.
 
 Taiga glanced up from the piece he was marking. Leo had already backed out of Yoichi's reach and was now using Kieran as a shield. Whatever he said next made Kieran bend forward with his hands on his knees. Even Lloyd had stopped fighting for his drawing.
 
@@ -642,7 +636,7 @@ Leo nearly choked on his water.
 
 "Well, you certainly kept them busy," Yuri told him. "I heard quite a bit of shouting from the lodge."
 
-"That was Taiga," Yoichi said.
+"That was Dynamite," Yoichi said.
 
 "WHAT?"
 

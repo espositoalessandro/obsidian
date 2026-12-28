@@ -1,8 +1,182 @@
-[Taiga and Leo wake up and go for breakfast. Lloyd and Darius brainstorm ideas with them, then send Leo, Taiga, Yoichi and Kieran finishing cleaning the pool, while they do the drawings.]
+Taiga woke up to the sound of an alarm, immediately followed by something hitting the floor.
+
+"Coño."
+
+He opened his eyes. Leo was sitting on the edge of his bed, reaching underneath it.
+
+"What's going on?" He said with a yawn.
+
+"I'm trying to turn off my bloody alarm."
+
+"Sounds hard."
+
+"Yeah, I tried turning it off and then I dropped the whole damn thing."
+
+Taiga chuckled and sat up. Leo eventually emerged from under the bed holding the phone, along with a sock that apparently belonged to him.
+
+"Oh, there it is!"
+
+"You're disgusting."
+
+"Oi, it's clean!"
+
+Leo finally stopped the alarm, then went to put the newly found sock on, stopped to inspect it again, and then put it on anyway.
+
+The sun was already shining through the trees, although the morning air was still cold enough to make Taiga zip up his jacket. They reached the mess hall to find Lloyd and Darius sitting at the end of the table with the plans for the sports ground spread out between them. Lloyd had put an empty mug on each corner of the largest sheet to keep it flat.
+
+"Morning, guys! Come here for a second," he called.
+
+"I haven't even got my coffee yet," Taiga complained.
+
+"Oh, this will only take a minute."
+
+Darius moved a chair out of the way. "Get your coffee."
+
+"Aw, thank you, Dar."
+
+"I meant Taiga."
+
+Leo chuckled. "I'll get it." And went to get two mugs from Aiden. 
+
+Taiga leaned over the table. Lloyd had drawn a series of rectangular blocks, with a couple of dotted lines in between them.
+
+"Okay. We don't necessarily have to put the same things back where they were," Lloyd explained. "We've got to rebuild half of these anyway, so I was thinking... we could change the layout a little."
+
+"You mean the whole course?"
+
+"Nah, just this section." He ran his finger along the drawing. "I want to keep the climbing rope where it is. The blocks leading to it are all pretty similar, though."
+
+Taiga studied the space on the plan. He remembered having to slow down halfway through that stretch because the blocks were so close together. "Why don't we offset some of them? You could have one on this side and one over here, so you actually have to change direction."
+
+Leo put Taiga's mug beside his hand. "Ooh, could we make it so you have to choose which way to go? Like, two different ways of getting across the same section?"
+
+Lloyd immediately reached for his pencil. "Now that's interesting."
+
+"Guys, remember some of the scouts are small," Yoshinori said.
+
+"Yes, we could make a harder but shorter path and a longer but easier one!"
+
+"They look lame all the same," Yoichi grunted as he walked past them with his plate.
+
+"Yoichi! Good morning, too!" Lloyd waved him over. "Hey, what did you think of the old course? Anything you'd change?"
+
+"That shitty rope burns your hands."
+
+"It's a climbing rope..."
+
+"Then why'd you fucking ask, Pipsqueak? Just put a tree or whatever."
+
+Darius covered his mouth with his mug while Taiga and Leo exchanged an amused glance.
+Kieran came up to the table a moment later, carrying his breakfast. Lloyd moved one of the plans so he could see what they were discussing.
+
+"Oh, you're changing the course?" Kieran said.
+"That's the idea. Come, you've used it too. You got any suggestions?"
+
+"Uh..." He looked at the drawing for a while. "Well, if there are two different routes, shouldn't they have somewhere to meet at the end? Otherwise you'd have to wait for one scout to finish before sending the next one."
+
+"Good point. We can make that last platform a little wider." Lloyd started sketching again. "Dar, can we do that with the wood we got yesterday?"
+
+Darius took the pencil from him and wrote something along the edge of the platform.
+
+"Yes, if you stop increasing the size of everything."
+
+By the time Aiden brought the toast out, there were more scribbles around the new blocks than there were actual blocks on the drawing.
+
+Lloyd leaned back and surveyed his work with a satisfied expression. "Alright, we'll take care of the drawings this morning. The four of you can go and finish up at the pool after breakfast. That should give us enough time to get something ready for you after lunch."
 
 ***
 
-[The four of them start working. At first, there's an awkward air between Taiga and Kieran, while Leo and Yoichi help lighten up the situation. Leo asks a question or say something that naturally triggers a conversation involving both Taiga and Kieran. Obviously, without prying too much in their past. He could ask Kieran how Taiga was back then or something. Taiga will feel a bit closer to Kieran at the end.]
+The last of the water was gone by the time they reached the pool.
+There was dirt all over the bottom, most of it concentrated near the drain. Apparently they'd got rid of the leaves the previous day, so at least they wouldn't spend the morning fishing those out.
+
+"Right. We did this side yesterday," Kieran said, pointing at the shallow end. "Yuri went over the tiles, but we didn't manage to get all the dirt off the bottom."
+
+Taiga took a brush. "Let's do the sides first and then rinse everything down."
+
+"Got it!" Leo said, taking another one.
+
+The four of them went down into the pool and spread out across it, each taking a section of the walls before moving on to the floor.
+
+"Ew, it's slimy in here," Leo immediately complained.
+
+"That's why we're cleaning it, dumbass," Yoichi replied.
+
+"Thank you! I was just complaining."
+
+"It was a stupid complain, then."
+
+Leo frowned and opened his mouth. Then closed it and glanced at Taiga, who simply shrugged with a *told you* expression.
+Leo narrowed his eyes and went back to his wall.
+
+Taiga grinned and continued scrubbing his section.
+He'd been working along the same wall as Kieran for a while, although neither of them had said much beyond asking the other to move or pass something. Every time their sections met, Kieran moved further along the wall to let Taiga finish first.
+At some point Leo came over, trying to get a particularly stubborn patch of dirt out from between two tiles.
+
+"Taiga, how do you get this off?"
+
+Taiga took his brush and went over the patch a few times at an angle.
+
+"There."
+
+Leo stared at the clean spot. "...Fuck. I was doing that for a whole minute."
+
+"Yeah, because you're brushing the damn tile, not what's between them."
+
+"Well, excuse me, Mr. Three Years of Experience."
+
+"Experience my ass."
+
+Leo sighed and turned to Kieran. "Was he always this patient or this is recent?"
+
+Kieran opened his mouth to answer, glanced at Taiga and hesitated.
+
+"W-Well..."
+
+"Bloody not," Yoichi completed.
+
+"You're not allowed to talk, you rabid dog," Taiga shouted at him
+
+"I do whatever I want. And you know it's true. Tell him, Eyebags."
+
+Kieran's smile faded as he saw them turning toward him.
+
+"W-Wait, you mean me?"
+
+"Yeah, no shit, who else?" Yoichi said.
+
+"Oh, r-right... well, there was this thing we used to do where we'd have to practice setting up a tent in groups. He'd get really pissed off if somebody didn't get the poles out fast enough."
+
+"Yeah, because someone had to hold the fucking tent up!" Taiga argued.
+
+"Exactly, he was usually the one holding it, so he'd just stand there yelling instructions at everybody."
+
+Leo chuckled. "Yep, that sounds... familiar."
+
+"Yeah, that dumb Dynamite even yelled at me when I was trying to help," Yoichi added.
+
+"Because you were trying to put the shorter poles through the roof!"
+
+"Psh. They looked the same."
+
+"They were not, dumbass. They were color coded."
+
+Leo burst out laughing. "Oh my God. That's literally how you are when we're doing labs."
+
+"What?"
+
+"You do it yourself and then you complain that nobody's helping."
+
+"That's not true."
+
+"Uh-huh."
+
+Taiga took the brush and shoved it into Leo's hands. "Clean the fucking tile."
+
+Leo grinned. "Yes, sir!"
+
+Kieran was still chuckling when he went back to his section of the wall. Taiga glanced at him, then went back to his own.
+
+By the time Lloyd called them in for lunch, the tiles were actually white again. There was still work to be done on the filter before they could refill the pool, but at least it looked like one.
 
 ***
 
