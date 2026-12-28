@@ -6,7 +6,7 @@ Use it after the chapter's structure is substantially complete and before declar
 
 The order matters:
 
-> **structure → continuity → character/POV → scene craft → prose → grammar → freeze**
+> **structure → continuity → character/POV → scene craft → prose → grammar → final verification**
 
 Do not spend time polishing sentences that may still be cut or moved.
 
@@ -565,26 +565,11 @@ Notice:
 - Where do I forget that I am editing because the characters carry me?
 - Does the chapter feel like one coherent piece rather than a collection of revised scenes?
 
----
-
-# 30. Story / Romance Reader Test
-
-Use the likely audience as another check.
-
-Ask:
-
-- If someone is primarily here for Taiga/Leo and the characters, does the chapter still reward them?
-- If romance barely advances, does the chapter deepen the relationships or environment that make the romance matter?
-- Are non-romantic scenes still doing enough character work?
-- Does Leo's presence or absence feel appropriate for this point in the story rather than artificially maximized?
-
-The novel does not need romantic progression in every chapter.
-
-It does need continuing human interest.
+Judge the chapter by its own narrative purpose. A chapter need not advance the romance to justify itself; do not introduce relationship beats merely to satisfy an assumed audience expectation.
 
 ---
 
-# 31. Must-Fix vs Taste
+# 30. Must-Fix vs Taste
 
 Before another polishing pass, classify remaining issues.
 
@@ -609,27 +594,9 @@ Be suspicious of continuing to polish the second.
 
 ---
 
-# 32. Freeze Decision
+# 31. Before Moving On
 
-Ask:
-
-> **Would we be comfortable publishing this chapter and forcing later chapters to live with its choices?**
-
-If yes, freeze it.
-
-Once frozen, reopen only for:
-
-- typo;
-- formatting issue;
-- genuine continuity error.
-
-Do not repeatedly reread a frozen chapter looking for sentences that could theoretically become slightly better.
-
----
-
-# 33. Before Moving On
-
-After freezing:
+After the closing audit and approved corrections are complete:
 
 - identify any new continuity fact the next chapter must inherit;
 - update a Final Bible only if a genuinely global rule emerged;
