@@ -142,7 +142,7 @@ He took a breath and sat down beside him.
 
 Kieran's face emerged from his hands and looked at him, with his eyes swollen by the tears.
 
-"Yeah," Taiga continued, "That's also why I didn't tell the truth to the scoutmasters. I took the blame, yes, but it's not like I didn't deserve it."
+"Yeah," Taiga continued, "That's also why I didn't tell the truth to the scoutmasters. I took the blame, yes, but it's not like I didn't deserve any of it."
 
 "But it's not the same!"
 
