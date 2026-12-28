@@ -30,7 +30,7 @@ Kieran glanced at him in surprise.
 
 "This is Leo," Taiga said.
 
-"I'm Kieran." He shifted the basket to shake Leo's hand. "You're a scout too?"
+"Hey, I'm Kieran." He shifted the basket to shake Leo's hand. "You're a scout too?"
 
 "Oh, no. I'm just here with Taiga to help. We go to college together."
 
@@ -44,7 +44,7 @@ Kieran looked at Taiga with his eyebrows raised. "Wha—You went to college?"
 
 "Well, I used to—"
 
-Taiga felt the conversation was heading into dangerous territory. "Sorry to cut you short, Kieran, but we still have things to do and Yoshi asked us to be back as soon as possible."
+Taiga felt the conversation was heading into dangerous territory. "Sorry to cut you short, Kieran, but we still have things to do and Yoshinori asked us to be back as soon as possible."
 
 He caught Leo glancing at him in confusion, but he said nothing. Bless him.
 
