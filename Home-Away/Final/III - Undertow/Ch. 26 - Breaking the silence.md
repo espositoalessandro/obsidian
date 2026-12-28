@@ -4,7 +4,7 @@ Taiga woke up to the sound of an alarm, immediately followed by something hittin
 
 He opened his eyes. Leo was sitting on the edge of his bed, reaching underneath it.
 
-"What's going on?" He said with a yawn.
+"What's going on?" he said with a yawn.
 
 "I'm trying to turn off my bloody alarm."
 
@@ -36,7 +36,7 @@ Darius moved a chair out of the way. "Get your coffee."
 
 "I meant Taiga."
 
-Leo chuckled. "I'll get it." And went to get two mugs from Aiden. 
+Leo chuckled. "I'll get it." He went to get two mugs from Aiden.
 
 Taiga leaned over the table. Lloyd had drawn a series of rectangular blocks, with a couple of dotted lines in between them.
 
@@ -103,7 +103,7 @@ The four of them went down into the pool and spread out across it, each taking a
 
 "Thank you! I was just complaining."
 
-"It was a stupid complain, then."
+"It was a stupid complaint, then."
 
 Leo frowned and opened his mouth, only to close it again and glance at Taiga, who shrugged with a *told you* expression.
 Leo narrowed his eyes and went back to his wall.
@@ -126,15 +126,15 @@ Leo stared at the clean spot. "...Fuck. I was doing that for a whole minute."
 
 "Experience my ass."
 
-Leo sighed and turned to Kieran. "Was he always this patient or this is recent?"
+Leo sighed and turned to Kieran. "Was he always this patient or is this recent?"
 
 Kieran opened his mouth to answer, glanced at Taiga and hesitated.
 
 "W-Well..."
 
-"Bloody not," Yoichi completed.
+"Bloody not," Yoichi cut in.
 
-"You're not allowed to talk, you rabid dog," Taiga shouted at him
+"You're not allowed to talk, you rabid dog," Taiga shouted at him.
 
 "I do whatever I want. And you know it's true. Tell him, Eyebags."
 
@@ -158,7 +158,7 @@ Leo chuckled. "Yep, that sounds... familiar."
 
 "Psh. They looked the same."
 
-"They were not, dumbass. They were color coded."
+"They were not, dumbass. They were color-coded."
 
 Leo burst out laughing. "Oh my God. That's literally how you are when we're doing labs."
 
@@ -224,13 +224,13 @@ Leo apparently decided to explain it to Yoichi by demonstrating it with his hand
 
 Taiga glanced up from the piece he was marking. Leo had already backed out of Yoichi's reach and was now using Kieran as a shield. Whatever he said next made Kieran bend forward with his hands on his knees. Even Lloyd had stopped fighting for his drawing.
 
-"Boy, can those two cause a lot of noise when they're together," Darius remarked.
+"Boy, can those two make a lot of noise when they're together," Darius remarked.
 
 Taiga chuckled. "Tell me about it."
 
 He handed Darius the board and picked up the next one.
 
-Yesterday, Taiga could barely remember seeing Kieran laugh without looking around afterward to see whether it was alright.
+Taiga could barely remember Kieran laughing the day before without looking around afterward to see whether it was alright.
 He looked again. Kieran had got hold of the tape measure and Leo was helping him check the frame while Lloyd talked them through something on the plan. Yoichi was still grumbling, although he was holding his side perfectly steady.
 
 Taiga smiled and turned his attention back to the workbench.
@@ -264,7 +264,6 @@ Leo looked at the two frames for a while longer. "Kinda sucks that we can't try 
 "That includes you," Darius said, pointing at Taiga.
 
 Taiga put his hands in his pockets. "I didn't say anything."
-
 
 ***
 
@@ -448,13 +447,13 @@ Lloyd had brought his plans with him again and was going through the day's progr
 
 Taiga was halfway through his stew when he noticed that Kieran hadn't said much since they'd sat down. He was staring into his bowl, absently moving a piece of potato around with his spoon.
 
-Taiga let him be and turned back at Lloyd. The rest of the table was soon occupied with what needed to be done before the end of the week. 
+Taiga let him be and turned back to Lloyd. The rest of the table was soon occupied with what needed to be done before the end of the week.
 
 When they finished their dinner, Taiga stood and helped Leo carry their plates back to the kitchen.
 
 ***
 
-"You got really competitive, you know." Leo mocked Taiga.
+"You got really competitive, you know," Leo teased.
 
 They were walking back to their cabin after dinner. It was pretty late and the night outside was silent.
 
@@ -472,13 +471,13 @@ Leo rested his hands behind his head. "I gave you plenty of time to catch up," h
 
 "Fine. As soon as we're back at Olympus I'm gonna kick your ass."
 
-Leo grinned. "That remains to be seen, and you—wait, isn't that Kieran?" he said, glancing at somewhere behind Taiga.
+Leo grinned. "That remains to be seen, and you—wait, isn't that Kieran?" he said, glancing somewhere behind Taiga.
 
-Taiga looked back. Kieran was alone on the barely illuminated path that lead to the sports ground. He looked lost in his thoughts as he stared to the obstacle course they had started building in the afternoon.
+Taiga looked back. Kieran was alone on the barely illuminated path that led to the sports ground. He looked lost in his thoughts as he stared at the obstacle course they had started building in the afternoon.
 
 "...Yeah, let's leave him be," Taiga said after a while.
 
-Leo nudged him on the shoulder and smiled. "I'll see you inside." 
+Leo nudged him on the shoulder and smiled. "I'll see you inside."
 
 And he immediately started towards the cabin, without waiting for an answer. Taiga stood there for a couple of seconds, looking at him walking down the path. He bit his lip and turned toward Kieran.
 
@@ -486,17 +485,17 @@ He took a breath and approached him. "What are you doing out here?"
 
 Kieran turned, startled. "Wha—Oh, Taiga. Jesus, you scared me."
 
-He turned back at the fence. "Nothing, I'm just... sulking up a bit? This place brings lots of memories, heh," he said nervously.
+He turned back to the fence. "Nothing, I'm just... sulking a bit? This place brings back lots of memories, heh," he said nervously.
 
 Taiga put his hands in his pockets and just stood beside him. "...Yeah."
 
-"I was thinking about how... weird life can be at times. You know, helping rebuilding the sports ground feels rather ironical, for me."
+"I was thinking about how... weird life can be at times. You know, helping rebuild the sports ground feels rather ironic to me."
 
-That much was true, Taiga hadn't thought about it. He let out a single laugh, but a faint smile stayed.
+That much was true. Taiga hadn't thought about it. He let out a single laugh, but a faint smile stayed.
 
 "Don't say that to Lloyd."
 
-Kieran chuckled. "Right, he'd loose his mind if he knew. Although, I gotta say..."
+Kieran chuckled. "Right, he'd lose his mind if he knew. Although, I gotta say..."
 
 He looked down and kicked a stone out of the path.
 
@@ -525,13 +524,13 @@ He shrugged. "What was the point?"
 
 "What was the—Taiga, they were *bullying* you. For something you didn't do!"
 
-"And you really think that telling the truth would have changed that? Those kind of people simply needed an excuse, not a motivation."
+"And you really think that telling the truth would have changed that? Those kinds of people simply needed an excuse, not a motivation."
 
 Kieran opened his mouth, then slowly closed it again. He clenched his fists and looked down.
 
 "S-Still..." he said with a shaky voice, "you took all the blame. I-I can't believe that..."
 
-"Look, Kieran," Taiga said calmly, "Whatever happened, it's in the past. We've both grown up and moved on, so—"
+"Look, Kieran," Taiga said calmly, "whatever happened, it's in the past. We've both grown up and moved on, so—"
 
 "But I didn't!"
 
@@ -545,26 +544,26 @@ Kieran took a couple of deep breaths. "I ran away. I hurt you and then ran away,
 
 He sniffed as a tear ran down his cheek.
 
-"I still have that image burned inside my mind. Every night it comes back."
+"I still have that image burned into my mind. Every night it comes back."
 
 "Then why haven't you reached out in all these years?" Taiga replied.
 
 "Because... I believed I didn't deserve any closure after that. T-That this was my punishment."
 
 Something familiar stirred inside Taiga. He knew the feeling all too well.
-But Kieran... he had gone way further. Taiga noticed again his thin frame, his eyebags. Yeah, he hadn't been treating himself very well.
+But Kieran... he had gone way further. Taiga noticed again his thin frame, his eye bags. Yeah, he hadn't been treating himself very well.
 
 "Honestly... I wish you had," he couldn't help but say.
 
 Kieran looked down again, grimacing.
 
-"It's been rough for me as well and no one was really able to understand me until recently," Taiga continued, "I did lots of things I deeply regret."
+"It's been rough for me as well and no one was really able to understand me until recently," Taiga continued. "I did lots of things I deeply regret."
 
-Kieran shook his head. Tears were dripping down from his chin. He sad down, resting his back to the sports ground's fence, his face in his hands.
+Kieran shook his head. Tears were dripping down from his chin. He sat down, resting his back against the sports ground's fence, his face in his hands.
 
 "I k-knew it. I knew that I had ruined your life. That's also why I couldn't contact you. I'm a fucking c-coward."
 
-Taiga looked at him. He looked miserable, and he couldn't feel any resentment toward him.
+Kieran looked miserable, and Taiga couldn't feel any resentment toward him.
 
 He took a breath and sat down beside him.
 
@@ -574,9 +573,9 @@ He took a breath and sat down beside him.
 
 "You... you were my boyfriend, Kieran. Your jealousy was not *stupid*. I'm not innocent either."
 
-Kieran's face emerged from his hands and looked at him, with his eyes swollen by the tears.
+Kieran raised his head from his hands and looked at him, his eyes swollen from crying.
 
-"Yeah," Taiga continued, "That's also why I didn't tell the truth to the scoutmasters. I took the blame, yes, but it's not like I didn't deserve any of it."
+"Yeah," Taiga continued. "That's also why I didn't tell the truth to the scoutmasters. I took the blame, yes, but it's not like I didn't deserve any of it."
 
 "But it's not the same!"
 
@@ -606,11 +605,11 @@ Kieran exhaled and stared at the sky for a second.
 
 Taiga let out a chuckle. "Yeah, I remember how persuasive she can get."
 
-Kieran laughed from his nose. "I know, right? But somehow she always ends up being right. Ah, the wisdom."
+Kieran laughed through his nose. "I know, right? But somehow she always ends up being right. Ah, the wisdom."
 
 "Then perhaps you should listen to her more often."
 
-"Eheh, perhaps you're right... but tell me. Do the *right people* you met also included a *right person*?"
+"Eheh, perhaps you're right... but tell me. Did the *right people* you met also include a *right person*?"
 
 "Oh, fuck off."
 
@@ -630,7 +629,7 @@ Taiga shook his head and smiled.
 
 ***
 
-When Taiga got back in the cabin, the light was still on but Leo was deeply asleep on his bed. His phone was resting on his chest and the blanket barely covered his legs.
+When Taiga got back to the cabin, the light was still on but Leo was deeply asleep on his bed. His phone was resting on his chest and the blanket barely covered his legs.
 
 He had probably been worn down by the day. Taiga hung his coat and left his boots outside.
 
@@ -647,19 +646,19 @@ For some reason, his stomach lurched. He took a deep breath, expecting the feeli
 He sat on his bed and rubbed his eyes, but the tears kept coming. He clenched his fingers against his jeans as he cried harder, trying to keep quiet.
 
 Taiga was confused. It was as if something inside him had burst, but he couldn't quite understand why. All he could feel was pain and sadness. He felt the urge to run out into the dark, as fast as he could, and scream until his throat hurt. Instead, he buried his fingers in his hair and pulled hard, opening his mouth in a silent scream.
-Somehow, the physical pain helped. It was a much clearer, more familiar sensation, as though it had given all that pain a reason to exist. 
+Somehow, the physical pain helped. It was a much clearer, more familiar sensation, as though it had given all that pain a reason to exist.
 His thoughts were beginning to take shape again.
 
 Kieran had come back. After almost three years, the very person who had been in the eye of the storm of his past. And somehow, they had managed to find some kind of closure.
-Things wouldn't be the way they used to be, surely, but... perhaps they could finally turn the page. 
+Things wouldn't be the way they used to be, surely, but... perhaps they could finally turn the page.
 Perhaps for the very first time.
 
 Taiga glanced at Leo again.
 
-He wanted to wake him up, thank him again, hold him tight into his arms, whatever. The feeling was so strong that it almost hurt, making him cry even more.
+He wanted to wake him up, thank him again, hold him tightly in his arms, whatever. The feeling was so strong that it almost hurt, making him cry even more.
 
-Taiga got up and crossed to Leo's bed. He stood there for a while, until he noticed his tears dripping onto the mattress. 
-He wiped his eyes with his sleeves, then he picked up Leo's phone and put it on the bedside table. Then he properly tucked the blanket upon him. 
+Taiga got up and crossed to Leo's bed. He stood there for a while, until he noticed his tears dripping onto the mattress.
+He wiped his eyes with his sleeves, then he picked up Leo's phone and put it on the bedside table. Then he properly tucked the blanket around him.
 Leo moaned softly and turned on his side, before going still again.
 
-Taiga took a breath to calm himself down. He went to the bathroom, changed into his pajama and turned off the lights, before heading to bed.
+Taiga took a breath to calm himself down. He went to the bathroom, changed into his pajamas and turned off the lights, before heading to bed.
