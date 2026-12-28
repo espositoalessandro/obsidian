@@ -1,5 +1,3 @@
-### Chapter 25 - Ripples
-
 "I didn't expect to see you here," Kieran said, adjusting the basket against his hip.
 
 There were eggs in it and a bag of apples. Taiga looked at those for a second while he got his voice to work.

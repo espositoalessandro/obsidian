@@ -1,5 +1,3 @@
-### Chapter 22 - The invitation
-
 "Hey, Yoshi."
 
 "Taiga? Hello! It's good to hear from you. How are you doing?"

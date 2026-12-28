@@ -1,5 +1,3 @@
-### Chapter 24 - Sunball
-
 Monday started at six forty-five with somebody banging on the cabin door.
 
 "Pero qué coño...?" Leo jolted under the blanket.

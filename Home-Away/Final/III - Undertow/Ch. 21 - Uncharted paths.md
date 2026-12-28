@@ -2,8 +2,6 @@
 
 ***
 
-### Chapter 21 - Uncharted paths
-
 Tuesday morning, the day after their talk, Taiga stood for a second in the classroom doorway.
 Then he shook his head and continued.
 
