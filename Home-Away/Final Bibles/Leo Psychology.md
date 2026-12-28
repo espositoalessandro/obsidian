@@ -96,13 +96,13 @@ The Kieran arc is the first major sustained opportunity to put Leo's less comfor
 
 The objective is not to introduce Kieran as a romantic rival, reduce Leo to jealousy, or make Taiga responsible for regulating all of Leo's feelings.
 
-### Chapter 26 — Thursday: the contradiction begins
+### Chapter 26 — Thursday: sincere support (Final)
 
-- Taiga and Kieran rediscover ordinary familiarity through obstacle-course reconstruction, creative cooperation and an enjoyable activity involving Leo and Yoichi. Let all four have genuine fun.
-- Leo can wish Kieran's arrival had not taken up so much of the visit, feel mildly distracted or left out, and simultaneously want Taiga to gain closure and be happy. Before the disclosure, this need not be developed into overt romantic jealousy.
-- **Available/planned beat:** Leo may actively encourage Taiga to talk more with Kieran. This should be sincere encouragement, not martyrdom or an attempt to earn a reward. He may not acknowledge his own preference, even to himself.
-- The evening conversation between Taiga and Kieran can address their past and begin reconciliation. A promising opening is Kieran's surprise that Yoshinori accepted him back, followed by Taiga revealing that Yoshinori does not know what Kieran did. Exact wording and depth remain open.
-- Their relationship can improve substantially that evening without complete emotional closure. Kieran is making peace with the past, not pursuing Taiga romantically. The success of their conversation makes Friday's chosen proximity credible.
+- The four rediscover ordinary familiarity through obstacle-course planning, pool cleaning, construction and soccer tennis. Leo takes an active creative and social role with all of them, including Kieran; this is genuine enjoyment.
+- On the way back after dinner, Leo sees Kieran alone by the sports ground. Taiga suggests leaving him alone; Leo nudges Taiga on the shoulder, says "I'll see you inside," and leaves for the cabin, encouraging him to approach Kieran without demanding an explanation or reward. Their Thursday reconciliation is partly made possible by Leo's sincere support.
+- When Taiga returns, he finds Leo asleep on his bed with his phone on his chest and the light still on. Taiga infers that Leo tried to wait for him. That sight triggers Taiga's emotional breakdown about Kieran and the past; it is not evidence that Leo caused the distress, felt neglected that evening, or was consciously sacrificing his own needs.
+- Thursday does not establish overt jealousy or a specific private complaint. Leo may have mixed feelings about how much of the visit Kieran occupies, but do not narrate those as established facts. His behavior demonstrates generosity and his independent enjoyment of camp. Friday can reveal the contradiction between genuine support and his desire for a distinct place in Taiga's life.
+- Kieran learns that the scoutmasters never knew of his responsibility for the framing, and Taiga tells him he forgave him years ago. Their relationship improves substantially, but Kieran's own process of making peace with the past is only beginning. The success of this conversation makes Friday's chosen proximity and Leo's subsequent unease credible.
 
 ### Chapter 27 — Friday: a change in meaning, not a dramatic betrayal
 
@@ -110,7 +110,7 @@ The objective is not to introduce Kieran as a romantic rival, reduce Leo to jeal
 - Taiga is genuinely happy to have Kieran back in his life as a friend. Amid that happiness, it is easy for him to overlook Leo's expectations and take his support for granted. Establish concrete moments of neglect; exact incidents remain open.
 - The four boys should again share an activity. Leo can be a little off, but he should still genuinely like and enjoy their company.
 - Kieran may casually mention that he and Taiga used to be together while Taiga and Leo are both present. Taiga can acknowledge it without treating the information as a scandal. Exact circumstances are flexible.
-- Leo already knows there was a painful clash in their history, not that they had been boyfriends. The new fact changes his interpretation of their familiar behavior and his sense of his own position. It is not necessarily deliberate deception, and he has no factual basis to accuse Taiga of romantic betrayal.
+- Leo already knows from Chapter 25 that Kieran was one of those who turned against Taiga during SportsFest, not that they had been boyfriends or that Kieran arranged the framing. The new fact changes his interpretation of their familiar behavior and his sense of his own position. It is not necessarily deliberate deception, and he has no factual basis to accuse Taiga of romantic betrayal.
 - He may have been uneasy or mildly disappointed before learning this; afterward, jealousy and insecurity become clearer. He does not need to explode. A shorter reply, an unnecessarily hard football challenge (reuse the existing draft foul if it works), a pointed remark or less enthusiasm can reveal discomfort. Retain the football scene after the disclosure if this serves the causal progression.
 - Taiga and Kieran's conversation may organically continue or acquire new meaning on Friday; do not artificially split one apology into two halves. Closure is lived as well as discussed.
 - Taiga is not secretly considering resuming the relationship. His happiness in reconnecting must be allowed to coexist with Leo's hurt. Both perspectives have legitimate emotional content.
