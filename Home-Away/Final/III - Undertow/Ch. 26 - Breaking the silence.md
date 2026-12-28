@@ -105,7 +105,7 @@ The four of them went down into the pool and spread out across it, each taking a
 
 "It was a stupid complain, then."
 
-Leo frowned and opened his mouth. Then closed it and glanced at Taiga, who simply shrugged with a *told you* expression.
+Leo frowned and opened his mouth, only to close it again and glance at Taiga, who shrugged with a *told you* expression.
 Leo narrowed his eyes and went back to his wall.
 
 Taiga grinned and continued scrubbing his section.
@@ -170,7 +170,7 @@ Leo burst out laughing. "Oh my God. That's literally how you are when we're doin
 
 "Uh-huh."
 
-Taiga took the brush and shoved it into Leo's hands. "Clean the fucking tile."
+Taiga shoved the brush back into Leo's hands. "Clean the fucking tile."
 
 Leo grinned. "Yes, sir!"
 
@@ -352,7 +352,7 @@ Leo sent the next serve toward Taiga, who passed it up to Yoichi.
 
 Yoichi swung his foot too late. The ball hit his shin and shot straight up. He looked at it in confusion as it came down on the other side of the net.
 
-Kieran lunged forward and somehow managed to get a foot underneath it. Leo sent it back, Taiga headed it over and Yoichi was already shouting.
+Kieran lunged forward and somehow managed to get a foot underneath it. Leo sent it back, Taiga headed it over and Leo barely managed to return it. Yoichi was already shouting.
 
 "YEAH! OVER THERE!"
 
@@ -374,7 +374,7 @@ Kieran took up a position a little further back this time. Leo served and Yoichi
 
 Taiga expected Kieran to send it deep toward his corner and took a few steps back.
 
-The ball barely cleared the net. It dropped at Yoichi's feet while Taiga was still halfway across their half of the court.
+The ball barely cleared the net. Yoichi scrambled forward a second too late, while Taiga was too far back to do anything about it.
 
 "YES!" Kieran shouted.
 
@@ -588,7 +588,7 @@ He took a breath and then spoke slowly.
 
 Kieran stared at him for a second, before leaning his head against the fence, closing his eyes.
 
-They stood in silence for a few minutes, the silence only occasionally broken by Kieran's sniffing.
+They sat in silence for a few minutes, with only the occasional sniffle from Kieran.
 
 "You... you've really grown up, Taiga," Kieran then said.
 
@@ -647,7 +647,7 @@ He sat on his bed and felt the tears run down. All the weight he had been carryi
 
 He wanted to wake him up, thank him again, hold him tight into his arms, whatever. The feeling was so strong that it almost hurt, making him cry even more.
 
-Taiga stood up and approached his bed. He stood beside him for a while, until he noticed his tears were dripping down onto his mattress. 
+Taiga got up and crossed to Leo's bed. He stood there for a while, until he noticed his tears dripping onto the mattress. 
 He wiped his eyes with his sleeves, then he picked up Leo's phone and put it on the bedside table.
 Then he properly tucked the blanket upon him. 
 Leo moaned softly and turned on his side, before going still again.
