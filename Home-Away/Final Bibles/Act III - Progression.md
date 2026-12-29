@@ -4,7 +4,7 @@
 
 **Chosen act title:** *Undertow*. The older draft title, *Moving On*, is retained only in legacy paths and references.
 
-**Status:** Chapters 21–26 are Final. Chapters 27–29 follow the revised Friday–Sunday ladder; proposed scenes remain planning material.
+**Status:** Chapters 21–26 are Final. Chapter 27's evening disclosure and Chapter 28's morning argument, Kieran conversation and pier reconciliation are written in the Final manuscript, with surrounding scenes still outlined. Chapter 29 is outlined. Treat written scenes as current continuity, planned material as flexible, and none of Chapters 27–29 as closed yet.
 
 **Companion reference:** [Taiga Psychology](<Taiga Psychology.md>).
 
@@ -76,7 +76,7 @@ The intended gains are:
 
 These gains can be partial and uneven. The act does not need to erase shame, make all trust effortless, or prevent later setbacks.
 
-On the last Saturday, Taiga and Leo establish the foundations of their romantic relationship. The substance of that conversation is a shared choice about what comes next. Its exact wording and any label remain open. Their first kiss on the lips belongs to Act IV.
+On the last Saturday, Taiga and Leo establish the foundations of their romantic relationship at the pier: they agree to actively pursue it, including going on dates, without waiting for Taiga to have figured everything out. They do not adopt boyfriend labels or explicitly negotiate exclusivity. Their first kiss on the lips belongs to Act IV.
 
 ## 6. What remains for Act IV
 
@@ -196,16 +196,16 @@ The nod to Leo/Zayne's *Jock Studio* interplay is optional source flavor, not a 
 | 26 - Easy | The old rainy Sunday workday feeds Tuesday. The supermarket encounter crosses the new Chapter 24-25 boundary. Kieran's return as a volunteer moves to Wednesday. |
 | 27 - Old Ground | The first day working apart, following Kieran's arrival, feeds Wednesday in Chapter 25. |
 | 28 - Old Language | Old familiarity through shared work, jokes and play informed Thursday in Final Chapter 26. |
-| 29 - No Reason | The ex disclosure is source material for Friday in Chapter 27; the full confrontation moves to Saturday morning in Chapter 28. Give Leo a concrete reason to feel left out before the reveal. |
-| 30 - What It Meant | The Kieran conversation informed Thursday evening in Final Chapter 26, rewritten around remorse and closure rather than romantic reunion. The pier reconciliation can inform Saturday in Chapter 28. |
-| 31 - Closer | The farewell bonfire and subsequent intimacy can feed the end of Chapter 28. Revise any dialogue that treats this as their first sexual encounter, which takes place in Final Chapter 23. |
+| 29 - No Reason | The planned soccer scene provides the expression of Leo's frustration before Friday's disclosure. The original accusation of lying is superseded by Taiga voluntarily telling Leo at night in Chapter 27. The core argument is rewritten for Saturday morning in Chapter 28. |
+| 30 - What It Meant | The Kieran conversation informed Thursday evening in Final Chapter 26. The original pier setting informs the written Saturday reconciliation in Chapter 28, now about the undefined relationship rather than a first mutual declaration or a choice between partners. |
+| 31 - Closer | The farewell bonfire and subsequent intimacy now belong to Saturday evening in Chapter 29, not Chapter 28. Revise any dialogue that treats this as their first sexual encounter, which takes place in Final Chapter 23. |
 | 32 - The Way Back | The goodbye, train conversation, and Olympus return are the basis of Chapter 29. Update chronology and the meaning of the trip in light of the revised relationship. |
 
 Preserve the source material's distinct voices, useful camp details, and group chemistry. Use familiar characters' game dialogue and established Final scenes as voice references. Yoichi's connection with Leo can grow out of banter and shared downtime as well as chores.
 
 ## 15. Camp Buddy: revised chapter and day ladder
 
-The trip runs from Saturday arrival through Sunday departure the following weekend. The first Sunday and the final Saturday are days off. Monday through Friday cover the camp's preseason work and Kieran's return.
+The trip runs from Saturday arrival through Sunday departure the following weekend. The first Sunday is a day off. Monday through Friday and the final Saturday morning cover preseason work; the final Saturday afternoon and evening are free for the beach outing and farewell.
 
 | Revised chapter | Day | Sequence |
 | --- | --- | --- |
@@ -213,9 +213,9 @@ The trip runs from Saturday arrival through Sunday departure the following weeke
 | 24 - Sunball (Final) | Monday and Tuesday | Preseason work begins. Leo develops his own rapport with Yoichi, and Taiga enjoys sharing camp with him. At the supermarket Tuesday evening, Kieran spots Taiga. |
 | 25 - Ripples (Final) | Tuesday evening and Wednesday | The supermarket conversation ends with Taiga calling Kieran an old scout rather than identifying him as his ex. On Wednesday Kieran returns to volunteer; the shock and anger take time to settle. Kieran and Taiga work separately. In the pre-dinner shower, Leo offers support and Taiga initiates a grateful hug; their intimacy escalates despite Yoichi calling them to dinner from outside the cabin. At dinner, Kieran explains his work and return to help his aunt; Taiga realizes he is glad to see him. That night Taiga tells Leo that Kieran was one of those who turned against him during SportsFest, but not that he was his boyfriend or the one who arranged the framing. |
 | 26 - Breaking the silence (Final) | Thursday | The four contribute to planning the obstacle-course redesign, clean the drained pool, build the first frames and play soccer tennis together. Practical cooperation becomes unforced familiarity. After dinner Leo encourages Taiga to approach Kieran, who is alone by the sports ground. Kieran learns that the scoutmasters never knew what he did; he admits his enduring guilt and Taiga explains that he forgave him years ago. They recognize their past, begin reconciling as friends and end the conversation laughing. Back in the cabin, finding Leo asleep after he apparently tried to wait for him triggers Taiga's delayed emotional collapse about Kieran and the accumulated strain of his return. |
-| 27 | Friday | Taiga chooses Kieran's company (including sitting beside him at breakfast), genuinely happy to have him back after Thursday's reconciliation. Their conversations can continue organically as Kieran begins to make peace with the past; do not stage a second apology as a prerequisite to their warmth. Give Leo concrete reasons to feel sidelined, without making him overtly jealous from the outset. All four can still enjoy activities together. Kieran can casually mention that they used to date while Taiga and Leo are both present; Leo learns their relationship status without a dramatic reveal or immediate confrontation. His insecurity grows, visible in altered behavior (the soccer foul from the old draft is available). Friday builds tension; Saturday holds the argument. Exact incidents and ending remain open. |
-| 28 | Final Saturday | Day off. The emotional focus is entirely Taiga and Leo. Morning: the accumulated tension becomes a real discussion/argument. Give both time to process, live ordinary camp life, and eventually return to each other in the afternoon to establish the foundations of **"us."** No second Kieran confrontation is needed. Keep the evening bonfire and subsequent intimacy. Kieran can remain at camp, potentially at the bonfire. |
-| 29 | Final Sunday | Packing, time around camp, natural goodbyes (including Kieran if appropriate), train and return to Olympus. Taiga and Leo leave on Sunday. Whether Kieran leaves then or stays to volunteer is open and does not determine the romantic resolution. |
+| 27 (in progress) | Friday | **Outlined daytime:** Taiga wakes first and lets Leo sleep; he joins Kieran at breakfast and Leo later says he could have woken him. The four continue obstacle-course construction; Taiga seeks Kieran more often. At lunch on the sports ground Leo talks with Yoichi while Kieran sits with Taiga and they catch up. After lunch Taiga returns to Leo, shares that he and Kieran made things right the previous evening and apologizes for making Leo wait; Leo is happy for him. After work Kieran asks for a rematch, Yoichi suggests actual soccer and Taiga chooses Kieran as his teammate (a reversal of SportsFest); Leo's accumulated feeling of being peripheral becomes visible (the draft foul is available). **Written evening:** noticing Leo's silence, Taiga tries to reach him privately. Leo repeatedly claims he is fine or tired. Remembering his Chapter 20 request not to be left out, Taiga deliberately reveals Kieran was responsible for the framing; Leo deduces he was Taiga's ex. Acknowledging the past feels like a sincere effort to include Leo, but Taiga has not identified the actual source of his dissatisfaction. Leo tries to reassure him, now additionally insecure about their undefined relationship. Taiga says Kieran's return changes nothing; Leo says he knows, but does not smile. No full argument that night. |
+| 28 (in progress) | Saturday morning through sunset | **Outlined morning:** Taiga wakes Leo for breakfast; the four finish the obstacle course before lunch and are given the afternoon off. Taiga spends a few minutes talking to Kieran; Leo heads back to the cabin. **Written late-morning argument:** Taiga confronts Leo after his shower, no longer accepting his evasions. Leo admits frustration that their trip has not been what he imagined; his pointed reference to Taiga's ex prompts Taiga to become defensive. He calls Leo's complaint selfish in his thoughts and finally tells him to stop complaining; Leo leaves. **Outlined interval:** lunch together; the scoutmasters suggest showing Leo the beach. The four have an enjoyable but tense outing; Kieran and Yoichi notice, and each briefly speaks with one of the boys (Yoichi's exchange is still unwritten; preserve Taiga's POV). **Written:** on the way back Kieran recognizes the familiar pattern from his own history, assumes Leo already knew about the former relationship and confirms Leo seemed off during the game. Taiga connects the chronology himself. At sunset Leo comes to Taiga at the pier; Leo begins by taking disproportionate blame; Taiga interrupts him and acknowledges his own conduct, then they struggle to articulate what they want. Leo asks what he is to Taiga and whether he even has a right to be jealous. Taiga cannot settle on a label, but offers to pursue the relationship now, without making Leo wait for him to figure everything out. They agree on dates and the direction of **"us,"** not on boyfriend status. End with their embrace as the stars appear. |
+| 29 (outlined) | Saturday evening and Sunday | Act III epilogue: dinner, announcement and farewell bonfire with the camp crew; Taiga and Leo can live their new understanding in ordinary group company, with Kieran still welcome. Their last night in the cabin and renewed intimacy follow. On Sunday they pack, say their goodbyes and travel back to Olympus. Kieran's departure or continued volunteering remains open. |
 
 ### Buddy Falls
 
@@ -240,7 +240,7 @@ Possible elements already discussed:
 - the temptation to make the original disaster turn out differently this time;
 - a decision about the place Kieran may have in Taiga's present.
 
-The emotional sequence is now established through Thursday: Wednesday's surprise and anger gradually give way to acceptance; Thursday's practical cooperation and unforced humor make the evening conversation possible. Friday is the payoff: Taiga can actively seek Kieran's company because the reconciliation has changed how it feels to be together. The specifics of Friday's conversations and activities remain open.
+The emotional sequence is established through Thursday, with Friday's daytime ladder and the pivotal conversations of Friday and Saturday now in place. Wednesday's surprise and anger give way to acceptance; Thursday's practical cooperation and unforced humor make the evening conversation possible. Friday is the payoff: Taiga actively seeks Kieran's company because the reconciliation has changed how it feels to be together. The exact daytime prose remains to be written.
 
 Taiga can want to resolve the past without wanting Kieran romantically. Old ease does not automatically indicate romantic indecision.
 
@@ -264,7 +264,7 @@ Leo's support is established: on Thursday he helps make the four-person dynamic 
 
 For the new version, Leo needs some concrete basis for feeling neglected. Historical familiarity alone produces a different conflict.
 
-Taiga sitting beside Kieran at Friday breakfast is the first planned expression of the changed dynamic. Further concrete moments of exclusion or unmet expectations should make Leo's disappointment credible before he learns they dated; a missed plan or an engrossing conversation may serve if it fits organically. The disclosure changes the meaning of the attention rather than proving betrayal. The exact incidents remain open.
+The Friday ladder makes the inattention concrete: Taiga lets Leo sleep and goes to breakfast with Kieran, seeks Kieran during work, and later chooses him as his teammate in soccer. At lunch Leo genuinely enjoys talking with Yoichi, and after lunch Taiga voluntarily reconnects with Leo and acknowledges the previous evening. Do not make Taiga ignore Leo all day or Leo progressively miserable without interruption. The frustration during soccer precedes the disclosure and stems from feeling peripheral, not yet from knowing Kieran is the ex. The earlier SportsFest teammate choice makes Taiga's later choice of Kieran personally meaningful without requiring Leo to understand its significance.
 
 Leo's jealousy can reach Taiga as something familiar and threatening. Taiga then has to distinguish the actual complaint from the old sequence he fears.
 
@@ -295,13 +295,13 @@ On Friday, let Taiga's genuine happiness and their improved friendship stand bef
 
 ## 19. Conflict must have a limited job
 
-The user expects a significant fight somewhere in the arc but does not want Act III built toward one enormous confrontation that resolves everything.
+Chapter 28's morning argument and sunset reconciliation have distinct jobs. Act III must not build toward one enormous confrontation that resolves everything.
 
 Avoid reproducing Act II's shape of mounting pressure, rupture, comprehensive disclosure, and a single emotional repair.
 
 The fight can expose or address a specific problem between Taiga and Leo. It should not also be responsible for settling all of Taiga's self-understanding, Kieran's future, Leo's expectations, and the romance.
 
-Friday's casual disclosure and subsequent changes in Leo's behavior create tension, not the full confrontation. He already knows Kieran was involved in the past conflict, but not that they used to be boyfriends. He has no factual basis to accuse Taiga of romantic betrayal; unease or disappointment can become jealousy after the new information. A pointed remark or the soccer foul may arise from that tension without prolonged sulking. The significant argument is Saturday morning in Chapter 28, when both may contribute to escalation. Its wording and intensity remain open. Thursday's Kieran reconciliation, Friday's changing relationship dynamic, and Saturday's Leo conflict and repair have distinct jobs.
+On Friday evening, Taiga notices Leo is off and tries to understand why, but does not correctly identify the neglect. He remembers Leo's request not to be left out and deliberately discloses Kieran's responsibility for the framing, from which Leo identifies him as the ex. Leo has already felt peripheral during the day; learning the relationship history introduces romantic insecurity rather than proving betrayal. Leo minimizes his own discomfort while Taiga offers sincerity and reassurance. The full argument is the next morning, when Taiga finally insists on an answer and hears Leo's disappointment as an unreasonable complaint about what he had to deal with. Both contribute to the escalation, neither is able to state a workable solution, and Leo leaves. The afternoon beach outing and separate conversations give them space before the second confrontation. Thursday's reconciliation, Friday's failed attempt at openness and Saturday's conflict and repair have distinct jobs.
 
 ## 20. Distribute change across the arc
 
@@ -318,9 +318,9 @@ General structural principles discussed:
 - Kieran's resolution follows momentum already present in his own relationship with Taiga.
 - A positive choice toward Leo arises from wanting him, rather than only compensating for a mistake.
 
-The chapter ladder in Section 15 puts these changes across separate encounters. Wednesday's separate assignments and Thursday's returning ease build to their reconciliation on Thursday evening. Friday shows the lived consequences of that achievement for both Kieran and Leo; the casual disclosure changes Leo's interpretation of the day. Saturday's separate argument and repair address how Taiga and Leo act in the present.
+The chapter ladder in Section 15 puts these changes across separate encounters. Wednesday's separate assignments and Thursday's ease build to reconciliation. Friday shows its consequences: genuine renewed friendship, intermittent inattention, and a deliberate disclosure that does not resolve Leo's discomfort. Saturday separates the defensive argument from the difficult, more vulnerable pier conversation; Chapter 29 shows their new understanding in ordinary company and departure.
 
-Taiga might acknowledge a failure of consideration before understanding every reason behind it. Leo might admit jealousy before he can express every expectation. They can regain some ease without producing a definitive account of themselves.
+In the written conversations, Taiga does not explicitly identify Friday's neglect while trying to help Leo. On Saturday he first interprets Leo's disappointment as selfishness, then recognizes the parallel with Kieran and gradually understands the chronology of exclusion and jealousy. Leo admits both hurt and jealousy while still struggling to say what he wants. The second confrontation can acknowledge both boys' mistakes and reach an agreement without a definitive psychological explanation of either.
 
 Kieran's boundary or closure should not feel like something Taiga does only because Leo becomes upset. Choosing Leo should not be reduced to the action required to settle their fight.
 
@@ -340,9 +340,9 @@ Three changes are therefore necessary at the level of purpose:
 2. The new arc should distribute its meaningful decisions rather than depend on one concentrated resolution.
 3. Kieran seeks closure and accountability, not a second romantic chance. Taiga's resolution with him is not a choice between two romantic partners.
 
-The current plan places the casual disclosure on Friday, preferably with both Taiga and Leo present. Let some exclusion or unease precede it; the new fact changes the meaning of the day's behavior. Leo need not make a cutting remark to reveal that he knows if Taiga was present. A pointed comment, a soccer foul or less enthusiastic responses are available ways to show the change. Avoid extended childish sulking; Leo can remain sociable with the others while being noticeably different with Taiga. The full discussion comes Saturday morning.
+The revised mechanism is now written: Taiga—not Kieran—voluntarily reveals the history in the cabin on Friday night, with genuine pathos. Kieran already noticed Leo mattered to Taiga on Thursday and later says he had assumed Leo knew. He need not reveal the history carelessly, become an interpreter of Leo's psychology, or mediate the couple's reconciliation. Leo's discomfort during the daytime precedes the disclosure; afterward he attempts to reassure Taiga rather than immediately accusing him. Taiga recognizes the reassurance is not fully convincing. The full discussion comes Saturday.
 
-The old departure sequence remains the basis of Chapter 29. Saturday's conversation now defines what Taiga and Leo choose to pursue together, following the acknowledgment already made at Olympus.
+The old bonfire and departure sequences are the basis of Chapter 29. Saturday's pier conversation ends Chapter 28; the following chapter tests the new direction in ordinary company before the return to Olympus.
 
 ## 22. Leo's own progression
 
@@ -350,15 +350,15 @@ Leo must remain a co-lead with needs, limits, and imperfect understanding.
 
 The revised version does not establish the old development bible's ex-boyfriend backstory. Do not import that history to make him an expert at recognizing unhealthy dynamics.
 
-Available movement:
+Movement established in the pivotal scenes, with daytime manifestations still outlined:
 
 - he tries to support Taiga and accommodate difficult circumstances;
-- he notices his own discomfort later than he would like;
-- he struggles to admit jealousy or distinguish support from suppressing a need;
-- he eventually expresses hurt and asks for consideration;
+- he experiences disappointment when Taiga's attention shifts, but does not want his discomfort to impede Taiga's reconciliation;
+- he tries to suppress his discomfort and reassure Taiga, even after the disclosure introduces jealousy;
+- he eventually admits hurt, apologizes excessively, and asks what he is to Taiga, even though he does not know what answer he expects;
 - later development can help him ask more directly before resentment accumulates.
 
-Leo can show anxious-attachment tendencies without being assigned a fixed attachment style: questioning whether he misread their closeness, seeking reassurance indirectly, minimizing his own disappointment, overaccommodating to avoid being demanding, and letting resentment emerge through petty remarks. Chapter 20 established that he questions his own interpretation after rejection. Chapter 22's invitation to Taiga's own place and people, Sunday at Buddy Falls and the affectionate early workdays give him reasonable expectations about this trip. His hurt is not limited to another guy receiving attention: he feels that the trajectory they shared has stalled and learns an important new fact about Taiga's history with Kieran. Let him still enjoy camp and his own friends. An apparently innocent dig is an available expression of his hurt, not an instruction to insert exact dialogue or make him cold all evening.
+Leo can show anxious-attachment tendencies without being assigned a fixed attachment style: questioning whether he misread their closeness, seeking reassurance indirectly, minimizing his own disappointment, overaccommodating to avoid being demanding, and letting resentment emerge through petty remarks. His hurt here is not simply another guy receiving attention or a piece of history being withheld. The trip invitation suggested that he had a special place; feeling peripheral undermines that certainty, and learning Kieran was the ex magnifies it. He admits at the pier that Kieran's presence felt threatening without consciously believing Taiga wanted him back. His uncertainty about what he can reasonably expect, and his wish not to burden Taiga, help explain the failed reassurance. Keep his independent enjoyment of camp and the distinction between generous behavior and suppression of a want.
 
 Jealousy does not entitle him to ownership or control. Equally, the lack of a formal label should not automatically invalidate a reasonable expectation they have actually created between them.
 
@@ -372,25 +372,19 @@ By the time Taiga and Leo get to camp, mutual desire is established. In Final Ch
 
 The Wednesday shower escalation is established in Final Chapter 25. Taiga welcomes Leo's support and initiates greater intimacy; Yoichi shouts from outside the cabin that dinner is ready, but they continue afterward. Later that evening Taiga gives Leo partial context about Kieran and explicitly says he is glad Leo came.
 
-On the final Saturday afternoon, Taiga and Leo talk after the morning argument and time to process. Kieran's reconciliation began on Thursday evening and Friday showed the changes in that friendship. This is the **birth of "us."** Taiga and Leo already know what they feel. Now they begin to decide what they want from each other and how they intend to be together. Give Leo's morning argument and the afternoon birth of us distinct space within Chapter 28. Taiga's repair with Leo should come from genuine desire to participate in the relationship, not merely to compensate for a mistake. Kieran's physical departure is unnecessary. The bonfire lets them spend time together with the camp crew, and the later escalation follows from the new ease between them. Its exact physical threshold is open.
+On Saturday at sunset, Leo approaches Taiga at the pier after the morning argument and the afternoon outing. The setting recalls Taiga's confrontation with Keitaro and Hunter's painting, acquiring a new meaning. Leo starts by blaming himself for not supporting Taiga enough; Taiga stops him ("Don't start doing this. Not you too."), echoing Kieran's self-punishment. Taiga acknowledges his own conduct. Leo asks whether he has any right to be jealous, what he actually is to Taiga, and how long they can stay in limbo. He does not have a definite answer he expects. Taiga reaffirms his feelings but needs time; Leo's resigned agreement exposes the insufficiency of another indefinite wait. They ultimately find something affirmative they can both choose. Chapter 28 ends with their embrace at the pier; the bonfire and further intimacy move to Chapter 29.
 
 ### Direction, not a deadline
 
 Leo is further along in readiness for a defined relationship, not necessarily in depth of feeling. He needs confirmation that they are actively building something together, rather than a guarantee against hurt or a deadline for Taiga to become his boyfriend. At Act II's end Leo asked not to be left out; in Act III he can demonstrate what that request means through the effects of Taiga's choices. The ambiguity makes him unsure what he is allowed to expect, even when his feelings are legitimate.
 
-Candidate lines for the confrontation (not locked dialogue):
-
-- Leo: "I don't even know if I'm allowed to be jealous."
-- A natural callback to Chapter 20's "Then don't leave me out of it. Because that's exactly what would hurt." Leo could remind Taiga this is what he meant, without explaining the theme.
-- Leo might question why Taiga needs to figure everything out on his own.
-
-The birth of "us" should be an affirmative mutual decision to pursue their connection, not simply Taiga asking for more time and Leo agreeing to wait. Both can take initiative, ask for consideration, disappoint each other and make repairs. Do not corner Taiga into a formal definition, make Leo perfectly patient or have either deliver a polished speech about relationship psychology. The precise conversation and degree of explicit agreement remain open.
+**Written agreement at the pier (Chapter 28):** Taiga does not want Leo to wait until he has figured everything out. He proposes going on dates and sharing time together and promises not to leave "us" hanging. Leo accepts the idea of us and jokingly negotiates the choice of their first movie. This is a commitment to actively pursue their relationship now, not a formal boyfriend label or newly stated exclusivity, and not a promise of perfect communication or perpetual availability. Mutual desire was already acknowledged in Act II. The new milestone is a shared direction, visible in the ordinary choices they can begin making together. Leo's uncertainty and Taiga's need for time are not cured.
 
 Act IV can then explore actually living the relationship at Olympus, with ordinary romantic initiative, their first kiss, possible dates and increasing ease before a boyfriend label becomes a natural description of what they have. Do not equate different pacing with unequal love; do not artificially defer natural progress merely to fill the next act.
 
 Taiga and Leo's first kiss on the lips belongs to Act IV. Labels and exclusivity are open.
 
-Chapter 29 follows the original farewell and return to Olympus. The train conversation can acknowledge the previous night and the possibility of coming back together. By then Leo has his own reasons to want to return, and the boys have begun to make choices as a pair.
+Chapter 29 is the act epilogue: Saturday dinner, the farewell bonfire, their last night of renewed intimacy, then Sunday's goodbyes and return to Olympus. It should show their decision through behavior before Act IV begins. Kieran's presence need not be a threat or a problem to solve. The train conversation can acknowledge the previous night and the possibility of returning together. By then Leo has his own reasons to want to return, and the boys have begun making choices as a pair.
 
 ## 24. Intended end state and preserved uncertainty
 
@@ -422,14 +416,15 @@ Do not treat these as instructions to add ten beats. They are planning checks.
 
 ## 26. Open decisions for the next planning stage
 
-- The concrete incident that leaves Leo feeling sidelined on Friday, the circumstances of Kieran's disclosure, and the wording and intensity of the fight.
-- How Kieran's emerging self-forgiveness and renewed friendship develop organically on Friday and through the goodbye; whether he stays for further work and attends the bonfire.
-- What Taiga and Leo agree to in the "us" conversation, the pacing of the bonfire and later intimacy, and any labels or expectations they use.
-- The specific callbacks and final beats to keep from Original Draft 32 when writing Chapter 29.
+- Write the remaining Friday daytime scenes, including the concrete instances of inattention, the lunch conversation, Taiga's voluntary afternoon reconnection with Leo, and the soccer incident. Their emotional job is now defined by the written cabin scene and Saturday argument.
+- Write Saturday's breakfast and completion of the obstacle course, lunch, the beach outing, and Yoichi's exchange with Leo without turning either friend into a relationship counselor or violating Taiga's POV.
+- Develop Chapter 29's bonfire, cabin evening, natural goodbyes and return journey; choose the specific callbacks from Original Draft Chapters 31–32. Kieran's future plans, the exact intimacy and the final act beat remain open.
+- Preserve the agreed relationship direction and leave boyfriend labels, exclusivity and the first actual date to later development; first kiss on the lips remains in Act IV.
 
 ## 27. Reference material
 
 - [Taiga Psychology](<Taiga Psychology.md>): the detailed character model, trigger map, existing progress, and interpretation boundaries.
+- [Leo Psychology](<Leo Psychology.md>): Leo's support, need to be chosen, difficulty expressing needs and later development.
 - Final Act I, especially Chapter 7: Nora's Acropolis invitation, alongside the earlier ruins visit and photo exchange. Final prose governs the details when writing the return.
 - `Final/III - Undertow/Ch. 21 - Uncharted paths.md` and `Ch. 22 - Contamination.md`: the completed Olympus opening.
 - [Final Chapter 23 - Northbound](<../Final/III - Undertow/Ch. 23 - Northbound.md>) establishes the arrival, the Sunday outing, and their first intimacy. It is the starting point for Monday in Chapter 24.
@@ -442,4 +437,4 @@ Do not treat these as instructions to add ten beats. They are planning checks.
 - `Draft/Act 4 - New Threshold/`: later dependencies and material that should not be consumed merely to fill the pre-camp month.
 - `Bibles/Romance progression.md`: legacy development reference whose postponed acknowledgment and original milestone placements do not govern the revised act.
 
-Use Section 15 for the remaining camp chapters and Final Chapters 21–26 for the events they inherit.
+Use Section 15 and the written scenes and outlines in Chapters 27–29 for the remaining camp chapters; Chapters 21–26 are completed Final continuity.
