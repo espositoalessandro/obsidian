@@ -146,18 +146,142 @@ Fuck.
 
 ***
 
+[They head back right before sunset.]
 
+Taiga was standing on the pier. He had avoided that spot for so long because of the bad memories it brought.
+He put his hands in his pockets and stared at the wooden boards leading to the calm water. The sun was about to set and it was casting a soft, golden light. Taiga closed his eyes, feeling the warmth on his skin.
 
+It really was a beautiful place.
 
+He sat on the far end, the same spot where he confronted Keitaro and asked for forgiveness. The same spot where he had finally started moving on from his past.
 
+Somehow, Hunter's painting of his exhibit, back in November, came back to his mind. *Greatest Memories*. What a fitting title, Taiga thought, ironically.
 
+*I like to think that this kind of view carries memories for everyone.*
 
+Back then, that view only made bad memories resurface for him. Months later, there he was. He had gone further than he could dare to hope. Heck, Kieran was barely meters away, somewhere in the camp, and now they were friends again.
 
+Still, the more he looked back and see how much he had been going through, the more he realized how much more there was still left to pursue.
 
+He was so lost in his thoughts that he hadn't heard steps coming from behind him. 
 
-***
+"...Hey."
 
-[They head back right before sunset. Taiga and Leo stay at the pier, watching the sun disappearing and finally having a heartful conversation about them.]
+Taiga snapped out of it and turned. Leo was standing a few meters away, hands in his pockets and looking hesitantly at him.
+
+"Hey."
+
+"Mind if I sit?"
+
+Taiga shook his head. Leo sat beside him and looked at the sun.
+
+"Fuck, this is really beautiful," he said.
+
+"...Yeah."
+
+They sat in silence for a while, watching the sun slowly hiding behind the far mountains. Their peaks barely had snow left.
+
+"Sorry if I acted like an idiot in these days," Leo began.
+
+Taiga let him continue, his gaze still fixed on the lake.
+
+"You didn't deserve it. I behaved like a selfish child. You were going through some tough shit and instead of supporting you, I added even more shit..."
+
+"Don't," Taiga interrupted him.
+
+"What...?"
+
+"Don't start doing this. Not you too."
+
+"Eh? Taiga, I don't understand..."
+
+"Don't put all of this upon you. It's not like you had any choice on how you felt."
+
+"N-No, but I shouldn't have said—"
+
+"Well, neither should I."
+
+Leo bit his lip and didn't answer.
+
+Taiga looked at him. "I should have figured what was bothering you."
+
+"Yeah? And what would have you done, then?"
+
+"I... I don't know, be more careful around you? Spend more time with you?"
+
+"Why?"
+
+"Wha—Why?" Taiga was taken aback. "What do you mean *why*? Because I invited you here!"
+
+"But that doesn't mean that I should have been your only priority!"
+
+Leo took a deep breath. "Look, I'm so glad I got to know your world. Really, I am. And when Kieran arrived..."
+
+"Yeah, I know now. You felt left out, then I told you he was my ex and you got jealous—"
+
+"But I don't even know if I have any right to be jealous, Taiga!"
+
+Taiga went still. "What?"
+
+Leo spread his arms. "I mean, what are we even doing? Sure, we like each other, we spend time together, then we f... we f-fool around, yeah. Does that entitle me of anything? I'm just a friend of you!"
+
+"Of course you're not just that!"
+
+"Then what am I?"
+
+Taiga opened his mouth but nothing came out. His mind was blank. What could he possibly answer to that question? Leo was right. They weren't anything, as he said to Kieran.
+
+"What am I, Taiga? Please... I need to know," Leo insisted. "I don't want to stay in this limbo anymore."
+
+Taiga took a deep breath. He chose his words really carefully, taking his time to put together a decent thought. Leo waited.
+
+"Look, what I can say, for sure..."
+
+He looked straight at him with a strong determination in his gaze.
+
+"...is that I'm happy when I'm with you. And I'm finding myself wanting to spend more and more time with you. I... like you. Like, really like you. And..."
+
+His eyes went back to look at the lake.
+
+"...I know it's frustrating for you, to deal with me. I can give you my word that I have no doubts about my feelings for you. It's just that the last months... God, everything is moving so freaking fast. Things haven't changed for years and now the whole fucking world won't stop spinning. I just... need a bit more time to settle."
+
+Then he looked back at him. "Is that alright with you?"
+
+Leo was looking down, fiddling with his fingers. "I guess."
+
+"Leo..."
+
+"It's not like I have a choice, do I?"
+
+Taiga didn't know how to answer that. Leo scoffed and buried his face in his hands, rubbing his eyes. For a terrifying second, Taiga thought he was about to cry.
+
+Then Leo spoke again. "No, sorry. Honestly, I didn't even know what to expect from that question. Besides, this is still pretty new to me."
+
+He exhaled. "I guess I was... I don't know, I was looking for some kind of reassurance. Seeing Kieran back in your life and discovering that he was your ex... it freaked me out."
+
+"You thought I was going back with him?"
+
+"Mmm, not consciously? I wasn't thinking that you two were up to something. But... I don't know, something about his presence felt threatening, somehow."
+
+Taiga nodded. "Listen, Leo..." He turned with his whole body toward him and held his hand between his. "I promise you that I won't make you wait for me. We can go on dates, watch movies, whatever. I swear, I won't leave you... no, I won't leave *us* hanging for long."
+
+Leo smiled. "Us?"
+
+"Yeah, us. Deal?"
+
+He turned as well and grabbed Taiga's other hand. "...It sounds nice."
+
+Taiga laughed once from his nose.
+
+"I get to choose the first movie, though," Leo said.
+
+"Now you're really pushing it."
+
+"It's this or no deal."
+
+Taiga stared at him, smiling like and idiot. "Fine."
+
+Then he pulled him in and hugged him tight, until the stars began to appear in the sky.
 
 ***
 
