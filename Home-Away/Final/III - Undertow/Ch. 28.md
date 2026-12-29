@@ -80,7 +80,7 @@ Leo frowned, angrily. "Fine."
 
 He then picked up his jacked and went outside.
 
-Taiga's jaw was hurting for how much he was clenching it.
+Taiga's jaw was hurting for how much he had been clenching it.
 
 ***
 
