@@ -1,4 +1,3 @@
-
 [At dinner, scoutmasters announce they're going to have a little bonfire party before farewells.]
 
 ***
