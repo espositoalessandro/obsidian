@@ -104,28 +104,32 @@ The objective is not to introduce Kieran as a romantic rival, reduce Leo to jeal
 - Thursday does not establish overt jealousy or a specific private complaint. Leo may have mixed feelings about how much of the visit Kieran occupies, but do not narrate those as established facts. His behavior demonstrates generosity and his independent enjoyment of camp. Friday can reveal the contradiction between genuine support and his desire for a distinct place in Taiga's life.
 - Kieran learns that the scoutmasters never knew of his responsibility for the framing, and Taiga tells him he forgave him years ago. Their relationship improves substantially, but Kieran's own process of making peace with the past is only beginning. The success of this conversation makes Friday's chosen proximity and Leo's subsequent unease credible.
 
-### Chapter 27 — Friday: a change in meaning, not a dramatic betrayal
+### Chapter 27 — Friday: disappointment before jealousy
 
-- Taiga voluntarily joins Kieran for coffee/breakfast. This is a payoff to Thursday, not an abrupt restoration of old intimacy.
-- Taiga is genuinely happy to have Kieran back in his life as a friend. Amid that happiness, it is easy for him to overlook Leo's expectations and take his support for granted. Establish concrete moments of neglect; exact incidents remain open.
-- The four boys should again share an activity. Leo can be a little off, but he should still genuinely like and enjoy their company.
-- Kieran may casually mention that he and Taiga used to be together while Taiga and Leo are both present. Taiga can acknowledge it without treating the information as a scandal. Exact circumstances are flexible.
-- Leo already knows from Chapter 25 that Kieran was one of those who turned against Taiga during SportsFest, not that they had been boyfriends or that Kieran arranged the framing. The new fact changes his interpretation of their familiar behavior and his sense of his own position. It is not necessarily deliberate deception, and he has no factual basis to accuse Taiga of romantic betrayal.
-- He may have been uneasy or mildly disappointed before learning this; afterward, jealousy and insecurity become clearer. He does not need to explode. A shorter reply, an unnecessarily hard football challenge (reuse the existing draft foul if it works), a pointed remark or less enthusiasm can reveal discomfort. Retain the football scene after the disclosure if this serves the causal progression.
-- Taiga and Kieran's conversation may organically continue or acquire new meaning on Friday; do not artificially split one apology into two halves. Closure is lived as well as discussed.
-- Taiga is not secretly considering resuming the relationship. His happiness in reconnecting must be allowed to coexist with Leo's hurt. Both perspectives have legitimate emotional content.
+**Daytime outline:**
+- Taiga lets Leo sleep and goes to breakfast with Kieran; Leo later says Taiga could have woken him. Taiga increasingly seeks Kieran during work, but Leo retains his own rapport with Yoichi at lunch. After lunch Taiga voluntarily reconnects with Leo, shares the result of Thursday's conversation and apologizes for the wait. Leo is happy for him. Do not make Leo's disappointment develop uninterruptedly or invalidate Taiga's real care.
+- After work the four play soccer rather than soccer tennis. Taiga chooses Kieran as his teammate (meaningful because of the earlier SportsFest choice), and Leo's frustration becomes more visible. The foul from the old draft can serve here. **This occurs before Leo learns Kieran was the ex.** His discomfort is about perceived inattention and feeling less important, not romantic competition yet. He can still enjoy the group, and Kieran has no reason to infer that Taiga has failed to disclose the history.
 
-### Chapter 28 — Saturday: expressing an actual need
+**Written evening:**
+- Leo has known since Chapter 25 that Kieran was one of those who turned against Taiga during SportsFest, not that he had been Taiga's boyfriend or arranged the framing. Taiga sees Leo's silence and awkward return of a hug, but Leo repeatedly insists he is all right or tired. When Taiga answers "If you are, I am," Leo has further incentive to reassure him rather than risk upsetting him. It is not necessarily a consciously calculated choice; his affection and wish for Taiga to be happy are genuine.
+- Taiga recalls Leo's Chapter 20 request not to be left out and deliberately reveals the truth about the framing. Leo deduces Kieran is the ex. He says it is not a big deal for him, recognizes the difficulty for Taiga and asks whether they made up. He tries to support Taiga despite increasing insecurity. The new information changes the meaning of the attention he has already experienced, without a factual basis for accusing Taiga of romantic betrayal.
+- Taiga's ambiguous words about things going back to how they were, and assurance that Kieran being back changes nothing, cannot settle the uncertainty. Leo asks what he means, accepts the reassurance verbally but still does not smile. Taiga recognizes something remains off; do not make Leo's masking wholly successful or Taiga oblivious. The attempted repair fails in part because Leo has not voiced his actual need, and Taiga does not identify it himself.
 
-The accumulated imbalance leads to the confrontation the following morning rather than an explosive Friday reveal.
+### Chapter 28 — Saturday: from a failed complaint to a shared direction
 
-Leo's problem is not Kieran's right to be there or Taiga's right to a friendship. He wants to feel he has a distinct place in Taiga's life, but they have not defined what they can expect of each other. His uncertainty can make it hard to ask for ordinary consideration or admit jealousy. He may express that need imperfectly; claiming ownership over Taiga or treating jealousy as evidence of wrongdoing is not justified.
+**Written late-morning confrontation:** after an outlined morning of final obstacle-course work, Leo returns to the cabin while Taiga speaks briefly with Kieran. When Taiga insists on discussing Leo's behavior, Leo initially denies that anything is going on, then admits the trip has been difficult for him too. He anticipated a week with Taiga and wanted more time together; his frustrated reference to dealing with Taiga's ex makes Taiga defensive. Leo does not say that Taiga is at fault for Kieran's return, nor actually ask him to abandon the friendship, but is unable to translate his disappointment into a reasonable request. He feels ashamed for bringing it up because Taiga has been through something painful. Taiga angrily tells him to stop complaining and Leo leaves, unresolved. Both contribute to the argument.
 
-Taiga must listen to Leo's actual complaint and own concrete neglect without treating himself as irredeemable. Leo must retain responsibility for his own choices and reactions. Neither has to be entirely right or entirely wrong.
+**Outlined interval:** the four have lunch and visit the beach, still able to enjoy the afternoon despite tension. Yoichi notices and speaks with Leo separately (exchange unwritten; keep it consistent with Taiga's POV and Yoichi's voice, not a therapeutic intervention). Kieran's written conversation with Taiga confirms he noticed Leo's discomfort during soccer, but neither friend should hand them the solution.
 
-Their later understanding of "us" is a first step toward mutuality and greater clarity, not a cure for Leo's insecurity or habit of overaccommodation.
+**Written pier reconciliation:**
+- Leo approaches Taiga and initially calls himself a selfish child, placing too much responsibility for the conflict on himself. Taiga interrupts ("Don't start doing this. Not you too."), separating the feelings from the words said in anger; both had a part in the argument. Leo is not simply a wronged party, and his suppression of discomfort is not an obligation Taiga should reward.
+- When Taiga offers more time or care, Leo questions why he should expect that. He does not believe he deserves to be Taiga's only priority, and he has no definite relationship role on which to ground his wish to be special. "But I don't even know if I have any right to be jealous, Taiga!" and "What am I, Taiga? Please... I need to know" articulate the uncertainty. Their acknowledged feelings and physical intimacy do not tell him what he can reasonably expect in ordinary life.
+- Taiga reiterates his feelings but asks for more time. Leo's resigned "I guess" and "It's not like I have a choice, do I?" expose his tendency to accommodate when he does not know what he can ask for. He is not deliberately issuing an ultimatum or sure what answer he wants. He admits he sought reassurance and that Kieran's presence felt threatening without consciously believing Taiga wanted him back.
+- Taiga's offer to go on dates, spend time together and not leave "us" hanging gives Leo something affirmative to choose, instead of an indefinite wait for Taiga's readiness. Leo accepts and jokingly insists on choosing their first movie. This demonstrates a real expression of a preference and agency, not concealment or a complete psychological cure. No formal boyfriend label or explicit exclusivity is agreed. Chapter 28 ends at the pier.
 
-The exact scene ladder, individual neglected plans, dialogue, and how the Friday conversation returns to Kieran's closure are still planning work.
+### Chapter 29 — Saturday evening and Sunday: living the new understanding (outline)
+
+The bonfire and last night at camp move here, followed by packing, goodbyes and travel back to Olympus. Let Leo enjoy his independent friendships, including ordinary ease with Kieran, while the new mutual direction becomes visible in everyday attention and initiative. Do not make him perfectly assertive, treat the conflict as a cure for insecurity, or impose a new test merely for the epilogue. The specific scenes remain unwritten.
 
 ## 8. Act IV — being close to Leo
 
@@ -135,7 +139,7 @@ Leo's progress is to express more of his preferences and discomfort before resen
 
 Do not turn this into uninterrupted conflict, or require Leo to demonstrate every weakness every chapter. Let him have ordinary fun, independent concerns, disagreements, competence, affection and moments of selfishness. He will not be equally self-aware in every context. Learning to voice a need in his romantic relationship does not automatically generalize into saying no to teammates or relatives.
 
-The championship, first kiss and relationship definition remain earned payoffs. **Act IV resolves whether they choose each other; it must not imply that every personal question has been answered.** Maintain forward interest in Leo as a character so that the reader wants to see his unresolved patterns explored in Act V, not just more scenes with the couple.
+The championship, first kiss and relationship definition remain earned payoffs. **Act IV lets them live the choice made at the pier and develop a more defined relationship; it must not imply that every personal question has been answered.** Maintain forward interest in Leo as a character so that the reader wants to see his unresolved patterns explored in Act V, not just more scenes with the couple.
 
 No artificial cliffhanger, retroactive crisis or explicit promise of Act V's theme is required. Existing seeds and the increasing closeness should support the transition.
 
@@ -174,7 +178,7 @@ Use this reference from Chapter 26 onward and when evaluating any earlier chapte
 ## 11. Open questions for future development
 
 - Distinguish Leo's ordinary imperfect traits from recurrent psychologically meaningful behavior through actual scenes, rather than locking a list of defects now.
-- Refine the Friday neglect, football incident, disclosure and Saturday argument when they are drafted.
+- Refine the concrete Friday daytime neglect, football incident, Saturday beach and Yoichi exchange, and Chapter 29's lived payoff when those scenes are drafted. The Friday disclosure and two Saturday confrontations are already written.
 - Track how explicitly Leo understands the need to be chosen after Camp Buddy, and how much he can transfer that understanding to later relationships and responsibilities.
 - During Act IV, identify which existing Leo seeds actually receive development and what remains meaningfully unresolved at the act ending.
 - Replan Act V against the completed Final Act IV rather than attempting to preserve the entire older structural ladder unchanged.
