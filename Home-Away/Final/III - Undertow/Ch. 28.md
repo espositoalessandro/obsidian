@@ -1,4 +1,4 @@
-	[Taiga wakes Leo and they head for breakfast. Leo is alright at first, then goes increasingly quieter]
+[Taiga wakes Leo and they head for breakfast. Leo is alright at first, then goes increasingly quieter]
 
 ***
 
