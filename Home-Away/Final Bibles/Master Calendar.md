@@ -324,7 +324,7 @@ Roommates and other logistics follow the frozen Final manuscript. There is no Fr
 
 # 6. Spring break and the Camp Buddy trip
 
-Olympus spring break runs **Friday, April 10 through Sunday, April 19, 2026**. The Camp Buddy trip runs **Saturday, April 11 through Sunday, April 19**. Chapters 22–26 are Final. Chapters 27–29 follow the current plan in [[Act III - Progression]].
+Olympus spring break runs **Friday, April 10 through Sunday, April 19, 2026**. The Camp Buddy trip runs **Saturday, April 11 through Sunday, April 19**. Chapters 22–26 are Final. Chapters 27–28 have written pivotal conversations and outlined surrounding scenes; Chapter 29 is outlined. See [[Act III - Progression]] for scene-level detail.
 
 | Date | Chapter | Main events |
 | --- | --- | --- |
@@ -335,9 +335,9 @@ Olympus spring break runs **Friday, April 10 through Sunday, April 19, 2026**. T
 | **Tue Apr 14** | 24–25 | Second workday. Kieran spots Taiga at the supermarket that evening, ending Chapter 24. Their conversation opens Chapter 25. |
 | **Wed Apr 15** | 25 | Kieran returns to volunteer; he and Taiga work separately. Taiga seeks Leo's comfort in the pre-dinner shower and their intimacy escalates. At dinner Kieran explains his recent life and return; that night Taiga tells Leo of Kieran's involvement in the past SportsFest conflict, without identifying him as his ex or the person responsible for the framing. |
 | **Thu Apr 16** | 26 | Obstacle-course planning at breakfast; the four clean the pool, build frames in the afternoon and play soccer tennis before dinner. Leo encourages Taiga to approach Kieran afterward. Their evening conversation by the sports-ground fence establishes Taiga's prior forgiveness and begins their reconciliation as friends. Taiga returns to the cabin, finds Leo asleep after apparently waiting for him, and experiences a delayed emotional collapse over his history with Kieran and their closure. |
-| **Fri Apr 17** | 27 | Planned: Taiga chooses Kieran's company at breakfast and their improved friendship continues. Leo feels increasingly peripheral; Kieran may casually reveal the former relationship with Taiga present. Leo becomes noticeably uneasy, with the soccer foul as possible source material. No full confrontation that night. Kieran's process of making peace with the past continues. |
-| **Sat Apr 18** | 28 | Day off, focused on Taiga and Leo. Morning argument; after time apart and processing, they establish the foundations of "us" in the afternoon. Evening bonfire and further intimacy. Kieran's reconciliation began Thursday; he need not leave early and may attend the bonfire. |
-| **Sun Apr 19** | 29 | Packing, natural goodbyes, and Taiga and Leo's return to Olympus. Kieran's departure or continued volunteering remains open. |
+| **Fri Apr 17** | 27 | Daytime outline: breakfast with Kieran while Leo sleeps, obstacle-course work, lunch at the sports ground, Taiga's afternoon reconnection with Leo, then soccer with Taiga choosing Kieran as teammate. Leo's discomfort precedes learning the history. Written evening: Taiga privately discloses that Kieran arranged the framing, Leo deduces he is the ex, and their attempted reassurance leaves the tension unresolved. |
+| **Sat Apr 18** | 28–29 | Chapter 28: planned morning work to complete the obstacle course; written late-morning argument in Cabin Two before lunch. Planned beach outing in the free afternoon; written Kieran conversation on the way back and Taiga and Leo's reconciliation at the pier at sunset, the birth of "us." Chapter 29 opens with dinner, followed by the farewell bonfire and last night at camp (outlined). |
+| **Sun Apr 19** | 29 | Outlined epilogue continuation: packing, natural goodbyes, and Taiga and Leo's return to Olympus. Kieran's departure or continued volunteering remains open. |
 
 The trip lasts **8 nights across 9 calendar days**. Update the return-trip callback from Original Draft Chapter 32 to refer to Saturday's departure, eight days before the Sunday return.
 
