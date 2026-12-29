@@ -134,13 +134,17 @@ Kieran looked horrified. "O-Oh, fuck. I-I'm sorry, Taiga, I really didn't mean t
 
 "Yeah, I told him yesterday in the evening. And... I'm starting to wonder whether that was the right choice."
 
-Kieran scratched his head. "Well, he looked already pretty weird during the day..."
+"Oh. I thought he already knew." Kieran scratched his head. "Well, he looked pretty weird during the game, though."
 
-"God, then I wasn't imagining things, was I? I had hoped that explaining him what was going on would have helped..."
+"That's exactly why I told him."
 
-"Yeah, but perhaps confessing that the person with which you were spending time was your ex... might have hit differently then you imagined?"
+Taiga stopped.
 
-Right now, Taiga would have really liked to smash his head against a tree. He cursed himself for how stupidly blind he had been. Again.
+*Not having to deal with your ex?*
+
+Fuck.
+
+***
 
 
 
