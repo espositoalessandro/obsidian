@@ -18,8 +18,6 @@
 
 ***
 
-[Leo is visibly silent during dinner and Taiga decides to ask him. Leo refuses to say the truth, making it sound that he's just tired. Taiga then simply guesses that he must've felt left out, and he reveals the details about their conversation. That Kieran was his ex and he had been feeling guilty for everything. Leo tries to react as normal as he can.]
-
 Taiga closed the door behind him as they entered the cabin. Leo hung up his jacket and headed to the bathroom without saying a word.
 
 He watched him go. It was the first time he had seen Leo acting like that and he really didn't know what to do.
