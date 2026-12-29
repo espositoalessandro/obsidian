@@ -1,4 +1,4 @@
-[Taiga wakes Leo and they head for breakfast. Leo is alright at first, then goes increasingly quieter]
+	[Taiga wakes Leo and they head for breakfast. Leo is alright at first, then goes increasingly quieter]
 
 ***
 
@@ -282,12 +282,3 @@ Taiga laughed once from his nose.
 Taiga stared at him, smiling like and idiot. "Fine."
 
 Then he pulled him in and hugged him tight, until the stars began to appear in the sky.
-
-***
-
-[At dinner, scoutmasters announce they're going to have a little bonfire party before farewells.]
-
-***
-
-[After the party, Leo and Taiga head back in the cabin and have some fun.]
-
