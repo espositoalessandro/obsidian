@@ -263,7 +263,7 @@ He exhaled. "I guess I was... I don't know, I was looking for some kind of reass
 
 "Mmm, not consciously? I wasn't thinking that you two were up to something. But... I don't know, something about his presence felt threatening, somehow."
 
-Taiga nodded. "Listen, Leo..." He turned with his whole body toward him and held his hand between his. "I promise you that I won't make you wait for me. We can go on dates, watch movies, whatever. I swear, I won't leave you... no, I won't leave *us* hanging."
+Taiga nodded. "Listen, Leo..." He turned with his whole body toward him and held his hand between his. "II don't want you to have to wait for me to figure everything out. We can go on dates, watch movies, whatever. I promise, I won't leave you... no, I won't leave *us* hanging."
 
 Leo smiled. "Us?"
 
