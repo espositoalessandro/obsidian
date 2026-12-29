@@ -223,7 +223,7 @@ Leo took a deep breath. "Look, I'm so glad I got to know your world. Really, I a
 
 Taiga went still. "What?"
 
-Leo spread his arms. "I mean, what are we even doing? Sure, we like each other, we spend time together, then we f... we f-fool around, yeah. Does that entitle me of anything? I'm just a friend of you!"
+Leo spread his arms. "I mean, what are we even doing? Sure, we like each other, we spend time together, then we f... we f-fool around, yeah. Does that entitle me of anything? I'm just a friend of yours!"
 
 "Of course you're not just that!"
 
