@@ -28,7 +28,7 @@ Taiga poured himself a cup. It was still rather quiet in there. Goro was reading
 
 "We only played two games."
 
-"Yeah, and I spent half the time running after the damn ball." Kieran rubbed his knee. "At least I got one past you."
+"Yeah, and I spent half the time running after the damn ball." Kieran rubbed his knee."At least you fell for that short ball."
 
 "Yeah, by sheer fucking luck."
 
@@ -38,11 +38,11 @@ Taiga took a sip of his coffee.
 
 "You still drink it black," Kieran remarked.
 
-"Yep."
+"Yeah."
 
-"I do too, nowadays."
+"Heh, you know, I do too, nowadays."
 
-Taiga glanced inside Kieran's mug. "Holy shit. You used to put enough sugar in it to make syrup."
+Taiga glanced inside Kieran's mug and raised an eyebrow. "You used to put enough sugar in it to make syrup."
 
 "Yeah, well, I found some pretty good coffee in the city. I don't really need the sugar if it's good."
 
@@ -50,37 +50,43 @@ Taiga glanced inside Kieran's mug. "Holy shit. You used to put enough sugar in i
 
 "Hey, that's not what I meant! Aiden's coffee is great!"
 
-Taiga burst out laughing when Aiden poked his head out of the kitchen.
+Taiga snorted when Aiden poked his head out of the kitchen.
 
 "Why, thank you, Kieran!" he said cheerfully.
 
 As Aiden brought out the scrambled eggs and toast, Leo appeared in the doorway with his hair sticking up on one side.
 
-"Oi! You could've woken me up, you know."
+"Oh, you were here! Why didn't you wake me up?"
 
-"You were sleeping like a rock. I figured I'd give you a few more minutes."
+Taiga looked up. "Morning you too. You were dead asleep, I figured I'd let you sleep some more."
 
-"Yeah, and I nearly went back to sleep until I noticed you weren't there!" Leo yawned. "Morning, Kieran!"
+"Ah, right. Welp, morning guys."
 
-"Morning!"
+"Morning, Leo," Kieran said, alongside with the others.
 
 Leo went to fetch his coffee and came back to sit on Taiga's other side. Taiga took one look at his mug.
 
-"That's dirty milk."
+"What?" Leo said with an unamused face.
 
-"It contains coffee."
+"Nothing."
 
-"Barely."
+"No, you got the *that's dirty milk* face."
 
-Kieran chuckled. "He's always been like that when it comes to coffee."
+Kieran chuckled. 
 
-"Oh, I've been told," Leo said, taking a sip. "You'd think I was committing a crime or something."
+"Well, it *is* dirty milk."
 
-"You are."
+"He's allergic to sugar, especially in coffee," Kieran commented.
 
-"Fuck off."
+"Tell me about it," Leo said, taking a sip. "He'd think I was committing a crime or something."
 
-Taiga grinned and passed him the plate of eggs.
+Taiga took another sip. "Well, you are."
+
+"Oh, fuck off. I need carbs, alright?"
+
+"Yeah, sure."
+
+He grinned and passed him the plate of eggs.
 
 Yoichi joined them shortly afterward and, unsurprisingly, his first question was whether they really needed to spend another whole day at the sports ground.
 
