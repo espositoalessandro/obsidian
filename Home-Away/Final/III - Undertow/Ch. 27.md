@@ -80,7 +80,7 @@ Kieran chuckled.
 
 "Tell me about it," Leo said, taking a sip. "He'd think I was committing a crime or something."
 
-Taiga took another sip. "Well, you are."
+Taiga took another sip. "You'll die of diabetes."
 
 "Oh, fuck off. I need carbs, alright?"
 
