@@ -14,19 +14,19 @@ Aiden was already cooking breakfast when Taiga entered the mess hall. He waved a
 
 Taiga poured himself a cup. It was still rather quiet in there. Goro was reading something at one end of the table and Kieran was sitting a few seats further down, warming his hands around a mug.
 
-"Morning, Kieran," Taiga said, taking the chair beside him.
+"Morning," Taiga said, taking the chair beside him.
 
 "Oh—morning, Taiga!"
 
-"Did you sleep well?"
+"Slept well?"
 
-"Actually, yeah." Kieran stretched his legs under the table and grimaced. "My legs are killing me, though."
+"Actually, yeah. It's been a while since I had such a good night sleep!" Kieran stretched his legs under the table and grimaced. "My legs are killing me, though."
 
 "From work?"
 
 "From that stupid game yesterday, probably."
 
-Taiga chuckled. "We only played two games."
+"We only played two games."
 
 "Yeah, and I spent half the time running after the damn ball." Kieran rubbed his knee. "At least I got one past you."
 
