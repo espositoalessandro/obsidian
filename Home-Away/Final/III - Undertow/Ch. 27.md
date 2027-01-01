@@ -84,9 +84,7 @@ Taiga took another sip. "You'll die of diabetes."
 
 "Oh, fuck off. I need carbs, alright?"
 
-"Yeah, sure."
-
-He grinned and passed him the plate of eggs.
+"Yeah, sure," he said grinning as he passed him the plate of eggs.
 
 Yoichi joined them shortly afterward and, unsurprisingly, his first question was whether they really needed to spend another whole day at the sports ground.
 
@@ -144,7 +142,7 @@ Taiga's hand stopped. He took a breath and put the other arm around him, pulling
 
 "Woah—okay?" Leo said with a nervous laugh.
 
-Taiga didn't say anything, but he could feel that when Leo returned the hug, it seemed awkward.
+Taiga didn't say anything, but he could feel that when Leo returned the hug, it seemed... awkward.
 
 "Really, Taiga, I'm alright."
 
