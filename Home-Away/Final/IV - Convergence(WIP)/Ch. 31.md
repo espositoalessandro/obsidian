@@ -2,7 +2,7 @@
 
 ***
 
-[Taiga is brought on in the second half (57' in the draft). His chemistry with Leo becomes particularly evident on the pitch, creating opportunities that Olympus were struggling to find before.]
+[Taiga is brought on in the second half (57' in the draft). Their established chemistry (including the Pinetree assist) becomes more consistent and particularly evident on the pitch, creating opportunities that Olympus were struggling to find before.]
 
 ***
 

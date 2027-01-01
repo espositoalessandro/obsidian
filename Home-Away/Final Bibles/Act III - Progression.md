@@ -80,7 +80,7 @@ On the last Saturday, Taiga and Leo establish the foundations of their romantic 
 
 ## 6. What remains for Act IV
 
-Act IV should test participation in an imperfect present relationship.
+Act IV should test participation in an imperfect present relationship. Its new detailed authority is [Act IV - Progression](<Act IV - Progression.md>), with seven chapters of active dating, the title race and ensemble reunions. The first date occurs in Ch30, the first kiss in Ch34, and explicit mutual boyfriend status by the end of Ch36. The clinic and established Olympus friendships regain actual scene space before the final; Act V retains Leo's personal arc.
 
 Material available for that act includes:
 
@@ -92,7 +92,7 @@ Material available for that act includes:
 - the difference between making a romantic choice and consistently living with it;
 - Taiga and Leo's first kiss, explicitly reserved for Act IV.
 
-The drafted Chapter 36, *Fault*, offers a relevant future test: Leo's injury leaves Taiga helpless; he tries to compensate through decisive action in the match, makes an error, and struggles with having failed other people's trust. This is useful source material, not a command to preserve the scene unchanged.
+The original drafted Chapter 36, *Fault* (now planned Final Ch33), offers a relevant future test: Leo's injury leaves Taiga helpless; he tries to compensate through decisive action in the match, makes an error, and struggles with having failed other people's trust. This is useful source material, not a command to preserve the scene unchanged.
 
 Later difficulty must contain evidence of Act III's progress. Asking for space and then returning voluntarily, acknowledging a specific mistake, or accepting care can distinguish a later crisis from Pinetree.
 
@@ -109,7 +109,7 @@ Later difficulty must contain evidence of Act III's progress. Asking for space a
 
 Do not make Act III solve the need for perfection so completely that Act IV has no meaningful pressure left. Equally, do not erase Act III's gains to create the later problem.
 
-**Firm milestone boundary:** Taiga and Leo's first kiss on the lips belongs to Act IV. Leo's cheek kiss at the party is already in Final Chapter 22. Sections 15 and 23 record the first intimacy in Final Chapter 23 and the plans for the rest of the trip. Exact labels and exclusivity remain open.
+**Firm milestone boundary:** Taiga and Leo's first kiss on the lips belongs to Act IV. Leo's cheek kiss at the party is already in Final Chapter 22. Sections 15 and 23 record the first intimacy in Final Chapter 23 and the plans for the rest of the trip. Exact boyfriend-label wording and placement during Act IV, and any explicit exclusivity discussion, remain open. No label is adopted in Act III.
 
 ## 8. The interval before camp
 
@@ -380,9 +380,9 @@ Leo is further along in readiness for a defined relationship, not necessarily in
 
 **Written agreement at the pier (Chapter 28):** Taiga does not want Leo to wait until he has figured everything out. He proposes going on dates and sharing time together and promises not to leave "us" hanging. Leo accepts the idea of us and jokingly negotiates the choice of their first movie. This is a commitment to actively pursue their relationship now, not a formal boyfriend label or newly stated exclusivity, and not a promise of perfect communication or perpetual availability. Mutual desire was already acknowledged in Act II. The new milestone is a shared direction, visible in the ordinary choices they can begin making together. Leo's uncertainty and Taiga's need for time are not cured.
 
-Act IV can then explore actually living the relationship at Olympus, with ordinary romantic initiative, their first kiss, possible dates and increasing ease before a boyfriend label becomes a natural description of what they have. Do not equate different pacing with unequal love; do not artificially defer natural progress merely to fill the next act.
+Act IV then explores actually living the relationship at Olympus, with their first movie date, other dates, ordinary romantic initiative, their first kiss and increasing ease before mutually adopting the boyfriend label by the end of the act. Do not equate different pacing with unequal love; do not artificially defer natural progress merely to fill the next act.
 
-Taiga and Leo's first kiss on the lips belongs to Act IV. Labels and exclusivity are open.
+Taiga and Leo's first kiss on the lips belongs to Act IV. No label or explicit exclusivity is agreed in Act III; boyfriend status is an agreed Act IV milestone, exact placement/wording open.
 
 Chapter 29 is the act epilogue: Saturday dinner, the farewell bonfire, their last night of renewed intimacy, then Sunday's goodbyes and return to Olympus. It should show their decision through behavior before Act IV begins. Kieran's presence need not be a threat or a problem to solve. The train conversation can acknowledge the previous night and the possibility of returning together. By then Leo has his own reasons to want to return, and the boys have begun making choices as a pair.
 

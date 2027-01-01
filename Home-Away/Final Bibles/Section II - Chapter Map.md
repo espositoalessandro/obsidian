@@ -600,3 +600,7 @@ Section III can now ask what Leo wants, what the relationship means in practice,
 ## Closing test
 
 Before closing Section II, confirm that Aaron's deterioration accumulates, Taiga and Leo have a valuable ordinary closeness to lose, the rupture grows from exposure and misunderstanding, Taiga recognizes what he wants before seeking repair, and the final ordinary-life coda shows him choosing that direction knowingly.
+
+## Forward continuity — Act IV convergence
+
+See [Act IV - Progression](<Act IV - Progression.md>). Pinetree's visit to Olympus promised during the exchange is now the decisive return fixture on May 2 (Final Ch34), with Olympus needing a win; this supersedes the older St. Vincent finale. Bring back Milo, Skylar and Dennis and let Aaron's apology/repair in Ch19 have an ordinary continuation and possible decisive assist. Scott's team ethic can be seen in the response to Taiga's real error at Westlake (Ch33). Leo and Taiga's Ch20 agreement about acknowledging their closeness publicly should be visible throughout dating from Ch30; the locker-room kiss is not their first public acknowledgement. The first kiss on the lips and mutual boyfriend label occur in Act IV, not at Act II or Act III's resolution.

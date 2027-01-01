@@ -322,11 +322,11 @@ Useful unresolved pressures include:
 - accepting comfort when he feels he has failed;
 - continuing to express wants and make commitments in ordinary life.
 
-The drafted Chapter 36, *Fault*, offers relevant material: Leo's injury leaves Taiga helpless; he tries to compensate through decisive action in the match, makes a consequential error, and struggles with having failed the team's trust. This is a candidate application, not an instruction to preserve every event or reaction unchanged.
+The original drafted Chapter 36, *Fault* (planned Final Ch33), offers relevant material: Leo's injury leaves Taiga helpless; he tries to compensate through decisive action in the match, makes a consequential error, and struggles with having failed the team's trust. This is a candidate application, not an instruction to preserve every event or reaction unchanged.
 
 Act III's progress must remain visible inside any later crisis. In *Fault*, asking for space and then choosing to go to Leo is a useful example. Leo can acknowledge an actual mistake while Taiga gradually accepts care.
 
-A public kiss may remain a significant act of initiative and joy. It cannot be the first time Taiga respects the Chapter 20 request to acknowledge their closeness around other people.
+The planned public first kiss in Ch34 is a significant act of initiative and joy. It cannot be the first time Taiga respects the Chapter 20 request to acknowledge their closeness around other people. Show attentiveness and inclusion, actual dating starting Ch30, independent friendships and enjoyment (including the youth clinic), and mutual explicit boyfriend status by Ch36. Taiga's wider demeanor after Kieran should change too; do not make attentiveness a need to earn Leo's affection. In Ch32–34, hesitant judgment, overcompensation, a consequential error and eventual balanced initiative are distinct beats. Mercer retaining him and Leo's affection do not depend on championship victory. See [Act IV - Progression](<Act IV - Progression.md>).
 
 ## 18. Boundary between the two acts
 

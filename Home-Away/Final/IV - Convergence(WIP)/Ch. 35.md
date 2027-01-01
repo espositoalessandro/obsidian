@@ -10,4 +10,4 @@
 
 ***
 
-[Last team training/review with Mercer. Taiga is confirmed in the first team for next season; Mercer gives him the #11 shirt after Evan's graduation and Leo the #10 shirt. Give Evan's departure and the handover appropriate weight as the payoff to his mentorship (exact staging open).]
+[Last team training/review with Mercer. Taiga is confirmed in the first team for next season; Mercer gives him the #11 shirt after Evan's graduation and Leo the #10 shirt. Give Evan's departure and the handover appropriate weight as the payoff to his mentorship; a #41/#11 clinic callback is optional, not a substitute for the earlier clinic scene (exact staging open).]

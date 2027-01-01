@@ -634,3 +634,7 @@ Before restructuring a chapter, ask:
 5. Is the chapter still producing a distinct change in Taiga by its end?
 
 If a stronger structure emerges during the rewrite, **change this map**. The map exists to support the novel, not to force the novel to obey an outdated plan.
+
+## Forward continuity — Act IV payoff register
+
+See [Act IV - Progression](<Act IV - Progression.md>) for rewrite targets; these are not retroactive changes to closed chapters. Ch1's scholarship and tryout encouragement pay off through Taiga's first-team progression and the Camp Buddy group seeing him play if the visit permits. Ch6–7 and Ch9 establish the youth clinic, Matt's interest in Forty-one, and Taiga's enjoyment of helping the children: Act IV restores a substantial clinic scene before the championship (working Ch32), rather than reserving Matt for a closing joke. Caleb and Maya's independent friendship, shared activities and Room 317 return early, giving the Ch36 goodbye its weight. Preserve established mementos for the corkboard packing. The academic declaration is already resolved in Ch11; finals close the year, not that decision.

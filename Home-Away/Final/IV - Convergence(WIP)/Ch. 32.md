@@ -1,4 +1,8 @@
-[After the Northbridge match, the Apollo boys watch Pinetree's fixture together. Pinetree draw and Olympus temporarily take the lead in the conference (exact background fixture to be checked against the revised calendar).]
+[Return to the youth clinic before the championship. Working placement Thursday Apr 23, allowing recovery around the match and the evening Pinetree stream; adjust if class/training continuity requires. A substantial scene with Matt and the other kids, not a single Forty-one joke. Give Matt an actual interaction with Taiga and Leo and show the connection has continued; Taiga enjoys coaching on its own merits. Football is not only the title race.]
+
+***
+
+[After the Northbridge match, the Apollo boys watch Redmont–Pinetree together on Thursday Apr 23 at 19:30. Pinetree draw 1–1 and Olympus temporarily lead, 37–36.]
 
 ***
 
@@ -14,4 +18,4 @@
 
 ***
 
-[After the match, Leo tells Taiga that maybe he should shoot next time. Taiga revisits the missed opportunity, and Pinetree regain the conference lead.]
+[After the match, Leo tells Taiga that maybe he should shoot next time. Taiga revisits the missed opportunity, and Pinetree beat Easton 2–1 on Sunday Apr 26 and regain the conference lead, 39–38.]

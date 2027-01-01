@@ -1,4 +1,6 @@
 # Olympus Fanfic — Non-Camp-Buddy Character Bible
+
+> **Act IV rewrite:** See [Act IV - Progression](<../Final Bibles/Act IV - Progression.md>), [Apollo Team](<../Final Bibles/Apollo Team.md>) and [Olympus Girls](<../Final Bibles/Olympus Girls.md>). Caleb and Maya regain independent ordinary scenes and a real year-end goodbye; the youth clinic returns substantially before the championship, including an ongoing connection with Matt. Nora and Zoe's party kiss needs its own aftermath. Evan's graduation and mentorship pay off in Ch35. Older draft details are subordinate to Final canon.
 ## Revision Draft for Acts I–IV
 
 This document inventories the **non-Camp-Buddy cast already present in Acts I–IV** and gives each recurring character a usable voice/personality target for the rewrite.

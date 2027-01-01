@@ -2,11 +2,11 @@
 
 ***
 
-[The decisive final match is Olympus vs Pinetree at Olympus, paying off the return fixture from Act II. Olympus must win the match to claim the championship. The conference calendar and standings need to be adjusted accordingly.]
+[The decisive final match is Olympus vs Pinetree at Olympus, paying off the return fixture from Act II. Olympus must win the match to claim the championship. Olympus enter on 38 points, Pinetree on 40; a win puts Olympus on 41 and gives them the title without relying on another result.]
 
 ***
 
-[The Camp Buddy scouts attend; consider bringing the scoutmasters as well. Taiga's two worlds are present together for the championship decider. Keep the various reunions and crowd reactions organic, without forcing a separate beat for every character.]
+[The Camp Buddy scouts attend; consider bringing the scoutmasters as well. Taiga's two worlds are present together for the championship decider. The scholarship recommendation and encouragement to try out can pay off here; let Aaron's interaction with the Pinetree boys show repaired trust. Keep the various reunions and crowd reactions organic, without forcing a separate beat for every character.]
 
 ***
 
@@ -14,7 +14,7 @@
 
 ***
 
-[Taiga scores the decisive goal and Olympus become conference champions. The victory is a payoff to the Pinetree defeat and Taiga's progression as a player.]
+[Taiga scores the decisive goal (84' in the draft; retain Aaron's final ball if it fits) and Olympus become conference champions. The victory is a payoff to the Pinetree defeat and Taiga's progression as a player.]
 
 ***
 

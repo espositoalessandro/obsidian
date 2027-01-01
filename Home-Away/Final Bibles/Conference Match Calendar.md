@@ -15,7 +15,7 @@ The calendar separates established story material from the fixtures needed to co
 
 Dates use **2026 as the working year**. The prose does not need to state it. Calendar arithmetic must support the story rather than force revisions to otherwise coherent Final scenes.
 
-For spring conference fixtures and points, use this file instead of the older match passages in `Final Bibles/Master Calendar.md` and `Bibles/Olympus Match Ledger.md`. Those files contain pre-rewrite assumptions. Working fixtures should follow the current Final manuscript and the approved rewrite decisions.
+For spring conference fixtures and points, use this file as the detailed schedule; the Final Master Calendar summarizes the current act, while the legacy `Bibles/Olympus Match Ledger.md` contains pre-rewrite assumptions. Working fixtures should follow the current Final manuscript and the approved rewrite decisions.
 
 ## Competition format
 
@@ -26,10 +26,10 @@ For spring conference fixtures and points, use this file instead of the older ma
 - Most rounds are on Saturdays. Five midweek rounds fit the full season around the Spring Break gap: **4 February, 25 March, 1 April, 22-23 April and 28 April**.
 - **No conference games from 10 through 19 April.** Taiga and Leo travel to Camp Buddy on 11 April and return on 19 April. The last pre-break round is 4 April. Olympus resume on 22 April.
 - Autumn Apollo matches are friendlies and do not contribute to this table. Do not restore a separate reserve conference schedule.
-- The **Sunday 1 March Pinetree match counts as the away conference fixture**. The joint sessions and mixed small-sided games do not count. The home return is 1 April.
+- The **Sunday 1 March Pinetree match counts as the away conference fixture**. The joint sessions and mixed small-sided games do not count. The home return is Saturday 2 May, the direct championship decider.
 - First legs occupy rounds 1-9; return legs occupy rounds 10-18. The return order differs from the first-leg order. No club has more than three consecutive home or away games.
 
-Kickoff times remain open unless needed by a scene. Exceptions already useful to the story: Westlake on 14 March starts at **15:00**; Redmont-Pinetree on 23 April at **19:30**; Pinetree's 26 April game at **13:00**. On the final day Hartwell-Pinetree finishes before Olympus kick off at St. Vincent. Do not make all final-day kickoffs simultaneous.
+Kickoff times remain open unless needed by a scene. Exceptions already useful to the story: Westlake on 14 March starts at **15:00**; Redmont-Pinetree on 23 April at **19:30**; Pinetree's 26 April game at **13:00**. The May 2 Olympus–Pinetree match directly decides the championship; no earlier Hartwell result is required. Other final-day kickoff times remain open.
 
 ## The ten squads
 
@@ -56,22 +56,22 @@ Codes below keep the complete fixture table readable. Team identities summarize 
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Sat 24 Jan | OLY v HTC | NBR v PIN | EAS v RDM | WES v STV | CDR v HAR |
 | 2 | Sat 31 Jan | NBR v OLY | PIN v RDM | STV v EAS | WES v CDR | HAR v HTC |
-| 3 | Wed 4 Feb | OLY v RDM | CDR v PIN | NBR v STV | HTC v EAS | HAR v WES |
+| 3 | Wed 4 Feb | OLY v RDM | CDR v PIN | NBR v STV | HTC v EAS | WES v HAR |
 | 4 | Sat 7 Feb | HAR v OLY | STV v PIN | RDM v NBR | CDR v EAS | HTC v WES |
 | 5 | Sat 14 Feb | OLY v STV | PIN v HAR | NBR v HTC | RDM v CDR | EAS v WES |
-| 6 | Sat 21 Feb | OLY v CDR | EAS v PIN | WES v NBR | RDM v HAR | STV v HTC |
+| 6 | Sat 21 Feb | OLY v CDR | EAS v PIN | WES v NBR | RDM v HAR | HTC v STV |
 | 7 | Sat 28 Feb / Sun 1 Mar | PIN v OLY (Sun 1 Mar) | NBR v EAS | WES v RDM | STV v HAR | HTC v CDR |
 | 8 | Sat 7 Mar | EAS v OLY | PIN v WES | HAR v NBR | RDM v HTC | CDR v STV |
 | 9 | Sat 14 Mar | OLY v WES | HTC v PIN | CDR v NBR | STV v RDM | HAR v EAS |
 | 10 | Sat 21 Mar | HTC v OLY | PIN v NBR | RDM v EAS | STV v WES | HAR v CDR |
 | 11 | Wed 25 Mar | OLY v HAR | PIN v STV | NBR v RDM | EAS v CDR | WES v HTC |
 | 12 | Sat 28 Mar | OLY v EAS | WES v PIN | NBR v HAR | HTC v RDM | STV v CDR |
-| 13 | Wed 1 Apr | OLY v PIN | EAS v NBR | RDM v WES | HAR v STV | CDR v HTC |
-| 14 | Sat 4 Apr | RDM v OLY | PIN v CDR | STV v NBR | EAS v HTC | WES v HAR |
+| 13 | Wed 1 Apr | STV v OLY | HAR v PIN | HTC v NBR | CDR v RDM | WES v EAS |
+| 14 | Sat 4 Apr | RDM v OLY | PIN v CDR | STV v NBR | EAS v HTC | HAR v WES |
 | 15 | Wed 22 / Thu 23 Apr | OLY v NBR | RDM v PIN (Thu 23 Apr) | EAS v STV | CDR v WES | HTC v HAR |
-| 16 | Sat 25 / Sun 26 Apr | CDR v OLY | PIN v EAS (Sun 26 Apr) | NBR v WES | HAR v RDM | HTC v STV |
+| 16 | Sat 25 / Sun 26 Apr | CDR v OLY | PIN v EAS (Sun 26 Apr) | NBR v WES | HAR v RDM | STV v HTC |
 | 17 | Tue 28 Apr | WES v OLY | PIN v HTC | NBR v CDR | RDM v STV | EAS v HAR |
-| 18 | Sat 2 May | STV v OLY | HAR v PIN | HTC v NBR | CDR v RDM | WES v EAS |
+| 18 | Sat 2 May | OLY v PIN | EAS v NBR | RDM v WES | HAR v STV | CDR v HTC |
 
 **Spring Break gap:** no fixtures on 11 or 18 April. All clubs have fourteen games completed before the break and four remaining afterward.
 
@@ -95,18 +95,18 @@ The unwritten **W** results are placeholder wins used to give the title race coh
 | 10    | Sat 21 Mar | Helios Tech | A   | W 2-0          | 22     | **D/W** - Old Act III Ch23 keeps its 2-0 win and Taiga's 28 minutes. Helios is the new opponent assignment. |
 | 11    | Wed 25 Mar | Hartwell    | H   | W score open   | 25     | **W** - Home midweek fixture. Ordinary training must adjust around it.                                      |
 | 12    | Sat 28 Mar | Easton      | H   | W score open   | 28     | **W** - Early home kickoff leaves the evening free for the Apollo film gathering if retained.               |
-| 13    | Wed 1 Apr  | Pinetree    | H   | W score open   | 31     | **W** - Pinetree return. A placeholder win, not an extra exchange weekend.                                  |
+| 13    | Wed 1 Apr  | St. Vincent | A   | W score open   | 31     | **W** - Background return-leg win before Spring Break.                                                      |
 | 14    | Sat 4 Apr  | Redmont     | A   | W score open   | 34     | **W** - Last fixture before Spring Break.                                                                   |
 | 15    | Wed 22 Apr | Northbridge | H   | W 2-1          | 37     | **D** - Old Ch34: Taiga enters at 57'; his cutback sets up Leo's winner.                                    |
 | 16    | Sat 25 Apr | Cedar Ridge | A   | D 1-1          | 38     | **D/W** - Old Ch35: first conference start, 86 minutes, 1-1. Venue moves to Cedar Ridge.                    |
 | 17    | Tue 28 Apr | Westlake    | A   | L 1-2          | 38     | **D** - Old Ch36: full match; turnover before the winner; Leo's ankle injury.                               |
-| 18    | Sat 2 May  | St. Vincent | A   | W 1-0          | 41     | **D** - Old Ch37: Taiga's 84' winner; championship and first-kiss day.                                      |
+| 18    | Sat 2 May  | Pinetree    | H   | W 1-0          | 41     | **D/W** - Final Ch34: direct title decider, Taiga's planned 84' winner; first-kiss day.                      |
 
 With this allocation, Olympus enter the final four on **11 wins, 1 draw, 2 defeats: 34 points**. They finish on **13 wins, 2 draws, 3 defeats: 41 points**. St. Vincent are their first conference defeat on 14 February. The Cedar Ridge win on 21 February separates that loss from the Pinetree defeat.
 
 ## Pinetree and the title race
 
-Keep the existing movement of the lead: Pinetree start a point ahead; Olympus take the lead after Northbridge; Pinetree regain it after the Cedar Ridge draw; Olympus's Westlake defeat leaves them two points behind; Hartwell then make the final win sufficient for the championship.
+Keep the existing movement of the lead: Pinetree start a point ahead; Olympus take the lead after Northbridge; Pinetree regain it after the Cedar Ridge draw; Olympus's Westlake defeat leaves them two points behind; the May 2 direct meeting makes a win both necessary and sufficient for Olympus.
 
 The old **48 / 47 / 44** table cannot fit a ten-team, eighteen-match season with four games remaining. Fourteen games permit at most **42 points**, even with fourteen wins. The old final **54 / 53** totals also cannot survive the established defeats and draws. Replace those numbers during the later manuscript rewrite, rather than adding extra conference games.
 
@@ -120,18 +120,18 @@ The working replacement is:
 | After round 17 is complete | 38 | 40 | 37 | Olympus trail by two. Westlake can reach at most 40. |
 | After the final round | **41** | **40** | **38** | Olympus win by a point. Westlake's final draw is a working allocation. |
 
-Pinetree's working pre-break record is **11 wins, 2 draws, 1 defeat = 35 points**. A valid allocation is draws against Cedar Ridge on 4 February and Westlake on 7 March, with their defeat at Olympus on 1 April; the other eleven games are wins. These background outcomes remain adjustable with the point totals.
+Pinetree's working pre-break record is **11 wins, 2 draws, 1 defeat = 35 points**. A valid allocation is draws against Cedar Ridge on 4 February and Westlake on 7 March, with their defeat at Hartwell on 1 April; the other eleven games are wins. These background outcomes remain adjustable with the point totals.
 
 | Round | Date | Pinetree fixture | Result | Pinetree points | Story use |
 | --- | --- | --- | --- | --- | --- |
 | 15 | Thu 23 Apr | Redmont v Pinetree | 1-1 | 36 | Retains the stream-watching scene after Olympus beat Northbridge. |
 | 16 | Sun 26 Apr | Pinetree v Easton | 2-1 | 39 | Retains the delayed Sunday result and change of leader; opponent changes from the old draft. |
 | 17 | Tue 28 Apr | Pinetree v Helios Tech | 1-1 | 40 | Gives the previously unnamed draw an opponent. Result can arrive while Olympus travel back from Westlake. |
-| 18 | Sat 2 May, early | Hartwell v Pinetree | 1-0 | 40, final | Retains the news arriving before Olympus-St. Vincent. |
+| 18 | Sat 2 May | Olympus v Pinetree | 1-0 | 40, final | Direct title decider; Pinetree lose, Olympus finish on 41. |
 
-After round 17, no other club may have a maximum above **40** under the background results eventually chosen. This preserves the existing final-day certainty: once Hartwell beat Pinetree, **an Olympus win guarantees the title**, without another result or a tiebreaker. A draw gives Olympus 39; a defeat leaves them on 38. Neither wins the league.
+After round 17, no other club may have a maximum above **40** under the background results eventually chosen. This preserves final-day certainty: **an Olympus win guarantees the title** (41 vs Pinetree's 40), without another result or tiebreaker. A draw gives Olympus 39 and Pinetree 41; a defeat leaves Olympus on 38 and Pinetree on 43. Neither wins Olympus the league.
 
-Westlake's working record before the run is **9 wins, 3 draws, 2 defeats = 30 points**. Their last four working outcomes are win, draw, win against Olympus, draw. Other clubs' individual results and final positions remain open, subject to the championship arithmetic above. Do not treat the fixture table as ninety predetermined scorelines.
+Westlake's working record before the run is **9 wins, 3 draws, 2 defeats = 30 points**. Their last four working outcomes are win, draw, win against Olympus, draw away at Redmont. Other clubs' individual results and final positions remain open, subject to the championship arithmetic above. Do not treat the fixture table as ninety predetermined scorelines.
 
 ## Fit with the chapter rewrite
 
@@ -152,13 +152,13 @@ Westlake's working record before the run is **9 wins, 3 draws, 2 defeats = 30 po
 - **Old Ch23, Static:** retain the 21 March 2-0 win and Taiga's 28 minutes. Its opponent was unnamed; assign the Helios return here. The Thai-food scene was adapted into Final Chapter 21. The fixture can appear independently.
 - **25 March:** Hartwell at home is a new midweek allocation. It replaces the old Master Calendar's recovery-only assumption for that Wednesday.
 - **28 March:** Easton at home can finish early enough for the Apollo film gathering, if that scene survives the rewrite.
-- **1 and 4 April:** the Pinetree home return and Redmont away game sit in the approach to the Camp Buddy trip. They can remain brief background references.
+- **1 and 4 April:** the St. Vincent away return and Redmont away game sit in the approach to the Camp Buddy trip. They can remain brief background references.
 - **Camp Buddy, revised Chapters 23-29:** the trip runs 11-19 April. Any informal football at camp is separate from the Olympus conference schedule.
 
 ### Later draft adaptations to remember
 
 1. **Cedar Ridge's late return is away.** The new Ch16 places the recovery win at Olympus on 21 February. Old Ch35 currently calls the second match home too; change that staging when rewriting it. Preserve the 1-1 result, first conference start and 86 minutes.
-2. **Pinetree's 26 April win is against Easton.** Old Ch35 calls this opponent Hartwell, but also keeps Hartwell for the final day. Using Easton here spaces both Hartwell legs across the season instead of playing them twice in the final week. Keep the Sunday timing, 2-1 result and change of leader.
+2. **Pinetree's 26 April win is against Easton.** Old Ch35 calls this opponent Hartwell, but also keeps Hartwell for the final day. Keep Easton here; Hartwell's return against Pinetree now occurs April 1. Keep the Sunday timing, 2-1 result and change of leader.
 3. **Update all later table displays and spoken totals.** Preserve the one-point / two-point gaps with the new numbers. Old references to Westlake's rank also need checking against whichever remaining background results are chosen.
 4. **Do not add the old unnamed pre-Pinetree 3-1 as another fixture.** If that old Ch18 match survives, fold it into one of the working pre-trip wins. Its player contributions are not automatically part of the rewrite.
 5. **Autumn meetings do not use up spring legs.** Act I Westlake, Northbridge and other friendly opponents may recur here without creating a third conference meeting.
@@ -170,6 +170,10 @@ The complete 4 February and 14 February rounds have exchanged opponents. Olympus
 The 0-1 defeat moves from Cedar Ridge to St. Vincent; Cedar Ridge becomes a recovery win. Olympus have 12 points after 14 February and 15 after 21 February. The pre-break and final title totals remain 34 and 41. Pinetree's Cedar Ridge draw moves to 4 February; their pre-break total stays 35.
 
 The Ch16 opening remains on 30 January with Northbridge the next day, matching the chosen 14 February defeat date. Keep the film-room announcement, Liam Hale, academy campus accommodation and altitude details from the author's current opening.
+
+## Act IV revision — direct Pinetree final
+
+The complete April 1 and May 2 rounds exchange fixtures, preserving all dates and the Olympus/Pinetree points trajectory. Both legs of Hartwell–Westlake and St. Vincent–Helios Tech have their home/away assignments reversed to maintain the three-game maximum. Background results are not locked except where required by the race. See [Act IV - Progression](<Act IV - Progression.md>) for the scene plan.
 
 ## Source basis and checks
 

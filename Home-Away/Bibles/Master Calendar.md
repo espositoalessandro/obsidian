@@ -1,5 +1,7 @@
 # Master Calendar
 
+> **LEGACY CALENDAR.** For the current Final rewrite, use [Final Master Calendar](<../Final Bibles/Master Calendar.md>) and [Conference Match Calendar](<../Final Bibles/Conference Match Calendar.md>). In particular the May 2 championship match is Olympus vs Pinetree at Olympus; Final Act IV spans Ch30–36. The dated draft references below remain historical, not operative continuity.
+
 Authoritative working calendar for the current novel through Acts I–IV.
 
 Use this file as the first continuity reference for:

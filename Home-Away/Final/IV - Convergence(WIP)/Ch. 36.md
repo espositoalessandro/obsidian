@@ -2,7 +2,7 @@
 
 ***
 
-[Room 317, studying, Caleb's departure and the end-of-year goodbyes. Taiga and Leo's relationship is explicitly established as a boyfriend relationship by the end of the act, with any remaining definition beat placed naturally if it has not already happened in Ch35.]
+[Room 317, studying, Caleb's departure and the end-of-year goodbyes. Give Caleb and Maya meaningful time and let the farewell pay off their independent friendship with Taiga (consider the handshake-to-hug echo); no invented housing decision required. Taiga and Leo's relationship is explicitly established as a boyfriend relationship by the end of the act, with any remaining definition beat placed naturally if it has not already happened in Ch35.]
 
 ***
 
@@ -10,7 +10,7 @@
 
 ***
 
-[Taiga takes down his corkboard, packs up the memories of his first year and leaves Room 317. The semester ends without either world ceasing to be part of his life.]
+[Taiga takes down his corkboard, packs up the memories actually established in the revised first year and leaves Room 317. The semester ends without either world ceasing to be part of his life.]
 
 ***
 
