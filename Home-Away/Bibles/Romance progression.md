@@ -1,4 +1,6 @@
 # Olympus Fanfic — Story & Romance Progression Bible
+
+> **Final rewrite authority (Acts III–IV):** See [Act III - Progression](<../Final Bibles/Act III - Progression.md>) and [Act IV - Progression](<../Final Bibles/Act IV - Progression.md>). The pier agreement in Final Ch28 starts active dating, first date in Ch30, first kiss on the lips in Ch34, and mutually acknowledged boyfriend status by Ch36. Legacy scene numbering and earlier proposed timing below are historical development material, not current canon.
 ## Consolidated Through Chapter 32
 
 > **LEGACY DEVELOPMENT BIBLE — ACT I OVERRIDE**

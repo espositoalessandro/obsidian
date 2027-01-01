@@ -14,4 +14,4 @@
 
 ***
 
-[Recovery, Mercer's match review, and Leo's rehabilitation. Taiga expects to lose his starting position, but Mercer selects him again for the final match.]
+[Recovery, Mercer's specific match review, and Leo's rehabilitation. Give the team's trust some space (Scott's earlier team ethic is useful); neither deny the error nor define Taiga by it. Taiga expects to lose his starting position, but Mercer selects him again for the final match.]

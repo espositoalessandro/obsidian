@@ -298,3 +298,15 @@ The completed Draft and earlier plan assume a separate chapter for each Pinetree
 - [ ] Sunday aftermath inherits current roommates, arrival day, messages and photos
 - [ ] Reconciliation and Keitaro callbacks updated during their rewrites
 - [ ] Later references to Leo's discarded backstory audited
+
+## Act IV rewrite — progression and closure
+
+- [x] Created [Act IV - Progression](<Act IV - Progression.md>) for Final Ch30–36; aligned related psychology, ensemble and calendar references.
+- [x] Replaced the old St. Vincent finale with the May2 Olympus–Pinetree return at Olympus; retained title-race points and validated the 18-round fixture schedule.
+- [x] Updated provisional Final chapter ladders (not finished prose).
+- [ ] Write reciprocal dating and ordinary public closeness before the first kiss; boyfriend status by Ch36.
+- [ ] Restore substantial youth clinic/Matt scene before the championship; meaningful Caleb/Maya time early and at goodbye; Nora/Zoe kiss aftermath.
+- [ ] Write athletic progression, Pinetree and Camp Buddy reunion, Ch34 kiss, Ch35 celebration and shirt handover, Ch36 finals/departure.
+- [ ] Preserve Leo's personal development for Act V; no discarded ex-boyfriend backstory or manufactured cliffhanger.
+
+Exact staging remains flexible; see the closure register in the Act IV bible rather than treating every possible callback as compulsory.

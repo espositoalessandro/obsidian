@@ -1451,3 +1451,10 @@ When revising Apollo scenes, check:
 - Is Gav's nerdiness enthusiasm rather than generic awkwardness?
 - Are supporting players recurring naturally rather than appearing only when the lineup needs a body?
 
+## Act IV — conference payoff and ensemble continuity
+
+See [Act IV - Progression](<Act IV - Progression.md>) and [Conference Match Calendar](<Conference Match Calendar.md>). Final Ch31 Northbridge home (2–1) gives Mercer a football reason to expand Taiga's minutes; Evan remains his mentor, not a rival. Ch32 Cedar Ridge away (1–1) is Taiga's first conference start; Ch33 Westlake away (1–2) tests his judgment, including an actual turnover after Leo's injury. Mercer's review and retention of Taiga, with ordinary team support, are important before the title game.
+
+Ch34 is **Olympus–Pinetree at Olympus**, not St. Vincent away. Return Milo, Skylar and Dennis; Aaron's existing repair with Milo and Skylar should be visible in ordinary behavior, and his planned decisive pass can express restored trust. Scott's team ethic can carry through Westlake and the final without another standalone arc. Taiga's working 84' winner earns Olympus 41 points to Pinetree's 40. Team celebration and visiting friends follow, with Ch35 reserving a real Evan goodbye and end-of-season handover: next-season first-team status, #11 for Taiga, #10 for Leo.
+
+The youth clinic remains distinct from Apollo's competitive progression: restore it substantially before the final (working Ch32), with Matt and the other children as recurring people, not a shirt-number gag. Leo and Taiga enjoy football here without needing to win anything. Do not overload the decider with individual closure cameos.

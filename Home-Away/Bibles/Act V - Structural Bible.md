@@ -1,5 +1,7 @@
 # Act V — Structural Bible
 
+> **Final rewrite boundary:** [Act IV - Progression](<../Final Bibles/Act IV - Progression.md>) now ends with explicit boyfriend status, the Pinetree championship, shirt handover and the academic year closed. The chapter numbers below are legacy draft numbers; detailed Act V staging remains open. [Leo Psychology](<../Final Bibles/Leo Psychology.md>) governs Leo's current formulation: the prior boyfriend/ex backstory was discarded. His developmental arc is about reliability, availability, people-pleasing and rest, not recovering from a previous romantic relationship. The couple does not need a new cliffhanger to continue.
+
 Working structural bible for Act V.
 
 This defines the act's thematic conflict, emotional logic, pacing and relationship function, with a **revised chapter ladder grounded through Chapter 42**. Chapters 43–46 now have agreed structural endpoints; later chapter divisions remain flexible. The latest canonical prose controls events already written.
@@ -1232,39 +1234,17 @@ That directly challenges Leo's old relational conditioning.
 
 ---
 
-# 17. Reframing the Prior Relationship
+# 17. Reframing Leo's learned responsibility
 
-The deeper ex history can be revealed during or after the weekend realization.
+The earlier proposed prior-romantic-relationship backstory is superseded by Final canon. Do not invent an ex or make an Act II reference to one necessary for this realization.
 
-Do not bring the ex physically into the plot unless a later outline creates a compelling reason.
+Leo can gradually recognize the behavior already seen with Taiga and in his wider life: trying to reassure, stabilize closeness, avoid disappointing people, and treating another person's emotional state as a problem requiring his action. Pinetree and the Camp Buddy conflict provide actual shared history; neither should be retroactively made proof of a former boyfriend.
 
-The purpose is retrospective coherence.
-
-Leo can begin to recognize:
-
-- his ex withdrew;
-- Leo chased;
-- his ex became jealous;
-- Leo reassured;
-- his ex destabilized closeness;
-- Leo tried harder to stabilize it;
-- Leo became accustomed to treating another person's emotional state as a problem requiring action.
-
-This should reframe the Act II joke about a missed text becoming a three-day crisis.
-
-It also reframes Pinetree.
-
-Leo consciously understood:
-
-> I will not chase someone who keeps pushing me away.
-
-Now he can begin understanding the broader pattern:
+The broader question remains:
 
 > **Why do I assume closeness means I have to keep the other person okay?**
 
-Do not make the ex the sole origin of the behavior.
-
-The relationship **reinforced** something already compatible with Leo's family/social role and natural temperament.
+Let his family/social role, naturally generous temperament and ordinary accumulated experience remain context, not a single causal explanation. The weekend insight and what happens afterward remain subject to the Act V rewrite.
 
 ---
 
@@ -1673,7 +1653,7 @@ Do not:
 - make the birthday secretly miserable;
 - make the family obviously toxic;
 - make every family scene serve the conflict;
-- front-load the ex backstory;
+- introduce the discarded ex-boyfriend backstory;
 - make the weekend a magical cure;
 - end immediately after the weekend realization;
 - make Leo's growth perfectly linear.

@@ -257,7 +257,7 @@ The old Draft chapter **Unscheduled** has been absorbed into Final Chapter 12. I
 - **Fri Jan 2–Sat Jan 3** — the reunion winds down.
 - Taiga expects to return to Olympus around **Jan 3–4**.
 - Leo expects to return around **Jan 3–6**, depending on flights.
-- Caleb's stated return date remains **January 6**.
+- Caleb has returned by January 4 (see locked calendar above); he is present in Room 317 when Taiga arrives.
 - Taiga and Leo are apart for roughly three weeks from the end of finals until their early-January return.
 
 > **Numbering note:** later Section II chapter numbers below remain development numbering until that section receives its Final structural rewrite. Preserve event order and dates; do not use the removed rink chapter to shift Final continuity backward.
@@ -343,7 +343,7 @@ The trip lasts **8 nights across 9 calendar days**. Update the return-trip callb
 
 ---
 
-# 7. Act IV — Definition / championship
+# 7. Act IV — Convergence / championship
 
 ## Revised pacing principle
 
@@ -355,15 +355,19 @@ Reasons:
 - The first kiss should happen roughly **two weeks**, not roughly one month, after returning from Camp Buddy.
 - The compressed conference run also prevents four near-identical match-week cycles.
 
+See [Act IV - Progression](<Act IV - Progression.md>) for the full chapter and closure plan. Dates below are the revised Final chapter numbers; individual non-match scenes are flexible.
+
 ## New conference run
 
-| Date | Original Draft chapter | Opponent / event | Result / consequence |
+| Date | Final chapter | Opponent / event | Result / consequence |
 | --- | --- | --- | --- |
-| **Tue Apr 21** | Ch33 — Back | First full Olympus day shown after Camp Buddy; classes / football re-entry | Four-match title run begins |
-| **Wed Apr 22** | Ch34 — Minutes | **Northbridge** | Olympus 2–1; Taiga enters 57'; direct assist to Leo |
-| **Sat Apr 25** | Ch35 — Eleven | **Cedar Ridge** | 1–1; Taiga's first senior start |
-| **Tue Apr 28** | Ch36 — Fault | **Westlake away** | Olympus lose 1–2; Taiga turnover begins winner; Leo suffers **mild ankle sprain** |
-| **Sat May 2** | Ch37 — Ninety | **St. Vincent away — final conference match** | Olympus win 1–0; Taiga scores championship goal; **Yoichi, Keitaro, Hiro, Hunter and Natsumi attend as a surprise after Leo secretly tips off Yoichi; Yoichi relays it to the group, while Keitaro/Natsumi handle the actual travel and hotel logistics**; **Taiga and Leo's first kiss** |
+| **Tue Apr 21** | Ch30 | First full Olympus day shown after Camp Buddy; classes / football re-entry | Four-match title run begins |
+| **Wed Apr 22** | Ch31 | **Northbridge home** | Olympus 2–1; Taiga enters 57'; direct assist to Leo |
+| **Sat Apr 25** | Ch32 | **Cedar Ridge away** | 1–1; Taiga's first conference start |
+| **Tue Apr 28** | Ch33 | **Westlake away** | Olympus lose 1–2; Taiga turnover begins winner; Leo suffers **mild ankle sprain** |
+| **Sat May 2** | Ch34 | **Pinetree home — direct title decider** | Olympus win 1–0; Taiga scores championship goal; Pinetree friends return, Camp Buddy scouts attend (possible scoutmasters; exact visit logistics open); first kiss |
+
+Working Ch32 staging: **Thu Apr 23** youth clinic (substantial return with Matt) before the 19:30 Redmont–Pinetree stream, subject to classes and recovery. Ch30 and surrounding university scenes restore meaningful time with Caleb/Maya and give Nora/Zoe's party kiss an aftermath. City date before Cedar Ridge; exact day/activity open. See Conference Match Calendar for full fixtures and standings (Olympus/Pinetree start 34/35 and finish 41/40).
 
 ### Relationship timing
 - Return from Camp Buddy: **Sun Apr 19**
@@ -373,11 +377,11 @@ Reasons:
 This short interval is intentional. Act IV follows Taiga and Leo as they put their Camp Buddy choices into practice at Olympus.
 
 ## Act IV aftermath / finals
-### Sun May 3 – Fri May 8
-**Chapter 38 — After**
+### Sat May 2 evening – Fri May 8
+**Chapters 35–36 — Celebrations / epilogue**
 
-- **Sun May 3** — Taiga and Leo wake together after the championship; recovery; **Yoichi, Keitaro, Hiro, Hunter and Natsumi meet them afterward for a short Olympus campus walk and outdoor lunch in Agora before taking an afternoon train home**; relationship begins feeling ordinary rather than hypothetical.
-- **Mon May 4 onward** — championship aftermath, team review, academics and end-of-year logistics.
+- **Sat May 2 evening / Sun May 3** — team celebration and time with the visiting Camp Buddy group; consider the Pinetree friends if travel permits. Exact staging and visit logistics open. First kiss has already happened; ordinary dating continues.
+- **Mon May 4 onward** — final team training/review (exact slot open): Taiga confirmed for next year's first team, #11 after Evan graduates, Leo #10. Academics and end-of-year logistics; Caleb and Maya's goodbye has genuine space. Explicit mutual boyfriend status must occur by Ch36 (Ch35 or Ch36).
 - Finals pressure replaces soccer almost immediately.
 - **Wed May 6** — Data Structures final.
 - **Thu May 7** — Discrete Structures final; final packing.
@@ -447,7 +451,7 @@ This also leaves substantial calendar space after the Santo Domingo section for 
 
 1. **Spring break is Apr 10–19.** The Camp Buddy trip starts Saturday, Apr 11.
 2. **Do not stretch the Act IV conference run back to four weekly Saturdays.** The compression is intentional.
-3. Preserve the four Act IV results in the Match Ledger unless deliberately revising the football season itself.
+3. Preserve the four Act IV results in the Conference Match Calendar unless deliberately revising the football season itself.
 4. Preserve the **13-day Camp Buddy-return → first-kiss** interval.
 5. Preserve Taiga's **two weeks at home** after May 8.
 6. Preserve **Leo's May 24 birthday** as the immediate motive for the summer invitation.
@@ -463,7 +467,7 @@ This also leaves substantial calendar space after the Santo Domingo section for 
 | **Act I** | 1–12 | Aug 25 – Dec 12, 2025 |
 | **Act II** | Final numbering TBD during rewrite | Dec 13, 2025 – Mar 5, 2026 |
 | **Act III — Undertow** | 21–29 | Post-Pinetree through Apr 19, 2026 |
-| **Act IV** | Original Draft 33–38 | Apr 21 – May 8, 2026 |
+| **Act IV — Convergence (WIP)** | 30–36 | Apr 19 return; Apr 21 – May 8, 2026 |
 | **Summer bridge** | post-Act IV | May 8 – May 24 and onward |
 
 This file is the master chronological reference. Character, romance, class and match bibles should remain consistent with it.

@@ -1,5 +1,7 @@
 # Olympus Match Ledger
 
+> **LEGACY DRAFT STATISTICS.** Use [Conference Match Calendar](<../Final Bibles/Conference Match Calendar.md>) and [Act IV - Progression](<../Final Bibles/Act IV - Progression.md>) for current Final fixtures, results, point totals and milestones. The old 48/47/44 and 54/53 arithmetic, St. Vincent finale and pre-rewrite chapter numbering below are superseded. Current direct final: Olympus 38 vs Pinetree 40 before May2, 41 vs 40 after Olympus win at home. Retain the old draft as scene reference, not as the active schedule.
+
 Reference ledger for the current manuscript. Use this before changing football results, table arithmetic, Taiga's minutes, or individual match statistics.
 
 This file records **what the novel currently says**, not what the final season balance must remain. The current draft gives Olympus a relatively strong run of results, so future revisions may deliberately change some outcomes. If that happens, update both the relevant chapter and this ledger.

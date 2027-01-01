@@ -795,3 +795,8 @@ When revising scenes involving this group, check:
 - Does Maya have environmental/outdoors interests and plans independent of Caleb?
 - Could Nora and Zoe exchange dialogue without the lines obviously belonging to the wrong person?
 
+## Act IV continuity — Nora, Zoe and Maya
+
+See [Act IV - Progression](<Act IV - Progression.md>). Nora and Zoe kissed at the Ch22 party; Zoe's distress involved an unnamed boy who had tried to kiss her, not Zayne. Their aftermath deserves a genuine scene on return to Olympus (working Ch30); show each girl's agency, preferences and their actual dynamic. Do not assume a girlfriend label, manufacture jealousy, or reduce them to commentators on the boys' relationship.
+
+Maya and Caleb need renewed ordinary scene space before the championship (working Ch30, another beat if natural) and a meaningful end-of-year goodbye in Ch36. Their own studies, relationship and shared friendship with Taiga are worth depicting independently of Leo. Ch21's family-history conversation is context, not a mandate for separate trauma resolution. Maya is not merely Caleb's plus-one or a listener for Taiga's romantic progress. Exact activity and future plans remain open.
