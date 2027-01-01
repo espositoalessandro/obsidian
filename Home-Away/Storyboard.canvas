@@ -3,3125 +3,3157 @@
 		{
 			"id": "0000000000000001",
 			"type": "group",
-			"x": -48,
-			"y": -88,
-			"width": 7288,
-			"height": 2227,
+			"label": "ACT I · Forty-one   /   1–12",
 			"color": "5",
-			"label": "ACT I · Forty-one · Ch 1–12 (Final)"
+			"x": -70,
+			"y": -218,
+			"width": 6998,
+			"height": 1980
 		},
 		{
-			"id": "0000000000000003",
-			"type": "group",
-			"x": 12388,
-			"y": -88,
-			"width": 5476,
-			"height": 2227,
-			"color": "5",
-			"label": "ACT III · Undertow · Ch 21–29 (Ch 27–29 WIP)"
-		},
-		{
-			"id": "0000000000000002",
-			"type": "group",
-			"x": 7376,
-			"y": -88,
-			"width": 4872,
-			"height": 2227,
-			"color": "5",
-			"label": "ACT II · Disrupture · Ch 13–20 (Final)"
-		},
-		{
-			"id": "0000000000000004",
-			"type": "group",
-			"x": 18004,
-			"y": -88,
-			"width": 4268,
-			"height": 2227,
-			"color": "5",
-			"label": "ACT IV · Convergence · Ch 30–36 (working progression)"
-		},
-		{
-			"id": "0000000000000005",
-			"type": "group",
-			"x": 22412,
-			"y": -88,
-			"width": 4268,
-			"height": 2227,
-			"color": "5",
-			"label": "ACT V · Leo's journey · Draft direction (chapter divisions open)"
-		},
-		{
-			"id": "0000000000000006",
+			"id": "00000000000000a8",
 			"type": "text",
-			"text": "## HOME/AWAY · Storyboard\nTime flows left to right. An arrow means a cause, consequence or concrete prerequisite — not merely the next event. Unconnected boxes can coexist. Ch 27–29 WIP; IV–V planned.",
-			"x": -560,
-			"y": -210,
-			"width": 480,
-			"height": 178
-		},
-		{
-			"id": "0000000000000007",
-			"type": "text",
-			"text": "## TAIGA · PERSONAL JOURNEY\nResistance → belonging → responsibility → accepting imperfection",
-			"x": -560,
-			"y": 1142,
-			"width": 480,
-			"height": 155,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000008",
-			"type": "text",
-			"text": "### Olympus feels like a mistake\nResists investing; Camp Buddy has already changed him.\n\n*Ch 1*",
 			"x": 0,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Caleb becomes Taiga’s roommate in 317\n[[Final/I - Forty-one/Ch. 1 - The mistake|Ch 1]]"
 		},
 		{
-			"id": "0000000000000009",
+			"id": "00000000000000a9",
 			"type": "text",
-			"text": "### Learns how to function at Olympus\nFamiliarity, not yet attachment.\n\n*Ch 2*",
-			"x": 604,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
+			"x": 888,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### The desk fan makes them set ground rules for 317\n[[Final/I - Forty-one/Ch. 3 - Crossing the line|Ch 3]]"
 		},
 		{
-			"id": "000000000000000b",
+			"id": "00000000000000ab",
 			"type": "text",
-			"text": "### Investment makes criticism hurt\nFriction with Evan and Caleb; begins to repair rather than simply reject.\n\n*Ch 3*",
-			"x": 1208,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
+			"x": 1788,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Asking about Leo’s schedule, Taiga learns Zoe isn’t dating him\n[[Final/I - Forty-one/Ch. 5 - Commitment|Ch 5]]"
 		},
 		{
-			"id": "000000000000000d",
+			"id": "00000000000000ad",
 			"type": "text",
-			"text": "### Chooses to stay when he struggles\nCompetence is not a prerequisite for commitment.\n\n*Ch 5*",
-			"x": 2412,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
+			"x": 2424,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Caleb and Maya are rooting for Taiga to keep his place on Apollo\n[[Final/I - Forty-one/Ch. 6 - Going downstream|Ch 6]]"
 		},
 		{
-			"id": "000000000000000f",
+			"id": "00000000000000af",
 			"type": "text",
-			"text": "### Chooses participation for himself\nTime with friends ceases to be just an obligation.\n\n*Ch 7*",
-			"x": 3620,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
+			"x": 3106,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Lunch with Nora and the Acropolis hike with Caleb and Maya\n[[Final/I - Forty-one/Ch. 7 - The path forward|Ch 7]]"
 		},
 		{
-			"id": "0000000000000011",
+			"id": "00000000000000b1",
 			"type": "text",
-			"text": "### The old home remains his\nHunter's exhibition: distance and change do not dissolve belonging.\n\n*Ch 9*",
-			"x": 4824,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
+			"x": 3782,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Taiga says yes to a trip to Arcadia with Apollo\n[[Final/I - Forty-one/Ch. 8 - Continue|Ch 8]]"
 		},
 		{
-			"id": "0000000000000013",
+			"id": "00000000000000b3",
 			"type": "text",
-			"text": "### Olympus becomes another home\nThe Halloween crossover brings both worlds together.\n\n*Ch 10*",
-			"x": 5428,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
+			"x": 4458,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Hunter’s show reunites the scouts. Yuri sends the costume\n[[Final/I - Forty-one/Ch. 9 - Away at home|Ch 9]]"
 		},
 		{
-			"id": "0000000000000015",
+			"id": "00000000000000b5",
 			"type": "text",
-			"text": "### Room 317 feels welcoming\nFirst semester ends; returning is no longer in question.\n\n*Ch 12*",
-			"x": 6636,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000017",
-			"type": "text",
-			"text": "### Public exposure reactivates old shame\nAaron's insult recalls SportsFest; pushes away Leo rather than risk being seen.\n\n*Ch 18*",
-			"x": 10440,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000019",
-			"type": "text",
-			"text": "### Fears Leo is better off without him\nShame fuels self-condemnation; Aaron's apology also makes him question whether Leo deserves an explanation.\n\n*Ch 19*",
-			"x": 11044,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "000000000000001b",
-			"type": "text",
-			"text": "### Stops deciding for other people\nTells Leo about his past; accepts that Leo has the right to choose closeness.\n\n*Ch 20*",
-			"x": 11648,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "000000000000001d",
-			"type": "text",
-			"text": "### Practices letting someone into his life\nInvites Leo into his own space and social circles.\n\n*Ch 21*",
-			"x": 12436,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "000000000000001f",
-			"type": "text",
-			"text": "### Kieran's return unsettles the past\nAnger and old memories surface; can also feel glad to see him.\n\n*Ch 25*",
-			"x": 14848,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000021",
-			"type": "text",
-			"text": "### Separates forgiveness from reconciliation\nRecognizes their history; rebuilds friendship, then experiences delayed grief.\n\n*Ch 26*",
-			"x": 15452,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000023",
-			"type": "text",
-			"text": "### Relief narrows his attention\nReconnection with Kieran is real but leaves Leo feeling peripheral.\n\n*Ch 27 · WIP*",
-			"x": 16056,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000025",
-			"type": "text",
-			"text": "### Stops requiring a perfectly resolved past\nKieran confrontation helps him distinguish responsibility from old fears; actively chooses the present.\n\n*Ch 28 · WIP*",
-			"x": 16656,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000027",
-			"type": "text",
-			"text": "### Brings the change back to Olympus\nMore attentive and open, including outside his relationship.\n\n*Ch 30 · Plan*",
-			"x": 18048,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000029",
-			"type": "text",
-			"text": "### Shares anxiety before the first start\nLets Leo see uncertainty instead of having to solve it alone.\n\n*Ch 32 · Plan*",
-			"x": 19256,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "000000000000002b",
-			"type": "text",
-			"text": "### Faces his mistake and returns to Leo\nHelplessness and shame; asks for space, then voluntarily seeks Leo instead of shutting him out.\n\n*Ch 33 · Plan*",
-			"x": 19860,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "000000000000002d",
-			"type": "text",
-			"text": "### Balances caution with initiative\nHaving accepted real failure, Taiga acts with judgment rather than waiting for guarantees.\n\n*Ch 34 · Plan*",
-			"x": 20464,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "000000000000002f",
-			"type": "text",
-			"text": "### Both worlds remain home\nLeaves Olympus without leaving this life behind.\n\n*Ch 36 · Plan*",
-			"x": 21668,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000031",
-			"type": "text",
-			"text": "### Learns Leo's language and enters his home\nApproaches family and neighborhood with genuine curiosity.\n\n*Act V · Separation / arrival*",
-			"x": 22456,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000033",
-			"type": "text",
-			"text": "### Notices Leo's recurring strain\nConcern leads to interpretation, not omniscience.\n\n*Act V · Independence / noticing*",
-			"x": 23664,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000035",
-			"type": "text",
-			"text": "### Recognizes the limits of helping\nTheir disagreement tests his impulse to fix what he sees.\n\n*Act V · Disagreement*",
-			"x": 24268,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000037",
-			"type": "text",
-			"text": "### Supports without supervising\nLets Leo own his choices, even when they are imperfect.\n\n*Act V · Return home / experiments*",
-			"x": 25472,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "0000000000000039",
-			"type": "text",
-			"text": "### Accepts the ordinary imperfection of closeness\nCan remain present without needing to manage everything.\n\n*Act V · End-state / ongoing growth*",
-			"x": 26076,
-			"y": 1124,
-			"width": 440,
-			"height": 205,
-			"color": "4"
-		},
-		{
-			"id": "000000000000003b",
-			"type": "text",
-			"text": "## LEO · PERSONAL JOURNEY\nGenerosity → wanting to be wanted → chosen reliability",
-			"x": -560,
-			"y": 394,
-			"width": 480,
-			"height": 155,
-			"color": "2"
+			"x": 5060,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Aaron keeps putting off asking Sofia out. The group steps in\n[[Final/I - Forty-one/Ch. 10 - Home at away|Ch 10]]"
 		},
 		{
 			"id": "000000000000003c",
 			"type": "text",
-			"text": "### Wants to be involved and reliable\nEnergetic, sociable and genuinely generous; often offers help before considering the cost.\n\n*Ch 2*",
-			"x": 604,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 688,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo wants to be the one everyone can count on\n[[Final/I - Forty-one/Ch. 2 - Fog of war|Ch 2]]"
 		},
 		{
 			"id": "000000000000003d",
 			"type": "text",
-			"text": "### Schedules himself into three places at once\nCompeting promises and forgetfulness already strain his otherwise genuine enthusiasm.\n\n*Ch 5*",
-			"x": 2412,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 1788,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### One birthday call exposes Leo’s triple booking\n[[Final/I - Forty-one/Ch. 5 - Commitment|Ch 5]]  ·  See Act V, Independence"
+		},
+		{
+			"id": "0000000000000501",
+			"type": "text",
+			"x": 2424,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo pulls Forty-one into Matt’s offside debate\n[[Final/I - Forty-one/Ch. 6 - Going downstream|Ch 6]]"
+		},
+		{
+			"id": "0000000000000502",
+			"type": "text",
+			"x": 3106,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Matt asks Leo if Forty-one will come back\n[[Final/I - Forty-one/Ch. 7 - The path forward|Ch 7]]"
 		},
 		{
 			"id": "000000000000003f",
 			"type": "text",
-			"text": "### Lets Taiga glimpse his own uncertainty\nTrain conversation; a broader person than the confident teammate.\n\n*Ch 8*",
-			"x": 4224,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 3782,
+			"y": 254,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### On the train Leo admits how hard arriving at Olympus was\n[[Final/I - Forty-one/Ch. 8 - Continue|Ch 8]]"
+		},
+		{
+			"id": "0000000000000503",
+			"type": "text",
+			"x": 4458,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Taiga takes Leo up on the clinic invite. Matt remembers #41\n[[Final/I - Forty-one/Ch. 9 - Away at home|Ch 9]]"
 		},
 		{
 			"id": "0000000000000041",
 			"type": "text",
-			"text": "### Energy runs out sometimes\nTaiga notices unusual tiredness at Halloween.\n\n*Ch 10*",
-			"x": 5428,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 5719,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### After the Halloween crowds, Taiga sees Leo run out of steam\n[[Final/I - Forty-one/Ch. 10 - Home at away|Ch 10]]"
+		},
+		{
+			"id": "000000000000006a",
+			"type": "text",
+			"x": 888,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Taiga catches himself checking Leo out\n[[Final/I - Forty-one/Ch. 3 - Crossing the line|Ch 3]]"
+		},
+		{
+			"id": "000000000000006b",
+			"type": "text",
+			"x": 1788,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Taiga keeps the fantasy going even after he wakes\n[[Final/I - Forty-one/Ch. 5 - Commitment|Ch 5]]"
+		},
+		{
+			"id": "000000000000006d",
+			"type": "text",
+			"x": 3106,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Leo texts about the clinic, then asks about the hike\n[[Final/I - Forty-one/Ch. 7 - The path forward|Ch 7]]"
+		},
+		{
+			"id": "000000000000006f",
+			"type": "text",
+			"x": 3782,
+			"y": 658,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### They’re still talking after the others go inside\n[[Final/I - Forty-one/Ch. 8 - Continue|Ch 8]]"
+		},
+		{
+			"id": "0000000000000071",
+			"type": "text",
+			"x": 5060,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Helping Aaron turns Halloween into an accidental date\n[[Final/I - Forty-one/Ch. 10 - Home at away|Ch 10]]"
+		},
+		{
+			"id": "0000000000000073",
+			"type": "text",
+			"x": 5719,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Leo keeps finding reasons to be near Taiga\n[[Final/I - Forty-one/Ch. 11 - Thresholds|Ch 11]]"
+		},
+		{
+			"id": "0000000000000075",
+			"type": "text",
+			"x": 6372,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Holding Leo on the ice shakes Taiga’s idea of friendship\n[[Final/I - Forty-one/Ch. 12 - The boy in the bubble|Ch 12]]"
+		},
+		{
+			"id": "0000000000000008",
+			"type": "text",
+			"x": 0,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga doubts he belongs. Keitaro asks him to give Olympus a chance\n[[Final/I - Forty-one/Ch. 1 - The mistake|Ch 1]]"
+		},
+		{
+			"id": "0000000000000009",
+			"type": "text",
+			"x": 659,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### His first small successes make Olympus feel manageable\n[[Final/I - Forty-one/Ch. 2 - Fog of war|Ch 2]]"
+		},
+		{
+			"id": "000000000000000b",
+			"type": "text",
+			"x": 1301,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Being corrected stings because he wants to stay\n[[Final/I - Forty-one/Ch. 3 - Crossing the line|Ch 3]]"
+		},
+		{
+			"id": "000000000000000d",
+			"type": "text",
+			"x": 2063,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Even after a rough debut, Taiga wants another go\n[[Final/I - Forty-one/Ch. 5 - Commitment|Ch 5]]"
+		},
+		{
+			"id": "000000000000000f",
+			"type": "text",
+			"x": 3106,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga stays at House Apollo long after he’s free to go\n[[Final/I - Forty-one/Ch. 7 - The path forward|Ch 7]]"
+		},
+		{
+			"id": "0000000000000011",
+			"type": "text",
+			"x": 4458,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### His friends have moved on and he still belongs\n[[Final/I - Forty-one/Ch. 9 - Away at home|Ch 9]]"
+		},
+		{
+			"id": "0000000000000013",
+			"type": "text",
+			"x": 5140,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Camp meets Olympus on video. Both feel like home\n[[Final/I - Forty-one/Ch. 10 - Home at away|Ch 10]]  ·  ↩ [[Final/I - Forty-one/Ch. 9 - Away at home|Ch 9]]"
+		},
+		{
+			"id": "0000000000000504",
+			"type": "text",
+			"x": 5793,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga sees he’s stalling over CS just like Aaron with Sofia\n[[Final/I - Forty-one/Ch. 11 - Thresholds|Ch 11]]  ·  ↩ [[Final/I - Forty-one/Ch. 10 - Home at away|Ch 10]]"
+		},
+		{
+			"id": "0000000000000015",
+			"type": "text",
+			"x": 6446,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Even half empty, Room 317 feels like home\n[[Final/I - Forty-one/Ch. 12 - The boy in the bubble|Ch 12]]  ·  ↩ [[Final/I - Forty-one/Ch. 1 - The mistake|Ch 1]] / [[Final/I - Forty-one/Ch. 10 - Home at away|Ch 10]]"
+		},
+		{
+			"id": "00000000000000de",
+			"type": "text",
+			"x": 0,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Keitaro talks him into trying out. He makes the first cut\n[[Final/I - Forty-one/Ch. 1 - The mistake|Ch 1]]"
+		},
+		{
+			"id": "00000000000000df",
+			"type": "text",
+			"x": 659,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Taiga earns #41 on the developmental roster\n[[Final/I - Forty-one/Ch. 2 - Fog of war|Ch 2]]"
+		},
+		{
+			"id": "00000000000000e1",
+			"type": "text",
+			"x": 1301,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Evan shows him how to recover from a mistake\n[[Final/I - Forty-one/Ch. 3 - Crossing the line|Ch 3]]"
+		},
+		{
+			"id": "00000000000000e3",
+			"type": "text",
+			"x": 2063,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Against Northbridge he simplifies his game and settles\n[[Final/I - Forty-one/Ch. 5 - Commitment|Ch 5]]"
+		},
+		{
+			"id": "00000000000000e5",
+			"type": "text",
+			"x": 2727,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Mercer sees improvement. Forty-one stays\n[[Final/I - Forty-one/Ch. 6 - Going downstream|Ch 6]]"
+		},
+		{
+			"id": "00000000000000e7",
+			"type": "text",
+			"x": 3707,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Taiga starts seeing the space Leo creates\n[[Final/I - Forty-one/Ch. 8 - Continue|Ch 8]]"
+		},
+		{
+			"id": "00000000000000e9",
+			"type": "text",
+			"x": 5186,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Mercer gives Taiga his first friendly start against Briarwood\n[[Final/I - Forty-one/Ch. 11 - Thresholds|Ch 11]]"
+		},
+		{
+			"id": "0000000000000505",
+			"type": "text",
+			"x": 5793,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Evan sees a future for #41 while still unsure of his own\n[[Final/I - Forty-one/Ch. 11 - Thresholds|Ch 11]]"
+		},
+		{
+			"id": "00000000000000eb",
+			"type": "text",
+			"x": 6498,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Mercer wants Taiga ready to compete for spring minutes\n[[Final/I - Forty-one/Ch. 12 - The boy in the bubble|Ch 12]]"
+		},
+		{
+			"id": "0000000000000106",
+			"type": "text",
+			"x": 0,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Undeclared, Taiga samples several subjects\n[[Final/I - Forty-one/Ch. 1 - The mistake|Ch 1]]"
+		},
+		{
+			"id": "0000000000000107",
+			"type": "text",
+			"x": 659,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Taiga meets Nora in class and starts Foundations of CS\n[[Final/I - Forty-one/Ch. 2 - Fog of war|Ch 2]]"
+		},
+		{
+			"id": "0000000000000109",
+			"type": "text",
+			"x": 1524,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### 74/100. Hall asks him to show the missing steps\n[[Final/I - Forty-one/Ch. 4 - Known unknowns|Ch 4]]"
+		},
+		{
+			"id": "000000000000010b",
+			"type": "text",
+			"x": 2303,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### He spells out the argument and earns 87/100\n[[Final/I - Forty-one/Ch. 6 - Going downstream|Ch 6]]"
+		},
+		{
+			"id": "000000000000010d",
+			"type": "text",
+			"x": 3048,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Park keeps both CS and Chemistry open\n[[Final/I - Forty-one/Ch. 7 - The path forward|Ch 7]]"
+		},
+		{
+			"id": "000000000000010f",
+			"type": "text",
+			"x": 3736,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Nora spots the choice in his spring course list\n[[Final/I - Forty-one/Ch. 8 - Continue|Ch 8]]"
+		},
+		{
+			"id": "0000000000000111",
+			"type": "text",
+			"x": 5793,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Taiga finally clicks Submit on Computer Science\n[[Final/I - Forty-one/Ch. 11 - Thresholds|Ch 11]]  ·  ↩ [[Final/I - Forty-one/Ch. 8 - Continue|Ch 8]]"
+		},
+		{
+			"id": "0000000000000113",
+			"type": "text",
+			"x": 6446,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Fall finals end and almost everyone leaves campus\n[[Final/I - Forty-one/Ch. 12 - The boy in the bubble|Ch 12]]"
+		},
+		{
+			"id": "0000000000000506",
+			"type": "text",
+			"x": 2424,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### “Leo’s hot” explains enough for now\n[[Final/I - Forty-one/Ch. 6 - Going downstream|Ch 6]]"
+		},
+		{
+			"id": "0000000000000507",
+			"type": "text",
+			"x": 3782,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga starts wanting Apollo’s company off the pitch\n[[Final/I - Forty-one/Ch. 8 - Continue|Ch 8]]"
+		},
+		{
+			"id": "0000000000000002",
+			"type": "group",
+			"label": "ACT II · Disrupture   /   13–20",
+			"color": "5",
+			"x": 7063,
+			"y": -218,
+			"width": 5353,
+			"height": 1980
+		},
+		{
+			"id": "00000000000000b7",
+			"type": "text",
+			"x": 7133,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### The scouts reunite at camp for New Year’s\n[[Final/II - Disrupture/Ch. 13 - Old familiar home|Ch 13]]"
+		},
+		{
+			"id": "00000000000000b9",
+			"type": "text",
+			"x": 8176,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Enzo rallies Apollo for Yuuto’s volleyball match\n[[Final/II - Disrupture/Ch. 15 - Default|Ch 15]]"
+		},
+		{
+			"id": "000000000000012f",
+			"type": "text",
+			"x": 9219,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Aaron feels the pressure to prove he deserves his place\n[[Final/II - Disrupture/Ch. 16 - Choices|Ch 16]]"
+		},
+		{
+			"id": "00000000000000bb",
+			"type": "text",
+			"x": 9786,
+			"y": 38,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Milo, Skylar and Dennis welcome Apollo to Pinetree\n[[Final/II - Disrupture/Ch. 17 - Thawing|Ch 17]]"
+		},
+		{
+			"id": "00000000000000bd",
+			"type": "text",
+			"x": 10418,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Taiga needles Aaron about training. Aaron mocks their closeness\n[[Final/II - Disrupture/Ch. 18 - Thin air|Ch 18]]"
+		},
+		{
+			"id": "00000000000000bf",
+			"type": "text",
+			"x": 11264,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### With Sofia’s help, Aaron apologizes without asking for forgiveness\n[[Final/II - Disrupture/Ch. 19 - Fallout|Ch 19]]"
+		},
+		{
+			"id": "0000000000000508",
+			"type": "text",
+			"x": 11929,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Nora and Zoe ask what Taiga actually wants from Leo\n[[Final/II - Disrupture/Ch. 20 - Cold ashes|Ch 20]]"
 		},
 		{
 			"id": "0000000000000043",
 			"type": "text",
-			"text": "### Shares his private five-minute reset\nSocial enjoyment and a need for quiet can coexist.\n\n*Ch 14*",
-			"x": 8028,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 7597,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo shares his five-minute reset with Taiga\n[[Final/II - Disrupture/Ch. 14 - New baseline|Ch 14]]  ·  See Act V, Weekend away"
+		},
+		{
+			"id": "0000000000000509",
+			"type": "text",
+			"x": 8107,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Nervous before the opener, Leo gets his own advice back from Taiga\n[[Final/II - Disrupture/Ch. 15 - Default|Ch 15]]  ·  ↩ [[Final/I - Forty-one/Ch. 5 - Commitment|Ch 5]]"
 		},
 		{
 			"id": "0000000000000045",
 			"type": "text",
-			"text": "### Keeps juggling commitments\nGrowing closeness with Taiga joins existing classes, teammates and friends; he tries to preserve his obligations.\n\n*Ch 15*",
-			"x": 8632,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 8588,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo makes time for Taiga while keeping his other promises\n[[Final/II - Disrupture/Ch. 15 - Default|Ch 15]]  ·  See [[Final/IV - Convergence(WIP)/Ch. 36|Ch 36]]  ·  ↩ [[Final/I - Forty-one/Ch. 5 - Commitment|Ch 5]]"
 		},
 		{
 			"id": "0000000000000047",
 			"type": "text",
-			"text": "### Tries to solve too much on the pitch\nPoor practice and defeat; accepts Taiga staying with him.\n\n*Ch 16*",
-			"x": 9232,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 9033,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo tries to do it all himself, then takes the loss personally\n[[Final/II - Disrupture/Ch. 16 - Choices|Ch 16]]"
 		},
 		{
 			"id": "0000000000000049",
 			"type": "text",
-			"text": "### Doubts whether he is wanted\nTries to help Taiga, cannot read the rejection and leaves hurt.\n\n*Ch 18*",
-			"x": 10440,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 10701,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo leaves convinced he misread Taiga’s affection\n[[Final/II - Disrupture/Ch. 18 - Thin air|Ch 18]]"
 		},
 		{
 			"id": "000000000000004b",
 			"type": "text",
-			"text": "### Names the hurt and asks to be included\nChooses closeness while remaining uncertain; not a perfectly self-aware boundary-setter.\n\n*Ch 20*",
-			"x": 11648,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 11929,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo asks Taiga to let him decide what he can handle\n[[Final/II - Disrupture/Ch. 20 - Cold ashes|Ch 20]]"
+		},
+		{
+			"id": "0000000000000077",
+			"type": "text",
+			"x": 7133,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Leo asks for the promised photos. Taiga shares camp from afar\n[[Final/II - Disrupture/Ch. 13 - Old familiar home|Ch 13]]"
+		},
+		{
+			"id": "0000000000000079",
+			"type": "text",
+			"x": 7792,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Leo’s necklace brings back the feeling from the rink\n[[Final/II - Disrupture/Ch. 14 - New baseline|Ch 14]]  ·  ↩ [[Final/I - Forty-one/Ch. 12 - The boy in the bubble|Ch 12]]"
+		},
+		{
+			"id": "000000000000007b",
+			"type": "text",
+			"x": 8445,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Coffee, study and messages become automatic\n[[Final/II - Disrupture/Ch. 15 - Default|Ch 15]]"
+		},
+		{
+			"id": "000000000000007d",
+			"type": "text",
+			"x": 9033,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### After the defeat, Taiga stays with Leo\n[[Final/II - Disrupture/Ch. 16 - Choices|Ch 16]]"
+		},
+		{
+			"id": "000000000000007f",
+			"type": "text",
+			"x": 9752,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Taiga slips a cushion under sleeping Leo’s head\n[[Final/II - Disrupture/Ch. 17 - Thawing|Ch 17]]"
+		},
+		{
+			"id": "0000000000000081",
+			"type": "text",
+			"x": 10701,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Taiga sends Leo away when he tries to help\n[[Final/II - Disrupture/Ch. 18 - Thin air|Ch 18]]"
+		},
+		{
+			"id": "0000000000000083",
+			"type": "text",
+			"x": 11264,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### They can still play together. Taiga misses everything else\n[[Final/II - Disrupture/Ch. 19 - Fallout|Ch 19]]"
+		},
+		{
+			"id": "0000000000000085",
+			"type": "text",
+			"x": 11986,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### They admit they want more and choose to keep going\n[[Final/II - Disrupture/Ch. 20 - Cold ashes|Ch 20]]"
+		},
+		{
+			"id": "0000000000000017",
+			"type": "text",
+			"x": 10690,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Being mocked in public brings back the shame of SportsFest\n[[Final/II - Disrupture/Ch. 18 - Thin air|Ch 18]]"
+		},
+		{
+			"id": "0000000000000019",
+			"type": "text",
+			"x": 11264,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### He thinks Leo deserves better, but owes him an explanation\n[[Final/II - Disrupture/Ch. 19 - Fallout|Ch 19]]"
+		},
+		{
+			"id": "000000000000001b",
+			"type": "text",
+			"x": 11929,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga opens up about Keitaro and lets Leo choose\n[[Final/II - Disrupture/Ch. 20 - Cold ashes|Ch 20]]"
+		},
+		{
+			"id": "00000000000000ed",
+			"type": "text",
+			"x": 8445,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Taiga stays on the bench as Olympus beat Helios 2–1\n[[Final/II - Disrupture/Ch. 15 - Default|Ch 15]]  ·  ↩ [[Final/I - Forty-one/Ch. 12 - The boy in the bubble|Ch 12]]"
+		},
+		{
+			"id": "00000000000000ef",
+			"type": "text",
+			"x": 9093,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### St. Vincent hand Olympus their first conference defeat\n[[Final/II - Disrupture/Ch. 16 - Choices|Ch 16]]"
+		},
+		{
+			"id": "00000000000000f1",
+			"type": "text",
+			"x": 9757,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### At Pinetree, Mercer’s players train in unfamiliar positions\n[[Final/II - Disrupture/Ch. 17 - Thawing|Ch 17]]"
+		},
+		{
+			"id": "00000000000000f3",
+			"type": "text",
+			"x": 11264,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### On his conference debut, Taiga sets up Leo in a 2–1 loss\n[[Final/II - Disrupture/Ch. 19 - Fallout|Ch 19]]"
+		},
+		{
+			"id": "000000000000050a",
+			"type": "text",
+			"x": 11929,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Caleb finds #41 on the portal. 26 minutes, one assist\n[[Final/II - Disrupture/Ch. 19 - Fallout|Ch 19]]"
+		},
+		{
+			"id": "0000000000000115",
+			"type": "text",
+			"x": 7792,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Their schedules put them in the same Data Structures lab\n[[Final/II - Disrupture/Ch. 14 - New baseline|Ch 14]]  ·  ↩ [[Final/I - Forty-one/Ch. 8 - Continue|Ch 8]]"
+		},
+		{
+			"id": "0000000000000117",
+			"type": "text",
+			"x": 8445,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Leo asks to pair up. They argue their way to working code\n[[Final/II - Disrupture/Ch. 15 - Default|Ch 15]]"
+		},
+		{
+			"id": "000000000000050b",
+			"type": "text",
+			"x": 9093,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Zoe shows them her proof. Leo leans in to see it\n[[Final/II - Disrupture/Ch. 16 - Choices|Ch 16]]"
+		},
+		{
+			"id": "000000000000050c",
+			"type": "text",
+			"x": 10420,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Aaron struggles in a new position while others adapt\n[[Final/II - Disrupture/Ch. 18 - Thin air|Ch 18]]"
+		},
+		{
+			"id": "000000000000050d",
+			"type": "text",
+			"x": 8445,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Trying to avoid Leo makes Taiga even more aware of him\n[[Final/II - Disrupture/Ch. 15 - Default|Ch 15]]"
+		},
+		{
+			"id": "000000000000050e",
+			"type": "text",
+			"x": 9093,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga moves his knee away. Leo closes the gap again\n[[Final/II - Disrupture/Ch. 16 - Choices|Ch 16]]"
+		},
+		{
+			"id": "000000000000050f",
+			"type": "text",
+			"x": 9752,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Looking after Leo leaves Taiga unexpectedly warm\n[[Final/II - Disrupture/Ch. 17 - Thawing|Ch 17]]"
+		},
+		{
+			"id": "0000000000000003",
+			"type": "group",
+			"label": "ACT III · Undertow   /   21–29   ·   27–29 in progress",
+			"color": "5",
+			"x": 12551,
+			"y": -218,
+			"width": 6253,
+			"height": 1980
+		},
+		{
+			"id": "00000000000000c1",
+			"type": "text",
+			"x": 12621,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### A hike with Nora and Zoe. Caleb texts about Maya’s spare Thai food\n[[Final/III - Undertow/Ch. 21 - Uncharted paths|Ch 21]]"
+		},
+		{
+			"id": "00000000000000c3",
+			"type": "text",
+			"x": 13297,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Taiga and Leo see Nora and Zoe kiss\n[[Final/III - Undertow/Ch. 22 - Contamination|Ch 22]]"
+		},
+		{
+			"id": "00000000000000c5",
+			"type": "text",
+			"x": 14621,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Yoichi and Leo bond over the camp work\n[[Final/III - Undertow/Ch. 24 - Sunball|Ch 24]]"
+		},
+		{
+			"id": "0000000000000510",
+			"type": "text",
+			"x": 15285,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### After spotting Taiga at the supermarket, Kieran turns up at camp\n[[Final/III - Undertow/Ch. 25 - Ripples|Ch 25]]  ·  ↩ [[Final/III - Undertow/Ch. 24 - Sunball|Ch 24]]"
+		},
+		{
+			"id": "00000000000000c7",
+			"type": "text",
+			"x": 15950,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Kieran learns Taiga forgave him years ago. They reconnect\n[[Final/III - Undertow/Ch. 26 - Breaking the silence|Ch 26]]"
+		},
+		{
+			"id": "0000000000000511",
+			"type": "text",
+			"x": 17749,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Kieran remembers Leo looked hurt during the game\n[[Final/III - Undertow/Ch. 28|Ch 28]]"
+		},
+		{
+			"id": "00000000000000c9",
+			"type": "text",
+			"x": 18374,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### They share their first evening as an “us” at the bonfire\n[[Final/III - Undertow/Ch. 29|Ch 29]]"
 		},
 		{
 			"id": "000000000000004d",
 			"type": "text",
-			"text": "### Finds his own place at Camp Buddy\nIndependent rapport with Yoichi; enjoys work and new company.\n\n*Ch 24*",
-			"x": 14244,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 14621,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo finds his own place at camp\n[[Final/III - Undertow/Ch. 24 - Sunball|Ch 24]]"
 		},
 		{
 			"id": "000000000000004f",
 			"type": "text",
-			"text": "### Supports Taiga's reconciliation\nSincere generosity, even when it costs him time together.\n\n*Ch 26*",
-			"x": 15452,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 15950,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo encourages Taiga to talk to Kieran\n[[Final/III - Undertow/Ch. 26 - Breaking the silence|Ch 26]]"
 		},
 		{
 			"id": "0000000000000051",
 			"type": "text",
-			"text": "### Minimizes disappointment until it accumulates\nFeels peripheral before learning Kieran was Taiga's ex; tries to reassure.\n\n*Ch 27 · WIP*",
-			"x": 16056,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 16621,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo misses Taiga and tries to hide it\n[[Final/III - Undertow/Ch. 27|Ch 27]]"
+		},
+		{
+			"id": "0000000000000512",
+			"type": "text",
+			"x": 17279,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Now jealous too, Leo still says he’s fine\n[[Final/III - Undertow/Ch. 27|Ch 27]]"
 		},
 		{
 			"id": "0000000000000053",
 			"type": "text",
-			"text": "### Admits jealousy and the need to be chosen\nStarts to express a want instead of only accommodating; still takes too much blame.\n\n*Ch 28 · WIP*",
-			"x": 16656,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 18236,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo asks what he is to Taiga and whether he can ask for more\n[[Final/III - Undertow/Ch. 28|Ch 28]]"
+		},
+		{
+			"id": "0000000000000087",
+			"type": "text",
+			"x": 12621,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Taiga invites Leo into 317 and initiates a hug\n[[Final/III - Undertow/Ch. 21 - Uncharted paths|Ch 21]]"
+		},
+		{
+			"id": "0000000000000089",
+			"type": "text",
+			"x": 13297,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Taiga invites Leo to camp. Leo kisses his cheek at the party\n[[Final/III - Undertow/Ch. 22 - Contamination|Ch 22]]"
+		},
+		{
+			"id": "000000000000008b",
+			"type": "text",
+			"x": 13962,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### At Buddy Falls they act on their mutual desire\n[[Final/III - Undertow/Ch. 23 - Northbound|Ch 23]]"
+		},
+		{
+			"id": "0000000000000513",
+			"type": "text",
+			"x": 15325,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Taiga tells Leo only part of the SportsFest story\n[[Final/III - Undertow/Ch. 25 - Ripples|Ch 25]]"
+		},
+		{
+			"id": "000000000000008d",
+			"type": "text",
+			"x": 16621,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Taiga names Kieran. Leo realizes they used to date\n[[Final/III - Undertow/Ch. 27|Ch 27]]  ·  ↩ [[Final/II - Disrupture/Ch. 20 - Cold ashes|Ch 20]] / [[Final/III - Undertow/Ch. 25 - Ripples|Ch 25]]"
+		},
+		{
+			"id": "0000000000000514",
+			"type": "text",
+			"x": 17463,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Leo asks for time together. Taiga hears an accusation\n[[Final/III - Undertow/Ch. 28|Ch 28]]"
+		},
+		{
+			"id": "000000000000008f",
+			"type": "text",
+			"x": 18236,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### On the pier they agree to date. Leo gets first movie pick\n[[Final/III - Undertow/Ch. 28|Ch 28]]"
+		},
+		{
+			"id": "000000000000001d",
+			"type": "text",
+			"x": 12621,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga risks letting Leo further into his life\n[[Final/III - Undertow/Ch. 21 - Uncharted paths|Ch 21]]"
+		},
+		{
+			"id": "000000000000001f",
+			"type": "text",
+			"x": 15285,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Kieran’s return stirs old anger and unexpected relief\n[[Final/III - Undertow/Ch. 25 - Ripples|Ch 25]]"
+		},
+		{
+			"id": "0000000000000021",
+			"type": "text",
+			"x": 15950,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga breaks down as the weight of the reunion hits him\n[[Final/III - Undertow/Ch. 26 - Breaking the silence|Ch 26]]"
+		},
+		{
+			"id": "0000000000000023",
+			"type": "text",
+			"x": 16621,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga keeps choosing Kieran’s company, even for the game\n[[Final/III - Undertow/Ch. 27|Ch 27]]"
+		},
+		{
+			"id": "0000000000000025",
+			"type": "text",
+			"x": 17749,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga realizes Leo felt left out before he got jealous\n[[Final/III - Undertow/Ch. 28|Ch 28]]"
+		},
+		{
+			"id": "00000000000000f5",
+			"type": "text",
+			"x": 13962,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Fourteen games in, Olympus trail Pinetree by a point\n[[Final/III - Undertow/Ch. 22 - Contamination|Ch 22]]"
+		},
+		{
+			"id": "0000000000000119",
+			"type": "text",
+			"x": 13297,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Spring break leaves Leo facing a week on an empty campus\n[[Final/III - Undertow/Ch. 22 - Contamination|Ch 22]]"
+		},
+		{
+			"id": "0000000000000515",
+			"type": "text",
+			"x": 13962,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga takes Leo to Buddy Falls for a picnic\n[[Final/III - Undertow/Ch. 23 - Northbound|Ch 23]]"
+		},
+		{
+			"id": "0000000000000516",
+			"type": "text",
+			"x": 15950,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Leo tries to wait up. Taiga finds him asleep\n[[Final/III - Undertow/Ch. 26 - Breaking the silence|Ch 26]]"
+		},
+		{
+			"id": "0000000000000517",
+			"type": "text",
+			"x": 13297,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga wants Leo to know the people who changed him\n[[Final/III - Undertow/Ch. 22 - Contamination|Ch 22]]"
+		},
+		{
+			"id": "0000000000000518",
+			"type": "text",
+			"x": 15325,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo sees how badly Kieran’s return shakes Taiga\n[[Final/III - Undertow/Ch. 25 - Ripples|Ch 25]]"
+		},
+		{
+			"id": "0000000000000004",
+			"type": "group",
+			"label": "ACT IV · Convergence   /   30–36   ·   Plan",
+			"color": "5",
+			"x": 18939,
+			"y": -218,
+			"width": 5760,
+			"height": 1980
+		},
+		{
+			"id": "00000000000000cb",
+			"type": "text",
+			"x": 19009,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Nora and Zoe show what the party kiss meant to them\n[[Final/IV - Convergence(WIP)/Ch. 30|Ch 30]]  ·  ↩ [[Final/III - Undertow/Ch. 22 - Contamination|Ch 22]]"
+		},
+		{
+			"id": "00000000000000cd",
+			"type": "text",
+			"x": 20298,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Matt and Forty-one get another session on the pitch\n[[Final/IV - Convergence(WIP)/Ch. 32|Ch 32]]  ·  ↩ [[Final/I - Forty-one/Ch. 6 - Going downstream|Ch 6]] / [[Final/I - Forty-one/Ch. 9 - Away at home|Ch 9]]"
+		},
+		{
+			"id": "00000000000000cf",
+			"type": "text",
+			"x": 22940,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Milo, Skylar and Dennis get their tour. The scouts come to watch\n[[Final/IV - Convergence(WIP)/Ch. 34|Ch 34]]  ·  ↩ [[Final/II - Disrupture/Ch. 17 - Thawing|Ch 17]] / [[Final/II - Disrupture/Ch. 19 - Fallout|Ch 19]]"
+		},
+		{
+			"id": "00000000000000d1",
+			"type": "text",
+			"x": 23604,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Team celebrations give way to a day with the scouts\n[[Final/IV - Convergence(WIP)/Ch. 35|Ch 35]]"
+		},
+		{
+			"id": "00000000000000d3",
+			"type": "text",
+			"x": 24269,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Packing up 317 means saying goodbye to Caleb and Maya\n[[Final/IV - Convergence(WIP)/Ch. 36|Ch 36]]  ·  ↩ [[Final/IV - Convergence(WIP)/Ch. 30|Ch 30]]"
 		},
 		{
 			"id": "0000000000000055",
 			"type": "text",
-			"text": "### Has a choice in the relationship\nWants, preferences and independent activities matter; not merely Taiga's support.\n\n*Ch 30 · Plan*",
-			"x": 18048,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 19009,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo gets to pick the film, just as he asked\n[[Final/IV - Convergence(WIP)/Ch. 30|Ch 30]]"
 		},
 		{
 			"id": "0000000000000057",
 			"type": "text",
-			"text": "### Receives care and names a real error\nHis injury matters too; can comfort Taiga without taking responsibility for Taiga's worth.\n\n*Ch 33 · Plan*",
-			"x": 19860,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 22281,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo comforts Taiga without excusing the mistake\n[[Final/IV - Convergence(WIP)/Ch. 33|Ch 33]]"
 		},
 		{
 			"id": "0000000000000059",
 			"type": "text",
-			"text": "### Loved, but the wider pattern remains\nRomantic clarity does not cure overscheduling, compulsory availability or difficulty resting.\n\n*Ch 36 · Plan*",
-			"x": 21668,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 24269,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo can ask Taiga for things. He still struggles to say no\n[[Final/IV - Convergence(WIP)/Ch. 36|Ch 36]]  ·  ↩ [[Final/II - Disrupture/Ch. 14 - New baseline|Ch 14]] / [[Final/II - Disrupture/Ch. 15 - Default|Ch 15]]"
+		},
+		{
+			"id": "0000000000000091",
+			"type": "text",
+			"x": 19009,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Their movie date goes ahead even if the cinema falls through\n[[Final/IV - Convergence(WIP)/Ch. 30|Ch 30]]"
+		},
+		{
+			"id": "0000000000000093",
+			"type": "text",
+			"x": 20298,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### On their city date, Taiga opens up before Leo has to ask\n[[Final/IV - Convergence(WIP)/Ch. 32|Ch 32]]  ·  ↩ [[Final/III - Undertow/Ch. 28|Ch 28]]"
+		},
+		{
+			"id": "0000000000000095",
+			"type": "text",
+			"x": 22281,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Taiga accepts comfort and cares for Leo in turn\n[[Final/IV - Convergence(WIP)/Ch. 33|Ch 33]]"
+		},
+		{
+			"id": "0000000000000097",
+			"type": "text",
+			"x": 22940,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Taiga kisses Leo on the lips in front of the team\n[[Final/IV - Convergence(WIP)/Ch. 34|Ch 34]]  ·  ↩ [[Final/II - Disrupture/Ch. 20 - Cold ashes|Ch 20]]"
+		},
+		{
+			"id": "0000000000000099",
+			"type": "text",
+			"x": 23604,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### They choose to call each other boyfriends\n[[Final/IV - Convergence(WIP)/Ch. 35|Ch 35]] or [[Final/IV - Convergence(WIP)/Ch. 36|Ch 36]]"
+		},
+		{
+			"id": "000000000000009b",
+			"type": "text",
+			"x": 24269,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Leo invites Taiga for his birthday. Fourteen days to go\n[[Final/IV - Convergence(WIP)/Ch. 36|Ch 36]]"
+		},
+		{
+			"id": "0000000000000027",
+			"type": "text",
+			"x": 19009,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga takes the initiative and includes Leo openly\n[[Final/IV - Convergence(WIP)/Ch. 30|Ch 30]]  ·  ↩ [[Final/II - Disrupture/Ch. 20 - Cold ashes|Ch 20]]"
+		},
+		{
+			"id": "0000000000000029",
+			"type": "text",
+			"x": 20298,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### The prospect of starting makes Taiga anxious\n[[Final/IV - Convergence(WIP)/Ch. 32|Ch 32]]"
+		},
+		{
+			"id": "0000000000000519",
+			"type": "text",
+			"x": 21622,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Unable to help Leo, Taiga tries to win the game himself\n[[Final/IV - Convergence(WIP)/Ch. 33|Ch 33]]"
+		},
+		{
+			"id": "000000000000002b",
+			"type": "text",
+			"x": 22281,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Ashamed, Taiga asks for space and then goes back to Leo\n[[Final/IV - Convergence(WIP)/Ch. 33|Ch 33]]  ·  ↩ [[Final/II - Disrupture/Ch. 18 - Thin air|Ch 18]]"
+		},
+		{
+			"id": "000000000000002d",
+			"type": "text",
+			"x": 22940,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Mercer challenges a cautious Taiga to trust his judgment\n[[Final/IV - Convergence(WIP)/Ch. 34|Ch 34]]"
+		},
+		{
+			"id": "000000000000002f",
+			"type": "text",
+			"x": 24269,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga can leave Olympus knowing both places are home\n[[Final/IV - Convergence(WIP)/Ch. 36|Ch 36]]  ·  ↩ [[Final/I - Forty-one/Ch. 12 - The boy in the bubble|Ch 12]]"
+		},
+		{
+			"id": "00000000000000f7",
+			"type": "text",
+			"x": 19009,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Four games left. Olympus 34, Pinetree 35\n[[Final/IV - Convergence(WIP)/Ch. 30|Ch 30]]  ·  ↩ [[Final/III - Undertow/Ch. 22 - Contamination|Ch 22]]"
+		},
+		{
+			"id": "00000000000000f9",
+			"type": "text",
+			"x": 19656,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Against Northbridge, Taiga comes on and sets up Leo’s 2–1 winner\n[[Final/IV - Convergence(WIP)/Ch. 31|Ch 31]]  ·  ↩ [[Final/II - Disrupture/Ch. 19 - Fallout|Ch 19]]"
+		},
+		{
+			"id": "00000000000000fb",
+			"type": "text",
+			"x": 20298,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Mercer picks Taiga for his first conference start\n[[Final/IV - Convergence(WIP)/Ch. 32|Ch 32]]"
+		},
+		{
+			"id": "00000000000000fd",
+			"type": "text",
+			"x": 22281,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Westlake win 2–1 off his turnover. Mercer still starts him\n[[Final/IV - Convergence(WIP)/Ch. 33|Ch 33]]"
+		},
+		{
+			"id": "00000000000000ff",
+			"type": "text",
+			"x": 22940,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Taiga scores the 1–0 winner. Olympus edge Pinetree by a point\n[[Final/IV - Convergence(WIP)/Ch. 34|Ch 34]]  ·  ↩ [[Final/II - Disrupture/Ch. 19 - Fallout|Ch 19]]"
+		},
+		{
+			"id": "0000000000000101",
+			"type": "text",
+			"x": 23604,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### With Evan graduating, Mercer gives Taiga #11 and Leo #10\n[[Final/IV - Convergence(WIP)/Ch. 35|Ch 35]]  ·  ↩ [[Final/I - Forty-one/Ch. 11 - Thresholds|Ch 11]]"
+		},
+		{
+			"id": "0000000000000103",
+			"type": "text",
+			"x": 24269,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Taiga finishes his first year with a first-team place\n[[Final/IV - Convergence(WIP)/Ch. 36|Ch 36]]"
+		},
+		{
+			"id": "000000000000011b",
+			"type": "text",
+			"x": 19009,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Taiga returns to class for the last stretch of term\n[[Final/IV - Convergence(WIP)/Ch. 30|Ch 30]]  ·  ↩ [[Final/III - Undertow/Ch. 22 - Contamination|Ch 22]]"
+		},
+		{
+			"id": "000000000000011d",
+			"type": "text",
+			"x": 24269,
+			"y": 1520,
+			"width": 360,
+			"height": 164,
+			"color": "6",
+			"text": "### Data Structures on May 6, Discrete on May 7, home on May 8\n[[Final/IV - Convergence(WIP)/Ch. 36|Ch 36]]"
+		},
+		{
+			"id": "000000000000051a",
+			"type": "text",
+			"x": 19656,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Taiga seeks out Caleb and Maya for their own company\n[[Final/IV - Convergence(WIP)/Ch. 30|Ch 30]]  ·  ↩ [[Final/III - Undertow/Ch. 21 - Uncharted paths|Ch 21]]"
+		},
+		{
+			"id": "000000000000051b",
+			"type": "text",
+			"x": 20957,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### At 83′ Taiga passes up a shot. Cedar Ridge ends 1–1\n[[Final/IV - Convergence(WIP)/Ch. 32|Ch 32]]"
+		},
+		{
+			"id": "000000000000051c",
+			"type": "text",
+			"x": 21622,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo sprains his ankle at Westlake and has to come off\n[[Final/IV - Convergence(WIP)/Ch. 33|Ch 33]]"
+		},
+		{
+			"id": "000000000000051d",
+			"type": "text",
+			"x": 20957,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### He keeps replaying the shot he didn’t take\n[[Final/IV - Convergence(WIP)/Ch. 32|Ch 32]]"
+		},
+		{
+			"id": "000000000000051e",
+			"type": "text",
+			"x": 19656,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### Their growing ease shows in how they read each other’s runs\n[[Final/IV - Convergence(WIP)/Ch. 31|Ch 31]]"
+		},
+		{
+			"id": "000000000000051f",
+			"type": "text",
+			"x": 21622,
+			"y": 1216,
+			"width": 360,
+			"height": 164,
+			"color": "1",
+			"text": "### Taiga abandons his position to force a goal\n[[Final/IV - Convergence(WIP)/Ch. 33|Ch 33]]"
+		},
+		{
+			"id": "0000000000000005",
+			"type": "group",
+			"label": "ACT V · Santo Domingo   /   Working outline",
+			"color": "5",
+			"x": 24834,
+			"y": -218,
+			"width": 4626,
+			"height": 1980
+		},
+		{
+			"id": "00000000000000d5",
+			"type": "text",
+			"x": 24904,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Taiga meets Leo’s family and friends in Santo Domingo\nArrival"
+		},
+		{
+			"id": "00000000000000d7",
+			"type": "text",
+			"x": 25563,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Errands and time with friends make daily life familiar\nBirthday"
+		},
+		{
+			"id": "00000000000000d9",
+			"type": "text",
+			"x": 26222,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Taiga starts making plans without needing Leo to come\nIndependence"
+		},
+		{
+			"id": "00000000000000db",
+			"type": "text",
+			"x": 29030,
+			"y": 0,
+			"width": 360,
+			"height": 164,
+			"color": "3",
+			"text": "### Time with friends and family becomes a choice again\nEnd state"
 		},
 		{
 			"id": "000000000000005b",
 			"type": "text",
-			"text": "### Home brings all his roles together\nFamily, friends and the desire to give Taiga a good visit.\n\n*Act V · Separation / arrival*",
-			"x": 22456,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 24904,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo wants to be a good host and keep every other promise\nArrival"
 		},
 		{
 			"id": "000000000000005d",
 			"type": "text",
-			"text": "### Enjoys a joyful birthday and ordinary life\nGenerosity and sociability remain authentic.\n\n*Act V · Birthday / everyday life*",
-			"x": 23060,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 25563,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Leo enjoys his birthday and a full house\nBirthday"
 		},
 		{
 			"id": "000000000000005f",
 			"type": "text",
-			"text": "### Freed attention fills with more demands\nTaiga gains independence; commitments and uneven energy accumulate.\n\n*Act V · Independence / noticing*",
-			"x": 23664,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 26222,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### As at Olympus, Leo fills the gaps with more promises\nIndependence  ·  ↩ [[Final/I - Forty-one/Ch. 5 - Commitment|Ch 5]] / [[Final/II - Disrupture/Ch. 15 - Default|Ch 15]]"
 		},
 		{
 			"id": "0000000000000061",
 			"type": "text",
-			"text": "### Defends individually reasonable commitments\nConflict exposes the cost of their aggregate.\n\n*Act V · Disagreement*",
-			"x": 24268,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 26904,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Each promise sounds reasonable to Leo on its own\nDisagreement"
 		},
 		{
 			"id": "0000000000000063",
 			"type": "text",
-			"text": "### Experiences the absence of pressure\nTime away; notices he has not needed his usual reset and begins to understand why.\n\n*Act V · Weekend away*",
-			"x": 24872,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 27706,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Away together, Leo notices he hasn’t needed his five minutes\nWeekend away  ·  ↩ [[Final/II - Disrupture/Ch. 14 - New baseline|Ch 14]]"
 		},
 		{
 			"id": "0000000000000065",
 			"type": "text",
-			"text": "### Experiments with saying no and resting\nReturn home tests insight; failures, renegotiation and minor disappointment.\n\n*Act V · Return home / experiments*",
-			"x": 25472,
-			"y": 376,
-			"width": 440,
-			"height": 205,
-			"color": "2"
+			"x": 28371,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### Back home, Leo tries saying no and sometimes overcommits again\nBack home"
 		},
 		{
 			"id": "0000000000000067",
 			"type": "text",
-			"text": "### Chooses reliability rather than automatic availability\nRemains social and generous; being useful is not the price of belonging.\n\n*Act V · End-state / ongoing growth*",
-			"x": 26076,
-			"y": 376,
-			"width": 440,
-			"height": 205,
+			"x": 29030,
+			"y": 304,
+			"width": 360,
+			"height": 164,
+			"color": "2",
+			"text": "### He can help because he wants to and rest when he needs to\nEnd state"
+		},
+		{
+			"id": "000000000000009d",
+			"type": "text",
+			"x": 24904,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### They reunite in Leo’s world after two weeks apart\nArrival"
+		},
+		{
+			"id": "000000000000009f",
+			"type": "text",
+			"x": 25563,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### The birthday gives them private time amid the family bustle\nBirthday"
+		},
+		{
+			"id": "0000000000000130",
+			"type": "text",
+			"x": 26222,
+			"y": 570,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### They plan a few days away just for themselves\nIndependence"
+		},
+		{
+			"id": "00000000000000a1",
+			"type": "text",
+			"x": 26904,
+			"y": 708,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### They argue over the cost of Leo’s commitments and stay close\nDisagreement"
+		},
+		{
+			"id": "00000000000000a3",
+			"type": "text",
+			"x": 27706,
+			"y": 570,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### On the trip they planned, neither has to be anywhere for anyone\nWeekend away"
+		},
+		{
+			"id": "00000000000000a5",
+			"type": "text",
+			"x": 29030,
+			"y": 608,
+			"width": 360,
+			"height": 164,
+			"color": "5",
+			"text": "### They can rest beside each other without filling the silence\nEnd state"
+		},
+		{
+			"id": "0000000000000031",
+			"type": "text",
+			"x": 24904,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga studies Spanish so he can speak to Leo’s family\nArrival  ·  ↩ [[Final/IV - Convergence(WIP)/Ch. 36|Ch 36]]"
+		},
+		{
+			"id": "0000000000000033",
+			"type": "text",
+			"x": 26222,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga sees the exhaustion piling up across Leo’s plans\nIndependence"
+		},
+		{
+			"id": "0000000000000035",
+			"type": "text",
+			"x": 26904,
+			"y": 982,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga learns that seeing the pattern can’t make Leo agree\nDisagreement"
+		},
+		{
+			"id": "0000000000000037",
+			"type": "text",
+			"x": 28371,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga lets Leo try, fail and choose again\nBack home"
+		},
+		{
+			"id": "0000000000000039",
+			"type": "text",
+			"x": 29030,
+			"y": 912,
+			"width": 360,
+			"height": 164,
+			"color": "4",
+			"text": "### Taiga can be disappointed and still stay beside him\nEnd state"
+		},
+		{
+			"id": "00000000000000a7",
+			"type": "text",
+			"text": "## FRIENDSHIPS",
+			"x": -480,
+			"y": 30,
+			"width": 365,
+			"height": 86,
+			"color": "3"
+		},
+		{
+			"id": "000000000000003b",
+			"type": "text",
+			"text": "## LEO",
+			"x": -480,
+			"y": 334,
+			"width": 365,
+			"height": 86,
 			"color": "2"
 		},
 		{
 			"id": "0000000000000069",
 			"type": "text",
-			"text": "## TAIGA & LEO · RELATIONSHIP\nAwareness → desire → choice → dating → a relationship that can contain rest",
-			"x": -560,
-			"y": 770,
-			"width": 480,
-			"height": 155,
+			"text": "## TAIGA & LEO",
+			"x": -480,
+			"y": 638,
+			"width": 365,
+			"height": 86,
 			"color": "5"
 		},
 		{
-			"id": "000000000000006a",
+			"id": "0000000000000007",
 			"type": "text",
-			"text": "### First unmistakable physical noticing\nAttraction is not yet a conscious romantic question.\n\n*Ch 3*",
-			"x": 1208,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000006b",
-			"type": "text",
-			"text": "### Recognizes sexual attraction\nZoe's information follows the attraction; Taiga postpones interpreting it.\n\n*Ch 5*",
-			"x": 2412,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000006d",
-			"type": "text",
-			"text": "### Private messages begin\nClinic invitation gives an ordinary reason for contact.\n\n*Ch 7*",
-			"x": 3620,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000006f",
-			"type": "text",
-			"text": "### Arcadia: voluntary closeness\nFirst substantial personal conversation; Leo's interest is increasingly legible to the reader.\n\n*Ch 8*",
-			"x": 4224,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000071",
-			"type": "text",
-			"text": "### Halloween feels like an accidental date\nBoth enjoy the one-on-one time; Taiga still files it under friendship.\n\n*Ch 10*",
-			"x": 5428,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000073",
-			"type": "text",
-			"text": "### Warmer friendship, possible crush on Leo's side\nNeither becomes the other's default companion yet.\n\n*Ch 11*",
-			"x": 6032,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000075",
-			"type": "text",
-			"text": "### Winter rink destabilizes the old explanation\nTouch and proximity make 'just friends' insufficient.\n\n*Ch 12*",
-			"x": 6636,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000077",
-			"type": "text",
-			"text": "### Absence makes Leo mentally present\nTaiga sends camp photos and thinks of him at Camp Buddy.\n\n*Ch 13*",
-			"x": 7424,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000079",
-			"type": "text",
-			"text": "### Normal feels different\nNecklace contact and Five Minutes; physical awareness and private trust.\n\n*Ch 14*",
-			"x": 8028,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000007b",
-			"type": "text",
-			"text": "### They become each other's default\nCoffee, messages, study and small reciprocal tests of touch.\n\n*Ch 15*",
-			"x": 8632,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000007d",
-			"type": "text",
-			"text": "### Taiga stays when Leo needs him\nAffection and attraction become harder to separate.\n\n*Ch 16*",
-			"x": 9232,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000007f",
-			"type": "text",
-			"text": "### Closeness feels ordinary\nPinetree trip; small acts of care and warmth.\n\n*Ch 17*",
-			"x": 9836,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000081",
-			"type": "text",
-			"text": "### The first rupture\nPublic insult, then Taiga pushes Leo away in private.\n\n*Ch 18*",
-			"x": 10440,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000083",
-			"type": "text",
-			"text": "### Feel the loss despite functioning together\nThe Pinetree match and return are marked by their missing ease.\n\n*Ch 19*",
-			"x": 11044,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000085",
-			"type": "text",
-			"text": "### Mutual desire and a conscious direction\nTaiga wants more than restored friendship; they choose closeness and inclusion, without a label.\n\n*Ch 20*",
-			"x": 11648,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000087",
-			"type": "text",
-			"text": "### Ease returns with new meaning\nTaiga initiates a hug after sharing his space and friends.\n\n*Ch 21*",
-			"x": 12436,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000089",
-			"type": "text",
-			"text": "### Leo is invited into Taiga's old home\nParty, close dancing and cheek kiss; first kiss on the lips still ahead.\n\n*Ch 22*",
-			"x": 13040,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000008b",
-			"type": "text",
-			"text": "### Act on mutual physical desire\nBuddy Falls: intimacy and shared time deepen.\n\n*Ch 23*",
-			"x": 13640,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000008d",
-			"type": "text",
-			"text": "### Closeness without definition becomes difficult\nKieran's presence exposes different expectations.\n\n*Ch 27 · WIP*",
-			"x": 16056,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000008f",
-			"type": "text",
-			"text": "### The birth of 'us'\nAt the pier they choose to actively date; neither has to wait for perfect certainty.\n\n*Ch 28 · WIP*",
-			"x": 16656,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000091",
-			"type": "text",
-			"text": "### First actual date\nMovie choice promised to Leo; storm/bedroom staging tentative.\n\n*Ch 30 · Plan*",
-			"x": 18048,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000093",
-			"type": "text",
-			"text": "### Date in the city; vulnerable conversation\nDating becomes something both initiate and live.\n\n*Ch 32 · Plan*",
-			"x": 19256,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000095",
-			"type": "text",
-			"text": "### Love can contain a real mistake\nRepair and reciprocal care without another rupture.\n\n*Ch 33 · Plan*",
-			"x": 19860,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000097",
-			"type": "text",
-			"text": "### First kiss on the lips\nTaiga initiates in the locker room; no need to hide closeness.\n\n*Ch 34 · Plan*",
-			"x": 20464,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "0000000000000099",
-			"type": "text",
-			"text": "### Explicit mutual boyfriend status\nQuiet choice in Ch35 or Ch36; exact staging open.\n\n*Ch 35 · Plan*",
-			"x": 21064,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000009b",
-			"type": "text",
-			"text": "### Ordinary affection and a summer invitation\nBus goodbye; fourteen days apart, not a relationship cliffhanger.\n\n*Ch 36 · Plan*",
-			"x": 21668,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000009d",
-			"type": "text",
-			"text": "### Reunion and entering Leo's world\nEstablished boyfriends; Taiga studies Spanish during the separation.\n\n*Act V · Separation / arrival*",
-			"x": 22456,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "000000000000009f",
-			"type": "text",
-			"text": "### Honeymoon and intimacy in ordinary life\nTheir closeness is enjoyable in itself.\n\n*Act V · Birthday / everyday life*",
-			"x": 23060,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "00000000000000a1",
-			"type": "text",
-			"text": "### Disagreement without withdrawal\nThey can be unhappy with each other and remain together.\n\n*Act V · Disagreement*",
-			"x": 24268,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "00000000000000a3",
-			"type": "text",
-			"text": "### Experience pressureless time together\nWeekend away gives lived contrast, not a magical cure.\n\n*Act V · Weekend away*",
-			"x": 24872,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "00000000000000a5",
-			"type": "text",
-			"text": "### A relationship that contains rest\nSilence, needs, limits and affection can coexist.\n\n*Act V · End-state / ongoing growth*",
-			"x": 26076,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5"
-		},
-		{
-			"id": "00000000000000a7",
-			"type": "text",
-			"text": "## TAIGA · FRIENDSHIPS & BELONGING\nRoommates and teammates → chosen friends → two homes in one life",
-			"x": -560,
-			"y": 18,
-			"width": 480,
-			"height": 155,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000a8",
-			"type": "text",
-			"text": "### Meets Caleb and enters Apollo's orbit\nRoom 317 and a new campus social landscape.\n\n*Ch 1*",
-			"x": 0,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000a9",
-			"type": "text",
-			"text": "### Caleb and Taiga negotiate boundaries\nThe room becomes a shared space; Evan's correction can be repaired.\n\n*Ch 3*",
-			"x": 1208,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000ab",
-			"type": "text",
-			"text": "### Chooses to join the team dinner\nZoe becomes an actual acquaintance rather than a rumor.\n\n*Ch 5*",
-			"x": 2412,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000ad",
-			"type": "text",
-			"text": "### Caleb, Maya and the youth clinic\nDomestic friendship; Matt and the first coaching connection.\n\n*Ch 6*",
-			"x": 3016,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000af",
-			"type": "text",
-			"text": "### Acropolis with Caleb and Maya\nNora friendship extends beyond class; stays at House Apollo by choice.\n\n*Ch 7*",
-			"x": 3620,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000b1",
-			"type": "text",
-			"text": "### Arcadia with Apollo\nTeammates become people he wants to spend time with.\n\n*Ch 8*",
-			"x": 4224,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000b3",
-			"type": "text",
-			"text": "### Matt returns; Hunter's exhibition\nOld friendships and a new clinic community coexist.\n\n*Ch 9*",
-			"x": 4824,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000b5",
-			"type": "text",
-			"text": "### Halloween joins campus circles and camp\nAaron asks Sofia out; Nora, Zoe, Caleb, Maya, Apollo and Camp Buddy intersect.\n\n*Ch 10*",
-			"x": 5428,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000b7",
-			"type": "text",
-			"text": "### Winter reunion at Camp Buddy\nOld friends have independent lives; the camp is still home.\n\n*Ch 13*",
-			"x": 7424,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000b9",
-			"type": "text",
-			"text": "### Spring routines with friends\nApollo, classes and other social circles are ordinary parts of university life.\n\n*Ch 15*",
-			"x": 8632,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000bb",
-			"type": "text",
-			"text": "### Pinetree introduces Milo, Skylar and Dennis\nThe exchange makes new connections beyond Olympus.\n\n*Ch 17*",
-			"x": 9836,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000bd",
-			"type": "text",
-			"text": "### Aaron's outburst strains team trust\nScott and the team face consequences with both players.\n\n*Ch 18*",
-			"x": 10440,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000bf",
-			"type": "text",
-			"text": "### Aaron and Taiga repair their conflict\nSofia helps Aaron find his way to an apology; Caleb celebrates Taiga's first assist.\n\n*Ch 19*",
-			"x": 11044,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000c1",
-			"type": "text",
-			"text": "### Acropolis with Nora and Zoe; Thai dinner\nCaleb and Maya are independent friends in their own right.\n\n*Ch 21*",
-			"x": 12436,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000c3",
-			"type": "text",
-			"text": "### Nora and Zoe kiss at the party\nNora responds to Zoe's distress; their developing relationship needs an aftermath.\n\n*Ch 22*",
-			"x": 13040,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000c5",
-			"type": "text",
-			"text": "### Camp community welcomes Leo\nYoichi and the others include him in work and leisure; gives him a place beyond Taiga.\n\n*Ch 24*",
-			"x": 14244,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000c7",
-			"type": "text",
-			"text": "### Kieran and Taiga reconnect as friends\nNot a romantic reunion or a demand for forgiveness.\n\n*Ch 26*",
-			"x": 15452,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000c9",
-			"type": "text",
-			"text": "### Farewell to camp\nBonfire, goodbyes and continuation of old friendships even after returning to Olympus.\n\n*Ch 29 · WIP*",
-			"x": 17260,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000cb",
-			"type": "text",
-			"text": "### Return to Caleb, Maya, Nora and Zoe\nSubstantial independent scenes; explore the girls' kiss aftermath without forcing a label.\n\n*Ch 30 · Plan*",
-			"x": 18048,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000cd",
-			"type": "text",
-			"text": "### Restore the youth clinic and Matt\nReal interaction before the climax; football outside competitive pressure.\n\n*Ch 32 · Plan*",
-			"x": 19256,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000cf",
-			"type": "text",
-			"text": "### Pinetree return and Camp Buddy reunion\nMilo, Skylar, Dennis, scouts and possibly scoutmasters see Taiga's Olympus life.\n\n*Ch 34 · Plan*",
-			"x": 20464,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000d1",
-			"type": "text",
-			"text": "### Shared celebrations and Evan's farewell\nVisiting friends and teammates get ordinary time together.\n\n*Ch 35 · Plan*",
-			"x": 21064,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000d3",
-			"type": "text",
-			"text": "### Caleb and Maya; Room 317 goodbye\nThe friendship survives departure; independent future plans remain open.\n\n*Ch 36 · Plan*",
-			"x": 21668,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000d5",
-			"type": "text",
-			"text": "### Meets Leo's family and local friends\nTaiga's understanding of Leo expands beyond Olympus.\n\n*Act V · Separation / arrival*",
-			"x": 22456,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000d7",
-			"type": "text",
-			"text": "### Becomes part of the familiar daily rhythm\nShared activities, errands and friends; no compulsory relationship drama.\n\n*Act V · Birthday / everyday life*",
-			"x": 23060,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000d9",
-			"type": "text",
-			"text": "### Develops his own independent routine\nDoes not require Leo to entertain or translate everything.\n\n*Act V · Independence / noticing*",
-			"x": 23664,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
-		},
-		{
-			"id": "00000000000000db",
-			"type": "text",
-			"text": "### Maintain the wider world beyond the couple\nPotential later Camp Buddy connection; staging remains open.\n\n*Act V · End-state / ongoing growth*",
-			"x": 26076,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3"
+			"text": "## TAIGA",
+			"x": -480,
+			"y": 942,
+			"width": 365,
+			"height": 86,
+			"color": "4"
 		},
 		{
 			"id": "00000000000000dd",
 			"type": "text",
-			"text": "## TAIGA · SOCCER\n#41 development → first-team minutes → starter → #11",
-			"x": -560,
-			"y": 1518,
-			"width": 480,
-			"height": 155,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000de",
-			"type": "text",
-			"text": "### Tryouts and developmental-roster offer\nScholarship becomes a possibility he must choose to use.\n\n*Ch 1*",
-			"x": 0,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000df",
-			"type": "text",
-			"text": "### Learns Apollo's roles and routines\nDevelops tactical vocabulary and adapts to organized play.\n\n*Ch 2*",
-			"x": 604,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000e1",
-			"type": "text",
-			"text": "### Bad practice and Evan's correction\nInvestment, frustration and the beginning of mentorship.\n\n*Ch 3*",
-			"x": 1208,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000e3",
-			"type": "text",
-			"text": "### First autumn friendly minutes vs Northbridge\n0–0; simplifies his game, settles and wants to keep playing.\n\n*Ch 5*",
-			"x": 2412,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000e5",
-			"type": "text",
-			"text": "### Six-week development review\nEarns institutional evidence of progress; stays developmental.\n\n*Ch 6*",
-			"x": 3016,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000e7",
-			"type": "text",
-			"text": "### Reads Apollo's tactics and players better\nUnderstands the space Leo creates, not just the pass.\n\n*Ch 8*",
-			"x": 4224,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000e9",
-			"type": "text",
-			"text": "### First start in autumn friendly vs Briarwood\nStill developmental; Evan's graduation creates a future opportunity.\n\n*Ch 11*",
-			"x": 6032,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000eb",
-			"type": "text",
-			"text": "### Autumn closes; conference season ahead\nMercer expects him to return ready to compete for minutes.\n\n*Ch 12*",
-			"x": 6636,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000ed",
-			"type": "text",
-			"text": "### Spring opener: Olympus beat Helios 2–1\nTaiga unused; earns no immediate promotion.\n\n*Ch 15*",
-			"x": 8632,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000ef",
-			"type": "text",
-			"text": "### First conference loss: St. Vincent\nLeo struggles; recovery win before Pinetree.\n\n*Ch 16*",
-			"x": 9232,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000f1",
-			"type": "text",
-			"text": "### Exchange preparation and unfamiliar roles\nThe Pinetree trip tests tactical adaptability and exposes frustrations during joint training.\n\n*Ch 17*",
-			"x": 9836,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000f3",
-			"type": "text",
-			"text": "### First official appearance and assist at Pinetree\n26 minutes; Olympus lose 1–2. One-two with Leo creates the assist.\n\n*Ch 19*",
-			"x": 11044,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000f5",
-			"type": "text",
-			"text": "### Conference continues before spring break\nBackground fixtures maintain title contention; no reserve conference.\n\n*Ch 22*",
-			"x": 13040,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000f7",
-			"type": "text",
-			"text": "### Four matches remain; 34 points\nMercer sets the stakes, including Pinetree's scheduled home return. Pinetree lead with 35.\n\n*Ch 30 · Plan*",
-			"x": 18048,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000f9",
-			"type": "text",
-			"text": "### Northbridge home: 2–1 victory\nEnters 57'; cutback for Leo's winner. More first-team trust.\n\n*Ch 31 · Plan*",
-			"x": 18652,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000fb",
-			"type": "text",
-			"text": "### Cedar Ridge away: first conference start\n1–1; 86 minutes, passes up a shot at 83'. Pinetree regain lead.\n\n*Ch 32 · Plan*",
-			"x": 19256,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000fd",
-			"type": "text",
-			"text": "### Westlake away: 1–2 defeat\nLeo injured; Taiga forces play and turnover costs a goal. Mercer retains him.\n\n*Ch 33 · Plan*",
-			"x": 19860,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "00000000000000ff",
-			"type": "text",
-			"text": "### Home return against Pinetree: 1–0\nPlanned winner at 84'; Olympus champions 41–40.\n\n*Ch 34 · Plan*",
-			"x": 20464,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "0000000000000101",
-			"type": "text",
-			"text": "### First-team promotion and #11\nEvan's handover; Leo receives #10. Next-season status confirmed.\n\n*Ch 35 · Plan*",
-			"x": 21064,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
-			"color": "1"
-		},
-		{
-			"id": "0000000000000103",
-			"type": "text",
-			"text": "### First-year football arc closes\nNo further competitive milestone required before summer.\n\n*Ch 36 · Plan*",
-			"x": 21668,
-			"y": 1500,
-			"width": 440,
-			"height": 205,
+			"text": "## SOCCER",
+			"x": -480,
+			"y": 1246,
+			"width": 365,
+			"height": 86,
 			"color": "1"
 		},
 		{
 			"id": "0000000000000105",
 			"type": "text",
-			"text": "## TAIGA · ACADEMICS\nUndeclared → choosing CS → first year completed",
-			"x": -560,
-			"y": 1894,
-			"width": 480,
-			"height": 155,
+			"text": "## ACADEMICS",
+			"x": -480,
+			"y": 1550,
+			"width": 365,
+			"height": 86,
 			"color": "6"
 		},
 		{
-			"id": "0000000000000106",
+			"id": "0000000000000006",
 			"type": "text",
-			"text": "### Arrives without a settled direction\nScholarship and university obligations precede a personal choice of major.\n\n*Ch 1*",
-			"x": 0,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "0000000000000107",
-			"type": "text",
-			"text": "### Adapts to classes and study routines\nDiscovers interests and a workable campus rhythm.\n\n*Ch 2*",
-			"x": 604,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "0000000000000109",
-			"type": "text",
-			"text": "### 74/100 in Political Institutions\nHall's office hours teach him how to address a concrete gap.\n\n*Ch 4*",
-			"x": 1808,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "000000000000010b",
-			"type": "text",
-			"text": "### Evidence of improvement\nAcademic competence grows without making everything effortless.\n\n*Ch 6*",
-			"x": 3016,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "000000000000010d",
-			"type": "text",
-			"text": "### Advising with Elena Park\nKeeps Computer Science and Chemistry open; still undeclared.\n\n*Ch 7*",
-			"x": 3620,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "000000000000010f",
-			"type": "text",
-			"text": "### Spring registration makes preferences visible\nData Structures, Discrete Structures, Calculus II and General Chemistry II.\n\n*Ch 8*",
-			"x": 4224,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "0000000000000111",
-			"type": "text",
-			"text": "### Formally declares Computer Science\nSubmits the declaration in the library; behavior has already made the choice.\n\n*Ch 11*",
-			"x": 6032,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "0000000000000113",
-			"type": "text",
-			"text": "### Completes first semester\nFinals and the break close the autumn arc.\n\n*Ch 12*",
-			"x": 6636,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "0000000000000115",
-			"type": "text",
-			"text": "### Begins spring semester\nShared Data Structures with Leo; different course overlaps with Zoe.\n\n*Ch 14*",
-			"x": 8028,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "0000000000000117",
-			"type": "text",
-			"text": "### Shared study becomes ordinary\nClasses, coffee and lab provide real routines, not just romance staging.\n\n*Ch 15*",
-			"x": 8632,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "0000000000000119",
-			"type": "text",
-			"text": "### Spring break interrupts routine\nCoursework continues; the major decision is not reopened.\n\n*Ch 22*",
-			"x": 13040,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "000000000000011b",
-			"type": "text",
-			"text": "### Return to classes after Camp Buddy\nSemester resumes alongside football and dating.\n\n*Ch 30 · Plan*",
-			"x": 18048,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "000000000000011d",
-			"type": "text",
-			"text": "### Finals and first-year completion\nData Structures May 6; Discrete Structures May 7; leaves May 8.\n\n*Ch 36 · Plan*",
-			"x": 21668,
-			"y": 1876,
-			"width": 440,
-			"height": 205,
-			"color": "6"
-		},
-		{
-			"id": "000000000000012f",
-			"type": "text",
-			"x": 9232,
-			"y": 0,
-			"width": 440,
-			"height": 205,
-			"color": "3",
-			"text": "### Aaron's first-team pressure builds\nCorrection and the need to prove himself become harder to shake before Pinetree.\n\n*Ch 16*"
-		},
-		{
-			"id": "0000000000000130",
-			"type": "text",
-			"x": 23664,
-			"y": 752,
-			"width": 440,
-			"height": 205,
-			"color": "5",
-			"text": "### They plan time away together\nAn ordinary desire for couple time precedes the disagreement; the trip is not a treatment for Leo.\n\n*Act V · Independence / noticing*"
+			"x": -500,
+			"y": -258,
+			"width": 370,
+			"height": 220,
+			"text": "## HOME/AWAY\nRead left to right. Arrows show what drives a change.\n\n↩ points back to an earlier beat. Click a chapter to open it."
 		}
 	],
 	"edges": [
 		{
 			"id": "0000000000000131",
 			"fromNode": "00000000000000a8",
-			"fromSide": "right",
 			"toNode": "00000000000000a9",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "3"
-		},
-		{
-			"id": "0000000000000132",
-			"fromNode": "0000000000000106",
-			"fromSide": "right",
-			"toNode": "0000000000000107",
-			"toSide": "left",
-			"color": "6"
-		},
-		{
-			"id": "0000000000000133",
-			"fromNode": "0000000000000107",
-			"fromSide": "top",
-			"toNode": "0000000000000009",
-			"toSide": "bottom",
-			"color": "6"
-		},
-		{
-			"id": "0000000000000134",
-			"fromNode": "00000000000000de",
-			"fromSide": "right",
-			"toNode": "00000000000000df",
-			"toSide": "left",
-			"color": "1"
-		},
-		{
-			"id": "0000000000000135",
-			"fromNode": "00000000000000df",
-			"fromSide": "top",
-			"toNode": "0000000000000009",
-			"toSide": "bottom",
-			"color": "1"
-		},
-		{
-			"id": "0000000000000136",
-			"fromNode": "00000000000000a9",
-			"fromSide": "right",
-			"toNode": "000000000000000b",
-			"toSide": "right",
-			"color": "3"
-		},
-		{
-			"id": "0000000000000137",
-			"fromNode": "00000000000000e1",
-			"fromSide": "top",
-			"toNode": "000000000000000b",
-			"toSide": "bottom",
-			"color": "1",
-			"label": "correction hurts because he cares"
-		},
-		{
-			"id": "0000000000000138",
-			"fromNode": "00000000000000e1",
-			"fromSide": "right",
-			"toNode": "00000000000000e3",
-			"toSide": "left",
-			"color": "1"
-		},
-		{
-			"id": "0000000000000139",
-			"fromNode": "000000000000000b",
-			"fromSide": "right",
-			"toNode": "000000000000000d",
-			"toSide": "left",
-			"color": "4"
-		},
-		{
-			"id": "000000000000013a",
-			"fromNode": "00000000000000e3",
-			"fromSide": "top",
-			"toNode": "000000000000000d",
-			"toSide": "bottom",
-			"color": "1"
-		},
-		{
-			"id": "000000000000013b",
-			"fromNode": "00000000000000e3",
-			"fromSide": "left",
-			"toNode": "00000000000000ab",
-			"toSide": "left",
-			"color": "1"
-		},
-		{
-			"id": "000000000000013c",
-			"fromNode": "000000000000000d",
-			"fromSide": "right",
-			"toNode": "00000000000000ab",
-			"toSide": "right",
-			"color": "4"
-		},
-		{
-			"id": "000000000000013d",
-			"fromNode": "00000000000000e3",
-			"fromSide": "right",
-			"toNode": "00000000000000e5",
-			"toSide": "left",
-			"color": "1"
-		},
-		{
-			"id": "000000000000013e",
-			"fromNode": "00000000000000e1",
-			"fromSide": "top",
-			"toNode": "00000000000000e7",
-			"toSide": "top",
-			"color": "1"
-		},
-		{
-			"id": "000000000000013f",
-			"fromNode": "00000000000000e7",
-			"fromSide": "right",
-			"toNode": "00000000000000e9",
-			"toSide": "left",
-			"color": "1"
-		},
-		{
-			"id": "0000000000000140",
-			"fromNode": "00000000000000a9",
-			"fromSide": "top",
-			"toNode": "00000000000000ad",
-			"toSide": "top",
-			"color": "3"
-		},
-		{
-			"id": "0000000000000141",
-			"fromNode": "000000000000003c",
-			"fromSide": "right",
-			"toNode": "00000000000000ad",
-			"toSide": "top",
-			"color": "2"
-		},
-		{
-			"id": "0000000000000142",
-			"fromNode": "00000000000000ab",
-			"fromSide": "right",
-			"toNode": "000000000000006b",
-			"toSide": "right",
-			"color": "3"
-		},
-		{
-			"id": "0000000000000143",
-			"fromNode": "000000000000006a",
-			"fromSide": "right",
-			"toNode": "000000000000006b",
-			"toSide": "left",
-			"color": "5"
-		},
-		{
-			"id": "0000000000000144",
-			"fromNode": "00000000000000ad",
-			"fromSide": "bottom",
-			"toNode": "000000000000006d",
-			"toSide": "left",
-			"color": "3",
-			"label": "Matt asks for Taiga"
 		},
 		{
 			"id": "0000000000000145",
 			"fromNode": "00000000000000ad",
-			"fromSide": "right",
 			"toNode": "00000000000000af",
-			"toSide": "left",
-			"color": "3"
-		},
-		{
-			"id": "0000000000000146",
-			"fromNode": "00000000000000af",
-			"fromSide": "left",
-			"toNode": "000000000000000f",
-			"toSide": "left",
-			"color": "3"
-		},
-		{
-			"id": "0000000000000147",
-			"fromNode": "000000000000000f",
 			"fromSide": "right",
-			"toNode": "00000000000000b1",
 			"toSide": "left",
-			"color": "4"
+			"color": "3"
 		},
 		{
-			"id": "0000000000000148",
-			"fromNode": "00000000000000b1",
-			"fromSide": "left",
+			"id": "0000000000000520",
+			"fromNode": "000000000000003f",
 			"toNode": "000000000000006f",
-			"toSide": "left",
-			"color": "3"
-		},
-		{
-			"id": "0000000000000149",
-			"fromNode": "000000000000003c",
-			"fromSide": "right",
-			"toNode": "000000000000003d",
-			"toSide": "left",
-			"color": "2"
-		},
-		{
-			"id": "000000000000014a",
-			"fromNode": "000000000000003c",
 			"fromSide": "bottom",
-			"toNode": "0000000000000045",
-			"toSide": "bottom",
-			"color": "2"
-		},
-		{
-			"id": "000000000000014b",
-			"fromNode": "000000000000006d",
-			"fromSide": "right",
-			"toNode": "00000000000000b3",
-			"toSide": "bottom",
-			"color": "5"
-		},
-		{
-			"id": "000000000000014c",
-			"fromNode": "00000000000000b3",
-			"fromSide": "bottom",
-			"toNode": "0000000000000011",
 			"toSide": "top",
-			"color": "3"
+			"color": "2"
 		},
 		{
-			"id": "000000000000014d",
-			"fromNode": "00000000000000b3",
+			"id": "0000000000000521",
+			"fromNode": "0000000000000501",
+			"toNode": "0000000000000502",
 			"fromSide": "right",
-			"toNode": "00000000000000b5",
 			"toSide": "left",
-			"color": "3"
+			"color": "2"
 		},
 		{
-			"id": "000000000000014e",
-			"fromNode": "000000000000006f",
+			"id": "0000000000000522",
+			"fromNode": "0000000000000502",
+			"toNode": "000000000000006d",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "2"
+		},
+		{
+			"id": "0000000000000143",
+			"fromNode": "000000000000006a",
+			"toNode": "000000000000006b",
 			"fromSide": "right",
-			"toNode": "0000000000000071",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
-			"id": "000000000000014f",
-			"fromNode": "00000000000000b5",
-			"fromSide": "left",
-			"toNode": "0000000000000013",
+			"id": "0000000000000523",
+			"fromNode": "000000000000006b",
+			"toNode": "0000000000000506",
+			"fromSide": "right",
 			"toSide": "left",
-			"color": "3"
+			"color": "5"
 		},
 		{
 			"id": "0000000000000150",
 			"fromNode": "0000000000000011",
-			"fromSide": "right",
 			"toNode": "0000000000000013",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "4"
 		},
 		{
 			"id": "0000000000000151",
 			"fromNode": "00000000000000b5",
-			"fromSide": "left",
 			"toNode": "0000000000000071",
-			"toSide": "left",
-			"color": "3"
-		},
-		{
-			"id": "0000000000000152",
-			"fromNode": "00000000000000b5",
 			"fromSide": "bottom",
-			"toNode": "0000000000000041",
 			"toSide": "top",
 			"color": "3"
 		},
 		{
 			"id": "0000000000000153",
 			"fromNode": "0000000000000071",
-			"fromSide": "right",
 			"toNode": "0000000000000073",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
 			"id": "0000000000000154",
 			"fromNode": "0000000000000073",
-			"fromSide": "right",
 			"toNode": "0000000000000075",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
-			"id": "0000000000000155",
-			"fromNode": "000000000000006b",
-			"fromSide": "top",
-			"toNode": "0000000000000075",
-			"toSide": "top",
-			"color": "5"
+			"id": "0000000000000524",
+			"fromNode": "00000000000000e9",
+			"toNode": "0000000000000505",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "1"
 		},
 		{
-			"id": "0000000000000156",
-			"fromNode": "0000000000000107",
-			"fromSide": "bottom",
-			"toNode": "000000000000010d",
-			"toSide": "bottom",
+			"id": "0000000000000158",
+			"fromNode": "000000000000010d",
+			"toNode": "000000000000010f",
+			"fromSide": "right",
+			"toSide": "left",
 			"color": "6"
 		},
 		{
 			"id": "0000000000000157",
 			"fromNode": "0000000000000109",
-			"fromSide": "right",
 			"toNode": "000000000000010b",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "6"
 		},
 		{
-			"id": "0000000000000158",
-			"fromNode": "000000000000010d",
+			"id": "0000000000000134",
+			"fromNode": "00000000000000de",
+			"toNode": "00000000000000df",
 			"fromSide": "right",
-			"toNode": "000000000000010f",
 			"toSide": "left",
-			"color": "6"
+			"color": "1"
 		},
 		{
-			"id": "0000000000000159",
-			"fromNode": "000000000000010f",
-			"fromSide": "right",
-			"toNode": "0000000000000111",
-			"toSide": "left",
-			"color": "6"
-		},
-		{
-			"id": "000000000000015a",
-			"fromNode": "000000000000010f",
-			"fromSide": "bottom",
-			"toNode": "0000000000000115",
-			"toSide": "bottom",
-			"color": "6"
-		},
-		{
-			"id": "000000000000015b",
-			"fromNode": "0000000000000111",
-			"fromSide": "right",
-			"toNode": "0000000000000015",
-			"toSide": "left",
-			"color": "6"
-		},
-		{
-			"id": "000000000000015c",
-			"fromNode": "0000000000000013",
-			"fromSide": "right",
-			"toNode": "0000000000000015",
-			"toSide": "left",
-			"color": "4"
-		},
-		{
-			"id": "000000000000015d",
-			"fromNode": "0000000000000113",
-			"fromSide": "right",
-			"toNode": "0000000000000015",
-			"toSide": "right",
-			"color": "6"
-		},
-		{
-			"id": "000000000000015e",
-			"fromNode": "0000000000000113",
-			"fromSide": "right",
-			"toNode": "0000000000000075",
-			"toSide": "right",
-			"color": "6",
-			"label": "campus empties after finals"
-		},
-		{
-			"id": "000000000000015f",
-			"fromNode": "0000000000000113",
-			"fromSide": "right",
-			"toNode": "00000000000000b7",
-			"toSide": "left",
-			"color": "6"
-		},
-		{
-			"id": "0000000000000160",
-			"fromNode": "0000000000000011",
+			"id": "0000000000000135",
+			"fromNode": "00000000000000df",
+			"toNode": "0000000000000009",
 			"fromSide": "top",
-			"toNode": "00000000000000b7",
+			"toSide": "bottom",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000525",
+			"fromNode": "0000000000000009",
+			"toNode": "000000000000000b",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "4"
+		},
+		{
+			"id": "0000000000000526",
+			"fromNode": "00000000000000df",
+			"toNode": "00000000000000e1",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000137",
+			"fromNode": "00000000000000e1",
+			"toNode": "000000000000000b",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000139",
+			"fromNode": "000000000000000b",
+			"toNode": "000000000000000d",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "4"
+		},
+		{
+			"id": "0000000000000527",
+			"fromNode": "000000000000000d",
+			"toNode": "000000000000000f",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "4"
+		},
+		{
+			"id": "0000000000000138",
+			"fromNode": "00000000000000e1",
+			"toNode": "00000000000000e3",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "1"
+		},
+		{
+			"id": "000000000000013a",
+			"fromNode": "00000000000000e3",
+			"toNode": "000000000000000d",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000528",
+			"fromNode": "00000000000000e5",
+			"toNode": "00000000000000e7",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "1"
+		},
+		{
+			"id": "000000000000013f",
+			"fromNode": "00000000000000e7",
+			"toNode": "00000000000000e9",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "1"
 		},
 		{
 			"id": "0000000000000161",
 			"fromNode": "0000000000000075",
-			"fromSide": "right",
 			"toNode": "0000000000000077",
+			"fromSide": "right",
 			"toSide": "left",
-			"color": "5",
-			"label": "Leo asks for pictures"
+			"color": "5"
 		},
 		{
 			"id": "0000000000000162",
 			"fromNode": "00000000000000b7",
-			"fromSide": "bottom",
 			"toNode": "0000000000000077",
+			"fromSide": "bottom",
 			"toSide": "top",
 			"color": "3"
 		},
 		{
-			"id": "0000000000000163",
-			"fromNode": "0000000000000075",
-			"fromSide": "top",
-			"toNode": "0000000000000079",
-			"toSide": "top",
-			"color": "5"
-		},
-		{
-			"id": "0000000000000164",
-			"fromNode": "0000000000000073",
-			"fromSide": "top",
-			"toNode": "0000000000000043",
-			"toSide": "left",
-			"color": "5"
-		},
-		{
-			"id": "0000000000000165",
-			"fromNode": "0000000000000043",
-			"fromSide": "bottom",
-			"toNode": "0000000000000079",
-			"toSide": "top",
-			"color": "2",
-			"label": "shares a private limit"
-		},
-		{
-			"id": "0000000000000166",
+			"id": "0000000000000529",
 			"fromNode": "0000000000000079",
-			"fromSide": "right",
-			"toNode": "000000000000007b",
+			"toNode": "000000000000050d",
+			"fromSide": "bottom",
 			"toSide": "left",
 			"color": "5"
+		},
+		{
+			"id": "000000000000052a",
+			"fromNode": "000000000000050d",
+			"toNode": "000000000000050e",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "4"
 		},
 		{
 			"id": "0000000000000167",
 			"fromNode": "0000000000000115",
-			"fromSide": "right",
 			"toNode": "0000000000000117",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "6"
-		},
-		{
-			"id": "0000000000000168",
-			"fromNode": "0000000000000117",
-			"fromSide": "left",
-			"toNode": "000000000000007b",
-			"toSide": "left",
-			"color": "6"
-		},
-		{
-			"id": "0000000000000169",
-			"fromNode": "00000000000000ed",
-			"fromSide": "top",
-			"toNode": "000000000000012f",
-			"toSide": "bottom",
-			"color": "1"
-		},
-		{
-			"id": "000000000000016a",
-			"fromNode": "0000000000000047",
-			"fromSide": "bottom",
-			"toNode": "00000000000000ef",
-			"toSide": "top",
-			"color": "2"
-		},
-		{
-			"id": "000000000000016b",
-			"fromNode": "00000000000000ef",
-			"fromSide": "top",
-			"toNode": "000000000000007d",
-			"toSide": "bottom",
-			"color": "1"
 		},
 		{
 			"id": "000000000000016c",
 			"fromNode": "000000000000007b",
-			"fromSide": "right",
 			"toNode": "000000000000007d",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
 			"id": "000000000000016d",
 			"fromNode": "000000000000007d",
-			"fromSide": "right",
 			"toNode": "000000000000007f",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
-			"id": "000000000000016e",
-			"fromNode": "00000000000000f1",
-			"fromSide": "top",
-			"toNode": "00000000000000bd",
+			"id": "0000000000000166",
+			"fromNode": "0000000000000079",
+			"toNode": "000000000000007b",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "5"
+		},
+		{
+			"id": "000000000000052b",
+			"fromNode": "000000000000050b",
+			"toNode": "000000000000050e",
+			"fromSide": "left",
+			"toSide": "left",
+			"color": "6"
+		},
+		{
+			"id": "000000000000052c",
+			"fromNode": "0000000000000047",
+			"toNode": "000000000000007d",
+			"fromSide": "bottom",
 			"toSide": "top",
+			"color": "2"
+		},
+		{
+			"id": "000000000000052d",
+			"fromNode": "00000000000000f1",
+			"toNode": "000000000000050c",
+			"fromSide": "right",
+			"toSide": "left",
 			"color": "1"
+		},
+		{
+			"id": "0000000000000176",
+			"fromNode": "00000000000000bd",
+			"toNode": "00000000000000bf",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "3"
 		},
 		{
 			"id": "000000000000016f",
 			"fromNode": "000000000000012f",
-			"fromSide": "top",
 			"toNode": "00000000000000bd",
+			"fromSide": "top",
 			"toSide": "top",
 			"color": "3"
 		},
 		{
-			"id": "0000000000000170",
-			"fromNode": "00000000000000bd",
-			"fromSide": "right",
-			"toNode": "0000000000000017",
-			"toSide": "right",
-			"color": "3",
-			"label": "public insult triggers old shame"
-		},
-		{
-			"id": "0000000000000171",
-			"fromNode": "000000000000007f",
-			"fromSide": "right",
-			"toNode": "0000000000000017",
-			"toSide": "left",
-			"color": "5"
-		},
-		{
-			"id": "0000000000000172",
+			"id": "000000000000052e",
 			"fromNode": "0000000000000017",
+			"toNode": "0000000000000081",
 			"fromSide": "top",
-			"toNode": "0000000000000049",
 			"toSide": "bottom",
-			"color": "4",
-			"label": "pushes away his care"
+			"color": "4"
 		},
 		{
-			"id": "0000000000000173",
-			"fromNode": "0000000000000049",
-			"fromSide": "bottom",
-			"toNode": "0000000000000081",
-			"toSide": "top",
-			"color": "2",
-			"label": "leaves believing he's unwanted"
+			"id": "000000000000052f",
+			"fromNode": "0000000000000081",
+			"toNode": "0000000000000049",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "5"
 		},
 		{
 			"id": "0000000000000174",
 			"fromNode": "0000000000000081",
-			"fromSide": "right",
 			"toNode": "0000000000000083",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "5"
+		},
+		{
+			"id": "000000000000017c",
+			"fromNode": "0000000000000083",
+			"toNode": "0000000000000085",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
 			"id": "0000000000000175",
 			"fromNode": "0000000000000081",
-			"fromSide": "right",
 			"toNode": "0000000000000019",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "5"
-		},
-		{
-			"id": "0000000000000176",
-			"fromNode": "00000000000000bd",
-			"fromSide": "right",
-			"toNode": "00000000000000bf",
-			"toSide": "left",
-			"color": "3"
-		},
-		{
-			"id": "0000000000000177",
-			"fromNode": "00000000000000f3",
-			"fromSide": "top",
-			"toNode": "00000000000000bf",
-			"toSide": "bottom",
-			"color": "1"
-		},
-		{
-			"id": "0000000000000178",
-			"fromNode": "00000000000000bf",
-			"fromSide": "bottom",
-			"toNode": "0000000000000019",
-			"toSide": "top",
-			"color": "3",
-			"label": "apology challenges self-condemnation"
-		},
-		{
-			"id": "0000000000000179",
-			"fromNode": "0000000000000019",
-			"fromSide": "right",
-			"toNode": "000000000000001b",
-			"toSide": "left",
-			"color": "4"
-		},
-		{
-			"id": "000000000000017a",
-			"fromNode": "0000000000000049",
-			"fromSide": "right",
-			"toNode": "000000000000004b",
-			"toSide": "left",
-			"color": "2"
-		},
-		{
-			"id": "000000000000017b",
-			"fromNode": "000000000000004b",
-			"fromSide": "right",
-			"toNode": "000000000000001b",
-			"toSide": "right",
-			"color": "2",
-			"label": "challenges Taiga's decision for him"
-		},
-		{
-			"id": "000000000000017c",
-			"fromNode": "0000000000000083",
-			"fromSide": "right",
-			"toNode": "0000000000000085",
-			"toSide": "left",
-			"color": "5",
-			"label": "absence reveals what he wants"
 		},
 		{
 			"id": "000000000000017d",
 			"fromNode": "000000000000001b",
-			"fromSide": "top",
 			"toNode": "0000000000000085",
+			"fromSide": "top",
 			"toSide": "bottom",
 			"color": "4"
 		},
 		{
-			"id": "000000000000017e",
-			"fromNode": "000000000000004b",
-			"fromSide": "bottom",
-			"toNode": "0000000000000085",
-			"toSide": "top",
-			"color": "2"
-		},
-		{
-			"id": "000000000000017f",
-			"fromNode": "000000000000001b",
+			"id": "0000000000000530",
+			"fromNode": "00000000000000f3",
+			"toNode": "000000000000050a",
 			"fromSide": "right",
-			"toNode": "000000000000001d",
 			"toSide": "left",
-			"color": "4"
+			"color": "1"
 		},
 		{
-			"id": "0000000000000180",
-			"fromNode": "00000000000000c1",
-			"fromSide": "bottom",
-			"toNode": "0000000000000087",
-			"toSide": "top",
-			"color": "3"
+			"id": "0000000000000531",
+			"fromNode": "00000000000000f3",
+			"toNode": "0000000000000083",
+			"fromSide": "left",
+			"toSide": "left",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000532",
+			"fromNode": "0000000000000085",
+			"toNode": "000000000000001d",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "5"
 		},
 		{
 			"id": "0000000000000181",
 			"fromNode": "000000000000001d",
-			"fromSide": "top",
 			"toNode": "0000000000000087",
+			"fromSide": "top",
 			"toSide": "bottom",
 			"color": "4"
 		},
 		{
-			"id": "0000000000000182",
-			"fromNode": "0000000000000085",
-			"fromSide": "right",
-			"toNode": "0000000000000087",
-			"toSide": "left",
-			"color": "5"
-		},
-		{
-			"id": "0000000000000183",
+			"id": "0000000000000533",
 			"fromNode": "000000000000001d",
+			"toNode": "0000000000000517",
 			"fromSide": "right",
-			"toNode": "0000000000000089",
 			"toSide": "left",
 			"color": "4"
 		},
 		{
-			"id": "0000000000000184",
-			"fromNode": "0000000000000119",
-			"fromSide": "right",
+			"id": "0000000000000534",
+			"fromNode": "0000000000000517",
 			"toNode": "0000000000000089",
-			"toSide": "right",
-			"color": "6",
-			"label": "spring break makes trip possible"
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "4"
 		},
 		{
-			"id": "0000000000000185",
+			"id": "0000000000000535",
 			"fromNode": "0000000000000089",
+			"toNode": "0000000000000515",
 			"fromSide": "right",
-			"toNode": "000000000000008b",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
+			"id": "0000000000000536",
+			"fromNode": "0000000000000515",
+			"toNode": "000000000000008b",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "4"
+		},
+		{
 			"id": "0000000000000186",
 			"fromNode": "0000000000000089",
-			"fromSide": "top",
 			"toNode": "00000000000000c5",
+			"fromSide": "top",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
 			"id": "0000000000000187",
 			"fromNode": "00000000000000c5",
-			"fromSide": "bottom",
 			"toNode": "000000000000004d",
+			"fromSide": "bottom",
 			"toSide": "top",
 			"color": "3"
 		},
 		{
-			"id": "0000000000000188",
+			"id": "0000000000000537",
 			"fromNode": "000000000000001f",
+			"toNode": "0000000000000513",
 			"fromSide": "top",
-			"toNode": "000000000000004f",
-			"toSide": "left",
-			"color": "4",
-			"label": "sees Taiga struggling"
-		},
-		{
-			"id": "0000000000000189",
-			"fromNode": "000000000000004f",
-			"fromSide": "bottom",
-			"toNode": "0000000000000021",
-			"toSide": "top",
-			"color": "2",
-			"label": "encourages him to approach Kieran"
-		},
-		{
-			"id": "000000000000018a",
-			"fromNode": "000000000000001f",
-			"fromSide": "right",
-			"toNode": "0000000000000021",
-			"toSide": "left",
+			"toSide": "bottom",
 			"color": "4"
 		},
 		{
-			"id": "000000000000018b",
-			"fromNode": "0000000000000021",
-			"fromSide": "left",
-			"toNode": "00000000000000c7",
-			"toSide": "left",
-			"color": "4",
-			"label": "reconciliation becomes possible"
+			"id": "0000000000000538",
+			"fromNode": "0000000000000510",
+			"toNode": "0000000000000518",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "3"
 		},
 		{
-			"id": "000000000000018c",
-			"fromNode": "00000000000000c7",
+			"id": "0000000000000539",
+			"fromNode": "0000000000000518",
+			"toNode": "000000000000004f",
 			"fromSide": "right",
-			"toNode": "0000000000000023",
 			"toSide": "left",
-			"color": "3",
-			"label": "spends more time with Kieran"
+			"color": "2"
 		},
 		{
 			"id": "000000000000018d",
 			"fromNode": "0000000000000021",
-			"fromSide": "right",
 			"toNode": "0000000000000023",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "4"
 		},
 		{
-			"id": "000000000000018e",
-			"fromNode": "0000000000000023",
-			"fromSide": "left",
-			"toNode": "0000000000000051",
-			"toSide": "left",
-			"color": "4",
-			"label": "Leo feels sidelined"
-		},
-		{
-			"id": "000000000000018f",
-			"fromNode": "000000000000004f",
-			"fromSide": "right",
-			"toNode": "0000000000000051",
-			"toSide": "left",
-			"color": "2",
-			"label": "minimizes his own wants"
-		},
-		{
-			"id": "0000000000000190",
-			"fromNode": "000000000000008b",
-			"fromSide": "right",
-			"toNode": "000000000000008d",
-			"toSide": "left",
-			"color": "5",
-			"label": "intimacy raises expectations"
+			"id": "000000000000053a",
+			"fromNode": "0000000000000516",
+			"toNode": "0000000000000021",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "5"
 		},
 		{
 			"id": "0000000000000191",
 			"fromNode": "0000000000000051",
-			"fromSide": "bottom",
 			"toNode": "000000000000008d",
+			"fromSide": "bottom",
 			"toSide": "top",
 			"color": "2"
 		},
 		{
-			"id": "0000000000000192",
+			"id": "000000000000053b",
 			"fromNode": "000000000000008d",
+			"toNode": "0000000000000512",
 			"fromSide": "right",
-			"toNode": "0000000000000053",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
-			"id": "0000000000000193",
-			"fromNode": "000000000000008d",
-			"fromSide": "right",
-			"toNode": "0000000000000025",
+			"id": "000000000000053c",
+			"fromNode": "0000000000000512",
+			"toNode": "0000000000000514",
+			"fromSide": "bottom",
 			"toSide": "left",
-			"color": "5",
-			"label": "argument reveals repeated dynamic"
+			"color": "2"
+		},
+		{
+			"id": "000000000000053d",
+			"fromNode": "0000000000000514",
+			"toNode": "0000000000000511",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "5"
 		},
 		{
 			"id": "0000000000000194",
 			"fromNode": "0000000000000025",
-			"fromSide": "top",
 			"toNode": "000000000000008f",
+			"fromSide": "right",
 			"toSide": "bottom",
 			"color": "4"
+		},
+		{
+			"id": "000000000000053e",
+			"fromNode": "0000000000000512",
+			"toNode": "0000000000000053",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "2"
 		},
 		{
 			"id": "0000000000000195",
 			"fromNode": "0000000000000053",
-			"fromSide": "bottom",
 			"toNode": "000000000000008f",
+			"fromSide": "bottom",
 			"toSide": "top",
-			"color": "2",
-			"label": "makes need explicit"
-		},
-		{
-			"id": "0000000000000196",
-			"fromNode": "00000000000000c7",
-			"fromSide": "right",
-			"toNode": "00000000000000c9",
-			"toSide": "left",
-			"color": "3"
-		},
-		{
-			"id": "0000000000000197",
-			"fromNode": "000000000000008f",
-			"fromSide": "right",
-			"toNode": "0000000000000091",
-			"toSide": "left",
-			"color": "5",
-			"label": "acts on agreement"
+			"color": "2"
 		},
 		{
 			"id": "0000000000000198",
 			"fromNode": "000000000000008f",
-			"fromSide": "right",
 			"toNode": "0000000000000055",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "5"
+		},
+		{
+			"id": "000000000000053f",
+			"fromNode": "0000000000000055",
+			"toNode": "0000000000000091",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "2"
 		},
 		{
 			"id": "0000000000000199",
 			"fromNode": "0000000000000025",
-			"fromSide": "right",
 			"toNode": "0000000000000027",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "4"
 		},
 		{
-			"id": "000000000000019a",
-			"fromNode": "0000000000000027",
-			"fromSide": "left",
-			"toNode": "00000000000000cb",
-			"toSide": "left",
-			"color": "4"
-		},
-		{
-			"id": "000000000000019b",
-			"fromNode": "00000000000000c1",
-			"fromSide": "top",
-			"toNode": "00000000000000cb",
-			"toSide": "top",
-			"color": "3"
-		},
-		{
-			"id": "000000000000019c",
-			"fromNode": "00000000000000c3",
-			"fromSide": "top",
-			"toNode": "00000000000000cb",
-			"toSide": "top",
-			"color": "3"
-		},
-		{
-			"id": "000000000000019d",
-			"fromNode": "00000000000000b3",
-			"fromSide": "top",
-			"toNode": "00000000000000cd",
-			"toSide": "top",
-			"color": "3"
-		},
-		{
-			"id": "000000000000019e",
-			"fromNode": "00000000000000e9",
-			"fromSide": "top",
-			"toNode": "00000000000000f3",
-			"toSide": "top",
-			"color": "1"
-		},
-		{
-			"id": "000000000000019f",
-			"fromNode": "00000000000000f1",
-			"fromSide": "right",
-			"toNode": "00000000000000f3",
-			"toSide": "left",
-			"color": "1"
-		},
-		{
-			"id": "00000000000001a0",
-			"fromNode": "00000000000000ed",
-			"fromSide": "bottom",
-			"toNode": "00000000000000f5",
-			"toSide": "bottom",
-			"color": "1"
-		},
-		{
-			"id": "00000000000001a1",
-			"fromNode": "00000000000000ef",
-			"fromSide": "bottom",
-			"toNode": "00000000000000f5",
-			"toSide": "bottom",
-			"color": "1"
-		},
-		{
-			"id": "00000000000001a2",
-			"fromNode": "00000000000000f3",
-			"fromSide": "right",
-			"toNode": "00000000000000f5",
-			"toSide": "left",
-			"color": "1"
-		},
-		{
-			"id": "00000000000001a3",
-			"fromNode": "00000000000000f5",
-			"fromSide": "right",
-			"toNode": "00000000000000f7",
-			"toSide": "left",
-			"color": "1"
-		},
-		{
-			"id": "00000000000001a4",
-			"fromNode": "00000000000000f3",
-			"fromSide": "bottom",
+			"id": "0000000000000540",
+			"fromNode": "000000000000051e",
 			"toNode": "00000000000000f9",
-			"toSide": "bottom",
-			"color": "1",
-			"label": "established on-pitch chemistry"
-		},
-		{
-			"id": "00000000000001a5",
-			"fromNode": "0000000000000091",
-			"fromSide": "right",
-			"toNode": "00000000000000f9",
+			"fromSide": "bottom",
 			"toSide": "top",
-			"color": "5",
-			"label": "closeness shows on pitch"
+			"color": "5"
 		},
 		{
 			"id": "00000000000001a6",
 			"fromNode": "00000000000000f9",
-			"fromSide": "right",
 			"toNode": "00000000000000fb",
-			"toSide": "left",
-			"color": "1",
-			"label": "earns his first start"
-		},
-		{
-			"id": "00000000000001a7",
-			"fromNode": "00000000000000f9",
 			"fromSide": "right",
-			"toNode": "0000000000000029",
 			"toSide": "left",
 			"color": "1"
 		},
 		{
-			"id": "00000000000001a8",
-			"fromNode": "0000000000000027",
-			"fromSide": "right",
+			"id": "0000000000000541",
+			"fromNode": "00000000000000fb",
 			"toNode": "0000000000000029",
-			"toSide": "left",
-			"color": "4"
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "1"
 		},
 		{
 			"id": "00000000000001a9",
 			"fromNode": "0000000000000029",
-			"fromSide": "top",
 			"toNode": "0000000000000093",
+			"fromSide": "top",
 			"toSide": "bottom",
 			"color": "4"
 		},
 		{
-			"id": "00000000000001aa",
-			"fromNode": "0000000000000091",
-			"fromSide": "right",
-			"toNode": "0000000000000093",
-			"toSide": "left",
-			"color": "5"
-		},
-		{
-			"id": "00000000000001ab",
-			"fromNode": "0000000000000029",
-			"fromSide": "bottom",
-			"toNode": "00000000000000fb",
-			"toSide": "top",
-			"color": "4",
-			"label": "anxiety contributes to hesitation"
-		},
-		{
-			"id": "00000000000001ac",
+			"id": "0000000000000542",
 			"fromNode": "00000000000000fb",
+			"toNode": "000000000000051b",
 			"fromSide": "right",
-			"toNode": "00000000000000fd",
 			"toSide": "left",
-			"color": "1",
-			"label": "overcorrects after hesitation"
+			"color": "1"
 		},
 		{
-			"id": "00000000000001ad",
-			"fromNode": "00000000000000fd",
+			"id": "0000000000000543",
+			"fromNode": "000000000000051b",
+			"toNode": "000000000000051d",
 			"fromSide": "top",
-			"toNode": "000000000000002b",
-			"toSide": "bottom",
-			"color": "1",
-			"label": "real error and helplessness"
-		},
-		{
-			"id": "00000000000001ae",
-			"fromNode": "00000000000000fd",
-			"fromSide": "top",
-			"toNode": "0000000000000057",
 			"toSide": "bottom",
 			"color": "1"
 		},
 		{
-			"id": "00000000000001af",
-			"fromNode": "0000000000000093",
+			"id": "0000000000000544",
+			"fromNode": "000000000000051d",
+			"toNode": "0000000000000519",
 			"fromSide": "right",
-			"toNode": "000000000000002b",
-			"toSide": "left",
-			"color": "5"
-		},
-		{
-			"id": "00000000000001b0",
-			"fromNode": "0000000000000057",
-			"fromSide": "bottom",
-			"toNode": "0000000000000095",
-			"toSide": "top",
-			"color": "2",
-			"label": "reciprocal comfort and honesty"
-		},
-		{
-			"id": "00000000000001b1",
-			"fromNode": "000000000000002b",
-			"fromSide": "right",
-			"toNode": "000000000000002d",
 			"toSide": "left",
 			"color": "4"
 		},
 		{
-			"id": "00000000000001b2",
-			"fromNode": "0000000000000095",
-			"fromSide": "right",
-			"toNode": "000000000000002d",
-			"toSide": "left",
-			"color": "5",
-			"label": "trust survives his error"
+			"id": "0000000000000545",
+			"fromNode": "000000000000051c",
+			"toNode": "0000000000000519",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "2"
 		},
 		{
-			"id": "00000000000001b3",
-			"fromNode": "00000000000000fd",
+			"id": "0000000000000546",
+			"fromNode": "0000000000000519",
+			"toNode": "000000000000051f",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "4"
+		},
+		{
+			"id": "0000000000000547",
+			"fromNode": "000000000000051f",
+			"toNode": "00000000000000fd",
 			"fromSide": "right",
-			"toNode": "00000000000000ff",
+			"toSide": "left",
+			"color": "1"
+		},
+		{
+			"id": "00000000000001ad",
+			"fromNode": "00000000000000fd",
+			"toNode": "000000000000002b",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000548",
+			"fromNode": "000000000000002b",
+			"toNode": "0000000000000095",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "4"
+		},
+		{
+			"id": "00000000000001b0",
+			"fromNode": "0000000000000057",
+			"toNode": "0000000000000095",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "2"
+		},
+		{
+			"id": "0000000000000549",
+			"fromNode": "00000000000000fd",
+			"toNode": "000000000000002d",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "1"
 		},
 		{
 			"id": "00000000000001b4",
 			"fromNode": "000000000000002d",
-			"fromSide": "bottom",
 			"toNode": "00000000000000ff",
+			"fromSide": "bottom",
 			"toSide": "top",
-			"color": "4",
-			"label": "balances judgment and initiative"
-		},
-		{
-			"id": "00000000000001b5",
-			"fromNode": "0000000000000095",
-			"fromSide": "right",
-			"toNode": "0000000000000097",
-			"toSide": "left",
-			"color": "5"
-		},
-		{
-			"id": "00000000000001b6",
-			"fromNode": "0000000000000027",
-			"fromSide": "right",
-			"toNode": "0000000000000097",
-			"toSide": "left",
 			"color": "4"
-		},
-		{
-			"id": "00000000000001b7",
-			"fromNode": "0000000000000097",
-			"fromSide": "right",
-			"toNode": "0000000000000099",
-			"toSide": "left",
-			"color": "5"
-		},
-		{
-			"id": "00000000000001b8",
-			"fromNode": "00000000000000f7",
-			"fromSide": "top",
-			"toNode": "00000000000000cf",
-			"toSide": "left",
-			"color": "1",
-			"label": "home decider brings visitors"
-		},
-		{
-			"id": "00000000000001b9",
-			"fromNode": "00000000000000bb",
-			"fromSide": "top",
-			"toNode": "00000000000000cf",
-			"toSide": "top",
-			"color": "3",
-			"label": "reciprocal Pinetree visit"
-		},
-		{
-			"id": "00000000000001ba",
-			"fromNode": "00000000000000ff",
-			"fromSide": "top",
-			"toNode": "00000000000000d1",
-			"toSide": "bottom",
-			"color": "1"
-		},
-		{
-			"id": "00000000000001bb",
-			"fromNode": "00000000000000cf",
-			"fromSide": "right",
-			"toNode": "00000000000000d1",
-			"toSide": "left",
-			"color": "3"
-		},
-		{
-			"id": "00000000000001bc",
-			"fromNode": "00000000000000fb",
-			"fromSide": "bottom",
-			"toNode": "0000000000000101",
-			"toSide": "bottom",
-			"color": "1"
-		},
-		{
-			"id": "00000000000001bd",
-			"fromNode": "00000000000000ff",
-			"fromSide": "right",
-			"toNode": "0000000000000101",
-			"toSide": "left",
-			"color": "1"
-		},
-		{
-			"id": "00000000000001be",
-			"fromNode": "00000000000000d1",
-			"fromSide": "bottom",
-			"toNode": "0000000000000101",
-			"toSide": "top",
-			"color": "3",
-			"label": "Evan's handover"
 		},
 		{
 			"id": "00000000000001bf",
 			"fromNode": "0000000000000101",
-			"fromSide": "right",
 			"toNode": "0000000000000103",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "1"
 		},
 		{
-			"id": "00000000000001c0",
-			"fromNode": "00000000000000cb",
-			"fromSide": "top",
-			"toNode": "00000000000000d3",
-			"toSide": "top",
-			"color": "3"
-		},
-		{
-			"id": "00000000000001c1",
-			"fromNode": "000000000000011d",
+			"id": "00000000000001b5",
+			"fromNode": "0000000000000095",
+			"toNode": "0000000000000097",
 			"fromSide": "right",
-			"toNode": "00000000000000d3",
-			"toSide": "right",
-			"color": "6"
-		},
-		{
-			"id": "00000000000001c2",
-			"fromNode": "00000000000000d3",
-			"fromSide": "right",
-			"toNode": "000000000000002f",
-			"toSide": "right",
-			"color": "3"
-		},
-		{
-			"id": "00000000000001c3",
-			"fromNode": "00000000000000cf",
-			"fromSide": "bottom",
-			"toNode": "000000000000002f",
-			"toSide": "left",
-			"color": "3"
-		},
-		{
-			"id": "00000000000001c4",
-			"fromNode": "0000000000000101",
-			"fromSide": "right",
-			"toNode": "000000000000002f",
-			"toSide": "left",
-			"color": "1"
-		},
-		{
-			"id": "00000000000001c5",
-			"fromNode": "000000000000011d",
-			"fromSide": "right",
-			"toNode": "000000000000009b",
-			"toSide": "right",
-			"color": "6"
-		},
-		{
-			"id": "00000000000001c6",
-			"fromNode": "0000000000000099",
-			"fromSide": "right",
-			"toNode": "000000000000009b",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
-			"id": "00000000000001c7",
-			"fromNode": "000000000000011b",
+			"id": "00000000000001b7",
+			"fromNode": "0000000000000097",
+			"toNode": "0000000000000099",
 			"fromSide": "right",
-			"toNode": "000000000000011d",
 			"toSide": "left",
-			"color": "6"
+			"color": "5"
+		},
+		{
+			"id": "00000000000001c6",
+			"fromNode": "0000000000000099",
+			"toNode": "000000000000009b",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "5"
+		},
+		{
+			"id": "00000000000001bb",
+			"fromNode": "00000000000000cf",
+			"toNode": "00000000000000d1",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "3"
+		},
+		{
+			"id": "000000000000054a",
+			"fromNode": "0000000000000103",
+			"toNode": "000000000000002f",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "1"
 		},
 		{
 			"id": "00000000000001c8",
 			"fromNode": "000000000000009b",
-			"fromSide": "right",
 			"toNode": "000000000000009d",
-			"toSide": "left",
+			"fromSide": "top",
+			"toSide": "bottom",
 			"color": "5"
 		},
 		{
 			"id": "00000000000001c9",
 			"fromNode": "000000000000009d",
-			"fromSide": "left",
 			"toNode": "00000000000000d5",
+			"fromSide": "left",
 			"toSide": "left",
-			"color": "5"
-		},
-		{
-			"id": "00000000000001ca",
-			"fromNode": "000000000000009d",
-			"fromSide": "top",
-			"toNode": "000000000000005b",
-			"toSide": "bottom",
 			"color": "5"
 		},
 		{
 			"id": "00000000000001cb",
 			"fromNode": "00000000000000d5",
-			"fromSide": "right",
 			"toNode": "00000000000000d7",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "3"
 		},
 		{
 			"id": "00000000000001cc",
 			"fromNode": "00000000000000d7",
-			"fromSide": "right",
 			"toNode": "00000000000000d9",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "3"
 		},
 		{
-			"id": "00000000000001cd",
-			"fromNode": "0000000000000031",
-			"fromSide": "right",
-			"toNode": "00000000000000d9",
+			"id": "00000000000001d3",
+			"fromNode": "00000000000000d9",
+			"toNode": "000000000000005f",
+			"fromSide": "bottom",
 			"toSide": "top",
-			"color": "4"
+			"color": "3"
+		},
+		{
+			"id": "00000000000001e9",
+			"fromNode": "000000000000009b",
+			"toNode": "0000000000000031",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "5"
+		},
+		{
+			"id": "00000000000001ca",
+			"fromNode": "000000000000009d",
+			"toNode": "000000000000005b",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "5"
+		},
+		{
+			"id": "000000000000054b",
+			"fromNode": "0000000000000059",
+			"toNode": "000000000000005b",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "2"
 		},
 		{
 			"id": "00000000000001ce",
 			"fromNode": "000000000000009d",
-			"fromSide": "right",
 			"toNode": "000000000000009f",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
 			"id": "00000000000001cf",
 			"fromNode": "000000000000009f",
-			"fromSide": "right",
 			"toNode": "0000000000000130",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "5"
 		},
 		{
-			"id": "00000000000001d0",
-			"fromNode": "0000000000000130",
-			"fromSide": "right",
-			"toNode": "00000000000000a3",
-			"toSide": "left",
-			"color": "5",
-			"label": "planned trip"
+			"id": "00000000000001db",
+			"fromNode": "00000000000000a3",
+			"toNode": "0000000000000063",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "5"
 		},
 		{
-			"id": "00000000000001d1",
-			"fromNode": "000000000000005b",
+			"id": "00000000000001dd",
+			"fromNode": "0000000000000063",
+			"toNode": "0000000000000065",
 			"fromSide": "right",
-			"toNode": "000000000000005f",
 			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "00000000000001e0",
+			"fromNode": "0000000000000065",
+			"toNode": "0000000000000067",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "000000000000054c",
+			"fromNode": "000000000000005d",
+			"toNode": "000000000000009f",
+			"fromSide": "bottom",
+			"toSide": "top",
 			"color": "2"
 		},
 		{
 			"id": "00000000000001d2",
 			"fromNode": "000000000000005d",
-			"fromSide": "top",
 			"toNode": "00000000000000d7",
-			"toSide": "bottom",
-			"color": "2"
-		},
-		{
-			"id": "00000000000001d3",
-			"fromNode": "00000000000000d9",
-			"fromSide": "bottom",
-			"toNode": "000000000000005f",
-			"toSide": "top",
-			"color": "3",
-			"label": "spare attention gets filled elsewhere"
-		},
-		{
-			"id": "00000000000001d4",
-			"fromNode": "0000000000000059",
 			"fromSide": "top",
-			"toNode": "000000000000005f",
-			"toSide": "top",
-			"color": "2"
-		},
-		{
-			"id": "00000000000001d5",
-			"fromNode": "0000000000000045",
-			"fromSide": "bottom",
-			"toNode": "0000000000000059",
 			"toSide": "bottom",
 			"color": "2"
 		},
 		{
-			"id": "00000000000001d6",
-			"fromNode": "000000000000005f",
-			"fromSide": "bottom",
-			"toNode": "0000000000000033",
-			"toSide": "top",
-			"color": "2",
-			"label": "Taiga sees repeated strain"
+			"id": "000000000000054d",
+			"fromNode": "0000000000000033",
+			"toNode": "00000000000000a1",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "4"
 		},
 		{
-			"id": "00000000000001d7",
-			"fromNode": "0000000000000033",
+			"id": "00000000000001da",
+			"fromNode": "00000000000000a1",
+			"toNode": "0000000000000035",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "5"
+		},
+		{
+			"id": "00000000000001de",
+			"fromNode": "0000000000000035",
+			"toNode": "0000000000000037",
 			"fromSide": "right",
-			"toNode": "0000000000000061",
 			"toSide": "left",
-			"color": "4",
-			"label": "raises practical concerns"
+			"color": "4"
+		},
+		{
+			"id": "00000000000001e1",
+			"fromNode": "0000000000000037",
+			"toNode": "0000000000000039",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "4"
+		},
+		{
+			"id": "00000000000001e3",
+			"fromNode": "0000000000000039",
+			"toNode": "00000000000000a5",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "4"
 		},
 		{
 			"id": "00000000000001d8",
 			"fromNode": "000000000000005f",
-			"fromSide": "right",
 			"toNode": "0000000000000061",
+			"fromSide": "right",
 			"toSide": "left",
 			"color": "2"
 		},
 		{
 			"id": "00000000000001d9",
 			"fromNode": "0000000000000061",
-			"fromSide": "bottom",
 			"toNode": "00000000000000a1",
-			"toSide": "top",
-			"color": "2"
-		},
-		{
-			"id": "00000000000001da",
-			"fromNode": "00000000000000a1",
 			"fromSide": "bottom",
-			"toNode": "0000000000000035",
 			"toSide": "top",
-			"color": "5"
-		},
-		{
-			"id": "00000000000001db",
-			"fromNode": "00000000000000a3",
-			"fromSide": "top",
-			"toNode": "0000000000000063",
-			"toSide": "bottom",
-			"color": "5",
-			"label": "contrast lets him notice relief"
-		},
-		{
-			"id": "00000000000001dc",
-			"fromNode": "0000000000000043",
-			"fromSide": "top",
-			"toNode": "0000000000000063",
-			"toSide": "top",
-			"color": "2",
-			"label": "no reset needed becomes meaningful"
-		},
-		{
-			"id": "00000000000001dd",
-			"fromNode": "0000000000000063",
-			"fromSide": "right",
-			"toNode": "0000000000000065",
-			"toSide": "left",
-			"color": "2",
-			"label": "tests new understanding at home"
-		},
-		{
-			"id": "00000000000001de",
-			"fromNode": "0000000000000035",
-			"fromSide": "right",
-			"toNode": "0000000000000037",
-			"toSide": "left",
-			"color": "4"
-		},
-		{
-			"id": "00000000000001df",
-			"fromNode": "0000000000000037",
-			"fromSide": "top",
-			"toNode": "0000000000000065",
-			"toSide": "bottom",
-			"color": "4",
-			"label": "supports without taking over"
-		},
-		{
-			"id": "00000000000001e0",
-			"fromNode": "0000000000000065",
-			"fromSide": "right",
-			"toNode": "0000000000000067",
-			"toSide": "left",
 			"color": "2"
-		},
-		{
-			"id": "00000000000001e1",
-			"fromNode": "0000000000000037",
-			"fromSide": "right",
-			"toNode": "0000000000000039",
-			"toSide": "left",
-			"color": "4"
 		},
 		{
 			"id": "00000000000001e2",
 			"fromNode": "0000000000000067",
+			"toNode": "00000000000000a5",
 			"fromSide": "bottom",
-			"toNode": "00000000000000a5",
 			"toSide": "top",
-			"color": "2",
-			"label": "can rest without performing"
-		},
-		{
-			"id": "00000000000001e3",
-			"fromNode": "0000000000000039",
-			"fromSide": "top",
-			"toNode": "00000000000000a5",
-			"toSide": "bottom",
-			"color": "4",
-			"label": "accepts limits without control"
-		},
-		{
-			"id": "00000000000001e4",
-			"fromNode": "00000000000000a3",
-			"fromSide": "right",
-			"toNode": "00000000000000a5",
-			"toSide": "left",
-			"color": "5"
-		},
-		{
-			"id": "00000000000001e5",
-			"fromNode": "00000000000000d9",
-			"fromSide": "right",
-			"toNode": "00000000000000db",
-			"toSide": "left",
-			"color": "3"
+			"color": "2"
 		},
 		{
 			"id": "00000000000001e6",
 			"fromNode": "0000000000000067",
-			"fromSide": "top",
 			"toNode": "00000000000000db",
+			"fromSide": "top",
 			"toSide": "bottom",
 			"color": "2"
 		},
 		{
-			"id": "00000000000001e7",
-			"fromNode": "000000000000006f",
+			"id": "00000000000001df",
+			"fromNode": "0000000000000037",
+			"toNode": "0000000000000065",
 			"fromSide": "top",
-			"toNode": "000000000000003f",
 			"toSide": "bottom",
-			"color": "5"
+			"color": "4"
 		},
 		{
-			"id": "00000000000001e8",
-			"fromNode": "0000000000000113",
-			"fromSide": "top",
-			"toNode": "00000000000000eb",
-			"toSide": "bottom",
+			"id": "000000000000054e",
+			"fromNode": "000000000000051c",
+			"toNode": "0000000000000057",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "0000000000000132",
+			"fromNode": "0000000000000106",
+			"toNode": "0000000000000107",
+			"fromSide": "right",
+			"toSide": "left",
 			"color": "6"
 		},
 		{
-			"id": "00000000000001e9",
-			"fromNode": "000000000000009b",
+			"id": "000000000000054f",
+			"fromNode": "000000000000000f",
+			"toNode": "0000000000000507",
 			"fromSide": "right",
-			"toNode": "0000000000000031",
 			"toSide": "left",
-			"color": "5",
-			"label": "invitation prompts language study"
+			"color": "4"
 		},
 		{
-			"id": "00000000000001ea",
-			"fromNode": "0000000000000008",
+			"id": "0000000000000149",
+			"fromNode": "000000000000003c",
+			"toNode": "000000000000003d",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "0000000000000550",
+			"fromNode": "000000000000007f",
+			"toNode": "000000000000050f",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "5"
+		},
+		{
+			"id": "000000000000013d",
+			"fromNode": "00000000000000e3",
+			"toNode": "00000000000000e5",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "1"
+		},
+		{
+			"id": "00000000000001bd",
+			"fromNode": "00000000000000ff",
+			"toNode": "0000000000000101",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000551",
+			"fromNode": "0000000000000027",
+			"toNode": "0000000000000091",
 			"fromSide": "top",
-			"toNode": "000000000000000b",
+			"toSide": "bottom",
+			"color": "4"
+		},
+		{
+			"id": "0000000000000552",
+			"fromNode": "0000000000000505",
+			"toNode": "0000000000000111",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000553",
+			"fromNode": "000000000000004f",
+			"toNode": "0000000000000516",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "2"
+		},
+		{
+			"id": "0000000000000554",
+			"fromNode": "000000000000004f",
+			"toNode": "00000000000000c7",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "2"
+		},
+		{
+			"id": "0000000000000170",
+			"fromNode": "00000000000000bd",
+			"toNode": "0000000000000017",
+			"fromSide": "bottom",
+			"toSide": "left",
+			"color": "3"
+		},
+		{
+			"id": "000000000000018e",
+			"fromNode": "0000000000000023",
+			"toNode": "0000000000000051",
+			"fromSide": "right",
+			"toSide": "right",
+			"color": "4"
+		},
+		{
+			"id": "0000000000000555",
+			"fromNode": "0000000000000508",
+			"toNode": "0000000000000085",
+			"fromSide": "right",
+			"toSide": "right",
+			"color": "3"
+		},
+		{
+			"id": "00000000000001d6",
+			"fromNode": "000000000000005f",
+			"toNode": "0000000000000033",
+			"fromSide": "left",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "0000000000000556",
+			"fromNode": "000000000000006f",
+			"toNode": "0000000000000507",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "5"
+		},
+		{
+			"id": "0000000000000557",
+			"fromNode": "0000000000000008",
+			"toNode": "00000000000000de",
+			"fromSide": "bottom",
 			"toSide": "top",
 			"color": "4"
 		},
 		{
-			"id": "00000000000001eb",
-			"fromNode": "00000000000000df",
-			"fromSide": "bottom",
-			"toNode": "00000000000000e7",
-			"toSide": "bottom",
-			"color": "1"
-		},
-		{
-			"id": "00000000000001ec",
-			"fromNode": "00000000000000c9",
-			"fromSide": "top",
-			"toNode": "00000000000000cf",
-			"toSide": "top",
-			"color": "3"
-		},
-		{
-			"id": "00000000000001ed",
+			"id": "0000000000000178",
 			"fromNode": "00000000000000bf",
-			"fromSide": "top",
-			"toNode": "00000000000000cf",
+			"toNode": "0000000000000019",
+			"fromSide": "right",
+			"toSide": "right",
+			"color": "3"
+		},
+		{
+			"id": "0000000000000168",
+			"fromNode": "0000000000000117",
+			"toNode": "000000000000007b",
+			"fromSide": "left",
+			"toSide": "left",
+			"color": "6"
+		},
+		{
+			"id": "0000000000000558",
+			"fromNode": "0000000000000511",
+			"toNode": "0000000000000025",
+			"fromSide": "bottom",
 			"toSide": "top",
 			"color": "3"
 		},
 		{
-			"id": "00000000000001ee",
-			"fromNode": "000000000000002b",
-			"fromSide": "top",
-			"toNode": "0000000000000057",
-			"toSide": "bottom",
-			"color": "4",
-			"label": "returns to talk by choice"
+			"id": "0000000000000179",
+			"fromNode": "0000000000000019",
+			"toNode": "000000000000001b",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "4"
 		},
 		{
-			"id": "00000000000001ef",
-			"fromNode": "0000000000000077",
+			"id": "00000000000001c2",
+			"fromNode": "00000000000000d3",
+			"toNode": "000000000000002f",
+			"fromSide": "left",
+			"toSide": "left",
+			"color": "3"
+		},
+		{
+			"id": "0000000000000559",
+			"fromNode": "0000000000000027",
+			"toNode": "000000000000051e",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "4"
+		},
+		{
+			"id": "000000000000014c",
+			"fromNode": "00000000000000b3",
+			"toNode": "0000000000000011",
+			"fromSide": "left",
+			"toSide": "left",
+			"color": "3"
+		},
+		{
+			"id": "000000000000055a",
+			"fromNode": "00000000000000b1",
+			"toNode": "000000000000003f",
 			"fromSide": "bottom",
-			"toNode": "000000000000007b",
-			"toSide": "bottom",
+			"toSide": "top",
+			"color": "3"
+		},
+		{
+			"id": "000000000000014e",
+			"fromNode": "000000000000006f",
+			"toNode": "0000000000000071",
+			"fromSide": "right",
+			"toSide": "left",
 			"color": "5"
 		},
 		{
-			"id": "00000000000001f0",
-			"fromNode": "00000000000000b9",
+			"id": "000000000000017a",
+			"fromNode": "0000000000000049",
+			"toNode": "000000000000004b",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "2"
+		},
+		{
+			"id": "0000000000000180",
+			"fromNode": "00000000000000c1",
+			"toNode": "0000000000000087",
 			"fromSide": "bottom",
-			"toNode": "000000000000007b",
 			"toSide": "top",
 			"color": "3"
+		},
+		{
+			"id": "000000000000055b",
+			"fromNode": "0000000000000504",
+			"toNode": "0000000000000111",
+			"fromSide": "left",
+			"toSide": "left",
+			"color": "4"
+		},
+		{
+			"id": "000000000000055c",
+			"fromNode": "0000000000000031",
+			"toNode": "00000000000000d7",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "4"
+		},
+		{
+			"id": "000000000000017b",
+			"fromNode": "000000000000004b",
+			"toNode": "000000000000001b",
+			"fromSide": "right",
+			"toSide": "right",
+			"color": "2"
+		},
+		{
+			"id": "000000000000015d",
+			"fromNode": "0000000000000113",
+			"toNode": "0000000000000015",
+			"fromSide": "right",
+			"toSide": "right",
+			"color": "6"
+		},
+		{
+			"id": "00000000000001d0",
+			"fromNode": "0000000000000130",
+			"toNode": "00000000000000a3",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "5"
+		},
+		{
+			"id": "000000000000055d",
+			"fromNode": "000000000000008f",
+			"toNode": "00000000000000c9",
+			"fromSide": "left",
+			"toSide": "left",
+			"color": "5"
+		},
+		{
+			"id": "000000000000055e",
+			"fromNode": "0000000000000083",
+			"toNode": "0000000000000508",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "5"
+		},
+		{
+			"id": "000000000000055f",
+			"fromNode": "0000000000000510",
+			"toNode": "000000000000001f",
+			"fromSide": "left",
+			"toSide": "left",
+			"color": "3"
+		},
+		{
+			"id": "0000000000000560",
+			"fromNode": "00000000000000c7",
+			"toNode": "0000000000000021",
+			"fromSide": "right",
+			"toSide": "right",
+			"color": "3"
+		},
+		{
+			"id": "0000000000000561",
+			"fromNode": "000000000000050c",
+			"toNode": "00000000000000bd",
+			"fromSide": "top",
+			"toSide": "left",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000562",
+			"fromNode": "00000000000000ef",
+			"toNode": "0000000000000047",
+			"fromSide": "right",
+			"toSide": "right",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000563",
+			"fromNode": "0000000000000043",
+			"toNode": "000000000000007b",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "2"
+		},
+		{
+			"id": "0000000000000184",
+			"fromNode": "0000000000000119",
+			"toNode": "0000000000000089",
+			"fromSide": "left",
+			"toSide": "left",
+			"color": "6"
+		},
+		{
+			"id": "0000000000000564",
+			"fromNode": "000000000000003d",
+			"toNode": "00000000000000ab",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "2"
+		},
+		{
+			"id": "0000000000000565",
+			"fromNode": "000000000000006d",
+			"toNode": "000000000000006f",
+			"fromSide": "bottom",
+			"toSide": "left",
+			"color": "5"
+		},
+		{
+			"id": "0000000000000566",
+			"fromNode": "0000000000000505",
+			"toNode": "00000000000000eb",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "1"
+		},
+		{
+			"id": "0000000000000147",
+			"fromNode": "000000000000000f",
+			"toNode": "00000000000000b1",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "4"
+		},
+		{
+			"id": "0000000000000567",
+			"fromNode": "000000000000006d",
+			"toNode": "0000000000000503",
+			"fromSide": "right",
+			"toSide": "left",
+			"color": "5"
+		},
+		{
+			"id": "0000000000000568",
+			"fromNode": "000000000000007b",
+			"toNode": "000000000000050d",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"color": "5"
+		},
+		{
+			"id": "0000000000000569",
+			"fromNode": "000000000000007b",
+			"toNode": "0000000000000045",
+			"fromSide": "top",
+			"toSide": "bottom",
+			"color": "5"
 		}
 	]
 }
