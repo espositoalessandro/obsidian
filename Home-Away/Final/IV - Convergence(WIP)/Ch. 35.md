@@ -2,7 +2,7 @@
 
 ***
 
-[The following day, Taiga and Leo spend time with the Camp Buddy group at Olympus. Retain or adapt the campus and Agora material from original Draft Ch38, with the tour allocation adjusted to Ch34 and the expanded visiting cast if retained.]
+[The following day, Taiga and Leo spend time with the Camp Buddy group at Olympus. Consider adding Milk and Skip. Retain or adapt the campus and Agora material from original Draft Ch38, with the tour allocation adjusted to Ch34 and the expanded visiting cast if retained.]
 
 ***
 

@@ -18,4 +18,4 @@
 
 ***
 
-[During the locker-room celebration, Taiga initiates their first kiss in front of the team. End the chapter on the kiss and its immediate reaction. The scouts' farewell for the evening and the longer celebrations can be placed in Ch35.]
+[During the locker-room celebration, Taiga initiates their first kiss in front of the team. Consider ending with the talk with the scouts.]
