@@ -1,121 +1,69 @@
-Lloyd had written a big *DO NOT IMPROVISE* in red ink at the bottom of the drawings.
+Darius had already brought over the boards for the first two platforms by the time they reached the sports ground. He showed them how much room to leave between each board and left them a couple of wooden spacers.
 
-"That's for Yoichi," Taiga commented.
+"Careful with the ends," he told them. "Try to keep them all lined up."
 
-"It's for everyone!" Lloyd exclaimed.
+They laid out the boards on the first frame and started fitting them. Taiga and Leo took a drill each while the other two made sure the boards stayed in place.
 
-Darius glanced at the writing. "Mostly Yoichi."
+"Wait, Leo, this one's moving," Kieran said, holding down the end of a board.
 
-"The fuck did I do?!"
+"I haven't even put the screw in yet."
 
-Leo burst out laughing.
+"Yeah, I know. Wait a sec."
 
-Darius had brought over the boards for the first two platforms. They only needed to fit them onto the frames they'd built the previous afternoon.
+Yoichi gave the other end a couple of kicks.
 
-"Two of you can take care of these. The other two can start on the next frames. We'll come and check them before you put the tops on."
+"Here?"
 
-"I wanna do those!" Leo said, pointing at the platforms.
+"Yeah, that's better. Thanks!"
 
-Taiga grabbed a pair of gloves. "Kieran, come help me with the new ones?"
+Once they'd secured a few boards, Taiga left Leo to do the drilling and went to get the rest of the wood. He found Lloyd laying out some pieces on the grass where the next platform was supposed to be.
 
-"Sure!"
+"Are we making this one today, too?"
 
-"Oh, well, I guess you're stuck with me, then." Leo turned to Yoichi.
+"That's the plan! I've got to show you guys how to put the supports in, though. It's gonna be a bit different from the first two."
 
-"Fucking great," Yoichi grumbled.
+Taiga nodded and brought the boards back.
 
-Leo chuckled and went to get the drill.
+Kieran and Yoichi had started arguing about whether they could jump from one platform to the other without touching the ground.
 
-Taiga and Kieran went over to the workbench to pick up the pieces they'd need. They sorted through the stack of wood, and as soon as Taiga took hold of one end of the longest board, Kieran grabbed the other one.
+"Bet I could do it," Yoichi said.
 
-"Wait, this way," Taiga said, starting toward the course.
+"Yeah, no shit. Not everyone's got your damn legs," Taiga commented, putting the wood down.
 
-They managed to get it around the workbench without having to say much else. Kieran took a step sideways at exactly the right moment to let Taiga turn.
+"Let him try," Leo said, grinning. "I wanna see."
 
-"Ha! That still works."
+"Dar'll fucking kill you."
 
-"What does?"
+"Remember the wooden beam we had here?" Kieran asked Taiga. "The one that used to wobble."
 
-"Us carrying stuff without having to discuss it for ten minutes."
+"Oh, fuck, yeah. Wasn't it always like that?"
 
-Taiga snorted. "That's an extremely low bar, Kieran."
+"I think it got worse whenever it rained. I was scared shitless it'd come off the supports while I was on it."
 
-"Hey, I'll take what I can get."
+"Heh, I don't think Yoshi would've let us use it if that could happen."
 
-They set the pieces down where Lloyd had marked the position of the next platform. This one was meant to be higher than the two they'd built yesterday, so there were a few more pieces to it.
+"Yeah, well, tell that to fourteen-year-old me."
 
-Kieran crouched beside the boards and looked at the little copy of the drawing Lloyd had given them.
+Taiga laughed.
 
-"You know, I'm still impressed with how much of this stuff you can do."
+They finished the first platform and got started on the second one. By the time Darius returned, Leo had taken over carrying the wood and Taiga and Kieran were screwing in the last few boards. Yoichi had gone to see what Lloyd was doing.
 
-"It's just wood."
+Darius checked both platforms and then let them stand on them.
 
-"Yeah, I know what it's made of." Kieran laughed. "I remember it took us an entire afternoon to fix that stupid bench outside the cabin."
+"Oh, this is nice!"
 
-"Well, you kept losing the damn screws."
+Leo stepped onto the second one and stretched his leg out toward the first.
 
-"R-Right, and you were holding them!"
+"Don't," Darius said.
 
-Taiga stopped for a second.
+Leo put his foot back down.
 
-"Oh, yeah."
+"Man, I hope we're gonna get to do the whole thing before we leave."
 
-"See?!"
+"We'd better," Taiga said, taking his gloves off. "We've been working on it for two days."
 
-"Shut up and get me the screws."
+They spent the rest of the morning working on the next section of the course with Lloyd. Shortly before noon, Yoshinori came out to tell them that Aiden was making sandwiches.
 
-Kieran was still laughing when he went to fetch them.
+"Can we eat here?" Yoichi asked.
 
-They were tightening the last screws on the base when Leo called to Taiga.
-
-"Taiga! Look!"
-
-He was standing on one of the platforms, which actually looked like a proper solid block now. Darius stood beside it, holding the level.
-
-"Oh, you finished it already?"
-
-"Yep! Dar said I could stand on it!"
-
-"Just stand on it," Darius emphasized.
-
-"Aw, come on!"
-
-Taiga chuckled. "Wait a sec, we've almost finished this one."
-
-"Alright!"
-
-Kieran was having some trouble getting one of the supports to sit straight, so Taiga went back to help him. Once they'd done that, Kieran stood up to have a better look at the drawing. He pointed at the next platform.
-
-"Oh, wait. That's where the old beam used to be, isn't it?"
-
-Taiga straightened up. "Yeah, I think so."
-
-"God, I hated that thing. Remember how slippery it got when it rained?"
-
-"Yeah, you could barely get across it without slipping."
-
-"And Yoichi would just run straight over it like it was nothing."
-
-"Yeah, because he's a fucking animal."
-
-"I HEARD THAT," Yoichi shouted from the other side of the course.
-
-Kieran burst out laughing.
-
-By the time Darius came to inspect the new frame, Leo and Yoichi had already started on the second platform. Taiga glanced over at the finished one.
-
-It did look pretty good, actually.
-
-They moved on to the next base. At some point Taiga held a hand out for the pencil, and before he could even ask for it, Kieran had placed it in his palm.
-
-"Thanks!"
-
-"No problem."
-
-Yoshinori came down to see how they were getting along shortly before noon.
-
-"Aiden's making sandwiches today. Would you guys rather eat out here?"
-
-"HERE," Yoichi answered before anyone else could say a word.
-
-Taiga chuckled. Nothing wrong with sitting out in the sun for a while.
+"Sure! As long as you guys clean up after yourselves."
